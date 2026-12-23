@@ -1,0 +1,11 @@
+frames p67 146
+frames p67 146
+frames p67 146
+frames p67 148
+frames p67 148
+frames p67b 150
+frames p67b 150
+frames p67b 150
+frames p67b 150
+p67 734
+p67b 600
