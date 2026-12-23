@@ -1,0 +1,47 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+N2_de 0.987 Moment. Why is everyone packing? What if all the immigrants left Germany? 17 million people here were born abroad. That's one in five. Nearly two million to Poland. One and a half to Turkey. Fine. I'll go see my doctor. One in five doctors just left. Then dinner? Forty -four percent of hospitality staff, half of all temp workers, almost three in ten in transport, and more than one in four on the farms. It is quiet. Too quiet. Plot twist. Over half of the long -timers are citizens. Wait, citizens? Which country should we try next?
+N2_sa 0.926 Hey, why did the whole city stop? What if all the immigrants left Saudi Arabia? Almost 14 million people here are foreign citizens. That's two in five. Two million to Yemen. Even more to Bangladesh. Okay, let's finish that tower. Almost nine in ten builders just left. Fine. Lunch? 4 -in -5 restaurant workers, 9 -in -10 farm workers, more than 3 -in -4 shop workers, and almost half of health workers. I can hear the sand. Plot twist. At work, they outnumber you 3 -to -1. Wait, 3 -to -1? Which country should we try next?
+N2_fr 0.947 Excuse me, where is everybody going? What if all the immigrants left France? 8 million people here are immigrants. That's 1 -in -9. Almost a million to Algeria. 900 ,000 to Morocco. I need a doctor. Gently. Almost one in five doctors just left. A little lunch? More than one in five cooks. One in four builders. More than one in four security guards. And almost two in five household workers. Even the cafes are silent. Plot twist. One in three are already French citizens. Wait, citizens? Which country should we try next? Wait,
+N2_es 0.962 it's not even dinnertime! What if all the immigrants left Spain? Almost nine million people here were born abroad. Nearly one in five. A million to Morocco, 800 ,000 to Colombia. My back hurts. Doctor? One in six doctors just left. Fine. Tapas? Almost half of bar and hotel staff. Almost one in three builders. Three in ten farm workers. And seven in ten home helpers. Even the plaza is empty plot twist almost three million are already citizens. Wait citizens Which country should we try next?
+N2_it 0.993 Hey, nobody finished their coffee. What if all the immigrants left Italy? Six and a half million people here were born abroad That's one in nine half a million to Albania almost a million to Romania Okay, who helps at home today seven and ten home helpers just left fine lunch out one in five hotel restaurant workers, one in five farm workers, and almost one in five builders. Too quiet. I don't like it. Plot twist. A third of the long -timers are citizens. Wait! Citizens! Which country should we try next?
+N2_ch 1.0 Excuse me. This exit was not scheduled. What if all the immigrants left Switzerland? Almost three million people here were born abroad. That's three in ten. Nearly four hundred thousand to Germany. Almost three to Italy. I need a doctor. On time. Half of all doctors just left. Fondue then? Half of hotel and restaurant staff. Almost four in ten builders. And over four in ten home helpers. I can hear every single clock. Plot twist! Almost half of the long -timers are citizens. Wait, citizens? Which country should we try next?
+N2_gb 0.958 Hang on, where's everyone off to? What if all the immigrants left the UK? Nearly 12 million people here were born abroad. That's one in six. 900 ,000 to Poland, a million to India. Right, I'll ring my doctor. Two in five doctors just left. A sandwich then? Two in five food factory workers. Three in five packers. One in four care workers. And three in ten researchers. Well, the queue is very short now. Plot twist. Most of the long -timers are citizens. Hold on, citizens? Which country should we try next?
+N2_ca 0.964 Oh, sorry. Was it something I said? What if all the immigrants left Canada? Almost nine million people here were born abroad. More than one in five. Four hundred thousand to the UK. A million to India. I'll just see my doctor. More than one in three doctors just left. Coffee, then? Half of restaurant owners, 1 in 3 truckers, 2 in 5 nurse aides, and more than half of software engineers. It's so quiet, I can hear a moose. Plot twist. 9 in 10 long -timers are citizens. Wait, citizens? Which country should we try next?
+N2_ae 0.85 Wait, the whole skyline is leaving? What if all the immigrants left the UAE? 8 million people here are foreign citizens. That's 3 in 4. 800 ,000 to Egypt, 3 million to India. Okay, let's finish this tower. Practically every builder just left. Fine. Room service? Also 99%. Over 9 in 10 health workers, and 9 in 10 in education. Hello? Echo? Plot twist! They outnumber you almost 3 to 1! Wait, 3 to 1? Which country should we try next?
+N2_au 0.997 Oi, where's everybody off to? What if all the immigrants left Australia? Eight million people here were born overseas. That's three in ten. Six hundred thousand to New Zealand. A million to the UK. I'd better see a doctor. More than half of doctors just left. Right. Flat white? Nearly four in ten hospitality workers. Nearly four in ten in finance. And one in four minors. Just me and the kangaroos. Plot twist. Four in five long -timers are citizens. Wait, citizens? Which country should we try next?
+N2_nl 0.973 Hey, your bikes are still here. What if all the immigrants left the Netherlands? Three million people here were born abroad. That's one in six. Two hundred thousand to Poland. The same to Turkey. Okay, I need a doctor. One in six doctors just left. And my parcel? Half of all temp workers. One in seven factory workers. and 1 in 10 shop workers. Even the bike lanes are empty. Plot twist. 3 in 4 long -timers are citizens. Wait, citizens? Which country should we try next?
+N2_de tempo 1.153 total 30.09
+{"short": "N2_de", "music": "Hopeful", "I": -14.2, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 30.1}
+N2_sa tempo 1.16 total 30.09
+{"short": "N2_sa", "music": "Hopeful", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 30.1}
+N2_fr tempo 1.166 total 30.07
+{"short": "N2_fr", "music": "Hopeful", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.6, "voice_lufs": -14.1, "dur": 30.083}
+N2_es tempo 1.165 total 30.07
+{"short": "N2_es", "music": "Hopeful", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 30.083}
+N2_it tempo 1.096 total 30.11
+{"short": "N2_it", "music": "Hopeful", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 30.117}
+N2_ch tempo 1.105 total 30.1
+{"short": "N2_ch", "music": "Hopeful", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.2, "voice_lufs": -14.2, "dur": 30.1}
+N2_gb tempo 1.112 total 30.06
+{"short": "N2_gb", "music": "Hopeful", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.2, "voice_lufs": -14.0, "dur": 30.067}
+N2_ca tempo 1.144 total 30.05
+{"short": "N2_ca", "music": "Hopeful", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.2, "voice_lufs": -14.2, "dur": 30.05}
+N2_ae tempo 1.085 total 30.08
+{"short": "N2_ae", "music": "Hopeful", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 30.083}
+N2_au tempo 1.108 total 30.07
+{"short": "N2_au", "music": "Hopeful", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 30.083}
+N2_nl tempo 1.016 total 30.06
+{"short": "N2_nl", "music": "Hopeful", "I": -14.2, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.4, "voice_lufs": -14.1, "dur": 30.067}
+M_ar M_es N1_ar N1_au N1_bo N1_br N1_bres N1_ca N1_cl N1_co N1_cr N1_cu N1_de N1_do N1_ec N1_fr N1_gb N1_gt N1_hn N1_id N1_in N1_it N1_mx N1_ni N1_pa N1_pe N1_pk N1_py N1_ru N1_sv N1_tr N1_us N1_uy N1_ve N2_ae N2_au N2_ca N2_ch N2_de N2_es N2_fr N2_gb N2_it N2_nl N2_sa N2_us
+N2-de 1806
+N2-sa 1806
+N2-fr 1805
+N2-es 1805
+N2-it 1807
+N2-ch 1806
+N2-gb 1804
+N2-ca 1803
+N2-ae 1805
+N2-au 1805
+N2-nl 1804
+(3230, 3718)
