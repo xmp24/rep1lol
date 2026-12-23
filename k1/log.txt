@@ -1,0 +1,16 @@
+frames n18 160
+frames n21 156
+frames n18 160
+frames n18 158
+frames p03 142
+frames p03 142
+frames n21 156
+frames n21 158
+frames p03 142
+frames p06 148
+frames p06 148
+frames p06 148
+n18 478
+n21 470
+p03 426
+p06 444
