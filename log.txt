@@ -1,0 +1,46 @@
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/tools/voz.py", line 6, in <module>
+    a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=70','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
+                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-i', '/home/claude/pN/takes/N1_mx.mp3', '-af', 'highpass=f=70', '-ac', '1', '-ar', '44100', '-f', 'f32le', '-']' returned non-zero exit status 254.
+{"short": "N1_mx", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.9, "voice_lufs": -14.0, "dur": 21.767}
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/tools/voz.py", line 6, in <module>
+    a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=70','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
+                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-i', '/home/claude/pN/takes/N1_gt.mp3', '-af', 'highpass=f=70', '-ac', '1', '-ar', '44100', '-f', 'f32le', '-']' returned non-zero exit status 254.
+{"short": "N1_gt", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 21.3}
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/tools/voz.py", line 6, in <module>
+    a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=70','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
+                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-i', '/home/claude/pN/takes/N1_hn.mp3', '-af', 'highpass=f=70', '-ac', '1', '-ar', '44100', '-f', 'f32le', '-']' returned non-zero exit status 254.
+{"short": "N1_hn", "music": "The Drama", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -28.2, "voice_lufs": -14.0, "dur": 21.9}
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/tools/voz.py", line 6, in <module>
+    a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=70','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
+                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-i', '/home/claude/pN/takes/N1_sv.mp3', '-af', 'highpass=f=70', '-ac', '1', '-ar', '44100', '-f', 'f32le', '-']' returned non-zero exit status 254.
+{"short": "N1_sv", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 22.167}
+N1 mx 4800 4800 0.301 11 917
+N1 gt 4800 4800 2.093 1 115
+N1 hn 4800 4800 1.349 3 207
+N1 sv 4800 4800 3.487 1 74
+N1_gt N1_hn N1_in N1_mx N1_sv N2_us
+N1-mx 1306
+N1-gt 1278
+N1-hn 1314
+N1-sv 1330
+(1900, 1352)
