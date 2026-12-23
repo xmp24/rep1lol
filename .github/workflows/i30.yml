@@ -1,0 +1,58 @@
+name: i30
+run-name: i30
+on: {push: {branches: [sim116]}}
+permissions: {contents: write}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {m: '${{ steps.p.outputs.m }}', tag: '${{ steps.p.outputs.tag }}', mp: '${{ steps.p.outputs.mp }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - id: p
+        run: |
+          echo "m=$(jq -c .jobs plan.json)" >> $GITHUB_OUTPUT; echo "tag=$(jq -r .tag plan.json)" >> $GITHUB_OUTPUT; echo "mp=$(jq -r .mp plan.json)" >> $GITHUB_OUTPUT
+  r:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy: {fail-fast: false, max-parallel: '${{ fromJSON(needs.plan.outputs.mp) }}', matrix: {j: '${{ fromJSON(needs.plan.outputs.m) }}'}}
+    env: {KIND: '${{ matrix.j.kind }}', SHOTS: '${{ matrix.j.shots }}', FR: '${{ matrix.j.frames }}', STEP: '${{ matrix.j.step }}', SPP: '${{ matrix.j.spp }}', W: '${{ matrix.j.w }}', ID: '${{ matrix.j.id }}', TAG: '${{ needs.plan.outputs.tag }}', URL: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/pip, key: pip-bpy-4.5.18-b}
+      - run: |
+          if [ "$KIND" = comp ] || [ "$KIND" = lite ]; then pip install -q "numpy<2.3" opencv-python-headless pillow; else pip install -q bpy==4.5.18 "numpy<2"; fi
+          sudo apt-get -qq update && sudo apt-get -qq install -y --no-install-recommends ffmpeg libxrender1 libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 imagemagick >/dev/null
+      - name: Trabajo
+        run: |
+          set -eo pipefail
+          subir() { (cd $1 && rm -rf .git && git init -q -b out && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm seg && for t in 1 2 3 4 5 6 7 8; do git push -qf "$URL" out:refs/heads/$2 && exit 0; sleep $((t*6+RANDOM%10)); done; exit 1); }
+          if [ "$KIND" = render ]; then
+            for s in $SHOTS; do rm -rf f raw; mkdir -p f raw
+              for try in 1 2; do python scripts/render30.py --shot $s --out f --w 1920 --spp ${SPP:-8} --step ${STEP:-1} --device CPU 2>&1 | grep -E "BUILD|FRAME|rror|File " | tee -a raw/log.txt && break; done
+              ffmpeg -v error -framerate $((60/${STEP:-1})) -pattern_type glob -i "f/${s}_*.png" -c:v libx264 -preset medium -crf 12 -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -vf scale=out_color_matrix=bt709:out_range=tv raw/$s.mp4
+              N=$(ls f/*.png | wc -l); n=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 raw/$s.mp4); E=$(python -c "import json;v=json.load(open('scripts/shots30.json'))['$s'];print(len(range(v[2],v[3]+(1 if ${STEP:-1}==2 else 0),${STEP:-1})))"); echo "$s N $N n $n E $E"; [ "$n" = "$E" ]; subir raw raw-$s
+            done
+          elif [ "$KIND" = comp ] || [ "$KIND" = lite ]; then
+            mkdir -p cl f out/$ID; for s in $SHOTS; do git fetch -q --depth 1 "$URL" refs/heads/raw-$s; git show FETCH_HEAD:$s.mp4 > cl/$s.mp4; done
+            cat > c.py <<'P'
+          import sys,json,subprocess,os,concurrent.futures as cf
+          S=json.load(open('scripts/shots30.json')); T=[]
+          for s in sys.argv[1:]:
+              N=S[s][3]-S[s][2]; k=max(1,round(N/150)); T+=[(s,i,N*i//k//2*2,N if i==k-1 else N*(i+1)//k//2*2,k) for i in range(k)]
+          def w(t): s,i,a,b,k=t; subprocess.run([sys.executable,'scripts/comp30.py',s,f'cl/{s}.mp4',f'f/{s}.{i:02d}.mp4',str(a),str(b)],check=True)
+          with cf.ThreadPoolExecutor(4) as ex: list(ex.map(w,T))
+          for s in sys.argv[1:]:
+              L=sorted(f for f in os.listdir('f') if f.startswith(s+'.')); open('l.txt','w').writelines(f"file 'f/{f}'\n" for f in L); subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','l.txt','-c','copy',f'f/{s}_ok.mp4'],check=True); [os.remove('f/'+f) for f in L]; n=int(subprocess.run(['ffprobe','-v','error','-count_packets','-select_streams','v','-show_entries','stream=nb_read_packets','-of','csv=p=0',f'f/{s}_ok.mp4'],capture_output=True,text=True).stdout); assert n==S[s][3]-S[s][2],(s,n); os.rename(f'f/{s}_ok.mp4',f'f/{s}.mp4'); print(s,n,flush=True)
+          P
+            python c.py $SHOTS 2>&1 | tee out/$ID/log.txt; [ "$(ls f/*.mp4 | wc -l)" = "$(echo $SHOTS | wc -w)" ]
+            if [ "$KIND" = lite ]; then for s in $SHOTS; do echo "file 'f/$s.mp4'"; done > lite.txt; for p in 1 2; do ffmpeg -nostdin -v error -y -f concat -safe 0 -i lite.txt -an -c:v libx264 -preset medium -b:v 1700k -maxrate 4000k -bufsize 8000k -pass $p -pix_fmt yuv420p -colorspace bt709 -video_track_timescale 15360 $ID.mp4; done; rm -f f/*; mv $ID.mp4 f/; fi
+          else
+            mkdir -p f out/$ID; for s in $SHOTS; do python scripts/render30.py --shot $s --out f --w ${W:-960} --spp ${SPP:-6} --step 1 --device CPU --frames $(python -c "import json;v=json.load(open('scripts/shots30.json'))['$s'];n=$FR;print(','.join(str(v[2]+int((v[3]-v[2]-1)*(i+.02)/(n-.96))) for i in range(n)))") 2>&1 | grep -E "BUILD|FRAME|rror|File " | tee -a out/$ID/log.txt || true; done; mogrify -format jpg -quality 90 f/*.png; rm f/*.png
+          fi
+          if [ "$KIND" != render ]; then tar cf s.bin f; openssl rand -hex 32 > k.txt; openssl pkeyutl -encrypt -pubin -inkey render_pub.pem -in k.txt -out out/$ID/k.enc; openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in s.bin -out out/$ID/seg.bin; rm k.txt s.bin; subir out out-$TAG-$ID; fi
