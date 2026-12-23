@@ -1,0 +1,4 @@
+# voz5.py - adapts voz4 (cut by words) to the four English takes of the long video
+import re, sys, os
+src = open('/home/claude/sim4/scripts/voz4.py').read().replace("'/home/claude/sim4/voz/'", "'/home/claude/worldc/voz/'").replace('/home/claude/sim4/out/asr/f/', '/home/claude/onec/out/asrw/f/').replace('R = GU.rows(v)', "R = GU.rows(); E_ = [r for r in R if r[0][0] == 'r' and int(r[0][1:]) < 17]; F_ = sorted([r for r in R if r[0][0] == 'r' and int(r[0][1:]) > 16], key=lambda r: ['r17','r18','r19','r20','r21','r22','r23','r24','r25'].index(r[0])); R = [r for r in R if r[0][0] != 'r']; IX_ = {r[0]: i for i, r in enumerate(R)}; a_, b_ = dict(wE=('h01', 'h02'), wF=('h01', 'h02'), wA=('h01', 'q033'), wB=('q034', 'q098'), wC=('q099', 'q134'), wD=('q135', 'q169'))[v]; R = E_ if v == 'wE' else F_ if v == 'wF' else R[IX_[a_]:IX_[b_] + 1]")
+sys.argv = ['x'] + sys.argv[1:]; exec(compile(src, 'voz4', 'exec'))
