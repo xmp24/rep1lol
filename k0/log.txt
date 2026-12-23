@@ -1,0 +1,17 @@
+frames p42 154
+frames p42b 154
+frames p42 156
+frames p42 156
+frames p43 142
+frames p43 144
+frames p42b 156
+frames p42b 156
+frames p43 144
+frames p43b 164
+frames p43b 164
+frames p43b 166
+frames p43b 166
+p42 466
+p42b 466
+p43 430
+p43b 660
