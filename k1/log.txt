@@ -1,0 +1,19 @@
+frames p11 134
+frames p10b 166
+frames p10b 166
+frames p10b 168
+frames p11 134
+frames p11 134
+frames p11 134
+frames p11b 136
+frames p11b 138
+frames p11b 138
+frames p12 132
+frames p11b 138
+frames p12 134
+frames p12 132
+frames p12 134
+p10b 500
+p11 536
+p11b 550
+p12 532
