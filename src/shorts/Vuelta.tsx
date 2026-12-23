@@ -27,7 +27,7 @@ export const crearV = (SN: string, S: any, D: any, P: any, F: FichaV) => {
     const q3 = m(F.final, 0.9, -0.1); R = mez(R, 470, q3); la = mez(la, 14, q3);
     const g = suave5((x - a(F.gira) + 0.1) / (a(F.pregunta) - a(F.gira) + 0.3)); lo -= 0; lo = lo - 200 * suave5((x - a(F.final) - 0.1) / 2) - (360 - 200 - (lonFin - F.lo0 + 360 - 0)) * 0 - 220 * g;
     const q5 = suave5((x - a(F.pregunta) + 0.25) / 1.1), fin = F.lo0 + 7 - 360 * Math.round((F.lo0 + 7 - lo) / 360 + 0.0); lo = mez(lo, fin, q5); R = mez(R, 505, q5); la = mez(la, 9, q5); return [lo, R, la, y];};
-    const o = [0, 0, 0, 0]; let n = 0; for (let k = -7; k <= 7; k++) {const w = Math.exp(-(k * k) / 20); f(cl(t + k * 0.03, 0, T.FIN)).forEach((v, i) => {o[i] += v * w;}); n += w;} return {lo: o[0] / n, R: o[1] / n, la: o[2] / n, x: 540, y: o[3] / n};};
+    const o = [0, 0, 0, 0]; let n = 0; for (let k = -7; k <= 7; k++) {const w = Math.exp(-(k * k) / 20); f(cl(t + k * 0.03, 0, T.FIN)).forEach((v, i) => {o[i] += v * w;}); n += w;} const vida = Math.min(1, t / 1.5, Math.max(0, T.FIN - t) / 0.8); return {lo: o[0] / n + 2.6 * Math.sin(t * 0.75) * vida, R: (o[1] / n) * (1 + 0.014 * Math.sin(t * 0.9 + 1) * vida), la: o[2] / n + 1.3 * Math.sin(t * 0.6) * vida, x: 540, y: o[3] / n};};
   const Comp: React.FC = () => {
     const t = useCurrentFrame() / FPS, c = V(t), e = enGlobo(c), reg = suave((t - T.FIN + 0.45) / 0.35), nn = nT(t);
     // silueta de un país puesta en (lon, lat) a escala real; sx = aplastada a lo ancho; h = altura
