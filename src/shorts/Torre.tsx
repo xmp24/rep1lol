@@ -19,6 +19,7 @@ const Avion: React.FC = () => <g stroke={O} strokeWidth={4} strokeLinejoin="roun
 const Sat: React.FC = () => <g stroke={O} strokeWidth={4}><rect x={-20} y={-20} width={40} height={40} fill="#ffd84a" /><rect x={-84} y={-14} width={58} height={28} fill="#3f8df0" /><rect x={26} y={-14} width={58} height={28} fill="#3f8df0" /><path d="M0,20 L0,36 M-16,44 Q0,28 16,44" fill="none" /></g>;
 const lunaF = (R: number) => <g><rect x={-R} y={-R} width={2 * R} height={2 * R} fill="#dcd9cf" />{[[-0.62, -0.5, 0.2], [0.55, -0.62, 0.15], [0.74, 0.28, 0.19], [-0.72, 0.36, 0.14], [0.2, 0.82, 0.17]].map(([x, y, r], k) => <circle key={k} cx={x * R} cy={y * R} r={r * R} fill="#aaa698" />)}</g>;
 
+const clara = (h: string) => {const v = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)), l = 0.3 * v[0] + 0.59 * v[1] + 0.11 * v[2], k = l < 90 ? 0.42 : l < 110 ? 0.2 : 0; return `rgb(${v.map((x) => Math.round(x + (255 - x) * k)).join(',')})`;};
 export const torre = (f: FichaTorre) => {
   const T = tiempos(f.SN, f.S, f.D, f.P), {L, W} = T, a = (i: string) => L(i).t0, z = (i: string) => L(i).t1, hay = (i: string) => !!L(i), TOP = f.pop * f.alt, FIN = T.FIN, X_ = TX[f.lang], es = f.lang === 'es', nu = (n: number) => (es ? num(n).replace(/,/g, '.') : num(n)), HP = f.peak[1], LLEGA = TOP >= LUNA, NM = LUNA / TOP;
   const g_ = (i: string) => W(i, f.mk[i] ?? 0), tE = g_('eiffel'), tV = g_('peak'), tI = g_('iss'), tK = hay('karman') ? g_('karman') : mez(tV + 0.7, a('iss') + 0.15, 0.75), tM = LLEGA ? a('moon2') + 0.12 : 999, tX = g_('max'), tP = LLEGA ? 999 : g_('target'), tQ = a('q'), t2 = LLEGA ? 999 : a('target2');
@@ -32,7 +33,7 @@ export const torre = (f: FichaTorre) => {
   const Comp: React.FC = () => {
     const t = useCurrentFrame() / FPS, tt = t > CORTE ? t - FIN : t, l = lv(t), V = Math.exp(l), lg = l / Math.LN10, H = tt < 0.01 ? V : Math.min(V, TOP), y = (h: number) => YB - (DD * h) / V, r = H / V;
     const duo = t < CORTE ? suave5((t - tQ + 0.15) / 0.55) : 0, sway = (u: number) => Math.pow(u, 1.4) * (62 * Math.sin(tt * 1.75 - u * -1.1) + 26 * Math.sin(tt * 3.1 + 1 + u) ) * mez(0.75, 1, cl(tt / 3));
-    const bx = 540 - 205 * duo, zc = 1 + 0.018 * Math.sin(t * 0.9) + 0.5 * (1 - suave5((tt + 0.25) / 2.1)), [c1, c2] = sky(lg), esp = cl((lg - 4.5) / 0.5), tinta = ['#ffffff', '#3a3a3a'].includes(f.col[0]) ? f.col.find((c) => !['#ffffff', '#3a3a3a'].includes(c))! : f.col[0];
+    const bx = 540 - 205 * duo, zc = 1 + 0.018 * Math.sin(t * 0.9) + 0.5 * (1 - suave5((tt + 0.25) / 2.1)), [c1, c2] = sky(lg), esp = cl((lg - 4.5) / 0.5), tinta = clara(['#ffffff', '#3a3a3a'].includes(f.col[0]) ? f.col.find((c) => !['#ffffff', '#3a3a3a'].includes(c))! : f.col[0]);
     const b0 = 540; const hx = bx + sway(1) * Math.pow(r, 0.7), hy = y(H), Rh = 104 * mez(1, 0.8, duo) * Math.max(0.34, Math.pow(r, 0.62));
     // torre en perspectiva: cada judía mide menos cuanto más abajo
     const torreDe = (ho: number, x1: number, x0: number, col: string[], sem: number, esc: number) => {const LT = YB - ho, q = 0.872, fl = flujo(tt) + sem * 0.37, i0 = Math.floor(fl), ph = fl - i0, its: React.ReactNode[] = [], xs = (u: number) => mez(x1, x0, cl(u)) + sway(1 - u) * Math.pow(esc, 0.7);
