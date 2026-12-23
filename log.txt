@@ -1,0 +1,15 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+A_mx 0.989 Dicen que abajo de México está China. ¿China? ¿Apostamos, amigo? ¡Pica más que el Chile! ¿Agua? ¿Y China, wey? Océano índico, amigo. China queda lejísimos. ¡Me toca! Salgo desde Hawái. Eh, ¿por qué hay elefantes? Justo al otro lado de Hawái está Botsuana. ¡Otra vez! ¡Ahora desde Cancún! ¡Puro mar! ¡Otra vez! Te guardé un flotador, amigo. Ni un solo pedazo de México sale en tierra. ¿Y tu ciudad? ¿Dónde sale?
+A_co 0.964 ¡Parce! ¡Hago un hueco y llego a China! ¿A China? ¡Qué va, vecino! ¡Uy! ¡Quema! ¡Quema! ¿Tigres? ¡Esto no es China! Es Sumatra, Indonesia. Justo bajo Cali. ¡Listo! Ahora desde Bucaramanga. ¿Y estos volcanes, parce? Es Java, la isla más poblada del mundo. ¡La última! ¡Desde Bogotá! ¡Agua! ¡Me ahogo, parce! Casi. La playa está a cinco kilómetros. Casi el 30 % de Colombia sale en tierra. ¿Y tú, parce? ¿Dónde sales?
+A_br 0.952 Voy a cavar hasta Japón, meu amigo. ¿Hasta Japón? ¡Estás loco, che! ¡Ay, ay! ¡Qué calor! ¿Y Japón? ¡Esto es puro mar! Es el Pacífico. Filipinas queda a 800 kilómetros. ¡Otra vez! ¡Ahora desde el sur! ¿Un castillo? ¿Será que sí? Okinawa. El sur de Brasil sí sale en Japón. ¡La última! ¡Desde la Amazonía! ¡Orangutanes! ¡Qué lindos, gente! Bienvenido a Borneo, vecino de abajo. Solo el 11 % de Brasil sale en tierra. ¿Y tú? ¿Dónde sales?
+A_mx tempo 1.082 total 30.06
+{"short": "A_mx", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -26.7, "voice_lufs": -13.7, "dur": 30.067}
+A_co tempo 1.167 total 30.07
+{"short": "A_co", "music": "Managing Mischief", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -13.8, "dur": 30.083}
+A_br tempo 1.22 total 31.23
+{"short": "A_br", "music": "The Drama", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -26.7, "voice_lufs": -13.6, "dur": 31.25}
+3
+src/shorts/CabeGen.tsx(301,9): error TS2739: Type '{ uy: "duda" | "nervioso" | "grito" | "enfado" | "pasota"; pt: "feliz" | "duda" | "nervioso" | "grito" | "triste" | "risa"; cu: "neutral" | "feliz" | "duda" | "miedo" | "decidido"; ch: "neutral" | ... 2 more ... | "enfado"; be: "neutral" | "pasota"; cr: "neutral" | "feliz"; }' is missing the following properties from type 'Record<Id, Cara>': x1, x2, x3, x4
+A-mx 1804
+A-co 1805
+A-br 1875
