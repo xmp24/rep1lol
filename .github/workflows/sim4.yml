@@ -1,0 +1,27 @@
+name: sim4
+run-name: sim4
+on: {push: {branches: [sim4]}}
+permissions: {contents: write}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {m: '${{ steps.p.outputs.m }}', tag: '${{ steps.p.outputs.tag }}', mp: '${{ steps.p.outputs.mp }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - id: p
+        run: |
+          echo "m=$(jq -c .jobs plan.json)" >> $GITHUB_OUTPUT; echo "tag=$(jq -r .tag plan.json)" >> $GITHUB_OUTPUT; echo "mp=$(jq -r .mp plan.json)" >> $GITHUB_OUTPUT
+  r:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: {fail-fast: false, max-parallel: '${{ fromJSON(needs.plan.outputs.mp) }}', matrix: {j: '${{ fromJSON(needs.plan.outputs.m) }}'}}
+    env: {KIND: '${{ matrix.j.kind }}', SHOTS: '${{ matrix.j.shots }}', ARGS: '${{ matrix.j.args }}', ID: '${{ matrix.j.id }}', TAG: '${{ needs.plan.outputs.tag }}', URL: 'https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Trabajo
+        run: bash job.sh
