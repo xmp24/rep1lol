@@ -1,0 +1,18 @@
+frames p34 132
+frames p30 152
+frames p30 152
+frames p30 152
+frames p34 134
+frames p34 134
+frames p34 134
+frames p34b 170
+frames p34b 170
+frames p34b 170
+frames p36 156
+frames p36 156
+frames p36 156
+frames p36 158
+p30 456
+p34 534
+p34b 510
+p36 626
