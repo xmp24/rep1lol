@@ -1,0 +1,58 @@
+frames n02 162
+frames n02 162
+frames n02 164
+frames n01 164
+frames n01 166
+frames n01 166
+frames n04 172
+frames n04 172
+frames n03 164
+frames n04 172
+frames n03 164
+frames n03 166
+frames n05 154
+frames n05 154
+frames n06 138
+frames n05 156
+frames n06 140
+frames n06 138
+frames n07 160
+frames n07 160
+frames n07 160
+frames n07 162
+frames n06 140
+frames n08 162
+frames n08 162
+frames n08 164
+frames n09 130
+frames n10 146
+frames n10 146
+frames n10 146
+frames n10 148
+frames n09 132
+frames n09 132
+frames n09 132
+frames n11 144
+frames n11 144
+frames n11 144
+frames n11 146
+frames n12 154
+frames n12 154
+frames n13 150
+frames n12 154
+frames n13 152
+frames n13 152
+frames n12 156
+n01 496
+n02 488
+n03 494
+n04 516
+n05 464
+n06 556
+n07 642
+n08 488
+n09 526
+n10 586
+n11 578
+n12 618
+n13 454
