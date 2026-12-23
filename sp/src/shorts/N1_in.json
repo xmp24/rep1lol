@@ -12,35 +12,35 @@
    "quien": "na",
    "cara": "neutral",
    "antes": 0.45,
-   "texto": "More than one in six humans, gone!"
+   "texto": "More than one in six humans, gone."
   },
   {
    "id": "l3",
    "quien": "np",
-   "cara": "grito",
+   "cara": "duda",
    "antes": 0.05,
-   "texto": "My fuel truck! Where's the road?"
+   "texto": "My fuel truck... where's the road?"
   },
   {
    "id": "l4",
    "quien": "bd",
    "cara": "nervioso",
    "antes": 0.1,
-   "texto": "Hey! Who turned off the lights?"
+   "texto": "Hey, who turned off the lights?"
   },
   {
    "id": "l5",
    "quien": "bt",
    "cara": "triste",
    "antes": 0.1,
-   "texto": "Two thirds of my trade just sank!"
+   "texto": "Two thirds of my trade just sank."
   },
   {
    "id": "l6",
    "quien": "lk",
-   "cara": "grito",
+   "cara": "triste",
    "antes": 0.1,
-   "texto": "My number one tourists! Cancelled?!"
+   "texto": "My number one tourists... cancelled?"
   },
   {
    "id": "l7",
@@ -54,7 +54,7 @@
    "quien": "na",
    "cara": "neutral",
    "antes": 0.1,
-   "texto": "And forty percent of the world's rice exports!"
+   "texto": "And forty percent of the world's rice exports."
   },
   {
    "id": "l9",
@@ -75,7 +75,7 @@
    "quien": "in",
    "cara": "feliz",
    "antes": 0.3,
-   "texto": "Relax! I just went for tea!"
+   "texto": "Relax. I just went for tea."
   },
   {
    "id": "l12",

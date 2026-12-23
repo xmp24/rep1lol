@@ -13,3 +13,6 @@
 - Origen: México 11,1 M; India ~3,2 M; China ~2,6 M (MPI). Filipinas ~4 % (~2,0 M), Cuba, El Salvador, Vietnam, Guatemala, R. Dominicana ~3 % cada uno (~1,5 M), Colombia ~2 %.
 - Médicos y cirujanos 27 % (KFF, ACS 2023). Chefs 44 % (National Restaurant Association, ACS 2024). Jornaleros agrícolas de cultivos 68 % = 7+19+42 (USDA ERS, NAWS 2020-22). Construcción 26,3 % (NAHB, ACS 2024). Científicos e ingenieros con doctorado 46 % (NSF NCSES, 2023).
 - Naturalizados 25,8 M / 50,2 M = 51 % -> "half of them are US citizens".
+## Países propuestos para N2 (inmigrantes 2024, millones; ONU DESA International Migrant Stock 2024, Key facts)
+USA 52,4 · Alemania 16,8 · Arabia Saudí 13,7 · Reino Unido 11,8 · Francia 9,2 · España 8,9 · Canadá 8,8 · EAU 8,2 · Australia 8,1 · Italia 6,6 · Países Bajos ~3,0 · Suiza ~2,5 (estos dos, vía Wikipedia/ONU). Reserva: Rusia 7,6, Turquía 7,1.
+Ojo: Wikipedia da Alemania 17,8 y Francia 13,0; verificar con el instituto nacional antes de cada guion. Faltan por buscar origen y oficios de cada país.

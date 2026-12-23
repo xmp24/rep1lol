@@ -1,10 +1,10 @@
 # guion.py -> src/shorts/N?_<k>.json . (id, quien, cara, antes, texto)
 import json
-G={'N1_in':[('l1','in','miedo',0,"Guys? I'm disappearing!"),('l2','na','neutral',.45,"More than one in six humans, gone!"),
-('l3','np','grito',.05,"My fuel truck! Where's the road?"),('l4','bd','nervioso',.1,"Hey! Who turned off the lights?"),('l5','bt','triste',.1,"Two thirds of my trade just sank!"),
-('l6','lk','grito',.1,"My number one tourists! Cancelled?!"),('l7','pk','pasota',.1,"Great. Who do I play cricket with?"),
-('l8','na','neutral',.1,"And forty percent of the world's rice exports!"),('l9','na','neutral',.05,"Oh, and India's crash built the Himalayas."),('l10','np','miedo',.05,"Then who's holding up Everest?!"),
-('l11','in','feliz',.3,"Relax! I just went for tea!"),('l12','na','neutral',.1,"Who should disappear next?")],
+G={'N1_in':[('l1','in','miedo',0,"Guys? I'm disappearing!"),('l2','na','neutral',.45,"More than one in six humans, gone."),
+('l3','np','duda',.05,"My fuel truck... where's the road?"),('l4','bd','nervioso',.1,"Hey, who turned off the lights?"),('l5','bt','triste',.1,"Two thirds of my trade just sank."),
+('l6','lk','triste',.1,"My number one tourists... cancelled?"),('l7','pk','pasota',.1,"Great. Who do I play cricket with?"),
+('l8','na','neutral',.1,"And forty percent of the world's rice exports."),('l9','na','neutral',.05,"Oh, and India's crash built the Himalayas."),('l10','np','miedo',.05,"Then who's holding up Everest?!"),
+('l11','in','feliz',.3,"Relax. I just went for tea."),('l12','na','neutral',.1,"Who should disappear next?")],
 'N2_us':[('l1','us','duda',0,"Hey! Where is everybody going?"),('l2','na','neutral',.1,"Fifty million people here were born abroad."),('l3','na','neutral',.05,"That's one in seven!"),
 ('l4','na','neutral',.05,"Eleven million to Mexico. Three to India."),('l5','us','nervioso',.1,"Okay. I need a doctor."),('l6','na','neutral',.05,"One in four doctors just left."),
 ('l7','us','duda',.05,"Fine. Lunch?"),('l8','na','neutral',.05,"Forty-four percent of chefs."),('l9','na','neutral',.05,"Two in three crop farmworkers."),('l10','na','neutral',.05,"One in four builders."),

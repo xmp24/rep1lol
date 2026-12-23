@@ -1,9 +1,8 @@
 # voz.py CLAVE [TOTAL_s] -> corta la toma única por silencios, quita pausas >0,2 s, acelera (máx 1,22) y deja wav + _dur + _pal
 import json,sys,subprocess,os,re,numpy as np
-W='/home/claude/pN';sys.path.insert(0,W+'/plan');from marcas import M
-K=sys.argv[1];OBJ=float(sys.argv[2]) if len(sys.argv)>2 else 29.5;SR=44100;tid,tx=M[K];f=f'{W}/takes/{K}.mp3'
-if not os.path.exists(f): subprocess.run(['curl','-sS','-f','-o',f,f'https://platform.r2.fish.audio/tasks/2026-12-23/{tid}.mp3'],check=True)
-ms=json.load(open(f'{W}/sp/src/shorts/{K}.json'))['msgs'];P=[([float(v) for v in l.split('|')[0].split()],float(l.split('|')[1])) for l in tx.split('\n')];assert len(P)==len(ms)
+W='/home/claude/pN';
+K=sys.argv[1];OBJ=float(sys.argv[2]) if len(sys.argv)>2 else 29.5;SR=44100;MK=json.load(open(f'{W}/plan/marcas/{K}.json'));f=f'{W}/takes/{K}.mp3'
+ms=json.load(open(f'{W}/sp/src/shorts/{K}.json'))['msgs'];P=list(zip(MK['ini'],MK['fin']));assert len(P)==len(ms)
 a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=70','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
 h=441;e=np.array([np.sqrt(np.mean(a[i:i+h]**2)+1e-12) for i in range(0,len(a)-h,h)]);db=20*np.log10(e/np.percentile(e,95))
 C=[0]
