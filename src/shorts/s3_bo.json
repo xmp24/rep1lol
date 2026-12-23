@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "Bolivia se rompe. ¿Qué llena con sus pedazos?"
+  },
+  {
+   "id": "sa",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "En Sudamérica, Guyana y Surinam, dos."
+  },
+  {
+   "id": "na",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Centroamérica completa, ¡siete!"
+  },
+  {
+   "id": "as",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "En Asia, Irak, Siria, Líbano, siete."
+  },
+  {
+   "id": "af",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "En África, Guinea, Costa de Marfil, ¡otros siete!"
+  },
+  {
+   "id": "eu",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "En Europa, Alemania, Chequia, Serbia, ¡diecisiete!"
+  },
+  {
+   "id": "oc",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "En Oceanía, Nueva Zelanda, uno."
+  },
+  {
+   "id": "tot",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Son cuarenta y un países!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "¿Chile llenaría más?"
+  }
+ ]
+}

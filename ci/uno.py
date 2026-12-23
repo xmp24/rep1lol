@@ -2,6 +2,7 @@
 import json,os,subprocess,sys,glob
 it=json.loads(os.environ['IT']);ID,SN,F=it['id'],it['sn'],int(it['frames']);MODE=os.environ['MODE'];os.makedirs('listo',exist_ok=True);R=os.getcwd()
 run=lambda *a,**k:subprocess.run(a,check=True,**k)
+if SN[:3]=='s3_' and MODE!='audio': run(sys.executable,'-m','pip','install','-q','numpy','pillow');run(sys.executable,'ci/mapas_ci.py',SN[3:5],'build/public/shorts/m3/'+SN[3:5])
 if MODE=='fotos':
     os.makedirs('fo',exist_ok=True)
     for x in it['t'].split(','): run('npx','remotion','still','build',f'Short{ID}',f'fo/{ID}_{round(float(x)*100):05d}.jpeg','--image-format=jpeg','--scale=0.4',f'--frame={min(F-1,round(float(x)*60))}','--log=error')

@@ -1,0 +1,81 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "Brazil is huge. Let's smash it!"
+  },
+  {
+   "id": "l2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "How many countries can those pieces fill?"
+  },
+  {
+   "id": "sa",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "South America. Argentina, Peru, Colombia, almost everyone! Ten!"
+  },
+  {
+   "id": "na",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Mexico and all of Central America, eight!"
+  },
+  {
+   "id": "as",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Asia. From Turkey to Kyrgyzstan, twenty-two!"
+  },
+  {
+   "id": "af",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Africa. Nigeria, Kenya, Mozambique, twenty-nine!"
+  },
+  {
+   "id": "eu",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Europe. Portugal, France, Ukraine,"
+  },
+  {
+   "id": "eu3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "thirty-six, using only half of Brazil!"
+  },
+  {
+   "id": "oc",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Oceania. Australia fits too, that's one!"
+  },
+  {
+   "id": "tot",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "That's one hundred six countries!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "Could Canada beat Brazil?"
+  }
+ ]
+}

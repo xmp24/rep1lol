@@ -1,0 +1,81 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "What if Indonesia broke into tiny pieces?"
+  },
+  {
+   "id": "l2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Let's see how many countries it can fill!"
+  },
+  {
+   "id": "sa",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "South America. Venezuela, Guyana, Suriname, three."
+  },
+  {
+   "id": "na",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "All of Central America, seven!"
+  },
+  {
+   "id": "as",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Asia. Turkey, Iraq, all the way to Georgia, eleven!"
+  },
+  {
+   "id": "af",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "West Africa, from Senegal to Benin, eleven again!"
+  },
+  {
+   "id": "eu",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "And Europe? Germany, Italy, Poland, Albania,"
+  },
+  {
+   "id": "eu3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "twenty-five countries, with nothing left!"
+  },
+  {
+   "id": "oc",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Oceania. Only New Zealand, one."
+  },
+  {
+   "id": "tot",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "That's fifty-eight countries!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "Would Mexico fill more than Indonesia?"
+  }
+ ]
+}

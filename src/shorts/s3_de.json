@@ -1,0 +1,74 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "Let's take Germany apart, piece by piece!"
+  },
+  {
+   "id": "l2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "How many countries can it build?"
+  },
+  {
+   "id": "sa",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "South America. Ecuador, and that's one."
+  },
+  {
+   "id": "na",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Central America. Guatemala, Honduras, four!"
+  },
+  {
+   "id": "as",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Asia. Syria, Jordan, Lebanon, five!"
+  },
+  {
+   "id": "af",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Africa. Senegal and its neighbors, three."
+  },
+  {
+   "id": "eu",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Europe. Austria, Slovakia, Switzerland, Albania, nine!"
+  },
+  {
+   "id": "oc",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Oceania. New Zealand, one."
+  },
+  {
+   "id": "tot",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "That's twenty-three countries!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "Would France beat Germany?"
+  }
+ ]
+}

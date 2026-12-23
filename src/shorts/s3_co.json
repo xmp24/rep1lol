@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "¡Colombia en pedazos! ¿Qué puede llenar?"
+  },
+  {
+   "id": "sa",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "En Sudamérica, Guyana y Surinam, dos."
+  },
+  {
+   "id": "na",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "¡Toda Centroamérica! De Guatemala a Panamá, siete."
+  },
+  {
+   "id": "as",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "En Asia, Siria, Irak, Kuwait, ¡siete!"
+  },
+  {
+   "id": "af",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "En África, de Senegal a Costa de Marfil, ¡siete más!"
+  },
+  {
+   "id": "eu",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Y en Europa, Alemania, Austria, Hungría, ¡dieciocho!"
+  },
+  {
+   "id": "oc",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "En Oceanía, Nueva Zelanda, uno."
+  },
+  {
+   "id": "tot",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Son cuarenta y dos países!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "¿Perú llenaría más?"
+  }
+ ]
+}
