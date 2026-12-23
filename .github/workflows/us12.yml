@@ -1,0 +1,15 @@
+name: us12
+on:
+  push:
+    branches: [us12-asr]
+permissions:
+  contents: write
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q faster-whisper; mkdir -p o; python3 a.py | tee o/log.txt
+          cd o && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/us12-asr-out
