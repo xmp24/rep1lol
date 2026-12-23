@@ -1,0 +1,116 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "de",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Moment... why is everyone packing?"
+  },
+  {
+   "id": "lq",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "What if all the immigrants left Germany?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Seventeen million people here were born abroad."
+  },
+  {
+   "id": "l3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "That's one in five!"
+  },
+  {
+   "id": "l4",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Nearly two million to Poland. One and a half to Turkey."
+  },
+  {
+   "id": "l5",
+   "quien": "de",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Fine. I'll go see my doctor."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "One in five doctors just left."
+  },
+  {
+   "id": "l7",
+   "quien": "de",
+   "cara": "duda",
+   "antes": 0.05,
+   "texto": "Then... dinner?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Forty-four percent of hospitality staff."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Half of all temp workers."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Almost three in ten in transport."
+  },
+  {
+   "id": "l11",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "And more than one in four on the farms."
+  },
+  {
+   "id": "l12",
+   "quien": "de",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "It is quiet. Too quiet."
+  },
+  {
+   "id": "l13",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Plot twist: over half of the long-timers are citizens!"
+  },
+  {
+   "id": "l14",
+   "quien": "de",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "Wait, citizens?!"
+  },
+  {
+   "id": "l15",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should we try next?"
+  }
+ ]
+}

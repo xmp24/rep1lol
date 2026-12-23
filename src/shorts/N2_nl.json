@@ -1,0 +1,109 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nl",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Hey! Your bikes are still here!"
+  },
+  {
+   "id": "lq",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "What if all the immigrants left the Netherlands?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Three million people here were born abroad."
+  },
+  {
+   "id": "l3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "That's one in six!"
+  },
+  {
+   "id": "l4",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Two hundred thousand to Poland. The same to Turkey."
+  },
+  {
+   "id": "l5",
+   "quien": "nl",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Okay. I need a doctor."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "One in six doctors just left."
+  },
+  {
+   "id": "l7",
+   "quien": "nl",
+   "cara": "duda",
+   "antes": 0.05,
+   "texto": "And my parcel?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Half of all temp workers."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "One in seven factory workers."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "And one in ten shop workers."
+  },
+  {
+   "id": "l11",
+   "quien": "nl",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "Even the bike lanes are empty."
+  },
+  {
+   "id": "l12",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Plot twist: three in four long-timers are citizens!"
+  },
+  {
+   "id": "l13",
+   "quien": "nl",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "Wait, citizens?!"
+  },
+  {
+   "id": "l14",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should we try next?"
+  }
+ ]
+}

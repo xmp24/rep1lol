@@ -37,6 +37,17 @@ import SN1tr from './N1_tr.json'; import DN1tr from './N1_tr_dur.json'; import P
 import SN1us from './N1_us.json'; import DN1us from './N1_us_dur.json'; import PN1us from './N1_us_pal.json'; import GN1us from './N1_us_geo.json'; import CN1us from './N1_us_cfg.json';
 import SN1uy from './N1_uy.json'; import DN1uy from './N1_uy_dur.json'; import PN1uy from './N1_uy_pal.json'; import GN1uy from './N1_uy_geo.json'; import CN1uy from './N1_uy_cfg.json';
 import SN1ve from './N1_ve.json'; import DN1ve from './N1_ve_dur.json'; import PN1ve from './N1_ve_pal.json'; import GN1ve from './N1_ve_geo.json'; import CN1ve from './N1_ve_cfg.json';
+import SN2ae from './N2_ae.json'; import DN2ae from './N2_ae_dur.json'; import PN2ae from './N2_ae_pal.json'; import GN2ae from './N2_ae_geo.json'; import CN2ae from './N2_ae_cfg.json';
+import SN2au from './N2_au.json'; import DN2au from './N2_au_dur.json'; import PN2au from './N2_au_pal.json'; import GN2au from './N2_au_geo.json'; import CN2au from './N2_au_cfg.json';
+import SN2ca from './N2_ca.json'; import DN2ca from './N2_ca_dur.json'; import PN2ca from './N2_ca_pal.json'; import GN2ca from './N2_ca_geo.json'; import CN2ca from './N2_ca_cfg.json';
+import SN2ch from './N2_ch.json'; import DN2ch from './N2_ch_dur.json'; import PN2ch from './N2_ch_pal.json'; import GN2ch from './N2_ch_geo.json'; import CN2ch from './N2_ch_cfg.json';
+import SN2de from './N2_de.json'; import DN2de from './N2_de_dur.json'; import PN2de from './N2_de_pal.json'; import GN2de from './N2_de_geo.json'; import CN2de from './N2_de_cfg.json';
+import SN2es from './N2_es.json'; import DN2es from './N2_es_dur.json'; import PN2es from './N2_es_pal.json'; import GN2es from './N2_es_geo.json'; import CN2es from './N2_es_cfg.json';
+import SN2fr from './N2_fr.json'; import DN2fr from './N2_fr_dur.json'; import PN2fr from './N2_fr_pal.json'; import GN2fr from './N2_fr_geo.json'; import CN2fr from './N2_fr_cfg.json';
+import SN2gb from './N2_gb.json'; import DN2gb from './N2_gb_dur.json'; import PN2gb from './N2_gb_pal.json'; import GN2gb from './N2_gb_geo.json'; import CN2gb from './N2_gb_cfg.json';
+import SN2it from './N2_it.json'; import DN2it from './N2_it_dur.json'; import PN2it from './N2_it_pal.json'; import GN2it from './N2_it_geo.json'; import CN2it from './N2_it_cfg.json';
+import SN2nl from './N2_nl.json'; import DN2nl from './N2_nl_dur.json'; import PN2nl from './N2_nl_pal.json'; import GN2nl from './N2_nl_geo.json'; import CN2nl from './N2_nl_cfg.json';
+import SN2sa from './N2_sa.json'; import DN2sa from './N2_sa_dur.json'; import PN2sa from './N2_sa_pal.json'; import GN2sa from './N2_sa_geo.json'; import CN2sa from './N2_sa_cfg.json';
 import SN2us from './N2_us.json'; import DN2us from './N2_us_dur.json'; import PN2us from './N2_us_pal.json'; import GN2us from './N2_us_geo.json'; import CN2us from './n2_us_cfg.json';
 export const CORTOS: Record<string, {Comp: React.FC; DUR: number}> = {
   'M-ar': muda('M_ar', CMar, SMar, DMar, PMar, GMar),
@@ -73,5 +84,16 @@ export const CORTOS: Record<string, {Comp: React.FC; DUR: number}> = {
   'N1-us': desapareceG('N1_us', CN1us, SN1us, DN1us, PN1us, GN1us),
   'N1-uy': desapareceG('N1_uy', CN1uy, SN1uy, DN1uy, PN1uy, GN1uy),
   'N1-ve': desapareceG('N1_ve', CN1ve, SN1ve, DN1ve, PN1ve, GN1ve),
+  'N2-ae': regresan('N2_ae', CN2ae, SN2ae, DN2ae, PN2ae, GN2ae),
+  'N2-au': regresan('N2_au', CN2au, SN2au, DN2au, PN2au, GN2au),
+  'N2-ca': regresan('N2_ca', CN2ca, SN2ca, DN2ca, PN2ca, GN2ca),
+  'N2-ch': regresan('N2_ch', CN2ch, SN2ch, DN2ch, PN2ch, GN2ch),
+  'N2-de': regresan('N2_de', CN2de, SN2de, DN2de, PN2de, GN2de),
+  'N2-es': regresan('N2_es', CN2es, SN2es, DN2es, PN2es, GN2es),
+  'N2-fr': regresan('N2_fr', CN2fr, SN2fr, DN2fr, PN2fr, GN2fr),
+  'N2-gb': regresan('N2_gb', CN2gb, SN2gb, DN2gb, PN2gb, GN2gb),
+  'N2-it': regresan('N2_it', CN2it, SN2it, DN2it, PN2it, GN2it),
+  'N2-nl': regresan('N2_nl', CN2nl, SN2nl, DN2nl, PN2nl, GN2nl),
+  'N2-sa': regresan('N2_sa', CN2sa, SN2sa, DN2sa, PN2sa, GN2sa),
   'N2-us': regresan('N2_us', CN2us, SN2us, DN2us, PN2us, GN2us),
 };

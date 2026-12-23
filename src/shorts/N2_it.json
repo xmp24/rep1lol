@@ -1,0 +1,109 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "it",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Hey! Nobody finished their coffee!"
+  },
+  {
+   "id": "lq",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "What if all the immigrants left Italy?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Six and a half million people here were born abroad."
+  },
+  {
+   "id": "l3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "That's one in nine!"
+  },
+  {
+   "id": "l4",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Half a million to Albania. Almost a million to Romania."
+  },
+  {
+   "id": "l5",
+   "quien": "it",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Okay. Who helps at home today?"
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Seven in ten home helpers just left."
+  },
+  {
+   "id": "l7",
+   "quien": "it",
+   "cara": "duda",
+   "antes": 0.05,
+   "texto": "Fine. Lunch out?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "One in five hotel and restaurant workers."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "One in five farm workers."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "And almost one in five builders."
+  },
+  {
+   "id": "l11",
+   "quien": "it",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "Too quiet. I don't like it."
+  },
+  {
+   "id": "l12",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Plot twist: a third of the long-timers are citizens!"
+  },
+  {
+   "id": "l13",
+   "quien": "it",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "Wait, citizens?!"
+  },
+  {
+   "id": "l14",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should we try next?"
+  }
+ ]
+}
