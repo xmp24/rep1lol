@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "tr",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Is it me... or is everything spinning?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Eighty-six million people, spun off the map."
+  },
+  {
+   "id": "l3",
+   "quien": "bg",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Two million visitors, lost at sea."
+  },
+  {
+   "id": "l4",
+   "quien": "ge",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "My tiny exit to the ocean got huge."
+  },
+  {
+   "id": "l5",
+   "quien": "it",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "No, no... my hazelnut chocolate!"
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The world's top tea drinkers left the kettle on."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And two continents lost their bridge."
+  },
+  {
+   "id": "l8",
+   "quien": "tr",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Sorry. I was stirring my tea."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should disappear next?"
+  }
+ ]
+}

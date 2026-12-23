@@ -1,0 +1,35 @@
+name: lote131
+run-name: lote131 ${{ inputs.tag }}
+on:
+  workflow_dispatch:
+    inputs:
+      lista: {description: 'JSON [{"c":"N1-mx","k":"N1_mx","f":1306}]', required: true}
+      tag: {description: nombre, required: true}
+      par: {description: a la vez, default: '8'}
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        x: ${{ fromJson(inputs.lista) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: npm ci --no-audit --no-fund && npx remotion browser ensure && (sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg) >/dev/null 2>&1; pip install -q numpy
+      - env: {C: "${{ matrix.x.c }}", K: "${{ matrix.x.k }}", F: "${{ matrix.x.f }}"}
+        run: |
+          set -e
+          npx remotion bundle src/index-hw.ts --out-dir=build --log=error
+          for t in 1 2 3; do npx remotion render build Short$C raw.mp4 --muted --concurrency=4 --crf=15 --x264-preset=veryfast --jpeg-quality=92 --log=error && [ "$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 raw.mp4)" = "$F" ] && break; rm -f raw.mp4; done
+          for p in 1 2; do ffmpeg -v error -y -i raw.mp4 -c:v libx264 -preset medium -b:v 12000k -maxrate 24000k -bufsize 48000k -pix_fmt yuv420p -pass $p -an $([ $p = 1 ] && echo "-f mp4 /dev/null" || echo v.mp4); done
+          mkdir -p out; ffmpeg -v error -y -i v.mp4 -i mix/$K.flac -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -ar 48000 -shortest -movflags +faststart out/$K.mp4
+          W=$PWD python3 qa131.py $K $F | tee out/$K.qa.txt
+          openssl rand -hex 32 > k.txt; openssl pkeyutl -encrypt -pubin -inkey render_pub.pem -in k.txt -out out/k.enc; openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in out/$K.mp4 -out out/v.bin; rm -f k.txt out/$K.mp4
+          cd out && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm $K
+          for t in 1 2 3 4 5 6; do git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/o131-$K && exit 0; sleep $((t*6)); done; exit 1

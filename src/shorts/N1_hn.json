@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "hn",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Oigan, ¿quién me soltó el ancla?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Diez millones de personas, navegando sin rumbo."
+  },
+  {
+   "id": "l3",
+   "quien": "sv",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Por fin tengo salida al Caribe!"
+  },
+  {
+   "id": "l4",
+   "quien": "ni",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Era mi frontera más larga, y la extraño."
+  },
+  {
+   "id": "l5",
+   "quien": "gt",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Mis camiones llegaron... a una playa."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Una cuarta parte de su economía llegaba en sobres."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y todo su café se fue a bucear."
+  },
+  {
+   "id": "l8",
+   "quien": "hn",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Ya volví. Se me olvidaban las baleadas."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería zarpar después?"
+  }
+ ]
+}

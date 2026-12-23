@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "gb",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "I say... are we moving?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Sixty-nine million people, drifting away."
+  },
+  {
+   "id": "l3",
+   "quien": "ie",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Lovely and quiet. But where's my tea?"
+  },
+  {
+   "id": "l4",
+   "quien": "fr",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "The tunnel leads to... fish."
+  },
+  {
+   "id": "l5",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Fifteen countries just lost the same king."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And over a billion people lost their English teacher."
+  },
+  {
+   "id": "l7",
+   "quien": "gb",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Terribly sorry. I was in a queue."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should drift away next?"
+  }
+ ]
+}

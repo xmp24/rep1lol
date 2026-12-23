@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "sv",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Yo ya era pequeño... ¡no me encojan más!"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Seis millones de personas, en un parpadeo."
+  },
+  {
+   "id": "l3",
+   "quien": "gt",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Me dejó la frontera hecha una piscina."
+  },
+  {
+   "id": "l4",
+   "quien": "hn",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "¿Y ahora quién me vende las camisetas?"
+  },
+  {
+   "id": "l5",
+   "quien": "ni",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Yo solo vi pasar un barquito."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Era el más pequeño de Centroamérica... y ahora ni con lupa."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y ojo: exportaba muchísimo papel higiénico."
+  },
+  {
+   "id": "l8",
+   "quien": "sv",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Aquí sigo. Solo fui por una pupusa."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería encogerse después?"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "gt",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Eh... creo que el volcán despertó."
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Dieciocho millones de personas, por los aires."
+  },
+  {
+   "id": "l3",
+   "quien": "mx",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Se me cayó el mapa por abajo."
+  },
+  {
+   "id": "l4",
+   "quien": "sv",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Una de cada nueve cosas que compro era suya."
+  },
+  {
+   "id": "l5",
+   "quien": "hn",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Genial. Ahora mi vecino es un pez."
+  },
+  {
+   "id": "l6",
+   "quien": "bz",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Mírenme, casi soy una isla!"
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y el café guatemalteco cae del cielo."
+  },
+  {
+   "id": "l8",
+   "quien": "gt",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Perdón, estaba soplando mi café."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería salir volando después?"
+  }
+ ]
+}
