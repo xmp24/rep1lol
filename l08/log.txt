@@ -1,0 +1,55 @@
+frames p37b 158
+frames p37b 158
+frames p37b 158
+frames p37b 158
+frames p38 126
+frames p38 126
+frames p38 126
+frames p39 150
+frames p39 152
+frames p39 152
+frames p39 152
+frames p39 152
+frames p39b 160
+frames p39b 160
+frames p39b 160
+frames p39b 162
+frames p41 170
+frames p41 170
+frames p41 172
+frames p40 168
+frames p40 170
+frames p40 170
+frames p42 154
+frames p42 156
+frames p42b 154
+frames p42 156
+frames p42b 156
+frames p43 142
+frames p43 144
+frames p42b 156
+frames p43 144
+frames p43b 164
+frames p43b 166
+frames p43b 164
+frames p43b 166
+frames p44 166
+frames p44 166
+frames p44 168
+frames p44 168
+frames p44b 152
+frames p44b 154
+frames p44b 154
+frames p44b 154
+p37b 632
+p38 378
+p39 758
+p39b 642
+p40 508
+p41 512
+p42 466
+p42b 466
+p43 430
+p43b 660
+p44 668
+p44b 614
