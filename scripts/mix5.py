@@ -1,0 +1,38 @@
+# mix5.py LANG OUT.wav : voice of LANG + ducked music + soft effects, -14 LUFS, TP <= -1.5.  beds (music, fx) are built once in ../out/bed_*.npy
+import sys, os, json, subprocess, numpy as np, soundfile as sf, pyloudnorm as pyln
+from scipy.ndimage import uniform_filter1d, maximum_filter1d
+from scipy.signal import resample_poly, butter, sosfilt
+H = os.path.dirname(os.path.abspath(__file__)); SR = 48000; LG, OUT = sys.argv[1], sys.argv[2]; SH = json.load(open(H + '/shots4.json')); Z = json.load(open(H + '/voz4.json')); L = Z['v']['O']; ids = [k for _, k in L]; T0 = {k: t for t, k in L}; N = int(SH[ids[-1]][3] / 60 * SR); VO = None
+db = lambda x: 20 * np.log10(np.sqrt(np.mean(np.square(x, dtype=np.float64))) + 1e-9); dec = lambda f: np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2).copy()
+MUS = [('h01', 'Evil Incoming', 0), ('h10', 'The Britons', 0), ('q001', 'Inventing Flight', 4), ('q010', 'Driving Concern', 0), ('r02', 'New Hero in Town', 0), ('q016', 'The Crown', 0), ('q022', 'Adventures of Flying Jack', 5), ('q024', 'Cold Journey', 60), ('q027', 'Honor Bound', 0), ('q031', 'Journey of Hope', 15), ('q036', 'The Britons', 70), ('q042', 'Wisdom in the Sun', 0), ('q047', 'Evil Incoming', 40), ('q052', 'Driving Concern', 60), ('q057', 'Go On Without Me', 20), ('q060', 'Find Them', 14), ('r08', 'New Hero in Town', 0), ('q063', 'Finally See The Light', 0), ('q068', 'The Crown', 90), ('q071', 'Novus Initium', 25), ('q076', 'Strength of the Titans', 0), ('q078', 'Night Vigil', 20), ('q081', 'Honor Bound', 60), ('q084', 'Evil Incoming', 90), ('q087', 'Journey of Hope', 120), ('q093', 'Wisdom in the Sun', 60), ('r14', 'The Story', 30), ('r16', 'Finally See The Light', 60), ('q096', 'Inventing Flight', 50), ('q100', 'Cold Journey', 130), ('q103', 'Infinite Wonder', 50), ('q104', 'The Britons', 150), ('r19', 'Go On Without Me', 90), ('q105', 'Adventures of Flying Jack', 5), ('q107', 'Journey of Hope', 200), ('q109', 'The Crown', 0), ('q112', 'Evil Incoming', 0)]
+SFX = {'h02': [('click', .95, -6), ('impact_big', .98, -9)], 'h03': [('sub_drop', 0, -13)], 'h04': [('sub_drop', 0, -13)], 'h05': [('sub_drop', 0, -13)], 'h07': [('whoosh_heavy', 0, -13)], 'h15': [('sub_drop', 'draws', -11)], 'h16': [('impact_big', .1, -11)], 'q014': [('whoosh_heavy', 1.4, -16)], 'q025': [('sub_drop', 'missing', -11)], 'q050': [('impact_big', 'It', -11)], 'r07': [('sub_drop', 0, -12)], 'q062': [('sub_drop', 'nineteen', -12)], 'q076': [('impact_big', 'One', -11)], 'q079': [('sub_drop', 'twice', -13)], 'q082': [('impact_big', 'Fifty-eight', -11)], 'r13': [('whoosh_heavy', 0, -14)], 'q100': [('sub_drop', 'ground', -8)], 'q112': [('impact_big', 1.9, -13)], 'q113': [('click', 2.9, -8)]}
+os.makedirs(H + '/../cama', exist_ok=True); B = H + '/../cama/bed'
+def bed():
+    mus = np.zeros((N, 2), np.float32); XF = int(1.4 * SR); st = [int(SH[k][2] / 60 * SR) for k, _, _ in MUS] + [N]
+    for i, (k, n, off) in enumerate(MUS):
+        x = dec(H + f'/../mus/{n}.mp3')[off * SR:]; a, b = max(0, st[i] - (XF // 2 if i else 0)), min(N, st[i + 1] + (XF // 2 if i + 1 < len(MUS) else 0)); x = np.concatenate([x] * (1 + (b - a) // len(x)))[:b - a]; x = x / (np.sqrt(np.maximum(uniform_filter1d(np.mean(x ** 2, 1), int(3 * SR)), 0)) + .012)[:, None] * .1; f = np.ones(b - a, np.float32)
+        if i: f[:XF] = np.sin(np.linspace(0, np.pi / 2, XF))
+        if i + 1 < len(MUS): f[-XF:] = np.cos(np.linspace(0, np.pi / 2, XF))
+        mus[a:b] += x.astype(np.float32) * f[:, None]
+    mus *= 10 ** ((-32. - db(mus)) / 20); t = np.arange(N) / SR; mus *= (10 ** (np.interp(t, [0, SH['h10'][2] / 60, SH['h10'][2] / 60 + 3], [5, 5, 1.0]) / 20)).astype(np.float32)[:, None]; np.save(B + '_m.npy', mus); del mus
+    fx = np.zeros((N, 2), np.float32); r = np.random.default_rng(3)
+    def put(n, t, d):
+        if n == 'click': q = np.arange(int(.05 * SR)) / SR; x = (np.sin(2 * np.pi * 1900 * q) * np.exp(-q * 160) + .6 * r.normal(size=len(q)) * np.exp(-q * 420)); x = np.stack([x, x], 1)
+        else: x = dec(H + f'/../aud/{n}.flac')
+        x = x * 10 ** (d / 20) * .5 / np.abs(x).max(); i = max(0, int(t * SR)); m = min(len(x), N - i); fx[i:i + m] += x[:m].astype(np.float32)
+    for i, k in enumerate(ids[1:]):
+        if SH[k][0] != SH[ids[i]][0] or k[0] == 'h': put('whoosh_fast', SH[k][2] / 60 - .15, -19 if k[0] != 'h' else -16)
+    w = {k: {x.lower().strip('.,?!'): a for x, a in reversed(Z['d'][k][1])} for k in SFX}
+    for k, Q in SFX.items():
+        for n, a, d in Q: put(n, T0[k] + w[k][a.lower()] if isinstance(a, str) else SH[k][2] / 60 + a, d)
+    np.save(B + '_f.npy', fx)
+if LG == 'en' or not os.path.exists(B + '_f.npy'): bed()
+vo = np.zeros(N, np.float32); x = dec(H + f'/../voz/{LG}.ogg')[:N, 0]; vo[:len(x)] = x; del x   # pista entera ya colocada (dob/dob.py)
+vo *= 10 ** ((-20 - db(vo[np.abs(vo) > 2e-3])) / 20); e = uniform_filter1d(maximum_filter1d((np.sqrt(np.maximum(uniform_filter1d(vo ** 2, 960), 0)) > .006).astype(np.float32), int(.35 * SR)), int(.22 * SR)); y = np.load(B + '_m.npy'); y *= (10 ** (-4 / 20) * e + 10 ** (2.5 / 20) * (1 - e))[:, None]; md = db(vo[e > .9]) - db(y[e > .9]); y[-int(.5 * SR):] *= np.linspace(1, 0, int(.5 * SR), dtype=np.float32)[:, None]; del e; y += np.load(B + '_f.npy'); y += vo[:, None]; del vo; M = pyln.Meter(SR)
+def pk(y):
+    o = np.empty(N, np.float32)
+    for a in range(0, N, SR * 60): s = y[max(0, a - 200):a + SR * 60 + 200]; q = np.abs(resample_poly(s, 4, 1, axis=0)).max(1).reshape(-1, 4).max(1); o[a:a + SR * 60] = q[a - max(0, a - 200):][:len(o[a:a + SR * 60])]
+    return o
+lufs = lambda: M.integrated_loudness(y)
+for _ in range(3): y *= np.float32(10 ** ((-14 - lufs()) / 20)); r = np.minimum(1, 10 ** (-1.9 / 20) / np.maximum(pk(y), 1e-6)); r = uniform_filter1d(-maximum_filter1d(-r, int(.008 * SR)), int(.004 * SR)); y *= r[:, None].astype(np.float32)
+print('MIX', LG, 'LUFS', round(lufs(), 2), 'TP', round(20 * np.log10(pk(y).max()), 2), 'voz-musica dB', round(md, 1), 'dur', round(N / SR, 2)); sf.write(OUT, y, SR, subtype='PCM_16')
