@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "pe",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Causa... ¿por qué tengo agua en los Andes?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Treinta y cuatro millones de personas, bajo el Pacífico."
+  },
+  {
+   "id": "l3",
+   "quien": "bo",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "El lago Titicaca era de los dos..."
+  },
+  {
+   "id": "l4",
+   "quien": "br",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Oigan, ¿y de dónde sale mi río ahora?"
+  },
+  {
+   "id": "l5",
+   "quien": "cl",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "¿Y ahora con quién discuto por el pisco?"
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Los cables del mundo se quedan sin cobre."
+  },
+  {
+   "id": "l7",
+   "quien": "pe",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Ya volví. Me faltaba limón para el ceviche."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería hundirse después?"
+  }
+ ]
+}

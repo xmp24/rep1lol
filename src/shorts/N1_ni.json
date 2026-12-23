@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "ni",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Oigan, ¿por qué el lago está dando vueltas?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Casi siete millones de personas, en el remolino."
+  },
+  {
+   "id": "l3",
+   "quien": "cr",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Trescientos kilómetros de playa nueva. Pura vida."
+  },
+  {
+   "id": "l4",
+   "quien": "hn",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "¿Y ahora a quién le vendo todo esto?"
+  },
+  {
+   "id": "l5",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "El lago más grande de Centroamérica ya es mar."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y exportaba oro. El oro, por cierto, no flota."
+  },
+  {
+   "id": "l7",
+   "quien": "ni",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Ya volví. Dejé el gallo pinto en el fuego."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería girar después?"
+  }
+ ]
+}

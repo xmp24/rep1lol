@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "ec",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "¿Alguien está haciendo girar la mitad del mundo?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Dieciocho millones de personas, mareadas y sin mapa."
+  },
+  {
+   "id": "l3",
+   "quien": "pe",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Se me borró la frontera de arriba."
+  },
+  {
+   "id": "l4",
+   "quien": "pa",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Una de cada ocho compras mías venía de ahí."
+  },
+  {
+   "id": "l5",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "El volcán Cotopaxi pasó de gigante a submarino."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y el mundo se resbala: sin bananos ni cáscaras."
+  },
+  {
+   "id": "l7",
+   "quien": "ec",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Tranquilos, fui por un ceviche."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería girar después?"
+  }
+ ]
+}

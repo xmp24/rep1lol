@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "bo",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Ay... creo que subí demasiado."
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Once millones de personas, más arriba que nunca."
+  },
+  {
+   "id": "l3",
+   "quien": "py",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Pará! ¿Ahora tengo mar?"
+  },
+  {
+   "id": "l4",
+   "quien": "pe",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "¿Y ahora con quién comparto el Titicaca?"
+  },
+  {
+   "id": "l5",
+   "quien": "cl",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Trece de cada cien compras suyas eran mías."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Tres mil kilómetros de frontera con Brasil, al agua."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Ironía: el país sin mar... ahora es puro mar."
+  },
+  {
+   "id": "l8",
+   "quien": "bo",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Ya bajé. Perseguía a mi llama."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería subir después?"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "ve",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Chamo, ¿por qué me estoy haciendo chiquito?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Veintiocho millones de personas, sin dejar rastro."
+  },
+  {
+   "id": "l3",
+   "quien": "co",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Era mi frontera más larga. Ya la extraño."
+  },
+  {
+   "id": "l4",
+   "quien": "br",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Y quién cuida esas montañas planas?"
+  },
+  {
+   "id": "l5",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Una de las cascadas más famosas ya cae... sobre el mar."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y a sus barriles les tocó nadar."
+  },
+  {
+   "id": "l7",
+   "quien": "ve",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Ya, ya. Me estaba comiendo una arepa."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería encogerse después?"
+  }
+ ]
+}

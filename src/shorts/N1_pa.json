@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "pa",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Oigan, creo que el canal se desbordó."
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Cuatro millones de personas, y todas mirando al mar."
+  },
+  {
+   "id": "l3",
+   "quien": "cr",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Y el puente hacia Sudamérica?"
+  },
+  {
+   "id": "l4",
+   "quien": "co",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Listo, por aquí ya no pasa nadie."
+  },
+  {
+   "id": "l5",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Canal? Ahora todo es canal."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Los barcos siguen haciendo fila... por costumbre."
+  },
+  {
+   "id": "l7",
+   "quien": "pa",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Ya volví. Estaba cobrando el peaje."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería hundirse después?"
+  }
+ ]
+}

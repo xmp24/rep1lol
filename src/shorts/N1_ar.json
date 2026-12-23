@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "ar",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Che, ¿por qué se mueve el piso?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Cuarenta y seis millones de personas, navegando con mate."
+  },
+  {
+   "id": "l3",
+   "quien": "uy",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Bo, entonces el mate... ¿es solo mío?"
+  },
+  {
+   "id": "l4",
+   "quien": "cl",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Por fin veo el Atlántico desde la cama."
+  },
+  {
+   "id": "l5",
+   "quien": "py",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Un tercio de lo que vendo iba para ahí."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "La montaña más alta de América, hundida."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y la carne del asado se fue al fondo."
+  },
+  {
+   "id": "l8",
+   "quien": "ar",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Tranqui, fui a calentar el agua."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería zarpar después?"
+  }
+ ]
+}

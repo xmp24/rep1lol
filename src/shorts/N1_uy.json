@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "uy",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Bo... ¿alguien me puso en la secadora?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Tres millones y medio de personas, y muchísimas vacas."
+  },
+  {
+   "id": "l3",
+   "quien": "ar",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Y con quién discuto quién hace el mejor asado?"
+  },
+  {
+   "id": "l4",
+   "quien": "br",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Yo le vendía casi un cuarto de sus compras."
+  },
+  {
+   "id": "l5",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Tres cuartas partes del país eran pasto. Ahora, algas."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y se acabó el papel: vendía muchísima celulosa."
+  },
+  {
+   "id": "l7",
+   "quien": "uy",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Ya volví. Me faltaba yerba."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería encogerse después?"
+  }
+ ]
+}

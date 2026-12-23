@@ -1,22 +1,26 @@
 name: lote131
-run-name: lote131 ${{ inputs.tag }}
 on:
-  workflow_dispatch:
-    inputs:
-      lista: {description: 'JSON [{"c":"N1-mx","k":"N1_mx","f":1306}]', required: true}
-      tag: {description: nombre, required: true}
-      par: {description: a la vez, default: '8'}
+  push:
+    branches: [s131r]
 permissions:
   contents: write
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {m: "${{ steps.p.outputs.m }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "m=$(cat lote.json)" >> "$GITHUB_OUTPUT"
   r:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
       fail-fast: false
       max-parallel: 14
       matrix:
-        x: ${{ fromJson(inputs.lista) }}
+        x: ${{ fromJson(needs.plan.outputs.m) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

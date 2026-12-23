@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "co",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Parce, ¿por qué estoy despegando?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Cincuenta y tres millones de personas, rumbo a las nubes."
+  },
+  {
+   "id": "l3",
+   "quien": "ve",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Dos mil kilómetros de vecino... y ni adiós."
+  },
+  {
+   "id": "l4",
+   "quien": "pa",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Entonces, ¿ahora soy el final del mapa?"
+  },
+  {
+   "id": "l5",
+   "quien": "ec",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Y mis compras de siempre?"
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "El único con playa en el Pacífico y en el Caribe."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y media oficina del mundo se quedó sin café."
+  },
+  {
+   "id": "l8",
+   "quien": "co",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Todo bien, solo fui por un tinto."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería despegar después?"
+  }
+ ]
+}

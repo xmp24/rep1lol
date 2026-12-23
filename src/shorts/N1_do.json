@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "do",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "¿Quién puso el merengue tan rápido?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Casi once millones de personas, bailando fuera del mapa."
+  },
+  {
+   "id": "l3",
+   "quien": "ht",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Mi media isla... ahora es la isla entera."
+  },
+  {
+   "id": "l4",
+   "quien": "pr",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Se llevó la montaña más alta del Caribe."
+  },
+  {
+   "id": "l5",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y el lago más grande del Caribe salió a pasear."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "La mitad de lo que vendía iba a Estados Unidos."
+  },
+  {
+   "id": "l7",
+   "quien": "do",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Tranquilos, fui por un mangú."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería bailar después?"
+  }
+ ]
+}

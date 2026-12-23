@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "cr",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "¿Esto es pura vida... o estoy volando?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Cinco millones de personas, flotando con todo y perezosos."
+  },
+  {
+   "id": "l3",
+   "quien": "ni",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Yo solo venía a pedir un poco de azúcar."
+  },
+  {
+   "id": "l4",
+   "quien": "pa",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Me quedé sin compañero de puente."
+  },
+  {
+   "id": "l5",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Los hospitales del mundo pierden una fábrica."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y cuatro volcanes acaban de apagarse."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "También se cayeron los bananos."
+  },
+  {
+   "id": "l8",
+   "quien": "cr",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Tranquilos. Se me escapó un perezoso."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería volar después?"
+  }
+ ]
+}
