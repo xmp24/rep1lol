@@ -8,10 +8,17 @@
    "texto": "Hey! Where is everybody going?"
   },
   {
+   "id": "lq",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "What if all the immigrants left the USA?"
+  },
+  {
    "id": "l2",
    "quien": "na",
    "cara": "neutral",
-   "antes": 0.1,
+   "antes": 0.05,
    "texto": "Fifty million people here were born abroad."
   },
   {
