@@ -275,11 +275,11 @@ def build():
     W['tank']=tank(M);W['plug']=plug(M);W['plug'].parent=W['tank'];W['plug'].location=(.55,-1.44,1.5);W['plug'].rotation_euler=(pi/2,0,0)
     l=text('93 LBS',M['black'],.19,'peso');l.parent=W['tank'];l.location=(1.38,-1.392,1.44);l.rotation_euler=(pi/2,0,0)
     W['ptank']=inst(W['tank'],P(-13,5),rz=-.35,name='tpint')
-    lo=tank(M,True,1,'tanklo');flat_keys(lo);rows=[]
+    lo=tank(M,True,1,'tanklo');flat_keys(lo);rows=[];d2=lo.data.copy()
     for j,y in enumerate((5,15,25,36)):
         for i in range(5):
             o=bpy.data.objects.new('fila',lo.data if (j,i)!=(0,0) else lo.data);o=lo if (j,i)==(0,0) else o
-            if o is not lo: o.data=lo.data.copy() if j<2 else lo.data;C.objects.link(o)
+            if o is not lo: o.data=lo.data.copy() if j<2 else d2;C.objects.link(o)
             o.location=P(19+i*8.6+(j%2)*2,y,-.03);o.rotation_euler[2]=pi/2+random.uniform(-.08,.08);rows.append(o)
     W['rows']=rows
     rt=tank(M,False,0,'treal');W['real']=[rt]+[inst(rt,(0,0,0),name='treal') for _ in range(5)]
