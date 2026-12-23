@@ -1,1 +1,1 @@
-[{"x":"pip install -q faster-whisper; python3 py/al2.py x x salida/m.json; cat salida/m.json | head -c 900","o":"cur-o-m2"}]
+[{"x":"pip install -q faster-whisper; python3 py/alinea.py v2/msgs.json https://platform.r2.fish.audio/tasks/2026-12-23/81d35da620064cdaa53414ee6d220168.mp3 salida/marcas.json","o":"cur-o-m2"}]

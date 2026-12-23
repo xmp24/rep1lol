@@ -1,0 +1,629 @@
+{
+"msgs": [
+{
+"id": "h1",
+"quien": "na",
+"texto": "Este camión no puede frenar. Si frena, se apaga el congelador. Y adentro va él."
+},
+{
+"id": "h2",
+"quien": "he",
+"texto": "¡Hola!"
+},
+{
+"id": "h3",
+"quien": "na",
+"texto": "Sale de Tijuana, en México. Y tiene que llegar vivo a Ushuaia, en la otra punta del continente."
+},
+{
+"id": "h4",
+"quien": "he",
+"texto": "¿Y eso queda cerca?"
+},
+{
+"id": "h5",
+"quien": "na",
+"texto": "A casi veinte mil kilómetros. Con desiertos, volcanes, la Carretera de la Muerte... y un lugar donde la carretera, directamente, se termina."
+},
+{
+"id": "h6",
+"quien": "he",
+"texto": "¿Cómo que se termina?"
+},
+{
+"id": "h7",
+"quien": "na",
+"texto": "Arriba tienes el medidor. Cien por ciento helado. Si llega a cero, perdimos. ¿Con cuánto crees que llega?"
+},
+{
+"id": "h8",
+"quien": "he",
+"texto": "¡Con cien!"
+},
+{
+"id": "h9",
+"quien": "na",
+"texto": "Noventa y nueve."
+},
+{
+"id": "a1",
+"quien": "na",
+"texto": "Arrancamos. Primer copiloto: México."
+},
+{
+"id": "a2",
+"quien": "mx",
+"texto": "Súbanle. Yo conozco un atajo."
+},
+{
+"id": "a3",
+"quien": "na",
+"texto": "Primer cartel: \"curva peligrosa\". Bienvenidos a La Rumorosa."
+},
+{
+"id": "a4",
+"quien": "na",
+"texto": "Una bajada de roca, viento y curvas, famosa porque el viento ha llegado a volcar camiones."
+},
+{
+"id": "a5",
+"quien": "he",
+"texto": "¡Me estoy inclinando! ¡Me estoy inclinando!"
+},
+{
+"id": "a6",
+"quien": "mx",
+"texto": "Inclínate para el otro lado, carnal."
+},
+{
+"id": "a7",
+"quien": "na",
+"texto": "Después, el desierto de Sonora. Cuarenta y cinco grados a la sombra. Y no hay sombra."
+},
+{
+"id": "a8",
+"quien": "na",
+"texto": "Noventa y uno por ciento."
+},
+{
+"id": "b1",
+"quien": "na",
+"texto": "Siguiente cartel: \"tope\"."
+},
+{
+"id": "b2",
+"quien": "he",
+"texto": "¿Qué es un tope?"
+},
+{
+"id": "b3",
+"quien": "na",
+"texto": "Eso."
+},
+{
+"id": "b4",
+"quien": "na",
+"texto": "Un bulto en la calle para que frenes. Pero nosotros no podemos frenar. Recuérdalo, porque en cada país se llama distinto... y en todos duele igual."
+},
+{
+"id": "c1",
+"quien": "na",
+"texto": "Sierra Madre Occidental. Para cruzarla hay dos caminos."
+},
+{
+"id": "c2",
+"quien": "na",
+"texto": "El viejo se llama El Espinazo del Diablo. Curva tras curva, por el filo de la montaña."
+},
+{
+"id": "c3",
+"quien": "na",
+"texto": "Y el nuevo cruza el puente Baluarte, a unos cuatrocientos metros de altura sobre el río."
+},
+{
+"id": "c4",
+"quien": "na",
+"texto": "¿Cuál eligió el copiloto?"
+},
+{
+"id": "c5",
+"quien": "mx",
+"texto": "El que tiene el nombre más bonito."
+},
+{
+"id": "c6",
+"quien": "he",
+"texto": "¿El Espinazo... del Diablo?"
+},
+{
+"id": "c7",
+"quien": "na",
+"texto": "Pero hay sorpresa. Arriba hace frío. Y el helado se recupera un poquito."
+},
+{
+"id": "d1",
+"quien": "na",
+"texto": "Hay tramos que los camioneros de verdad prefieren no cruzar de noche, ni solos. Por los asaltos."
+},
+{
+"id": "d2",
+"quien": "na",
+"texto": "Así que aquí se hace lo que hacen ellos: en caravana, sin desviarse... y sin música."
+},
+{
+"id": "d3",
+"quien": "he",
+"texto": "¿Puedo gotear?"
+},
+{
+"id": "d4",
+"quien": "na",
+"texto": "No."
+},
+{
+"id": "d5",
+"quien": "na",
+"texto": "Sale el sol. Salimos todos. Seguimos."
+},
+{
+"id": "d6",
+"quien": "na",
+"texto": "Ciudad de México. Aquí el peligro es otro: el tráfico. Millones de carros... y nosotros sin poder frenar."
+},
+{
+"id": "d7",
+"quien": "mx",
+"texto": "Métete por la lateral. Siempre la lateral."
+},
+{
+"id": "e1",
+"quien": "na",
+"texto": "Frontera. Cambio de copiloto: Guatemala. Y nuevo cartel: \"túmulos\"."
+},
+{
+"id": "e2",
+"quien": "he",
+"texto": "¿Qué es un túmu...?"
+},
+{
+"id": "e3",
+"quien": "gt",
+"texto": "Es un tope. Pero con más cultura."
+},
+{
+"id": "e4",
+"quien": "na",
+"texto": "A la derecha, el Volcán de Fuego. Uno de los más activos del continente. En agosto obligó a evacuar a mil setecientas personas."
+},
+{
+"id": "e5",
+"quien": "he",
+"texto": "¿Eso es humo?"
+},
+{
+"id": "e6",
+"quien": "gt",
+"texto": "No, hombre. Está respirando."
+},
+{
+"id": "e7",
+"quien": "na",
+"texto": "Setenta y ocho por ciento. Y ceniza de cobertura."
+},
+{
+"id": "f1",
+"quien": "na",
+"texto": "El Salvador. El país más pequeño de toda la ruta."
+},
+{
+"id": "f2",
+"quien": "sv",
+"texto": "¡Bienvenidos! ¡Vuelvan pronto!"
+},
+{
+"id": "f3",
+"quien": "na",
+"texto": "Ya salimos."
+},
+{
+"id": "f4",
+"quien": "na",
+"texto": "Honduras, por el sur: poco más de cien kilómetros. Nicaragua. Cartel: \"ganado en la vía\"."
+},
+{
+"id": "f5",
+"quien": "he",
+"texto": "¿Qué es ganado en la...?"
+},
+{
+"id": "f6",
+"quien": "ni",
+"texto": "Ellas van primero."
+},
+{
+"id": "f7",
+"quien": "na",
+"texto": "El camión no puede frenar. Las vacas tampoco piensan moverse. Así que... zigzag."
+},
+{
+"id": "g1",
+"quien": "na",
+"texto": "Costa Rica. Y un cartel que nadie quiere leer: \"Cerro de la Muerte\"."
+},
+{
+"id": "g2",
+"quien": "he",
+"texto": "¿No hay otro cerro?"
+},
+{
+"id": "g3",
+"quien": "cr",
+"texto": "Tranquilo, mae. El nombre es viejo."
+},
+{
+"id": "g4",
+"quien": "na",
+"texto": "Más de tres mil metros de altura. Hace un siglo la gente lo cruzaba a pie, y el frío era mortal."
+},
+{
+"id": "g5",
+"quien": "he",
+"texto": "¿Frío? ¿Dijiste frío?"
+},
+{
+"id": "g6",
+"quien": "na",
+"texto": "El único pasajero feliz en el Cerro de la Muerte."
+},
+{
+"id": "i1",
+"quien": "na",
+"texto": "Panamá. El puente sobre el canal. Todo va perfecto. Demasiado perfecto."
+},
+{
+"id": "i2",
+"quien": "na",
+"texto": "Pueblo de Yaviza. Y el camión llega a un cartel que no debería existir."
+},
+{
+"id": "i3",
+"quien": "na",
+"texto": "Fin de la carretera."
+},
+{
+"id": "i4",
+"quien": "he",
+"texto": "¿Fin... de cuál carretera?"
+},
+{
+"id": "i5",
+"quien": "na",
+"texto": "De la Panamericana. Adelante está el Tapón del Darién: unos cien kilómetros de selva y pantanos, sin un solo camino."
+},
+{
+"id": "i6",
+"quien": "na",
+"texto": "Miles de personas lo han cruzado a pie, porque no tenían otra opción. Es uno de los lugares más duros de América. Un camión, simplemente, no pasa."
+},
+{
+"id": "i7",
+"quien": "na",
+"texto": "Y si se queda aquí quieto, el helado dura una hora."
+},
+{
+"id": "i8",
+"quien": "pa",
+"texto": "A ver. ¿Y quién dijo que hay que ir por tierra?"
+},
+{
+"id": "i9",
+"quien": "na",
+"texto": "¡Barco! De Colón a Cartagena, dentro de un contenedor. Es lo que hacen los viajeros de verdad."
+},
+{
+"id": "i10",
+"quien": "he",
+"texto": "¿Y el motor?"
+},
+{
+"id": "i11",
+"quien": "na",
+"texto": "Encendido. Técnicamente, seguimos sin frenar."
+},
+{
+"id": "j1",
+"quien": "na",
+"texto": "Colombia. Sesenta y uno por ciento. Y el tope ahora se llama..."
+},
+{
+"id": "j2",
+"quien": "co",
+"texto": "Policía acostado."
+},
+{
+"id": "j3",
+"quien": "he",
+"texto": "¡¿Lo atropellamos?!"
+},
+{
+"id": "j4",
+"quien": "na",
+"texto": "En el sur espera una carretera con un nombre muy honesto: el Trampolín de la Muerte."
+},
+{
+"id": "j5",
+"quien": "na",
+"texto": "De un lado, montaña. Del otro, nada. Y cabe un solo camión."
+},
+{
+"id": "j6",
+"quien": "co",
+"texto": "Pite antes de cada curva, parce. Y rece en las rectas."
+},
+{
+"id": "j7",
+"quien": "he",
+"texto": "¡No hay rectas!"
+},
+{
+"id": "j8",
+"quien": "co",
+"texto": "Entonces solo pite."
+},
+{
+"id": "k1",
+"quien": "na",
+"texto": "Ecuador. Cartel: \"Mitad del Mundo\". Latitud cero."
+},
+{
+"id": "k2",
+"quien": "he",
+"texto": "Me estoy derritiendo en dos hemisferios a la vez."
+},
+{
+"id": "k3",
+"quien": "ec",
+"texto": "Tranquilo. Aquí arriba, en plena línea del ecuador, hay volcanes con nieve."
+},
+{
+"id": "k4",
+"quien": "na",
+"texto": "Dos puntos más. Gracias, Ecuador."
+},
+{
+"id": "l1",
+"quien": "na",
+"texto": "Perú. Cañón del Pato: treinta y cinco túneles tallados en la roca. Uno detrás de otro."
+},
+{
+"id": "l2",
+"quien": "pe",
+"texto": "¡Toca la bocina! ¡Siempre la bocina!"
+},
+{
+"id": "l3",
+"quien": "he",
+"texto": "Oscuro. Claro. Oscuro. Claro. Oscuro... ¿falta mucho?"
+},
+{
+"id": "l4",
+"quien": "pe",
+"texto": "¡Treinta!"
+},
+{
+"id": "m1",
+"quien": "na",
+"texto": "Bolivia. Y aquí está. El cartel que da nombre a todas las pesadillas: la Carretera de la Muerte."
+},
+{
+"id": "m2",
+"quien": "na",
+"texto": "Sesenta y cuatro kilómetros de precipicio, niebla y cascadas que caen sobre el techo."
+},
+{
+"id": "m3",
+"quien": "bo",
+"texto": "Una cosa importante. Aquí se maneja por la izquierda."
+},
+{
+"id": "m4",
+"quien": "he",
+"texto": "¿Por la izquierda está... el vacío?"
+},
+{
+"id": "m5",
+"quien": "bo",
+"texto": "Justo. Así el chofer ve el borde."
+},
+{
+"id": "m6",
+"quien": "na",
+"texto": "Hoy casi todos los camiones usan una carretera nueva, mucho más segura. Casi todos."
+},
+{
+"id": "m7",
+"quien": "bo",
+"texto": "Yo iba a decirlo. Pero no preguntaron."
+},
+{
+"id": "m8",
+"quien": "na",
+"texto": "Arriba, en el Altiplano, un cartel que no necesita traducción: llamas en la vía."
+},
+{
+"id": "m9",
+"quien": "bo",
+"texto": "Si escupe, no es personal."
+},
+{
+"id": "m10",
+"quien": "he",
+"texto": "¡Me escupió!"
+},
+{
+"id": "n1",
+"quien": "na",
+"texto": "Cincuenta y tres por ciento. Y ahora viene lo peor. Chile. Desierto de Atacama: el desierto no polar más seco del planeta."
+},
+{
+"id": "n2",
+"quien": "cl",
+"texto": "Sombra no tenemos. Pero de noche hay unas estrellas preciosas."
+},
+{
+"id": "n3",
+"quien": "he",
+"texto": "Veo... una mano gigante."
+},
+{
+"id": "n4",
+"quien": "na",
+"texto": "No es un delirio. Es la Mano del Desierto, una escultura de once metros junto a la ruta."
+},
+{
+"id": "n5",
+"quien": "na",
+"texto": "Cuarenta. Treinta y uno. Veintidós. Catorce."
+},
+{
+"id": "n6",
+"quien": "he",
+"texto": "Digan... que fui... de vainilla."
+},
+{
+"id": "n7",
+"quien": "cl",
+"texto": "¡Aguanta! ¡Mira para arriba!"
+},
+{
+"id": "o1",
+"quien": "na",
+"texto": "La cordillera de los Andes. Paso de Los Caracoles. Veintinueve curvas, una encima de la otra."
+},
+{
+"id": "o2",
+"quien": "he",
+"texto": "¡Nieve! ¡Prima! ¡Tío!"
+},
+{
+"id": "o3",
+"quien": "na",
+"texto": "Este año, la nieve cerró este paso más de veinte días seguidos. Para los camioneros, un desastre. Para él, vacaciones."
+},
+{
+"id": "o4",
+"quien": "cl",
+"texto": "Y ojo con el lomo de toro."
+},
+{
+"id": "o5",
+"quien": "he",
+"texto": "¿Aquí también hay vacas?"
+},
+{
+"id": "p1",
+"quien": "na",
+"texto": "Argentina. Último copiloto. Y el tope acaba de cambiar de animal."
+},
+{
+"id": "p2",
+"quien": "ar",
+"texto": "Lomo de burro."
+},
+{
+"id": "p3",
+"quien": "he",
+"texto": "Ya ni pregunto."
+},
+{
+"id": "p4",
+"quien": "na",
+"texto": "Ahora, la Patagonia. La ventaja: es recta. La desventaja: es recta... durante más de dos mil kilómetros."
+},
+{
+"id": "p5",
+"quien": "ar",
+"texto": "¿Hablamos de fútbol?"
+},
+{
+"id": "p6a",
+"quien": "ar",
+"texto": "¿Un matecito?"
+},
+{
+"id": "p6b",
+"quien": "he",
+"texto": "¿Está frío?"
+},
+{
+"id": "p6c",
+"quien": "ar",
+"texto": "Está hirviendo."
+},
+{
+"id": "p6d",
+"quien": "he",
+"texto": "¡Alejen eso de mí!"
+},
+{
+"id": "p6",
+"quien": "na",
+"texto": "Cartel: \"fuertes vientos\". Y otro: \"guanacos\". Aquí se cruzan sin mirar."
+},
+{
+"id": "p7",
+"quien": "na",
+"texto": "Y una sorpresa más. Para llegar a la última provincia argentina hay que volver a entrar a Chile... y subirse a otro barco."
+},
+{
+"id": "p8",
+"quien": "cl",
+"texto": "¿Me extrañaron?"
+},
+{
+"id": "q1",
+"quien": "na",
+"texto": "Tierra del Fuego. Quedan pocos kilómetros. Queda poco helado. Nueve por ciento."
+},
+{
+"id": "q2",
+"quien": "na",
+"texto": "Paso Garibaldi. Última curva. Última bajada."
+},
+{
+"id": "q3",
+"quien": "he",
+"texto": "¿Ya... llegamos?"
+},
+{
+"id": "q4",
+"quien": "na",
+"texto": "Y aparece el último cartel. Ushuaia. Fin del mundo."
+},
+{
+"id": "q5",
+"quien": "na",
+"texto": "Casi veinte mil kilómetros. Trece países. Dos barcos. Y ni un solo freno."
+},
+{
+"id": "q6",
+"quien": "na",
+"texto": "¿Cuánto queda? Seis por ciento. Una cucharada. La más viajada de la historia."
+},
+{
+"id": "q7",
+"quien": "na",
+"texto": "Argentina la prueba..."
+},
+{
+"id": "q8",
+"quien": "ar",
+"texto": "Es de vainilla. Yo pedí dulce de leche."
+},
+{
+"id": "z1",
+"quien": "na",
+"texto": "¿Qué mandamos ahora, y desde dónde?"
+}
+]
+}

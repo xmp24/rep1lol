@@ -1,0 +1,125 @@
+h1|na|urgent, energetic|Este camión no puede frenar. Si frena, se apaga el congelador. Y adentro va él.
+h2|he|cheerful, naive|¡Hola!
+h3|na|energetic|Sale de Tijuana, en México. Y tiene que llegar vivo a Ushuaia, en la otra punta del continente.
+h4|he|suddenly worried|¿Y eso queda cerca?
+h5|na|building tension|A casi veinte mil kilómetros. Con desiertos, volcanes, la Carretera de la Muerte... y un lugar donde la carretera, directamente, se termina.
+h6|he|alarmed|¿Cómo que se termina?
+h7|na|challenging, clear|Arriba tienes el medidor. Cien por ciento helado. Si llega a cero, perdimos. ¿Con cuánto crees que llega?
+h8|he|confident|¡Con cien!
+h9|na|deadpan|Noventa y nueve.
+a1|na|energetic|Arrancamos. Primer copiloto: México.
+a2|mx|confident, friendly|Súbanle. Yo conozco un atajo.
+a3|na|amused, ominous|Primer cartel: "curva peligrosa". Bienvenidos a La Rumorosa.
+a4|na|storytelling|Una bajada de roca, viento y curvas, famosa porque el viento ha llegado a volcar camiones.
+a5|he|panicking, funny|¡Me estoy inclinando! ¡Me estoy inclinando!
+a6|mx|calm|Inclínate para el otro lado, carnal.
+a7|na|energetic|Después, el desierto de Sonora. Cuarenta y cinco grados a la sombra. Y no hay sombra.
+a8|na|quick|Noventa y uno por ciento.
+b1|na|curious|Siguiente cartel: "tope".
+b2|he|innocent|¿Qué es un tope?
+b3|na|deadpan|Eso.
+b4|na|playful, inviting|Un bulto en la calle para que frenes. Pero nosotros no podemos frenar. Recuérdalo, porque en cada país se llama distinto... y en todos duele igual.
+c1|na|dramatic|Sierra Madre Occidental. Para cruzarla hay dos caminos.
+c2|na|dramatic, low|El viejo se llama El Espinazo del Diablo. Curva tras curva, por el filo de la montaña.
+c3|na|impressed|Y el nuevo cruza el puente Baluarte, a unos cuatrocientos metros de altura sobre el río.
+c4|na|curious|¿Cuál eligió el copiloto?
+c5|mx|proud|El que tiene el nombre más bonito.
+c6|he|terrified, whispering|¿El Espinazo... del Diablo?
+c7|na|surprised, pleased|Pero hay sorpresa. Arriba hace frío. Y el helado se recupera un poquito.
+d1|na|lower, serious, tense|Hay tramos que los camioneros de verdad prefieren no cruzar de noche, ni solos. Por los asaltos.
+d2|na|whispering, tense|Así que aquí se hace lo que hacen ellos: en caravana, sin desviarse... y sin música.
+d3|he|whispering|¿Puedo gotear?
+d4|na|whispering|No.
+d5|na|relieved, energetic|Sale el sol. Salimos todos. Seguimos.
+d6|na|energetic, amused|Ciudad de México. Aquí el peligro es otro: el tráfico. Millones de carros... y nosotros sin poder frenar.
+d7|mx|expert tone|Métete por la lateral. Siempre la lateral.
+e1|na|energetic|Frontera. Cambio de copiloto: Guatemala. Y nuevo cartel: "túmulos".
+e2|he|suspicious|¿Qué es un túmu...?
+e3|gt|cheerful|Es un tope. Pero con más cultura.
+e4|na|excited|A la derecha, el Volcán de Fuego. Uno de los más activos del continente. En agosto obligó a evacuar a mil setecientas personas.
+e5|he|scared|¿Eso es humo?
+e6|gt|very calm|No, hombre. Está respirando.
+e7|na|quick|Setenta y ocho por ciento. Y ceniza de cobertura.
+f1|na|fast|El Salvador. El país más pequeño de toda la ruta.
+f2|sv|proud, fast|¡Bienvenidos! ¡Vuelvan pronto!
+f3|na|deadpan|Ya salimos.
+f4|na|fast|Honduras, por el sur: poco más de cien kilómetros. Nicaragua. Cartel: "ganado en la vía".
+f5|he|puzzled|¿Qué es ganado en la...?
+f6|ni|polite|Ellas van primero.
+f7|na|playful|El camión no puede frenar. Las vacas tampoco piensan moverse. Así que... zigzag.
+g1|na|ominous|Costa Rica. Y un cartel que nadie quiere leer: "Cerro de la Muerte".
+g2|he|nervous|¿No hay otro cerro?
+g3|cr|relaxed|Tranquilo, mae. El nombre es viejo.
+g4|na|storytelling|Más de tres mil metros de altura. Hace un siglo la gente lo cruzaba a pie, y el frío era mortal.
+g5|he|hopeful, delighted|¿Frío? ¿Dijiste frío?
+g6|na|amused|El único pasajero feliz en el Cerro de la Muerte.
+i1|na|energetic|Panamá. El puente sobre el canal. Todo va perfecto. Demasiado perfecto.
+i2|na|slow, mysterious|Pueblo de Yaviza. Y el camión llega a un cartel que no debería existir.
+i3|na|dry|Fin de la carretera.
+i4|he|stunned|¿Fin... de cuál carretera?
+i5|na|serious, clear|De la Panamericana. Adelante está el Tapón del Darién: unos cien kilómetros de selva y pantanos, sin un solo camino.
+i6|na|serious, respectful|Miles de personas lo han cruzado a pie, porque no tenían otra opción. Es uno de los lugares más duros de América. Un camión, simplemente, no pasa.
+i7|na|tense|Y si se queda aquí quieto, el helado dura una hora.
+i8|pa|clever, relaxed|A ver. ¿Y quién dijo que hay que ir por tierra?
+i9|na|excited|¡Barco! De Colón a Cartagena, dentro de un contenedor. Es lo que hacen los viajeros de verdad.
+i10|he|curious|¿Y el motor?
+i11|na|proud, playful|Encendido. Técnicamente, seguimos sin frenar.
+j1|na|energetic|Colombia. Sesenta y uno por ciento. Y el tope ahora se llama...
+j2|co|friendly|Policía acostado.
+j3|he|horrified|¡¿Lo atropellamos?!
+j4|na|ominous|En el sur espera una carretera con un nombre muy honesto: el Trampolín de la Muerte.
+j5|na|tense, fast|De un lado, montaña. Del otro, nada. Y cabe un solo camión.
+j6|co|calm advice|Pite antes de cada curva, parce. Y rece en las rectas.
+j7|he|desperate|¡No hay rectas!
+j8|co|matter of fact|Entonces solo pite.
+k1|na|energetic|Ecuador. Cartel: "Mitad del Mundo". Latitud cero.
+k2|he|philosophical|Me estoy derritiendo en dos hemisferios a la vez.
+k3|ec|proud|Tranquilo. Aquí arriba, en plena línea del ecuador, hay volcanes con nieve.
+k4|na|pleased|Dos puntos más. Gracias, Ecuador.
+l1|na|energetic|Perú. Cañón del Pato: treinta y cinco túneles tallados en la roca. Uno detrás de otro.
+l2|pe|excited|¡Toca la bocina! ¡Siempre la bocina!
+l3|he|counting nervously|Oscuro. Claro. Oscuro. Claro. Oscuro... ¿falta mucho?
+l4|pe|cheerful|¡Treinta!
+m1|na|dramatic, slow|Bolivia. Y aquí está. El cartel que da nombre a todas las pesadillas: la Carretera de la Muerte.
+m2|na|tense|Sesenta y cuatro kilómetros de precipicio, niebla y cascadas que caen sobre el techo.
+m3|bo|serious, instructive|Una cosa importante. Aquí se maneja por la izquierda.
+m4|he|very nervous|¿Por la izquierda está... el vacío?
+m5|bo|calm|Justo. Así el chofer ve el borde.
+m6|na|clear|Hoy casi todos los camiones usan una carretera nueva, mucho más segura. Casi todos.
+m7|bo|mildly embarrassed|Yo iba a decirlo. Pero no preguntaron.
+m8|na|playful|Arriba, en el Altiplano, un cartel que no necesita traducción: llamas en la vía.
+m9|bo|kind warning|Si escupe, no es personal.
+m10|he|indignant|¡Me escupió!
+n1|na|ominous, hot|Cincuenta y tres por ciento. Y ahora viene lo peor. Chile. Desierto de Atacama: el desierto no polar más seco del planeta.
+n2|cl|apologetic|Sombra no tenemos. Pero de noche hay unas estrellas preciosas.
+n3|he|weak, delirious|Veo... una mano gigante.
+n4|na|amused|No es un delirio. Es la Mano del Desierto, una escultura de once metros junto a la ruta.
+n5|na|tense, counting down|Cuarenta. Treinta y uno. Veintidós. Catorce.
+n6|he|faint voice|Digan... que fui... de vainilla.
+n7|cl|suddenly hopeful|¡Aguanta! ¡Mira para arriba!
+o1|na|triumphant|La cordillera de los Andes. Paso de Los Caracoles. Veintinueve curvas, una encima de la otra.
+o2|he|ecstatic|¡Nieve! ¡Prima! ¡Tío!
+o3|na|informative, lively|Este año, la nieve cerró este paso más de veinte días seguidos. Para los camioneros, un desastre. Para él, vacaciones.
+o4|cl|friendly|Y ojo con el lomo de toro.
+o5|he|confused|¿Aquí también hay vacas?
+p1|na|energetic|Argentina. Último copiloto. Y el tope acaba de cambiar de animal.
+p2|ar|matter of fact|Lomo de burro.
+p3|he|exhausted|Ya ni pregunto.
+p4|na|playful|Ahora, la Patagonia. La ventaja: es recta. La desventaja: es recta... durante más de dos mil kilómetros.
+p5|ar|cheerful|¿Hablamos de fútbol?
+p6a|ar|offering|¿Un matecito?
+p6b|he|hopeful|¿Está frío?
+p6c|ar|offended|Está hirviendo.
+p6d|he|panicking|¡Alejen eso de mí!
+p6|na|energetic|Cartel: "fuertes vientos". Y otro: "guanacos". Aquí se cruzan sin mirar.
+p7|na|surprised|Y una sorpresa más. Para llegar a la última provincia argentina hay que volver a entrar a Chile... y subirse a otro barco.
+p8|cl|cheeky|¿Me extrañaron?
+q1|na|urgent, building|Tierra del Fuego. Quedan pocos kilómetros. Queda poco helado. Nueve por ciento.
+q2|na|fast|Paso Garibaldi. Última curva. Última bajada.
+q3|he|tiny, exhausted voice|¿Ya... llegamos?
+q4|na|triumphant|Y aparece el último cartel. Ushuaia. Fin del mundo.
+q5|na|amazed, satisfied|Casi veinte mil kilómetros. Trece países. Dos barcos. Y ni un solo freno.
+q6|na|curious, tense|¿Cuánto queda? Seis por ciento. Una cucharada. La más viajada de la historia.
+q7|na|whispering|Argentina la prueba...
+q8|ar|disappointed|Es de vainilla. Yo pedí dulce de leche.
+z1|na|direct, playful|¿Qué mandamos ahora, y desde dónde?
