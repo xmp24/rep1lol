@@ -1,0 +1,23 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+A_uy 0.941 ¡Bo, yo cabo y salgo en China! ¿Vos? Yo te gané de mano, che. ¡Se me hierve el mate! ¡Agua! ¿Esto es China, Bo? El Mar Amarillo Corea A 150 kilómetros ¡Otra! ¡Desde Cebollatí, en Rocha! ¿Un volcán y mandarinas, Bo? La isla de Jeju, en Corea del Sur. ¡La última! ¡Desde Bella Unión! ¡Tierra! ¿Dónde estoy ahora? ¡En China! ¡Te costó, eh! menos del 1 % de Uruguay sale en tierra. ¿Y vos, Bo? ¿Dónde salís?
+A_sv 0.988 Soy chiquito, pero llego a China. ¿A China? Yo acabé en el mar. ¡Estoy como pupusa en comal! ¡Qué olas! ¿Y mi tabla? Pleno índico amigo, súbete a la mía. ¡Oye, Po! ¡Desde Isla de Pascua! ¿Camellos? ¿Y mismo Aispo? Es la India, en el desierto de Tar. ¡Ahora desde el volcán de Santa Ana! ¡Agua! ¡Se apagó el volcán! Al menos aquí hay buenas olas. El Salvador es pequeño, cae enterito al agua. Y vos, ¿dónde salís? Me
+A_ni 0.994 Me voy a China por debajo, chele. ¿Por debajo? Suerte con eso, maé. ¡Más caliente que un Nakatamal! ¡Agua! ¡Y ni un barquito! Aquí en el Índico solo pasan ballenas. Permiso, voy yo. Desde Pará. ¿Cocos? ¿Cocos? ¿Y más cocos? Filipinas, la isla de Mindanao. ¡La última! ¡Desde Corn Island! ¡Agua! ¡Pero veo palmeras! Las Islas Cocos, a sólo tres kilómetros. Nadie en Centroamérica queda tan cerca de tierra. ¿Y vos? ¿Dónde salís?
+A_cr 0.993 ¡Pura vida! Me voy a China cavando. ¿Cavando? Haz un canal, vecino. ¡Mae, qué calor! ¿Mar? Bueno, pura vida. Cerca hay unas islas que se llaman Cocos. Voy yo, desde Morón a Santiago. ¿Y esta ciudad gigante? Malasia, cerquita de Kuala Lumpur. ¿Cocos? Yo tengo Isla del Coco. ¡Y también sale en el mar! Mucho coco y poca tierra, amigo. Toda Costa Rica sale en Altamar, en el Índico. ¿Y tu ciudad, Maé? ¿Dónde sale?
+A_pa 0.954 ¡Ya hice un canal! ¡Ahora un túnel! ¿Un túnel? ¿Y a dónde, Maé? ¡Chuleta! ¡Qué calor! ¡Otro océano! ¡Ya tengo tres! ¿El Índico? ¿También vas a cobrar peaje? Yo voy al revés, desde Auckland. ¿Toros y guitarras? ¿Dónde estoy? En Andalucía, Auckland sale en España. Ahora desde el Darien. ¡Chuso! ¡Más mar! La isla más cercana, a 250 kilómetros. Todo Panamá sale en el Indico. Tres océanos. ¿Y tú? ¿Dónde sales?
+A_uy tempo 1.181 total 30.06
+{"short": "A_uy", "music": "Managing Mischief", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.5, "voice_lufs": -13.8, "dur": 30.067}
+A_sv tempo 1.092 total 30.07
+{"short": "A_sv", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -26.7, "voice_lufs": -13.7, "dur": 30.083}
+A_ni tempo 1.22 total 30.65
+{"short": "A_ni", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -13.7, "dur": 30.65}
+A_cr tempo 1.1 total 30.04
+{"short": "A_cr", "music": "Lurking Sloth", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -26.7, "voice_lufs": -13.7, "dur": 30.05}
+A_pa tempo 1.187 total 30.08
+{"short": "A_pa", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -26.8, "voice_lufs": -13.8, "dur": 30.083}
+8
+src/shorts/CabeGen.tsx(301,9): error TS2739: Type '{ uy: "duda" | "nervioso" | "grito" | "enfado" | "pasota"; pt: "feliz" | "duda" | "nervioso" | "grito" | "triste" | "risa"; cu: "neutral" | "feliz" | "duda" | "miedo" | "decidido"; ch: "neutral" | ... 2 more ... | "enfado"; be: "neutral" | "pasota"; cr: "neutral" | "feliz"; }' is missing the following properties from type 'Record<Id, Cara>': x1, x2, x3, x4
+A-uy 1804
+A-sv 1805
+A-ni 1839
+A-cr 1803
+A-pa 1805
