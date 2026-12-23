@@ -16,9 +16,11 @@ def mezcla(lng=''): return json.loads(run(sys.executable,'ci/mezcla.py',SN,str(F
 r={'id':ID,'mix':mezcla()}
 for d in idiomas: l=d[4:];r['mix_'+l]=mezcla(l);run('ffmpeg','-v','error','-y','-i',f'mix/{SN}_{l}.wav','-c:a','aac','-b:a','192k','-ar','48000',f'listo/{SN}_{l}.m4a')
 if idiomas:
-    run('pip','install','-q','faster-whisper');from faster_whisper import WhisperModel
-    wm=WhisperModel('small',device='cpu',compute_type='int8');r['asr']={}
-    for d in idiomas: r['asr'][d[4:]]={os.path.basename(p)[:-4]:''.join(x.text for x in wm.transcribe(p,language=d[4:],beam_size=5)[0]) for p in sorted(glob.glob(f'public/shorts/{SN}/{d}/*.wav'))}
+    try:
+        run('pip','install','-q','faster-whisper');import numpy as np;from faster_whisper import WhisperModel
+        au=lambda p:np.frombuffer(run('ffmpeg','-v','error','-i',p,'-ac','1','-ar','16000','-f','f32le','-',capture_output=True).stdout,np.float32)
+        wm=WhisperModel('small',device='cpu',compute_type='int8');r['asr']={d[4:]:{os.path.basename(p)[:-4]:''.join(x.text for x in wm.transcribe(au(p),language=d[4:],beam_size=5)[0]) for p in sorted(glob.glob(f'public/shorts/{SN}/{d}/*.wav'))} for d in idiomas}
+    except Exception as e: r['asr_error']=repr(e)
 if MODE=='video':
     fs=[]
     for p in range(0,F,150):
