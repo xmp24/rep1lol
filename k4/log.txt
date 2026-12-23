@@ -1,0 +1,19 @@
+frames p38 126
+frames p38 126
+frames p38 126
+frames p39 150
+frames p39 152
+frames p39 152
+frames p39 152
+frames p39 152
+frames p39b 160
+frames p39b 160
+frames p39b 160
+frames p39b 162
+frames p40 168
+frames p40 170
+frames p40 170
+p38 378
+p39 758
+p39b 642
+p40 508
