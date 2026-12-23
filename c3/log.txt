@@ -1,0 +1,19 @@
+frames n20 148
+frames n20 148
+frames n20 150
+frames n20 148
+frames n22 150
+frames n22 150
+frames n22 150
+frames n22 152
+frames n25 138
+frames n23 170
+frames n23 170
+frames n23 170
+frames n25 140
+frames n25 140
+frames n25 138
+n20 594
+n22 602
+n23 510
+n25 556
