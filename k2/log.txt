@@ -1,0 +1,18 @@
+frames p46 140
+frames p46 140
+frames p46 140
+frames p46 140
+frames p46 142
+frames p47 168
+frames p47 168
+frames p47 170
+frames p47b 164
+frames p49 148
+frames p47b 166
+frames p47b 166
+frames p49 148
+frames p49 150
+p46 702
+p47 506
+p47b 496
+p49 446
