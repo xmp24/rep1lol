@@ -1,0 +1,11 @@
+base 5544
+M_es 27.5
+M_ar 26.84
+M_es 1766
+{"short": "M_es", "music": "Managing Mischief", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -28.0, "voice_lufs": -14.2, "dur": 29.433}
+M_ar 1723
+{"short": "M_ar", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.6, "voice_lufs": -14.2, "dur": 28.717}
+M_ar M_es N1_ar N1_au N1_bo N1_br N1_bres N1_ca N1_cl N1_co N1_cr N1_cu N1_de N1_do N1_ec N1_fr N1_gb N1_gt N1_hn N1_id N1_in N1_it N1_mx N1_ni N1_pa N1_pe N1_pk N1_py N1_ru N1_sv N1_tr N1_us N1_uy N1_ve N2_us
+M-es 1763
+M-ar 1720
+(2090, 676)
