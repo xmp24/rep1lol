@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "¿Hasta dónde sube una torre con todo Paraguay?"
+  },
+  {
+   "id": "eiffel",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "¿La Torre Eiffel? Ciento noventa y ocho paraguayos."
+  },
+  {
+   "id": "peak",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿El Cerro Peró? Quinientos cinco."
+  },
+  {
+   "id": "iss",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿La Estación Espacial? Doscientos cuarenta y cinco mil."
+  },
+  {
+   "id": "max",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "¡Y la torre termina a once mil ochocientos kilómetros!"
+  },
+  {
+   "id": "target",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "¿Y la Luna? El tres por ciento del camino."
+  },
+  {
+   "id": "target2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "¡Harían falta treinta y dos Paraguayes!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "¿Uruguay llegaría más alto?"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "¿Y si todos los ticos se subieran a una torre?"
+  },
+  {
+   "id": "eiffel",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "¿La Torre Eiffel? Ciento noventa y ocho ticos."
+  },
+  {
+   "id": "peak",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿El Chirripó? Dos mil trescientos."
+  },
+  {
+   "id": "iss",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿La Estación Espacial? Doscientos cuarenta y cuatro mil."
+  },
+  {
+   "id": "max",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "¡Y Costa Rica entera llega a ocho mil seiscientos kilómetros!"
+  },
+  {
+   "id": "target",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "¿Y la Luna? Allá arriba, pura vida."
+  },
+  {
+   "id": "target2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "¡Harían falta cuarenta y cuatro Costa Ricas!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "¿Panamá llegaría más alto?"
+  }
+ ]
+}

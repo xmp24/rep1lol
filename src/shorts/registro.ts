@@ -13,6 +13,25 @@ import A8 from './s2_fr.json'; import B8 from './s2_fr_dur.json'; import C8 from
 import A9 from './s2_gb.json'; import B9 from './s2_gb_dur.json'; import C9 from './s2_gb_pal.json';
 import A10 from './s2_ca.json'; import B10 from './s2_ca_dur.json'; import C10 from './s2_ca_pal.json';
 import A11 from './s2_au.json'; import B11 from './s2_au_dur.json'; import C11 from './s2_au_pal.json';
+import A12 from './s2_mx.json'; import B12 from './s2_mx_dur.json'; import C12 from './s2_mx_pal.json';
+import A13 from './s2_gt.json'; import B13 from './s2_gt_dur.json'; import C13 from './s2_gt_pal.json';
+import A14 from './s2_hn.json'; import B14 from './s2_hn_dur.json'; import C14 from './s2_hn_pal.json';
+import A15 from './s2_sv.json'; import B15 from './s2_sv_dur.json'; import C15 from './s2_sv_pal.json';
+import A16 from './s2_ni.json'; import B16 from './s2_ni_dur.json'; import C16 from './s2_ni_pal.json';
+import A17 from './s2_cr.json'; import B17 from './s2_cr_dur.json'; import C17 from './s2_cr_pal.json';
+import A18 from './s2_pa.json'; import B18 from './s2_pa_dur.json'; import C18 from './s2_pa_pal.json';
+import A19 from './s2_cu.json'; import B19 from './s2_cu_dur.json'; import C19 from './s2_cu_pal.json';
+import A20 from './s2_do.json'; import B20 from './s2_do_dur.json'; import C20 from './s2_do_pal.json';
+import A21 from './s2_co.json'; import B21 from './s2_co_dur.json'; import C21 from './s2_co_pal.json';
+import A22 from './s2_ve.json'; import B22 from './s2_ve_dur.json'; import C22 from './s2_ve_pal.json';
+import A23 from './s2_ec.json'; import B23 from './s2_ec_dur.json'; import C23 from './s2_ec_pal.json';
+import A24 from './s2_pe.json'; import B24 from './s2_pe_dur.json'; import C24 from './s2_pe_pal.json';
+import A25 from './s2_bo.json'; import B25 from './s2_bo_dur.json'; import C25 from './s2_bo_pal.json';
+import A26 from './s2_cl.json'; import B26 from './s2_cl_dur.json'; import C26 from './s2_cl_pal.json';
+import A27 from './s2_ar.json'; import B27 from './s2_ar_dur.json'; import C27 from './s2_ar_pal.json';
+import A28 from './s2_uy.json'; import B28 from './s2_uy_dur.json'; import C28 from './s2_uy_pal.json';
+import A29 from './s2_py.json'; import B29 from './s2_py_dur.json'; import C29 from './s2_py_pal.json';
+import A30 from './s2_bre.json'; import B30 from './s2_bre_dur.json'; import C30 from './s2_bre_pal.json';
 export const CORTOS: Record<string, {Comp: React.FC; DUR: number}> = {
   S2us: torre({SN: 's2_us', ...(F as any).s2_us, S: A0, D: B0, P: C0}),
   S2id: torre({SN: 's2_id', ...(F as any).s2_id, S: A1, D: B1, P: C1}),
@@ -26,4 +45,23 @@ export const CORTOS: Record<string, {Comp: React.FC; DUR: number}> = {
   S2gb: torre({SN: 's2_gb', ...(F as any).s2_gb, S: A9, D: B9, P: C9}),
   S2ca: torre({SN: 's2_ca', ...(F as any).s2_ca, S: A10, D: B10, P: C10}),
   S2au: torre({SN: 's2_au', ...(F as any).s2_au, S: A11, D: B11, P: C11}),
+  S2mx: torre({SN: 's2_mx', ...(F as any).s2_mx, S: A12, D: B12, P: C12}),
+  S2gt: torre({SN: 's2_gt', ...(F as any).s2_gt, S: A13, D: B13, P: C13}),
+  S2hn: torre({SN: 's2_hn', ...(F as any).s2_hn, S: A14, D: B14, P: C14}),
+  S2sv: torre({SN: 's2_sv', ...(F as any).s2_sv, S: A15, D: B15, P: C15}),
+  S2ni: torre({SN: 's2_ni', ...(F as any).s2_ni, S: A16, D: B16, P: C16}),
+  S2cr: torre({SN: 's2_cr', ...(F as any).s2_cr, S: A17, D: B17, P: C17}),
+  S2pa: torre({SN: 's2_pa', ...(F as any).s2_pa, S: A18, D: B18, P: C18}),
+  S2cu: torre({SN: 's2_cu', ...(F as any).s2_cu, S: A19, D: B19, P: C19}),
+  S2do: torre({SN: 's2_do', ...(F as any).s2_do, S: A20, D: B20, P: C20}),
+  S2co: torre({SN: 's2_co', ...(F as any).s2_co, S: A21, D: B21, P: C21}),
+  S2ve: torre({SN: 's2_ve', ...(F as any).s2_ve, S: A22, D: B22, P: C22}),
+  S2ec: torre({SN: 's2_ec', ...(F as any).s2_ec, S: A23, D: B23, P: C23}),
+  S2pe: torre({SN: 's2_pe', ...(F as any).s2_pe, S: A24, D: B24, P: C24}),
+  S2bo: torre({SN: 's2_bo', ...(F as any).s2_bo, S: A25, D: B25, P: C25}),
+  S2cl: torre({SN: 's2_cl', ...(F as any).s2_cl, S: A26, D: B26, P: C26}),
+  S2ar: torre({SN: 's2_ar', ...(F as any).s2_ar, S: A27, D: B27, P: C27}),
+  S2uy: torre({SN: 's2_uy', ...(F as any).s2_uy, S: A28, D: B28, P: C28}),
+  S2py: torre({SN: 's2_py', ...(F as any).s2_py, S: A29, D: B29, P: C29}),
+  S2bre: torre({SN: 's2_bre', ...(F as any).s2_bre, S: A30, D: B30, P: C30}),
 };

@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "¡Todos los dominicanos, uno encima de otro!"
+  },
+  {
+   "id": "eiffel",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "¿La Torre Eiffel? Ciento noventa y siete."
+  },
+  {
+   "id": "peak",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿El Pico Duarte, el más alto del Caribe? Mil ochocientos."
+  },
+  {
+   "id": "iss",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿La Estación Espacial? Doscientos cuarenta y tres mil."
+  },
+  {
+   "id": "max",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "¡Y la torre llega a diecinueve mil kilómetros!"
+  },
+  {
+   "id": "target",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "¿Y la Luna? El cinco por ciento del camino."
+  },
+  {
+   "id": "target2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "¡Harían falta veinte!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "¿Cuba llegaría más alto?"
+  }
+ ]
+}

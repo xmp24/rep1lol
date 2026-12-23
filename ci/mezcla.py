@@ -5,7 +5,7 @@ N=sys.argv[1];FR=int(sys.argv[2]);W=os.environ['W130'];SP=W;SR=48000;SN=N;LG=sys
 MUS={'s2':'Going Bananas','s3':'Managing Mischief'}[N[:2]]
 def lee(f): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).astype(np.float64)
 cfg=json.load(open(f'{SP}/src/shorts/{SN}_cfg.json'));fx_py=cfg.get('fx','audio_cabe.py')
-subprocess.run(['python3',f'{SP}/herramientas/{fx_py}',SP],env={**os.environ,'SN':SN,'SOLO_FX':'1'},check=True,capture_output=True)
+subprocess.run([sys.executable,f'{SP}/ci/{fx_py}',SP],env={**os.environ,'SN':SN,'SOLO_FX':'1'},check=True,capture_output=True)
 g=json.load(open(f'{SP}/src/shorts/{SN}.json'));D=json.load(open(f'{SP}/src/shorts/{SN}_dur.json'))
 L=int(FR/60*SR);voz=np.zeros((L,2));act=np.zeros(L);t=0
 for m in g['msgs']:
