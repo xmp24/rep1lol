@@ -1,0 +1,3 @@
+['I:         -14.2 LUFS', 'LRA:         5.0 LU', 'Peak:       -2.0 dBFS'] musica bajo voz -28.5 sin voz -24.1 muestras>1 antes del limitador: 7015
+    I:         -14.2 LUFS
+    Peak:       -1.8 dBFS
