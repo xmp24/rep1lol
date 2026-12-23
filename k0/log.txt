@@ -1,0 +1,21 @@
+frames p15b 148
+frames p15b 150
+frames p15b 150
+frames p15b 150
+frames p15b 150
+frames p16 164
+frames p16 164
+frames p16 166
+frames p16 166
+frames p16b 156
+frames p16b 156
+frames p16b 158
+frames p16b 156
+frames p17 152
+frames p16b 158
+frames p17 154
+frames p17 154
+p15b 748
+p16 660
+p16b 784
+p17 460
