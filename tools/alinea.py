@@ -1,5 +1,6 @@
 # alinea.py CLAVE[:idioma]... -> transcribe la toma única (faster-whisper, tiempos por palabra) y la casa con el guion por letras -> plan/marcas/CLAVE.json {ini:[[..]],fin:[..],asr,parecido}
-import json,sys,os,re,unicodedata,urllib.request,difflib
+import subprocess,json,sys,os,re,unicodedata,urllib.request,difflib
+import numpy as np
 from faster_whisper import WhisperModel
 W='/home/claude/pN';U=json.load(open(W+'/plan/voces.json'));os.makedirs(W+'/takes',exist_ok=True);os.makedirs(W+'/plan/marcas',exist_ok=True)
 MD=WhisperModel(os.environ.get('WM','medium'),device='cpu',compute_type='int8',cpu_threads=4)
@@ -9,7 +10,8 @@ for a in sys.argv[1:]:
     if not os.path.exists(f):
         r=urllib.request.Request(U[K],headers={'User-Agent':'Mozilla/5.0'});open(f,'wb').write(urllib.request.urlopen(r,timeout=60).read())
     g=f'{W}/plan/guiones/{K}.json';g=g if os.path.exists(g) else f'{W}/sp/src/shorts/{K}.json';ms=json.load(open(g))['msgs']
-    sg,_=MD.transcribe(f,language=lg,word_timestamps=True,beam_size=5,condition_on_previous_text=False,initial_prompt=' '.join(m['texto'] for m in ms)[:600]);ws=[w for s in sg for w in s.words]
+    AU=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
+    sg,_=MD.transcribe(AU,language=lg,word_timestamps=True,beam_size=5,condition_on_previous_text=False,initial_prompt=' '.join(m['texto'] for m in ms)[:600]);ws=[w for s in sg for w in s.words]
     A='';TA=[];TE=[]
     for w in ws:
         n=nz(w.word)
