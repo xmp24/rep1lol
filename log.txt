@@ -1,0 +1,45 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+N1_in_dub 0.938 अरे दोस्तों, मैं गायब हो रहा हूँ। हर चे मेसे एक इंसान गायब। मेरा तेल का ट्रक, सडक कहां गई। अरे बत्ती किस ने बुझाई। मेरा दो तिहाई व्यापार डूब गया। मेरे सब से ज्यादा टूरिस्ट कैनसल। वाँ! अब क्रिकेट किस से खेलूं? और दुनिया का 40 प्रतिशद चावल निर्यात। और हाँ भारत की तक्कर से हिमाले बना। तो अवरिस्ट को पकडे कौन हैं? अराम से! मैं बस चाई लेने गया था। अगला कौन गायब हो?
+N1_id_dub 0.921 Eh, pulau -pulauku hanyut! 288 juta orang berlayar pergi. Anu, itu tadi pemasok gasku ya? 2 ,5 juta perjalanan, batal. Padahal koperku ke Bali sudah siap. Jadi, pulaunya sekarang punya ku semua? Setengah minyak sawit dunia keluar dari dapur. Nickelnya juga. Maaf ya, Batrai. Santai, aku cuma bikin nasi goreng. Siapa yang berlayar berikutnya?
+N1_br_dub 0.967 Ué, por que o meu chão tá dançando? 214 milhões de pessoas. Porta a fora. E agora, quem compra os meus carros? Peraí, minha maior fronteira era com o Brasil? Metade daquela usina era sua, sabia? Um quarto das minhas compras vinha de você. Um em cada três cafés do mundo sumiu. E a Amazônia levou as árvores junto. Foi mal. A bola caiu no vizinho. Quem devia sumir agora?
+N1_ru_dub 0.927 Хм, почему я уменьшаюсь? Самая большая страна мира исчезла в один миг. Семь тысяч километров пляжа? Мое! Наконец -то баня с видом на море. Четверть моего импорта просто исчезла. Я же видел тебя из окна. Самая длинная железная дорога уходит под воду, а самое глубокое озеро стало океаном. Спокойно, я просто искал шарф. Кто исчезнет следующим? Редактор субтитров А .Олзоева Корректор А .Кулакова
+N1_it_dub 0.969 Ehi, perché il mio stivale decolla? 59 milioni di persone, e uno stivale gigante! Ero circondato, adesso sono un 'isola. Ehm, quello era il mio cavo elettrico. I miei camion fanno tutte inversione. Secondo nella pasta, quindi ora sono primo? Il re della pasta ha lasciato la tavola. Calma, l 'acqua non bolliva ancora. Chi dovrebbe sparire adesso?
+N1_de_dub 0.915 Das stand nicht in meinem Kalender! 83 Millionen Menschen weg! Pünktlich auf die Minute. 40 % meiner Einkäufe waren deutsch. Und wer hat die ganzen Teile bestellt? Noch mehr Wasser? Damit kenne ich mich aus. Mein halbes Büro ist heute nicht gekommen. Und 5000 Biere, die keiner mehr einschenkt. Bin zurück, 2 Minuten zu früh. Wer soll als nächstes verschwinden?
+N1_fr_dub 0.965 Oh, je vole ! Quelle élégance ! 69 millions de personnes dans les airs. J 'étais minuscule, me voilà minuscule et seul. Le tunnel est devenu un plongeoir. 11 millions de voyages. Je garde mes frites. Attendez, votre président était mon prince ? Le pays le plus visité du monde est fermé. Doucement, le pain était encore chaud. Qui devrait s 'en voler ensuite ?
+N1_tr_dub 0.972 ''Bana mı öyle geliyor yoksa her şey dönüyor mu?'' 86 milyon insan haritadan savruldu. ''2 milyon ziyaretçim denizde kayboldu. Okyanusa açılan küçük kapım kocaman oldu. ''Hayır hayır fındıklı çikolatam!'' Dünyanın en çok çay içenleri çaydanlığı ocakta unuttu ve iki kıta köprüsünü kaybetti. ''Pardon çayımı karıştırıyordum.'' Sırada kim kaybolsun?
+N1_pk_dub 0.931 ارے یہ راکٹ کس نے جلایا 24 کروڑ لوگ ہوا میں خومی پھیل تو ایک ہی ہے اب سارا میرا میری سب سے اوچی سڑک آسمان میں ختم ہو گئی 43000 کنٹینر اب کیا کروں ہاتھ سے سلے فٹبال ختم معاف کرنا بچوں اور وہ گلابی ہمالیائی نمک وہ بھی پاکستانی آرام سے میں اپنا بلا ڈھون رہا تھا اگلا کون اڑے گا
+N1_in_dub tempo doblaje OK ⚠ rápidas [('l11', 1.38)]
+{"short": "N1_in_dub", "music": "The Drama", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.2, "voice_lufs": -14.2, "dur": 26.933}
+N1_id_dub tempo doblaje OK 
+{"short": "N1_id_dub", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -28.0, "voice_lufs": -14.1, "dur": 23.817}
+N1_br_dub tempo doblaje OK ⚠ rápidas [('l2', 1.36)]
+{"short": "N1_br_dub", "music": "Managing Mischief", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.0, "voice_lufs": -14.0, "dur": 22.35}
+N1_ru_dub tempo doblaje OK 
+{"short": "N1_ru_dub", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.0, "voice_lufs": -14.0, "dur": 24.3}
+N1_it_dub tempo doblaje OK 
+{"short": "N1_it_dub", "music": "Busybody", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 22.017}
+N1_de_dub tempo doblaje OK 
+{"short": "N1_de_dub", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -28.2, "voice_lufs": -14.2, "dur": 20.517}
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/tools/voz.py", line 10, in <module>
+    i0=int(max(P[i][0][-1]+.12,P[i][1]-.35)*100);i1=int((P[i+1][0][0]+.12)*100);k=i0+int(np.convolve(e[i0:i1],np.ones(5)/5,'same').argmin());C.append(k*h);print(ms[i]['id'],'corte',k/100,round(float(db[k]),1),'dB','⚠' if db[k]>-28 else '')
+                                                                                         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/_core/numeric.py", line 893, in convolve
+    raise ValueError('a cannot be empty')
+ValueError: a cannot be empty
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/tools/mezcla.py", line 12, in <module>
+    t+=m['antes'];w=lee(f'{W}/dub/{SN}/{m["id"]}.wav' if DUB else f'{SP}/public/shorts/{SN}/{m["id"]}.wav');p=int(round(t*60)/60*SR);n=min(len(w),L-p)
+                    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/rep1lol/rep1lol/tools/mezcla.py", line 6, in lee
+    def lee(f): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).astype(np.float64)
+                                     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-i', '/home/claude/pN/dub/N1_fr/l1.wav', '-f', 'f32le', '-ac', '2', '-ar', '48000', '-']' returned non-zero exit status 254.
+ok 24.05 pico 0.78
+N1_tr_dub tempo doblaje OK ⚠ rápidas [('l6', 1.27)]
+{"short": "N1_tr_dub", "music": "The Drama", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 22.65}
+N1_pk_dub tempo doblaje OK ⚠ rápidas [('l4', 1.36)]
+{"short": "N1_pk_dub", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.2, "voice_lufs": -14.2, "dur": 23.667}
