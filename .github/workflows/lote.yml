@@ -1,0 +1,67 @@
+name: lote
+run-name: lote ${{ github.event.head_commit.message }}
+on:
+  push:
+    branches: [s130lote]
+permissions: {contents: write}
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    outputs: {sns: '${{ steps.l.outputs.sns }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - {id: l, run: 'echo "sns=$(cat tools/lote.json)" >> $GITHUB_OUTPUT'}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: npm ci --no-audit --no-fund
+      - run: npx remotion bundle src/index-hw.ts --out-dir=build && tar -cf bundle.tar build
+      - uses: actions/upload-artifact@v4
+        with: {name: bundle, path: bundle.tar, retention-days: 1, compression-level: 0}
+  corto:
+    needs: bundle
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: {sn: '${{ fromJson(needs.bundle.outputs.sns) }}'}
+    env: {SN: '${{ matrix.sn }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: npm ci --no-audit --no-fund && pip install -q numpy pyloudnorm soundfile scipy && (which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg))
+      - uses: actions/download-artifact@v4
+        with: {name: bundle}
+      - run: tar -xf bundle.tar && rm bundle.tar && npx remotion browser ensure
+      - name: rutas
+        run: |
+          sudo mkdir -p /home/claude/p130 /mnt/user-data/outputs/music_lib && sudo chown -R $USER /home/claude /mnt/user-data
+          ln -s $PWD /home/claude/p130/sp; ln -s $PWD/tools /home/claude/p130/tools; mkdir -p /home/claude/p130/{gh,out,mix}; cp tools/frames.json /home/claude/p130/gh/; ln -s $PWD/tools/freepd /mnt/user-data/outputs/music_lib/freepd
+      - name: mezcla, render, montaje y QA
+        run: |
+          set -e
+          T=$(python3 -c "import json,os;print(json.load(open('tools/frames.json'))[os.environ['SN']])"); W=/home/claude/p130
+          python3 tools/mezcla.py $SN $T | tee $W/out/info.txt
+          for d in dob/${SN}_*; do [ -d "$d" ] && python3 tools/mezcla.py $SN $T ${d##*_} | tee -a $W/out/info.txt; done
+          mkdir -p parts
+          for ((p=0;p<T;p+=300)); do q=$((p+299)); [ $q -ge $T ] && q=$((T-1)); f=parts/p$(printf %05d $p).mp4
+            for t in 1 2 3; do npx remotion render build $SN $f --frames=$p-$q --muted --concurrency=4 --crf=18 --x264-preset=veryfast --jpeg-quality=92 --log=error || true
+              n=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $f 2>/dev/null || true); [ "$n" = $((q-p+1)) ] && break; rm -f $f; done
+            [ -s $f ] || exit 1; echo "file '$(basename $f)'" >> parts/list.txt; done
+          ffmpeg -v error -f concat -safe 0 -i parts/list.txt -c copy seg.mp4
+          for pa in 1 2; do ffmpeg -v error -y -i seg.mp4 -c:v libx264 -preset medium -b:v 10000k -maxrate 20000k -bufsize 40000k -pass $pa -passlogfile p2 -an $([ $pa = 1 ] && echo "-f mp4 /dev/null" || echo v.mp4); done
+          ffmpeg -v error -y -i v.mp4 -i $W/mix/$SN.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -ar 48000 -shortest -movflags +faststart $W/out/$SN.mp4
+          for f in $W/mix/${SN}_*.wav; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -c:a aac -b:a 192k "$W/out/$(basename "$f" .wav).m4a"; done
+          python3 tools/qa.py $SN | tee -a $W/out/info.txt
+          python3 -c "
+          import subprocess,os
+          v=[float(x.strip(',')) for x in subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','frame=pts_time','-of','csv=p=0',os.environ['W']+'/out/'+os.environ['SN']+'.mp4'],capture_output=True,text=True).stdout.split() if x.strip(',')]
+          print('pts',len(v),'fuera de orden',sum(b<=a for a,b in zip(v,v[1:])))" | tee -a $W/out/info.txt
+        env: {W: /home/claude/p130}
+      - name: cifrar y subir
+        run: |
+          mkdir -p sal/x && cd sal && (cd /home/claude/p130/out && tar -cf - $SN.mp4 ${SN}_hoja.jpg info.txt $(ls *.m4a 2>/dev/null)) > /tmp/t.tar
+          openssl rand -hex 32 > /tmp/k.txt; openssl pkeyutl -encrypt -pubin -inkey ../render_pub.pem -in /tmp/k.txt -out x/k.enc; openssl enc -aes-256-cbc -pbkdf2 -pass file:/tmp/k.txt -in /tmp/t.tar -out /tmp/s.bin; split -b 45m /tmp/s.bin x/s.
+          git init -q -b out && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm "$SN"
+          for t in 1 2 3 4 5 6 7 8; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:refs/heads/fin-$SN && exit 0; sleep $((t*7+RANDOM%10)); done; exit 1

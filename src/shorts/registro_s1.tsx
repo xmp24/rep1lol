@@ -36,6 +36,63 @@ import P_s1ca from './s1ca_pal.json';
 import S_s1au from './s1au.json';
 import D_s1au from './s1au_dur.json';
 import P_s1au from './s1au_pal.json';
+import S_s1mx from './s1mx.json';
+import D_s1mx from './s1mx_dur.json';
+import P_s1mx from './s1mx_pal.json';
+import S_s1gt from './s1gt.json';
+import D_s1gt from './s1gt_dur.json';
+import P_s1gt from './s1gt_pal.json';
+import S_s1hn from './s1hn.json';
+import D_s1hn from './s1hn_dur.json';
+import P_s1hn from './s1hn_pal.json';
+import S_s1sv from './s1sv.json';
+import D_s1sv from './s1sv_dur.json';
+import P_s1sv from './s1sv_pal.json';
+import S_s1ni from './s1ni.json';
+import D_s1ni from './s1ni_dur.json';
+import P_s1ni from './s1ni_pal.json';
+import S_s1cr from './s1cr.json';
+import D_s1cr from './s1cr_dur.json';
+import P_s1cr from './s1cr_pal.json';
+import S_s1pa from './s1pa.json';
+import D_s1pa from './s1pa_dur.json';
+import P_s1pa from './s1pa_pal.json';
+import S_s1cu from './s1cu.json';
+import D_s1cu from './s1cu_dur.json';
+import P_s1cu from './s1cu_pal.json';
+import S_s1do from './s1do.json';
+import D_s1do from './s1do_dur.json';
+import P_s1do from './s1do_pal.json';
+import S_s1co from './s1co.json';
+import D_s1co from './s1co_dur.json';
+import P_s1co from './s1co_pal.json';
+import S_s1ve from './s1ve.json';
+import D_s1ve from './s1ve_dur.json';
+import P_s1ve from './s1ve_pal.json';
+import S_s1ec from './s1ec.json';
+import D_s1ec from './s1ec_dur.json';
+import P_s1ec from './s1ec_pal.json';
+import S_s1pe from './s1pe.json';
+import D_s1pe from './s1pe_dur.json';
+import P_s1pe from './s1pe_pal.json';
+import S_s1bo from './s1bo.json';
+import D_s1bo from './s1bo_dur.json';
+import P_s1bo from './s1bo_pal.json';
+import S_s1cl from './s1cl.json';
+import D_s1cl from './s1cl_dur.json';
+import P_s1cl from './s1cl_pal.json';
+import S_s1ar from './s1ar.json';
+import D_s1ar from './s1ar_dur.json';
+import P_s1ar from './s1ar_pal.json';
+import S_s1uy from './s1uy.json';
+import D_s1uy from './s1uy_dur.json';
+import P_s1uy from './s1uy_pal.json';
+import S_s1py from './s1py.json';
+import D_s1py from './s1py_dur.json';
+import P_s1py from './s1py_pal.json';
+import S_s1bres from './s1bres.json';
+import D_s1bres from './s1bres_dur.json';
+import P_s1bres from './s1bres_pal.json';
 const f = F as any;
 export const S1 = {
   s1id: crearV('s1id', S_s1id, D_s1id, P_s1id, f.s1id),
@@ -50,4 +107,23 @@ export const S1 = {
   s1gb: crearV('s1gb', S_s1gb, D_s1gb, P_s1gb, f.s1gb),
   s1ca: crearV('s1ca', S_s1ca, D_s1ca, P_s1ca, f.s1ca),
   s1au: crearV('s1au', S_s1au, D_s1au, P_s1au, f.s1au),
+  s1mx: crearV('s1mx', S_s1mx, D_s1mx, P_s1mx, f.s1mx),
+  s1gt: crearV('s1gt', S_s1gt, D_s1gt, P_s1gt, f.s1gt),
+  s1hn: crearV('s1hn', S_s1hn, D_s1hn, P_s1hn, f.s1hn),
+  s1sv: crearV('s1sv', S_s1sv, D_s1sv, P_s1sv, f.s1sv),
+  s1ni: crearV('s1ni', S_s1ni, D_s1ni, P_s1ni, f.s1ni),
+  s1cr: crearV('s1cr', S_s1cr, D_s1cr, P_s1cr, f.s1cr),
+  s1pa: crearV('s1pa', S_s1pa, D_s1pa, P_s1pa, f.s1pa),
+  s1cu: crearV('s1cu', S_s1cu, D_s1cu, P_s1cu, f.s1cu),
+  s1do: crearV('s1do', S_s1do, D_s1do, P_s1do, f.s1do),
+  s1co: crearV('s1co', S_s1co, D_s1co, P_s1co, f.s1co),
+  s1ve: crearV('s1ve', S_s1ve, D_s1ve, P_s1ve, f.s1ve),
+  s1ec: crearV('s1ec', S_s1ec, D_s1ec, P_s1ec, f.s1ec),
+  s1pe: crearV('s1pe', S_s1pe, D_s1pe, P_s1pe, f.s1pe),
+  s1bo: crearV('s1bo', S_s1bo, D_s1bo, P_s1bo, f.s1bo),
+  s1cl: crearV('s1cl', S_s1cl, D_s1cl, P_s1cl, f.s1cl),
+  s1ar: crearV('s1ar', S_s1ar, D_s1ar, P_s1ar, f.s1ar),
+  s1uy: crearV('s1uy', S_s1uy, D_s1uy, P_s1uy, f.s1uy),
+  s1py: crearV('s1py', S_s1py, D_s1py, P_s1py, f.s1py),
+  s1bres: crearV('s1bres', S_s1bres, D_s1bres, P_s1bres, f.s1bres),
 };
