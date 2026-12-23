@@ -1,0 +1,17 @@
+frames n02 164
+frames n02 162
+frames n04 172
+frames n02 162
+frames n04 172
+frames n24 146
+frames n04 172
+frames n24 146
+frames n24 146
+frames n24 148
+frames p18 152
+frames p18 152
+frames p18 152
+n02 488
+n04 516
+n24 586
+p18 456
