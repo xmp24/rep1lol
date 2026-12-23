@@ -8,6 +8,7 @@ r("'./CabeMundo'","'../shorts/CabeMundo'");r("x: 540 + x * f","x: 960 + x * f");
 r("rot = 0, sy = 930","rot = 0, sy = 560");r("x > 1080 + R * 2","x > 1920 + R * 2");r("y > 1920 + R * 3","y > 1080 + R * 3");r("width={1080} height={1920}","width={1920} height={1080}")
 r("translate(${540 + Math.cos(r)","translate(${960 + Math.cos(r)");r("a, y = 960}","a, y = 560}");r("subs = 1450","subs = 905");r("left: 50, right: 50, top, textAlign","left: 160, right: 160, top, textAlign");r("fontSize: 84, lineHeight: 1.05, color: '#fff', WebkitTextStroke: `16px","fontSize: 62, lineHeight: 1.05, color: '#fff', WebkitTextStroke: `14px");r("n + w.length > 19","n + w.length > 34")
 r("[...segs, {a: fin - 0.82, d: 0.8, dip: 0.12, f: () => ini(0)}]","[...segs]");r("Math.min(t - s.a, 8)","Math.min(t - s.a, 16)")
+r("v: number; h: number; top?: number;","v: number; h: number; top?: number; left?: number; w?: number;");r("({v, h, top = 104, children})","({v, h, top = 104, left = 40, w = 1000, children})");r("left: 40, top, width: 1000, height: h","left, top, width: w, height: h")
 i=s.index("  {T.TS.map((m) => <Sequence key");j=s.index("</AbsoluteFill>;};",i);s=s[:i]+s[j:]
 # las bolas hablan con bocadillo; abajo solo va el narrador
 r("q.t1 + 0.12); if (!m) return null;","q.t1 + 0.12); if (!m || m.quien !== 'nar') return null;")
