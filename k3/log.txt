@@ -1,0 +1,17 @@
+frames p09 172
+frames p09 172
+frames p22 152
+frames p09 172
+frames p22 154
+frames p22 154
+frames p30 152
+frames p30 152
+frames p30 152
+frames p48 158
+frames p48 160
+frames p48 160
+frames p48 160
+p09 516
+p22 460
+p30 456
+p48 638
