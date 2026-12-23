@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "ve",
+   "cara": "chulo",
+   "antes": 0,
+   "texto": "¡Chamo, yo rodeo la Tierra en un ratico!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Ah, sí? ¡Dos! ¡Tres! ¡No está mal!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Casi mil quinientos kilómetros por Venezuela."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "El Pacífico, cubierto de arepas..."
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Indonesia, desayunada! ¡África, almorzada!"
+  },
+  {
+   "id": "a6",
+   "quien": "ve",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Qué hambre me dio!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Veintiséis. ¡Y un hueco enorme!"
+  },
+  {
+   "id": "a8",
+   "quien": "ve",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Échenme para allá!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Veintiséis punto ocho Venezuelas!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Colombia? Veintinueve punto siete."
+  },
+  {
+   "id": "a11",
+   "quien": "ve",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Le gané al vecino, pana!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién da la vuelta más rápido?"
+  }
+ ]
+}

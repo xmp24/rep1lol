@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Y si Bolivia rodeara todo el planeta?"
+  },
+  {
+   "id": "a2",
+   "quien": "bo",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Desde las alturas, bajo rodando! ¡Dos! ¡Tres!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Mil trescientos kilómetros cada Bolivia."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Bolivias por todo el Pacífico!"
+  },
+  {
+   "id": "a5",
+   "quien": "bo",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Mar! ¡Tengo muchísimo mar!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Islas! ¡Selvas! ¡Treinta Bolivias!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y un hueco de mil kilómetros."
+  },
+  {
+   "id": "a8",
+   "quien": "bo",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Ese también es para mí!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Treinta punto ocho Bolivias!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Paraguay necesita cuarenta y seis punto seis."
+  },
+  {
+   "id": "a11",
+   "quien": "bo",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Soy más ancha de lo que creían!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Y tu país, cuántos serían?"
+  }
+ ]
+}

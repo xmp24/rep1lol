@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Can the USA wrap around the whole planet?"
+  },
+  {
+   "id": "a2",
+   "quien": "us",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Watch this! Coast to coast, to coast!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Forty-six hundred kilometers each, without Alaska!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Four hits New Guinea! Five wakes up Indonesia!"
+  },
+  {
+   "id": "a5",
+   "quien": "id",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "Turn that music down!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Six, seven swallows Africa, eight!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "One hole left: South America!"
+  },
+  {
+   "id": "a8",
+   "quien": "us",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "Hold my burger!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Eight point seven USAs!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "But Canada? Only seven and a half!"
+  },
+  {
+   "id": "a11",
+   "quien": "us",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "That's... mostly ice."
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "How many would your country need?"
+  }
+ ]
+}
