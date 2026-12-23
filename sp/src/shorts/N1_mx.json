@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "mx",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Oigan... ¿por qué me estoy hundiendo?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Ciento treinta y un millones de personas, y adiós a los tacos."
+  },
+  {
+   "id": "l3",
+   "quien": "us",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Y todos mis coches nuevos, qué?"
+  },
+  {
+   "id": "l4",
+   "quien": "gt",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Mi vecino de arriba se fue sin avisar."
+  },
+  {
+   "id": "l5",
+   "quien": "bz",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¿Entonces la playa ahora es más grande?"
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Adiós a la cueva inundada más larga del mundo."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y la frontera norte ahora es pura playa."
+  },
+  {
+   "id": "l8",
+   "quien": "mx",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Tranquilos, solo fui por más salsa."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería desaparecer después?"
+  }
+ ]
+}

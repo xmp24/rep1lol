@@ -1,4 +1,13 @@
 {
  "N1_in": "https://platform.r2.fish.audio/tasks/2026-12-23/79a1df66e2524bb7b0cb380b91ae6bd8.mp3",
- "N2_us": "https://platform.r2.fish.audio/tasks/2026-12-23/72d18eeff9644c46a9218b0300a208ad.mp3"
+ "N2_us": "https://platform.r2.fish.audio/tasks/2026-12-23/72d18eeff9644c46a9218b0300a208ad.mp3",
+ "N1ES1": {
+  "url": "https://platform.r2.fish.audio/tasks/2026-12-23/b5e7dcc7c05e42dc84000dc76ee56305.mp3",
+  "de": [
+   "N1_mx",
+   "N1_gt",
+   "N1_hn",
+   "N1_sv"
+  ]
+ }
 }
