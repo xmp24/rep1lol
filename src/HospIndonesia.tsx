@@ -88,7 +88,7 @@ const amp = (spk: string, f: number) => {
 const optAt = (f: number, key: string, s0: number, s1: number) => { let v: any = undefined, at = -1; for (const l of LINES) if (l.start <= f && l.start >= s0 && l.start < s1 && l.o[key] !== undefined) { v = l.o[key]; at = l.start; } return {v, at}; };
 const lastOpt = (f: number, key: string) => { let v: any = undefined, at = -1; for (const l of LINES) if (l.start <= f && l.o[key] !== undefined) { v = l.o[key]; at = l.start; } return {v, at}; };
 const ARRIVALS = WINS.filter((w) => w.arrive);
-const nCards = (f: number) => ARRIVALS.filter((w) => w.a + 40 <= f).length;
+const nCards = (f: number) => new Set(ARRIVALS.filter((w) => w.a + 40 <= f).map((w) => w.c)).size;
 const visitLine = LINES.find((l) => l.o.visit);
 const VEV = LINES.filter((l) => l.o.visit || l.o.unvisit);
 const crowdScene = SCENES.find((s) => s.p.crowd);
@@ -219,7 +219,7 @@ const BigCard: React.FC<{f: number}> = ({f}) => {
 const Counter: React.FC<{f: number; show: number; top?: boolean}> = ({f, show, top}) => {
   const n = nCards(f), v = nVisited(f);
   if (show <= 0 || n === 0) return null;
-  const lastA = ARRIVALS[n - 1].a + 40; const bump = 1 + 0.18 * Math.max(0, Math.sin(clamp((f - lastA) / 16) * Math.PI));
+  const lastA = ARRIVALS.filter((w) => w.a + 40 <= f).slice(-1)[0].a + 40; const bump = 1 + 0.18 * Math.max(0, Math.sin(clamp((f - lastA) / 16) * Math.PI));
   const vA = v === CROWD.length + 1 && crowdScene ? crowdScene.start + 70 : lastVA(f); const vb = v ? 1 + 0.3 * Math.max(0, Math.sin(clamp((f - vA) / 18) * Math.PI)) : 1;
   const first = ARRIVALS[0].a + 40; const pop = back((f - first) / 18) * show;
   return <div style={{position: 'absolute', right: 34, ...(top ? {top: 125} : {bottom: 30}), width: 330, transform: `scale(${pop}) rotate(-2deg)`, transformOrigin: top ? 'top right' : 'bottom right'}}>
@@ -851,7 +851,7 @@ const Patio: React.FC<{s: any; f: number}> = ({s, f}) => {
   </AbsoluteFill>;
   return <AbsoluteFill style={{overflow: 'hidden', transform: `translateX(${shakeX}px)`, background: '#1b1430'}}>
     {ins && ins.t === 'kitchen' ? <KitchenInsert f={f} k={insK} e={eAR === 'calm' ? 'happy' : eAR} /> : world}
-    {showHud && <ClockHud f={f} night={night} />}
+    {showHud && s.type !== 'cold' && <ClockHud f={f} night={night} />}
     <Checklist f={f} show={crowd ? 0 : clamp(1 - (f - CALLS0) / 20)} />
     <BigCard f={f} />
     <Counter f={f} show={1} top={crowd} />
@@ -1273,7 +1273,7 @@ const Stage: React.FC<{s: any; f: number}> = ({s, f}) => {
   const img = p.img || (act === 'tower' ? 'pisa' : 'de_bedroom'); const e0 = (() => { let v: any; for (const l of LINES) if (l.start <= f && l.start >= s.start && l.o.expr) v = l.o.expr; return v; })();
   const nx = SCENES.slice(s.i).find((q: any) => q.start > f); const u = k / d;
   const hopL = optAt(f, 'hop', s.start, s.end); const hy = hopL.v && f - hopL.at < 36 ? -Math.sin(((f - hopL.at) / 36) * Math.PI) * 60 : 0;
-  let x = 760, y = 800, r = 165, rot = 0, sx = 1, sy = 1, e: Expr = e0 || 'happy', acc: string[] = HACC.filter((a) => !['icebag', 'neckbrace', 'bandage'].includes(a)), wet = 0; let front: any = null, back0: any = null;
+  let x = 760, y = 800, r = 165, rot = 0, sx = 1, sy = 1, e: Expr = e0 || 'happy', acc: string[] = HACC.filter((a) => !['icebag', 'neckbrace', 'bandage'].includes(a)), wet = 0; let front: any = null, back0: any = null, hud: any = null;
   let zoom = [1.02, 1.16], ox = 860, oy = 700;
   if (act === 'window' || act === 'frozen') {
     const fr = act === 'frozen'; x = 760; if (!e0) e = fr ? 'scared' : 'proud'; acc = ['nightcap']; rot = fr ? Math.sin(f * 1.9) * 2.4 : 0;
@@ -1289,13 +1289,13 @@ const Stage: React.FC<{s: any; f: number}> = ({s, f}) => {
     const sh = snapped ? 0 : Math.sin(clamp(ph * 1.25) * Math.PI); sy = 1 - 0.1 * sh; sx = 1 + 0.08 * sh; y = 800 - sh * 46; rot = snapped ? Math.sin(f * 1.6) * 5 * clamp(1 - (f - hopL.at) / 60) - 8 : sh * (n % 2 ? 7 : -7); if (!e0) e = 'smug';
     front = <><svg style={{position: 'absolute', inset: 0}} width={W} height={H}>{!snapped && [-1, 1].map((q) => <g key={q} transform={`translate(${x + q * (r + 66)},${y - 24 - sh * 62}) rotate(${q * (18 + sh * 26)})`}><path d={`M${-q * 30},44 q${q * 12},-46 ${q * 6},-72`} stroke={INK} strokeWidth={34} strokeLinecap="round" fill="none" /><path d={`M${-q * 30},44 q${q * 12},-46 ${q * 6},-72`} stroke="#f2f4fb" strokeWidth={22} strokeLinecap="round" fill="none" /></g>)}
       {!snapped && sh > 0.35 && <text x={x + 250} y={y - 250 - sh * 20} fontFamily="Lilita" fontSize={92} fill="#fffdf6" stroke={INK} strokeWidth={12} paintOrder="stroke" transform={`rotate(-7 ${x + 250} ${y - 250})`}>{['Bof.', 'Pfff.', 'Bof...'][n % 3]}</text>}</svg>
-      <div style={{position: 'absolute', right: 110, top: 300, padding: '16px 40px 20px', background: '#fffdf4', border: `8px solid ${snapped ? '#e63946' : INK}`, borderRadius: 28, textAlign: 'center', transform: `rotate(3deg) scale(${1 + sh * 0.05})`, boxShadow: '0 12px 0 rgba(27,20,48,.45)'}}><div style={{fontFamily: 'Lilita, NoteEL, NoteJP', fontSize: 46, color: '#c1121f'}}>SHRUGS</div><div style={{fontFamily: 'Lilita, NoteEL, NoteJP', fontSize: 170, lineHeight: 0.95, color: snapped ? '#e63946' : INK}}>{n}</div></div></>;
+      <div style={{position: 'absolute', right: 330, top: 330, padding: '16px 40px 20px', background: '#fffdf4', border: `8px solid ${snapped ? '#e63946' : INK}`, borderRadius: 28, textAlign: 'center', transform: `rotate(3deg) scale(${1 + sh * 0.05})`, boxShadow: '0 12px 0 rgba(27,20,48,.45)'}}><div style={{fontFamily: 'Lilita, NoteEL, NoteJP', fontSize: 46, color: '#c1121f'}}>SHRUGS</div><div style={{fontFamily: 'Lilita, NoteEL, NoteJP', fontSize: 170, lineHeight: 0.95, color: snapped ? '#e63946' : INK}}>{n}</div></div></>;
   } else if (act === 'tower') {
     x = 905; y = 830; r = 135; const strain = Math.sin(f * 1.5) * (cold ? 2.6 : 1.1); rot = 9 + strain; sx = 1 + Math.sin(f * 0.16) * 0.025; if (!e0) e = 'scared'; ox = 1000; oy = 640; zoom = cold ? [1.12, 1.26] : [1.02, 1.17];
     const hrs = p.clockspin ? lerp(9, 18, clamp((k - d * 0.62) / (d * 0.36))) : 18;
     front = <><svg style={{position: 'absolute', inset: 0}} width={W} height={H}>{[-1, 1].map((q) => <g key={q}><path d={`M${x + 96},${y + q * 38 - 24} L${x + 208 + strain},${y - 96 + q * 40}`} stroke={INK} strokeWidth={34} strokeLinecap="round" /><path d={`M${x + 96},${y + q * 38 - 24} L${x + 208 + strain},${y - 96 + q * 40}`} stroke="#f2f4fb" strokeWidth={22} strokeLinecap="round" /></g>)}
-      {[0, 1, 2, 3].map((i) => { const q = ((f + i * 17) % 62) / 62; return <path key={i} d="M0,-14 q11,16 0,24 q-11,-8 0,-24" fill="#8fd3ff" stroke={INK} strokeWidth={4} opacity={1 - q} transform={`translate(${x - 90 - q * 90 - i * 12},${y - 110 - Math.sin(q * 2.6) * 90 + i * 20}) rotate(${-40 - i * 14})`} />; })}</svg>
-      {!cold && <div style={{position: 'absolute', right: 60, top: 60, display: 'flex', alignItems: 'center', gap: 16, padding: '10px 28px', borderRadius: 20, background: 'rgba(20,16,36,.88)', border: '4px solid #ffd166', fontFamily: 'Lilita, NoteEL, NoteJP', fontSize: 64, color: '#ffd166'}}>{`${String(Math.floor(hrs)).padStart(2, '0')}:${String(Math.floor((hrs % 1) * 60)).padStart(2, '0')}`}</div>}</>;
+      {[0, 1, 2, 3].map((i) => { const q = ((f + i * 17) % 62) / 62; return <path key={i} d="M0,-14 q11,16 0,24 q-11,-8 0,-24" fill="#8fd3ff" stroke={INK} strokeWidth={4} opacity={1 - q} transform={`translate(${x - 90 - q * 90 - i * 12},${y - 110 - Math.sin(q * 2.6) * 90 + i * 20}) rotate(${-40 - i * 14})`} />; })}</svg></>;
+    hud = !cold && <div style={{position: 'absolute', right: 60, top: 60, display: 'flex', alignItems: 'center', gap: 16, padding: '10px 28px', borderRadius: 20, background: 'rgba(20,16,36,.88)', border: '4px solid #ffd166', fontFamily: 'Lilita, NoteEL, NoteJP', fontSize: 64, color: '#ffd166'}}>{`${String(Math.floor(hrs)).padStart(2, '0')}:${String(Math.floor((hrs % 1) * 60)).padStart(2, '0')}`}</div>;
     const dk = p.night ? 1 : p.clockspin ? clamp((hrs - 14) / 4) * 0.8 : 0; if (dk > 0) back0 = <AbsoluteFill style={{background: `linear-gradient(180deg, rgba(60,30,90,${0.42 * dk}), rgba(255,130,60,${0.3 * dk}))`}} />;
     const cl = LINES.find((l) => l.spk === 'N' && l.text.startsWith('Click') && l.start >= s.start && l.start < s.end); if (cl && f >= cl.start && f < cl.start + 26) front = <>{front}<AbsoluteFill style={{background: `rgba(255,255,255,${clamp(1 - (f - cl.start) / 24)})`}} /></>;
   }
@@ -1306,6 +1306,7 @@ const Stage: React.FC<{s: any; f: number}> = ({s, f}) => {
       <Img src={staticFile(`bg/${img}.jpg`)} style={{position: 'absolute', width: W, height: H}} />{back0}
       <Char a={{c: HOST, x, y: y + hy, r, e, look: act === 'tower' ? 1 : hl && hl.spk === 'N' ? 0.4 : 0.8}} f={f} ex={{acc, rot, sx, sy, wet}} />{front}
     </AbsoluteFill>
+    {hud}
     {p.label && <div style={{position: 'absolute', left: 40, bottom: 40, padding: '12px 28px', borderRadius: 16, background: 'rgba(30,26,20,.88)', fontFamily: 'Lilita, NoteEL, NoteJP', fontSize: 44, color: '#ffd166', letterSpacing: 2, transform: `translateY(${(1 - eOut(k / 20)) * 110}px)`}}>{p.label}</div>}
     <FxBurst f={f} /><Bubble f={f} />
   </AbsoluteFill>;
@@ -1367,7 +1368,7 @@ const Scene: React.FC<{s: any; f: number}> = ({s, f}) => {
   if (s.type === 'patio') return <Patio s={s} f={f} />;
   if (s.type === 'andes') return <Andes s={s} f={f} />;
   if (s.type === 'flash' || (s.type === 'cold' && s.p.act !== 'exam')) return <Stage s={s} f={f} />;
-  if (s.type === 'cold') return <Patio s={s} f={f} />;
+  if (s.type === 'cold') return <Patio s={{...s, p: {...s.p, doc: 1, tod: 'day'}}} f={f} />;
   if (s.type === 'chat') return <ChatScene s={s} f={f} />;
   if (s.type === 'cut') return <CutScene s={s} f={f} />;
   if (s.type === 'door') return <HospDoor s={s} f={f} />;
