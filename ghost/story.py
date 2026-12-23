@@ -167,6 +167,7 @@ class Stage:
         if st>=6: s.mkfx()
         s.rings=[]
         b=kit.B();b.tube([(math.cos(a)*1,0,math.sin(a)*1) for a in np.linspace(0,2*pi,65)[:-1]],.016,glow('ring','#ffb85a',1.5),8,True);r=b.finish('onda');s.rings=[r]+[kit.inst(r,(0,0,0)) for _ in range(5)]
+        for q in s.rings: q.visible_shadow=False;q.visible_diffuse=False
         s.fog=fog_all() if st>=6 else None
         s.par0=s.W['tank'].data
     def mkfx(s):

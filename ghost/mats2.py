@@ -62,7 +62,7 @@ def terrain_mat():
     P=n('ShaderNodeNewGeometry').outputs['Pointiness'];c=n.mix(n.ma('MULTIPLY',n.ramp(P,(.44,1),(.494,0)),.5),c,INK)
     h=n.ma('ADD',n.ma('ADD',n2,n.ma('MULTIPLY',n3,.35)),n.ma('ADD',n.ma('MULTIPLY',n.ramp(vo,(.0,1),(.20,0)),n.ma('MULTIPLY',f,.35)),n.ma('MULTIPLY',peb,n.ma('MULTIPLY',f,.35))))
     bp=n('ShaderNodeBump',{'Height':h,'Strength':.8,'Distance':.10}).outputs[0]
-    n('ShaderNodeOutputMaterial',{'Surface':n('ShaderNodeBsdfPrincipled',{'Base Color':c,'Roughness':n.ma('SUBTRACT',.94,n.ma('MULTIPLY',md,.66)),'Normal':bp}).outputs[0]});return m
+    n('ShaderNodeOutputMaterial',{'Surface':n('ShaderNodeBsdfPrincipled',{'Base Color':c,'Roughness':n.ma('SUBTRACT',.94,n.ma("MULTIPLY",md,.40)),'Normal':bp}).outputs[0]});return m
 def water_mat():
     m=bpy.data.materials.new('water');n=N(m);pos=n('ShaderNodeTexCoord').outputs['Object'];mp=n('ShaderNodeMapping',{'Vector':pos,'Scale':(.75,1.15,1)},name='flow').outputs[0]
     a=n('ShaderNodeTexNoise',{'Vector':mp,'Scale':.9,'Detail':6,'Roughness':.62,'Distortion':.35},name='N1').outputs[0];b=n('ShaderNodeTexNoise',{'Vector':mp,'Scale':5.5,'Detail':3,'Roughness':.6}).outputs[0]
