@@ -1,7 +1,7 @@
 # mezcla113.py N FRAMES -> /home/claude/p120/mix/sN.wav : voces + efectos suaves + música CC0 (FreePD) con ducking
 # Música bajo voz -12 dB; música sola (ya con ducking) a -35 LUFS en el master; master -14 LUFS, TP <= -1.5
 import json,os,sys,subprocess,numpy as np,pyloudnorm as pyln
-N=sys.argv[1];FR=int(sys.argv[2]);W='/home/claude/pN';SP=W+'/sp';SR=48000;SN=N;LIM=os.environ.get('LIM','0.76')
+N=sys.argv[1];FR=int(sys.argv[2]);W='/home/claude/pN';SP=W+'/sp';SR=48000;DUB=N.endswith('_dub');N0=N;N=N[:-4] if DUB else N;SN=N;LIM=os.environ.get('LIM','0.76')
 MUS=os.environ.get('MUS') or ({'N2':'Hopeful'}.get(N[:2]) or ('The Drama' if N=='N1_in' else ['The Drama','Lurking Sloth','Managing Mischief','Busybody'][sum(map(ord,N))%4]))
 def lee(f): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).astype(np.float64)
 fx_py='audio_ev.py'
@@ -9,7 +9,7 @@ subprocess.run(['python3',f'{SP}/herramientas/{fx_py}',SP],env={**os.environ,'SN
 g=json.load(open(f'{SP}/src/shorts/{SN}.json'));D=json.load(open(f'{SP}/src/shorts/{SN}_dur.json'))
 L=int(FR/60*SR);voz=np.zeros((L,2));act=np.zeros(L);t=0
 for m in g['msgs']:
-    t+=m['antes'];w=lee(f'{SP}/public/shorts/{SN}/{m["id"]}.wav');p=int(round(t*60)/60*SR);n=min(len(w),L-p)
+    t+=m['antes'];w=lee(f'{W}/dub/{SN}/{m["id"]}.wav' if DUB else f'{SP}/public/shorts/{SN}/{m["id"]}.wav');p=int(round(t*60)/60*SR);n=min(len(w),L-p)
     if n>0: voz[p:p+n]+=w[:n];act[max(0,p-int(.05*SR)):p+n+int(.08*SR)]=1
     t+=D[m['id']]+.06
 fx=lee(f'{SP}/public/shorts/{SN}/fx.wav');fx=np.pad(fx,((0,max(0,L-len(fx))),(0,0)))[:L]
@@ -32,7 +32,7 @@ gm=1.0
 for _ in range(4):
     mix,G=master(gm);lm=meter.integrated_loudness(mud*gm*G);gm*=10**((-30.5-lm)/20)
 mix,G=master(gm)
-os.makedirs(W+'/mix',exist_ok=True);raw=f'{W}/mix/{SN}_pre.wav';out=f'{W}/mix/{SN}.wav'
+os.makedirs(W+'/mix',exist_ok=True);raw=f'{W}/mix/{N0}_pre.wav';out=f'{W}/mix/{N0}.wav'
 import soundfile as sf
 sf.write(raw,mix.astype(np.float32),SR,subtype='FLOAT')
 # limitador de pico verdadero (sobremuestreo x4) y ajuste fino a -14 LUFS
@@ -45,4 +45,4 @@ if abs(I+14)>0.2:
     gg=-14-I;subprocess.run(['ffmpeg','-v','error','-y','-i',raw,'-af',f'volume={gg}dB,aresample=192000,alimiter=limit={LIM}:attack=3:release=60:level=false,aresample=48000','-c:a','pcm_f32le',out],check=True);I,P=mide(out)
 lm=meter.integrated_loudness(mud*gm*G)
 os.remove(raw)
-print(json.dumps({'short':N,'music':MUS,'I':I,'TP':P,'music_lufs':round(lm,1),'fx_lufs':round(meter.integrated_loudness(fx*G),1) if lf>-90 else None,'voice_lufs':round(meter.integrated_loudness(voz*G),1),'dur':round(L/SR,3)}))
+print(json.dumps({'short':N0,'music':MUS,'I':I,'TP':P,'music_lufs':round(lm,1),'fx_lufs':round(meter.integrated_loudness(fx*G),1) if lf>-90 else None,'voice_lufs':round(meter.integrated_loudness(voz*G),1),'dur':round(L/SR,3)}))

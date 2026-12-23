@@ -61,5 +61,14 @@
    "N1_py",
    "N1_bres"
   ]
- }
+ },
+ "N1_in_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/6f2c3746be0e4443964457e5281bc137.mp3",
+ "N1_id_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/6d7048df04bd48d5a8f316e644c88ded.mp3",
+ "N1_br_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/f26c72556fcc4824b952437aa0f7a3b5.mp3",
+ "N1_ru_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/d8686f3f9d714e44abf33d33f17611ba.mp3",
+ "N1_it_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/6cd3407550a746c5863eb8fcb3fffed8.mp3",
+ "N1_de_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/1ddcea60a06c4d64b45b50bd8844c00a.mp3",
+ "N1_fr_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/06f9808d300a492990aaac072d85d9c4.mp3",
+ "N1_tr_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/60c7b6a2e83c4cd283ffbb11c02f56ea.mp3",
+ "N1_pk_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/87caaffc7ee14a4fb383f876b730cbbe.mp3"
 }
