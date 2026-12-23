@@ -1,0 +1,18 @@
+frames p48 158
+frames p41 172
+frames p41 170
+frames p41 170
+frames p48 160
+frames p48 160
+frames p56 138
+frames p48 160
+frames p56 140
+frames p56 140
+frames p56 140
+frames p59 158
+frames p59 158
+frames p59 158
+p41 512
+p48 638
+p56 558
+p59 474
