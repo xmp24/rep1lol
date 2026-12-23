@@ -1,0 +1,25 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+base 4800
+orig 2640
+dest 3040
+M_es 5 444
+base 4800
+orig 3600
+dest 4488
+M_ar 4 1039
+M_es_b 1.0 Venga, me mudo a Latinoamérica. España entera se arranca y cruza el Atlántico. ¡Espera! ¿Ahora soy una isla? ¡Oye! ¡Que nos dejan aquí! Y cabe justa entre Nicaragua y Jamaica. Parce, ¿quién pidió una península? Noveno en tamaño, cuarto en población y tercero en dinero. Con seis horas menos, su cena cae a las cuatro de la tarde. ¿Cenar con sol? Ni hablar. Tranquilo, el huracán te baja la persiana. Vale, digo, dale, ¿qué país debería mudarse después?
+M_ar_b 0.994 Tres mil seiscientos kilómetros de país, volando. Oye, ¿y la mitad de mis montañas? Bo, ¿y ahora quién trae la carne? ¡Nain, nain! ¡Eso aquí no cabe! Tapa siete países enteros, de Dinamarca a Suiza. Perdona, ¿has visto mi casa? Segundo de Europa en tamaño, solo detrás de Rusia. Y el Aconcagua deja al Elbrus en ridículo. Dieciséis copas América y cero Eurocopas. Una cosa, ¿a qué hora se cena? ¿Quién debería mudarse después?
+M_arg 1.0 ¡Ché! ¡Me mudo a Europa! Perdón, no entro. Córranse un poquito. ¿Navidad con nieve? Yo llevo la pileta igual. A las diez, ¿no? ¡Hermano! Cuatro Eurocopas, ¿no? Acá empezás de cero.
+M_es_b tempo 1.047 total 27.03
+M_ar_b tempo 1.0 total 28.69
+M_arg tempo 1.0 total 12.98
+M_es 27.5
+M_ar 26.84
+M_es 1766
+{"short": "M_es", "music": "Managing Mischief", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -28.0, "voice_lufs": -14.2, "dur": 29.433}
+M_ar 1723
+{"short": "M_ar", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.6, "voice_lufs": -14.2, "dur": 28.717}
+M_ar M_es N1_ar N1_au N1_bo N1_br N1_bres N1_ca N1_cl N1_co N1_cr N1_cu N1_de N1_do N1_ec N1_fr N1_gb N1_gt N1_hn N1_id N1_in N1_it N1_mx N1_ni N1_pa N1_pe N1_pk N1_py N1_ru N1_sv N1_tr N1_us N1_uy N1_ve N2_us
+M-es 1763
+M-ar 1720
+(3800, 676)
