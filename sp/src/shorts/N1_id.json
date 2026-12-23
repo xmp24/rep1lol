@@ -1,0 +1,74 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "id",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Wait... my islands are drifting!"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Two hundred eighty-eight million people, sailing off."
+  },
+  {
+   "id": "l3",
+   "quien": "sg",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Um... was that my gas supplier?"
+  },
+  {
+   "id": "l4",
+   "quien": "my",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Two and a half million trips... cancelled."
+  },
+  {
+   "id": "l5",
+   "quien": "au",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "But I already packed for Bali."
+  },
+  {
+   "id": "l6",
+   "quien": "pg",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "So... the whole island is mine?"
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Half the world's palm oil just left the kitchen."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And most of the nickel. Sorry, batteries."
+  },
+  {
+   "id": "l9",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Relax. I was making fried rice."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should sail away next?"
+  }
+ ]
+}

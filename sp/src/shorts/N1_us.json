@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "us",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Uh... guys? I'm floating!"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Three hundred forty-two million people, gone by lunch."
+  },
+  {
+   "id": "l3",
+   "quien": "mx",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Three quarters of my exports... return to sender."
+  },
+  {
+   "id": "l4",
+   "quien": "bs",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "My beach is so quiet now."
+  },
+  {
+   "id": "l5",
+   "quien": "cu",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Where do I get parts for my old car?"
+  },
+  {
+   "id": "l6",
+   "quien": "ca",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The longest border on Earth... is a beach."
+  },
+  {
+   "id": "l7",
+   "quien": "ru",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "My neighbour was four kilometres away."
+  },
+  {
+   "id": "l8",
+   "quien": "us",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "What? I went for a burger."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should disappear next?"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "ru",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Hm. Why am I getting smaller?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "The biggest country on Earth, gone in a blink."
+  },
+  {
+   "id": "l3",
+   "quien": "kz",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Seven thousand kilometres of beach? Mine."
+  },
+  {
+   "id": "l4",
+   "quien": "fi",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "My sauna finally has a sea view."
+  },
+  {
+   "id": "l5",
+   "quien": "mn",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "A quarter of my imports... just vanished."
+  },
+  {
+   "id": "l6",
+   "quien": "us",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "I could see you from my window!"
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The longest railway now ends in the water."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And the deepest lake just joined the ocean."
+  },
+  {
+   "id": "l9",
+   "quien": "ru",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Relax. I was looking for my scarf."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should disappear next?"
+  }
+ ]
+}

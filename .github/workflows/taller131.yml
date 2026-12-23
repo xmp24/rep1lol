@@ -19,4 +19,4 @@ jobs:
       - if: always()
         run: |
           cd salida && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
-          for t in 1 2 3 4 5; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/s131-out && break; sleep $((t*4)); done
+          for t in 1 2 3 4 5; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/s131-o-${GITHUB_SHA::8} && break; sleep $((t*4)); done

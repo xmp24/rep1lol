@@ -1,0 +1,74 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "br",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Hey... why is my floor dancing?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Two hundred fourteen million people, out the door."
+  },
+  {
+   "id": "l3",
+   "quien": "ar",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "So... who buys my cars now?"
+  },
+  {
+   "id": "l4",
+   "quien": "fr",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Wait, my longest border was with Brazil?"
+  },
+  {
+   "id": "l5",
+   "quien": "py",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Half of that dam was yours, you know."
+  },
+  {
+   "id": "l6",
+   "quien": "uy",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "A quarter of my shopping came from you."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "One in three coffees on Earth, gone."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And the Amazon took its trees along."
+  },
+  {
+   "id": "l9",
+   "quien": "br",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Sorry. The ball went over the fence."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should disappear next?"
+  }
+ ]
+}

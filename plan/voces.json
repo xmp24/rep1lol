@@ -9,5 +9,27 @@
    "N1_hn",
    "N1_sv"
   ]
+ },
+ "N1EN1": {
+  "url": "https://platform.r2.fish.audio/tasks/2026-12-23/220c4ce94e7b480cbd8a466309f61b58.mp3",
+  "de": [
+   "N1_us",
+   "N1_id",
+   "N1_br",
+   "N1_ru",
+   "N1_it",
+   "N1_de"
+  ]
+ },
+ "N1EN2": {
+  "url": "https://platform.r2.fish.audio/tasks/2026-12-23/659ed0391d7749c2bb41f2c8b258f514.mp3",
+  "de": [
+   "N1_fr",
+   "N1_tr",
+   "N1_pk",
+   "N1_gb",
+   "N1_ca",
+   "N1_au"
+  ]
  }
 }

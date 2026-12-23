@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "ca",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Sorry... I think I'm shrinking. Sorry!"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Forty-two million very polite people, gone."
+  },
+  {
+   "id": "l3",
+   "quien": "us",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "My pancakes... there's no syrup."
+  },
+  {
+   "id": "l4",
+   "quien": "fr",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Hello? My tiny islands are all alone."
+  },
+  {
+   "id": "l5",
+   "quien": "dk",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Who will leave me whisky on the rock now?"
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Two million lakes just became one."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And the moose have nowhere to walk."
+  },
+  {
+   "id": "l8",
+   "quien": "ca",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Sorry. I was holding the door."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should disappear next?"
+  }
+ ]
+}

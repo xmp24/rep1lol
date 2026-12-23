@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "it",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Hey... why is my boot taking off?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Fifty-nine million people, and one giant boot."
+  },
+  {
+   "id": "l3",
+   "quien": "sm",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "I was surrounded. Now I'm an island!"
+  },
+  {
+   "id": "l4",
+   "quien": "mt",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Um... that was my power cable."
+  },
+  {
+   "id": "l5",
+   "quien": "at",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "My trucks are all making a U-turn."
+  },
+  {
+   "id": "l6",
+   "quien": "tn",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Second in pasta... so now I'm first?"
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The top pasta exporter just left the table."
+  },
+  {
+   "id": "l8",
+   "quien": "it",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Relax. The water wasn't boiling yet."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should disappear next?"
+  }
+ ]
+}

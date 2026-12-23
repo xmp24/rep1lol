@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "pk",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Hey, who lit that rocket?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Two hundred forty-one million people, lift-off."
+  },
+  {
+   "id": "l3",
+   "quien": "in",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "We share a national fruit. So... all mine?"
+  },
+  {
+   "id": "l4",
+   "quien": "cn",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "My highest road ends in the sky."
+  },
+  {
+   "id": "l5",
+   "quien": "af",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Forty-three thousand containers. Now what?"
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "No more hand-sewn footballs. Sorry, kids."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And that pink Himalayan salt? Also Pakistani."
+  },
+  {
+   "id": "l8",
+   "quien": "pk",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Relax. I was looking for my bat."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should lift off next?"
+  }
+ ]
+}

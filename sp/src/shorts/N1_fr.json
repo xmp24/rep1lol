@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "fr",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Oh... I'm flying? How elegant!"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Sixty-nine million people, up in the air."
+  },
+  {
+   "id": "l3",
+   "quien": "mc",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "I was tiny. Now I'm tiny and alone."
+  },
+  {
+   "id": "l4",
+   "quien": "gb",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "The tunnel is a diving board now."
+  },
+  {
+   "id": "l5",
+   "quien": "be",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Eleven million trips... I'll stay with my fries."
+  },
+  {
+   "id": "l6",
+   "quien": "ad",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Hold on. Your president was my prince!"
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The most visited country on Earth is closed."
+  },
+  {
+   "id": "l8",
+   "quien": "fr",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Please. The bread was still warm."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should fly away next?"
+  }
+ ]
+}

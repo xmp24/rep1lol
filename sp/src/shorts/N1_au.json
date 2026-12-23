@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "au",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Mate... why am I upside down?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Twenty-eight million people, down under the water."
+  },
+  {
+   "id": "l3",
+   "quien": "nz",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "Hey! My cousins live there!"
+  },
+  {
+   "id": "l4",
+   "quien": "fj",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Four in ten of my guests, gone."
+  },
+  {
+   "id": "l5",
+   "quien": "pg",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "My corner shop just closed."
+  },
+  {
+   "id": "l6",
+   "quien": "id",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Why are kangaroos swimming to my beach?"
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Over a third of the world's iron ore, gone."
+  },
+  {
+   "id": "l8",
+   "quien": "au",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Sorry. Had to feed the crocodile."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should disappear next?"
+  }
+ ]
+}

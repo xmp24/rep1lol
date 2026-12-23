@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "de",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "This was not on my schedule!"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Eighty-three million people, gone. Exactly on time."
+  },
+  {
+   "id": "l3",
+   "quien": "at",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Forty percent of my shopping was German."
+  },
+  {
+   "id": "l4",
+   "quien": "cz",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Who ordered all these parts, then?"
+  },
+  {
+   "id": "l5",
+   "quien": "nl",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "More water? I know what to do."
+  },
+  {
+   "id": "l6",
+   "quien": "lu",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Half my office didn't show up today."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And five thousand beers with nobody to pour them."
+  },
+  {
+   "id": "l8",
+   "quien": "de",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "I'm back. Two minutes early."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should disappear next?"
+  }
+ ]
+}
