@@ -1,6 +1,3 @@
-sudo apt-get update -qq >/dev/null; sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q faster-whisper; mkdir -p salida/{marcas,mix,wav,js,p}
-(for x in N2:de N2:sa N2:fr N2:es N2:it N2:ch N2:gb N2:ca N2:ae N2:au N2:nl; do [ -s sp/src/shorts/${x/:/_}_geo.json ] || python3 tools/geo.py ${x/:/ }; done) & G=$!
-[ -n "N2EN1:en N2EN2:en" ] && python3 tools/alinea.py N2EN1:en N2EN2:en
-for k in N2_de N2_sa N2_fr N2_es N2_it N2_ch N2_gb N2_ca N2_ae N2_au N2_nl ; do python3 tools/voz.py $k 30 | grep -E 'tempo|⚠'; F=$(python3 tools/frames.py $k); python3 tools/mezcla.py $k $F | tail -1; mkdir -p salida/wav/$k; cp sp/public/shorts/$k/l*.wav salida/wav/$k/; cp sp/src/shorts/${k}_dur.json sp/src/shorts/${k}_pal.json salida/js/; done; wait $G
-for k in N2_de N2_sa N2_fr N2_es N2_it N2_ch N2_gb N2_ca N2_ae N2_au N2_nl ; do mkdir -p salida/p/$k; cp sp/public/shorts/$k/*.jpg salida/p/$k/; cp sp/src/shorts/${k}_geo.json salida/js/; done; cp plan/marcas/*.json salida/marcas/; cp mix/*.wav salida/mix/
-python3 tools/registro.py; cd sp && npm ci --no-audit --no-fund --silent && npx remotion browser ensure >/dev/null; A=$(python3 ../tools/momentos.py N2_de N2_sa N2_fr N2_es N2_it N2_ch N2_gb N2_ca N2_ae N2_au N2_nl ); node herramientas/fotos2.mjs ../fx $A; cd ..; python3 tools/hojas.py fx salida/hoja.jpg; python3 tools/hoja2.py fx salida
+sudo apt-get update -qq >/dev/null; sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q faster-whisper; mkdir -p salida/{marcas,mix}
+python3 tools/alinea.py N2_de_dub:de N2_ch_dub:de N2_fr_dub:fr N2_it_dub:it N2_es_dub:es N2_nl_dub:nl N2_sa_dub:ar N2_ae_dub:ar
+for x in N2_de_dub:de N2_ch_dub:de N2_fr_dub:fr N2_it_dub:it N2_es_dub:es N2_nl_dub:nl N2_sa_dub:ar N2_ae_dub:ar; do k=${x%%:*}; b=${k%_dub}; python3 tools/voz.py $k | grep -E 'doblaje|⚠'; python3 tools/mezcla.py $k $(python3 tools/frames.py $b) | tail -1; done; cp plan/marcas/*_dub.json salida/marcas/; cp mix/*_dub.wav salida/mix/

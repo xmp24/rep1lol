@@ -94,5 +94,13 @@
    "N2_au",
    "N2_nl"
   ]
- }
+ },
+ "N2_de_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/43896c748be5496ebde1c0d030f88b25.mp3",
+ "N2_ch_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/ce07e937370f4c5fb16b7b26c24d3b76.mp3",
+ "N2_fr_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/495c9448f8e34411a1c429d1f753490b.mp3",
+ "N2_it_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/0062769a5ad747c388634bd5c2a5972a.mp3",
+ "N2_es_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/68a8f9f3659a42febf5ae6dd9b9063c4.mp3",
+ "N2_nl_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/59179a703ab348338b71145b8988b0c4.mp3",
+ "N2_sa_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/5421b14b2c194ff880f688888f64036b.mp3",
+ "N2_ae_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/91022e8cb39f46a59012195b4134f991.mp3"
 }
