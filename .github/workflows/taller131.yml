@@ -1,0 +1,22 @@
+name: taller131
+on:
+  push:
+    branches: [s131t]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm, cache-dependency-path: sp/package-lock.json}
+      - run: |
+          sudo mkdir -p /home/claude && sudo ln -s "$PWD" /home/claude/pN && mkdir -p salida
+          pip install -q numpy pillow soundfile pyloudnorm scipy
+          bash tarea.sh 2>&1 | tee salida/log.txt
+      - if: always()
+        run: |
+          cd salida && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          for t in 1 2 3 4 5; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/s131-out && break; sleep $((t*4)); done

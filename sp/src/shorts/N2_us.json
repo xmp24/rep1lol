@@ -1,0 +1,109 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "us",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Hey! Where is everybody going?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Fifty million people here were born abroad."
+  },
+  {
+   "id": "l3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "That's one in seven!"
+  },
+  {
+   "id": "l4",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Eleven million to Mexico. Three to India."
+  },
+  {
+   "id": "l5",
+   "quien": "us",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Okay. I need a doctor."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "One in four doctors just left."
+  },
+  {
+   "id": "l7",
+   "quien": "us",
+   "cara": "duda",
+   "antes": 0.05,
+   "texto": "Fine. Lunch?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Forty-four percent of chefs."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Two in three crop farmworkers."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "One in four builders."
+  },
+  {
+   "id": "l11",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "And almost half of scientists with PhDs."
+  },
+  {
+   "id": "l12",
+   "quien": "us",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "It got really quiet in here."
+  },
+  {
+   "id": "l13",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Plot twist: half of them are US citizens!"
+  },
+  {
+   "id": "l14",
+   "quien": "us",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "Wait, citizens?!"
+  },
+  {
+   "id": "l15",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should we try next?"
+  }
+ ]
+}
