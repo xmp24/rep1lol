@@ -1,0 +1,108 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0,
+   "texto": "Pulau ini punyaku!",
+   "voz": "Pulau ini punyaku!"
+  },
+  {
+   "id": "l2",
+   "quien": "my",
+   "cara": "enfado",
+   "antes": 0.2,
+   "texto": "Eh, punyaku juga!",
+   "voz": "Eh, punyaku juga!"
+  },
+  {
+   "id": "l3",
+   "quien": "bn",
+   "cara": "grito",
+   "antes": 0.2,
+   "texto": "Halo! Aku juga di sini!",
+   "voz": "Halo! Aku juga di sini!"
+  },
+  {
+   "id": "l4",
+   "quien": "id",
+   "cara": "duda",
+   "antes": 0.3,
+   "texto": "Satu pulau, tiga negara? Bagi dulu!",
+   "voz": "Satu pulau, tiga negara? Bagi dulu!"
+  },
+  {
+   "id": "l5",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.4,
+   "texto": "Aku tujuh puluh tiga persen!",
+   "voz": "Aku tujuh puluh tiga persen!"
+  },
+  {
+   "id": "l6",
+   "quien": "my",
+   "cara": "decidido",
+   "antes": 0.3,
+   "texto": "Aku dua puluh enam persen!",
+   "voz": "Aku dua puluh enam persen!"
+  },
+  {
+   "id": "l7",
+   "quien": "bn",
+   "cara": "chulo",
+   "antes": 0.3,
+   "texto": "Aku satu persen! Cukup!",
+   "voz": "Aku satu persen! Cukup!"
+  },
+  {
+   "id": "l8",
+   "quien": "my",
+   "cara": "risa",
+   "antes": 0.3,
+   "texto": "Kamu kecil banget, Brunei!",
+   "voz": "Kamu kecil banget, Brunei!"
+  },
+  {
+   "id": "l9",
+   "quien": "bn",
+   "cara": "pasota",
+   "antes": 0.2,
+   "texto": "Kecil, tapi istanaku besar!",
+   "voz": "Kecil, tapi istanaku besar!"
+  },
+  {
+   "id": "l10",
+   "quien": "id",
+   "cara": "duda",
+   "antes": 0.3,
+   "texto": "Nama pulaunya Kalimantan, kan?",
+   "voz": "Nama pulaunya Kalimantan, kan?"
+  },
+  {
+   "id": "l11",
+   "quien": "my",
+   "cara": "chulo",
+   "antes": 0.2,
+   "texto": "Kami bilang Borneo, dong!",
+   "voz": "Kami bilang Borneo, dong!"
+  },
+  {
+   "id": "l12",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.3,
+   "texto": "Ibu kota baruku juga di sini!",
+   "voz": "Ibu kota baruku juga di sini!"
+  },
+  {
+   "id": "l13",
+   "quien": "sg",
+   "cara": "feliz",
+   "antes": 0.4,
+   "texto": "Kamu sudah pernah ke sini?",
+   "voz": "Kamu sudah pernah ke sini?"
+  }
+ ]
+}

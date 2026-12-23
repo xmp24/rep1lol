@@ -1,0 +1,108 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "id",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "Amerika, minggir! Aku mau tiduran!",
+   "voz": "Amerika, minggir! Aku mau tiduran!"
+  },
+  {
+   "id": "l2",
+   "quien": "us",
+   "cara": "risa",
+   "antes": 0.2,
+   "texto": "Silakan! Aku luas banget, kok!",
+   "voz": "Silakan! Aku luas banget, kok!"
+  },
+  {
+   "id": "l3",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.5,
+   "texto": "Kepalaku di Seattle! Nyaman!",
+   "voz": "Kepalaku di Seattle! Nyaman!"
+  },
+  {
+   "id": "l4",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0.3,
+   "texto": "Kakiku… lho, lewat Miami!",
+   "voz": "Kakiku… lho, lewat Miami!"
+  },
+  {
+   "id": "l5",
+   "quien": "us",
+   "cara": "miedo",
+   "antes": 0.2,
+   "texto": "Hah? Kamu nyemplung ke laut!",
+   "voz": "Hah? Kamu nyemplung ke laut!"
+  },
+  {
+   "id": "l6",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0.2,
+   "texto": "Lima ribu dua ratus kilometer, Bro!",
+   "voz": "Lima ribu dua ratus kilometer, Bro!"
+  },
+  {
+   "id": "l7",
+   "quien": "us",
+   "cara": "duda",
+   "antes": 0.3,
+   "texto": "Tapi luasmu berapa?",
+   "voz": "Tapi luasmu berapa?"
+  },
+  {
+   "id": "l8",
+   "quien": "id",
+   "cara": "nervioso",
+   "antes": 0.2,
+   "texto": "Ehm, cuma seperlima luasmu.",
+   "voz": "Ehm, cuma seperlima luasmu."
+  },
+  {
+   "id": "l9",
+   "quien": "us",
+   "cara": "chulo",
+   "antes": 0.3,
+   "texto": "Nah! Aku lima kali lebih luas!",
+   "voz": "Nah! Aku lima kali lebih luas!"
+  },
+  {
+   "id": "l10",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.2,
+   "texto": "Tapi orangku juga ratusan juta!",
+   "voz": "Tapi orangku juga ratusan juta!"
+  },
+  {
+   "id": "l11",
+   "quien": "cu",
+   "cara": "enfado",
+   "antes": 0.3,
+   "texto": "Hei! Awas, kakimu dekat pantaiku!",
+   "voz": "Hei! Awas, kakimu dekat pantaiku!"
+  },
+  {
+   "id": "l12",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.2,
+   "texto": "Maaf! Aku kepanjangan!",
+   "voz": "Maaf! Aku kepanjangan!"
+  },
+  {
+   "id": "l13",
+   "quien": "jp",
+   "cara": "feliz",
+   "antes": 0.4,
+   "texto": "Selanjutnya, tidur di mana?",
+   "voz": "Selanjutnya, tidur di mana?"
+  }
+ ]
+}

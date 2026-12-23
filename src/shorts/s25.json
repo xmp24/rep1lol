@@ -1,0 +1,108 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0,
+   "texto": "Semua pindah ke Bali! Sekarang!",
+   "voz": "Semua pindah ke Bali! Sekarang!"
+  },
+  {
+   "id": "l2",
+   "quien": "my",
+   "cara": "miedo",
+   "antes": 0.2,
+   "texto": "Semua orang Indonesia? Serius?",
+   "voz": "Semua orang Indonesia? Serius?"
+  },
+  {
+   "id": "l3",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Dua ratus delapan puluh tujuh juta orang!",
+   "voz": "Dua ratus delapan puluh tujuh juta orang!"
+  },
+  {
+   "id": "l4",
+   "quien": "id",
+   "cara": "decidido",
+   "antes": 0.3,
+   "texto": "Sumatra, masuk! Jawa, masuk!",
+   "voz": "Sumatra, masuk! Jawa, masuk!"
+  },
+  {
+   "id": "l5",
+   "quien": "my",
+   "cara": "duda",
+   "antes": 0.4,
+   "texto": "Kalimantan, Sulawesi, Papua juga?",
+   "voz": "Kalimantan, Sulawesi, Papua juga?"
+  },
+  {
+   "id": "l6",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Semuanya! Geser dikit, dong!",
+   "voz": "Semuanya! Geser dikit, dong!"
+  },
+  {
+   "id": "l7",
+   "quien": "my",
+   "cara": "miedo",
+   "antes": 0.5,
+   "texto": "Satu orang dapat berapa meter?",
+   "voz": "Satu orang dapat berapa meter?"
+  },
+  {
+   "id": "l8",
+   "quien": "id",
+   "cara": "nervioso",
+   "antes": 0.2,
+   "texto": "Sembilan belas meter persegi!",
+   "voz": "Sembilan belas meter persegi!"
+  },
+  {
+   "id": "l9",
+   "quien": "my",
+   "cara": "risa",
+   "antes": 0.2,
+   "texto": "Itu cuma satu kamar!",
+   "voz": "Itu cuma satu kamar!"
+  },
+  {
+   "id": "l10",
+   "quien": "eg",
+   "cara": "miedo",
+   "antes": 0.3,
+   "texto": "Lebih padat dari kota Giza!",
+   "voz": "Lebih padat dari kota Giza!"
+  },
+  {
+   "id": "l11",
+   "quien": "id",
+   "cara": "triste",
+   "antes": 0.3,
+   "texto": "Terus, sawahnya di mana?",
+   "voz": "Terus, sawahnya di mana?"
+  },
+  {
+   "id": "l12",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.3,
+   "texto": "Pulau lain kosong! Pulang, yuk!",
+   "voz": "Pulau lain kosong! Pulang, yuk!"
+  },
+  {
+   "id": "l13",
+   "quien": "au",
+   "cara": "feliz",
+   "antes": 0.5,
+   "texto": "Kamu mau tinggal di pulau mana?",
+   "voz": "Kamu mau tinggal di pulau mana?"
+  }
+ ]
+}

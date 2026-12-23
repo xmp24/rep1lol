@@ -1,0 +1,108 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0,
+   "texto": "Bangun! Mataharinya datang!",
+   "voz": "Bangun! Mataharinya datang!"
+  },
+  {
+   "id": "l2",
+   "quien": "my",
+   "cara": "pasota",
+   "antes": 0.2,
+   "texto": "Masih gelap di sini.",
+   "voz": "Masih gelap di sini."
+  },
+  {
+   "id": "l3",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.3,
+   "texto": "Merauke duluan! Selamat pagi!",
+   "voz": "Merauke duluan! Selamat pagi!"
+  },
+  {
+   "id": "l4",
+   "quien": "pg",
+   "cara": "risa",
+   "antes": 0.2,
+   "texto": "Aku lebih dulu, tetangga!",
+   "voz": "Aku lebih dulu, tetangga!"
+  },
+  {
+   "id": "l5",
+   "quien": "id",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "Ayo, kejar cahayanya ke barat!",
+   "voz": "Ayo, kejar cahayanya ke barat!"
+  },
+  {
+   "id": "l6",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.4,
+   "texto": "Makassar terang! Kukuruyuk!",
+   "voz": "Makassar terang! Kukuruyuk!"
+  },
+  {
+   "id": "l7",
+   "quien": "my",
+   "cara": "duda",
+   "antes": 0.2,
+   "texto": "Cepat banget! Berapa kecepatannya?",
+   "voz": "Cepat banget! Berapa kecepatannya?"
+  },
+  {
+   "id": "l8",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Hampir seribu tujuh ratus kilometer per jam!",
+   "voz": "Hampir seribu tujuh ratus kilometer per jam!"
+  },
+  {
+   "id": "l9",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0.3,
+   "texto": "Bali! Jakarta! Medan!",
+   "voz": "Bali! Jakarta! Medan!"
+  },
+  {
+   "id": "l10",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.4,
+   "texto": "Terakhir, Sabang! Selamat pagi!",
+   "voz": "Terakhir, Sabang! Selamat pagi!"
+  },
+  {
+   "id": "l11",
+   "quien": "my",
+   "cara": "miedo",
+   "antes": 0.2,
+   "texto": "Dari ujung ke ujung, tiga jam!",
+   "voz": "Dari ujung ke ujung, tiga jam!"
+  },
+  {
+   "id": "l12",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.2,
+   "texto": "Di Merauke sudah panas, lho!",
+   "voz": "Di Merauke sudah panas, lho!"
+  },
+  {
+   "id": "l13",
+   "quien": "au",
+   "cara": "pasota",
+   "antes": 0.4,
+   "texto": "Kamu bangun jam berapa?",
+   "voz": "Kamu bangun jam berapa?"
+  }
+ ]
+}
