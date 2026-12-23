@@ -1,0 +1,78 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+N1 ni 4800 4800 1.849 1 176
+N1 cr 4800 4800 2.46 1 133
+N1 pa 4800 4800 1.403 5 246
+N1 cu 4800 4800 0.807 7 305
+N1 do 4800 4800 2.333 1 112
+N1 co 4800 4800 0.54 2 619
+N1 ve 4800 4800 0.605 5 566
+N1_ni 0.962 Oigan, ¿por qué el lago está dando vueltas? Casi 7 millones de personas en el remolino. 300 kilómetros de playa nueva. Pura vida. ¿Y ahora a quién le vendo todo esto? El lago más grande de Centroamérica ya es mar. Y exportaba oro. El oro, por cierto, no flota. Ya volví. Dejé el gallo pinto en el fuego. ¿Quién debería girar después?
+N1_cr 0.989 ¿Esto es pura vida o estoy volando? 5 millones de personas flotando con todo y perezosos. Yo solo venía a pedir un poco de azúcar. Me quedé sin compañero de puente. Los hospitales del mundo pierden una fábrica. Y cuatro volcanes acaban de apagarse. También se cayeron los bananos. Tranquilos, se me escapó un perezoso. ¿Quién debería volar después?
+N1_pa 1.0 Oigan, creo que el canal se desbordó. Cuatro millones de personas y todas mirando al mar. ¿Y el puente hacia Sudamérica? Listo, por aquí ya no pasa nadie. ¿Canal? Ahora todo es canal. Los barcos siguen haciendo fila, por costumbre. Ya volví, estaba cobrando el peaje. ¿Quién debería hundirse después?
+N1_cu 0.998 Oye, ¿quién soltó la isla? Nueve millones de personas, a la deriva y con música. Subió un puesto en el Caribe. Genial, más mar, justo lo que me faltaba. ¿Y todos esos coches clásicos? El níquel también se fue de paseo. Ya, ya, solo fui por un cafecito. ¿Quién debería zarpar después?
+N1_do 0.988 ¿Quién puso el merengue tan rápido? Casi 11 millones de personas bailando fuera del mapa. ¿Mi media isla? Ahora es la isla entera. Se llevó la montaña más alta del Caribe. Y el lago más grande del Caribe salió a pasear. La mitad de lo que vendía iba a Estados Unidos. Tranquilos, fui por un mangú. ¿Quién debería bailar después?
+N1_co 0.952 ¡Parce! ¿Por qué estoy despegando? 53 millones de personas rumbo a las nubes. 2 .000 kilómetros de vecino y ni adiós. Entonces, ¿ahora soy el final del mapa? ¿Y mis compras de siempre? El único con playa en el Pacífico y en el Caribe. Y media oficina del mundo se quedó sin café. Todo bien, solo fui por un tinto. ¿Quién debería despegar después?
+N1_ve 0.976 ¡Chamo! ¿Por qué me estoy haciendo chiquito? 28 millones de personas, sin dejar rastro. Era mi frontera más larga, ya la extraño. ¿Y quién cuida esas montañas planas? Una de las cascadas más famosas ya cae sobre el mar. Y a sus barriles les tocó nadar. Ya, ya, me estaba comiendo una arepa. ¿Quién debería encogerse después?
+N1_ec 0.979 ¿Alguien está haciendo girar la mitad del mundo? 18 millones de personas mareadas y sin mapa. Se me borró la frontera de arriba. Una de cada ocho compras mías venía de ahí. El volcán Cotopaxi pasó de gigante a submarino. Y el mundo se resbala, sin bananos ni cáscaras. Tranquilos, fui por un ceviche. ¿Quién debería girar después?
+N1_pe 0.968 Causa, ¿por qué tengo agua en los Andes? 34 millones de personas bajo el Pacífico. El lago Titicaca era de los dos. Oigan, ¿y de dónde sale mi río ahora? Y ahora con quién discuto por el pisco. Los cables del mundo se quedan sin cobre. Ya volví, me faltaba limón para el ceviche. ¿Quién debería hundirse después?
+N1_bo 1.0 Ay, creo que subí demasiado. Once millones de personas, más arriba que nunca. ¿Pará, ahora tengo mar? ¿Y ahora con quién comparto el Titicaca? Trece de cada cien compras suyas eran mías. Tres mil kilómetros de frontera con Brasil, al agua. Ironía, el país sin mar ahora es puro mar. Ya bajé, perseguía a mi llama. ¿Quién debería subir después?
+N1_cl 1.0 ¡Oigan! ¿Quién desabrochó la cremallera? Veinte millones de personas, en fila y para arriba. ¡Che! ¡Tengo playa en el Pacífico! ¡Qué raro! De repente huele a sal. El desierto más seco del mundo acaba de mojarse. Y el país más largo se quedó en cero centímetros. ¡Calma! Se me había acabado la palta. ¿Quién debería despegar después?
+N1_ar 0.996 ¡Che! ¿Por qué se mueve el piso? Cuarenta y seis millones de personas navegando con mate. ¿Vo, entonces el mate es solo mío? Por fin veo el Atlántico desde la cama. Un tercio de lo que vendo iba para ahí. La montaña más alta de América, hundida. Y la carne del asado se fue al fondo. Tranqui, fui a calentar el agua. ¿Quién debería zarpar después?
+N1_uy 0.991 ¿Vo, alguien me puso en la secadora? Tres millones y medio de personas y muchísimas vacas. ¿Y con quién discuto quién hace el mejor asado? Yo le vendía casi un cuarto de sus compras. Tres cuartas partes del país eran pasto. Ahora, algas. Y se acabó el papel. Vendía muchísima celulosa. Ya volví. Me faltaba hierba. ¿Quién debería encogerse después?
+N1_py 1.0 ¿Mar? ¡Pero si yo no tengo mar! Seis millones de personas. Estrenando océano. Eh... ¿Quién bajó la luz? ¡Por fin! ¡Una playa cerca! Dos mil quinientos kilómetros. Y ni un tereré. Y las vacas aprendieron a nadar. Ya está. Fui a enfriar el tereré. ¿Quién debería hundirse después?
+N1_bres 0.965 ¿Por qué el suelo está bailando samba? 214 millones de personas, fuera del mapa. Yo mando un río y ¿quién lo recibe? Espera, ¿mi frontera más larga era con Brasil? Se llevó una quinta parte de mis compras. Uno de cada tres cafés del mundo cancelado. Y la selva se fue con todos sus árboles. Perdón, la pelota se fue a la calle. ¿Quién debería bailar después?
+N1_ni tempo 1.0 total 20.51
+N1 ec 4800 4800 1.395 9 347
+{"short": "N1_ni", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 20.517}
+N1_cr tempo 1.0 total 21.24
+{"short": "N1_cr", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 21.25}
+N1_pa tempo 1.0 total 17.34
+{"short": "N1_pa", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 17.35}
+N1_cu tempo 1.0 total 18.02
+{"short": "N1_cu", "music": "Managing Mischief", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 18.033}
+N1_do tempo 1.0 total 19.72
+{"short": "N1_do", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 19.717}
+N1_co tempo 1.0 total 22.39
+{"short": "N1_co", "music": "The Drama", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 22.4}
+N1_ve tempo 1.0 total 20.15
+{"short": "N1_ve", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.0, "dur": 20.167}
+N1_ec tempo 1.0 total 21.14
+{"short": "N1_ec", "music": "Managing Mischief", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 21.15}
+N1_pe tempo 1.0 total 19.59
+N1 pe 4800 4800 0.491 1 585
+{"short": "N1_pe", "music": "Busybody", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.4, "voice_lufs": -14.0, "dur": 19.6}
+N1_bo tempo 1.0 total 22.42
+{"short": "N1_bo", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 22.433}
+N1_cl tempo 1.0 total 20.7
+{"short": "N1_cl", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 20.717}
+N1_ar tempo 1.0 total 22.02
+{"short": "N1_ar", "music": "Lurking Sloth", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.7, "voice_lufs": -14.1, "dur": 22.033}
+N1_uy tempo 1.0 total 20.97
+{"short": "N1_uy", "music": "The Drama", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 20.983}
+N1_py tempo 1.0 total 18.66
+{"short": "N1_py", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -28.0, "voice_lufs": -14.0, "dur": 18.667}
+N1_bres tempo 1.0 total 22.98
+{"short": "N1_bres", "music": "Managing Mischief", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 22.983}
+N1 bo 4800 4800 0.682 1 415
+N1 cl 4800 4800 0.237 24 1641
+N1 ar 4800 4800 0.272 3 979
+N1 uy 4800 4800 1.82 1 143
+N1 py 4800 4800 1.047 1 257
+N1 bres 4800 4800 0.209 11 1591
+N1_ar N1_bo N1_bres N1_cl N1_co N1_cr N1_cu N1_do N1_ec N1_gt N1_hn N1_in N1_mx N1_ni N1_pa N1_pe N1_py N1_sv N1_uy N1_ve N2_us
+N1-ni 1231
+N1-cr 1275
+N1-pa 1041
+N1-cu 1082
+N1-do 1183
+N1-co 1344
+N1-ve 1210
+N1-ec 1269
+N1-pe 1176
+N1-bo 1346
+N1-cl 1243
+N1-ar 1322
+N1-uy 1259
+N1-py 1120
+N1-bres 1379
+(1900, 5070)
