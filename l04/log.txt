@@ -1,0 +1,57 @@
+frames p07b 158
+frames p07b 158
+frames p07b 158
+frames p07b 160
+frames p08 148
+frames p08 148
+frames p08 150
+frames p08 150
+frames p08b 140
+frames p08b 142
+frames p08b 142
+frames p09 172
+frames p08b 142
+frames p09 172
+frames p09 172
+frames p10b 166
+frames p10 170
+frames p10 170
+frames p10 170
+frames p11 134
+frames p11 134
+frames p10b 166
+frames p10b 168
+frames p11 134
+frames p11 134
+frames p11b 136
+frames p11b 138
+frames p11b 138
+frames p11b 138
+frames p12 132
+frames p12 134
+frames p12 132
+frames p12 134
+frames p12b 138
+frames p12b 138
+frames p13 132
+frames p13 132
+frames p13 132
+frames p13 134
+frames p12b 138
+frames p12b 138
+frames p12b 138
+frames p14 162
+frames p14 164
+frames p14 164
+p07b 634
+p08 596
+p08b 566
+p09 516
+p10 510
+p10b 500
+p11 536
+p11b 550
+p12 532
+p12b 690
+p13 530
+p14 490
