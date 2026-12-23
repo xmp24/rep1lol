@@ -48,7 +48,7 @@ else:
     o1,o2,a1,a2=c['parche'];x0,x1,y0,y1=mx(o1),mx(o2),my(a2),my(a1);s=4200/max(x1-x0,y1-y0);W=int((x1-x0)*s)//8*8;H=int((y1-y0)*s)//8*8
     ii,jj=np.meshgrid((np.arange(W//8)+.5)*8,(np.arange(H//8)+.5)*8);LON=((x0+ii/s)/K0-132);MD=m66-(y0+jj/s)/K0;LAT=np.degrees(2*np.arctan(np.exp(np.radians(MD)))-np.pi/2).astype(np.float32);LON=((LON+180)%360-180).astype(np.float32)
     rings=[p[0] for x in P if x['n']==c['n'] for p in x['p']]
-    hacer(W,H,lambda o,a:((mx(o)-x0)*s,(my(a)-y0)*s),LON,LAT,K0*s).save(D+'/parche.jpg',quality=87)
-    sil=[simp([[round(mx(o if o<100 or c['n']!='United States of America' else o-360),1),round(my(a),1)] for o,a in r],2.2) for r in rings];sil=[r for r in sil if len(r)>3 and area(r)>30]
+    hacer(W,H,lambda o,a:((mx(o)-x0)*s,(my(a)-y0)*s),LON,LAT,min(K0*s,62)).save(D+'/parche.jpg',quality=87)
+    u=c.get('kU',1);sil=[simp([[round(mx(o if o<100 or c['n']!='United States of America' else o-360),3),round(my(a),3)] for o,a in r],2.2/u) for r in rings];sil=[r for r in sil if len(r)>3 and area(r)>30/u/u and x0-900/u<sum(q[0] for q in r)/len(r)<x1+900/u or c['n']=='United States of America' and len(r)>3 and area(r)>30]
     json.dump({'es':sil,'parche':[x0,y0,x1,y1]},open(R+f'src/shorts/N2_{k}_geo.json','w'),separators=(',',':'))
 print(modo,k,W,H,round(E,3) if modo=='N1' else '',len(sil),sum(map(len,sil)))

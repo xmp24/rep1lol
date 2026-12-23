@@ -2,7 +2,7 @@ from n1_base import *
 EN=dict(tit=['WHAT IF','DISAPPEARED','TOMORROW?'],pide='Which country next?',pum='SPLASH!')
 N='conversational, natural';H='amused, conversational';T='sighing, conversational';Q='puzzled, conversational';A='alarmed';Y='relaxed, friendly';C_='curious, conversational';X='dry, deadpan'
 P={}
-P['us']=dict(EN,n='United States of America',nom='THE USA',C=[-100,46],caja=[-125,-66.5,24.5,49.4],bola=[-98,39.5],modo='globo',trae='hamburger',dato2=('341.8 million','people live in the USA (2025)'),
+P['us']=dict(EN,n='United States of America',nom='THE USA',fondoB='#3c3b6e',C=[-100,46],caja=[-125,-66.5,24.5,49.4],bola=[-98,39.5],modo='globo',trae='hamburger',dato2=('341.8 million','people live in the USA (2025)'),
  vec=dict(mx=[-102,22.5],ca=[-101,55],cu=[-79.5,21.8],bs=[-75.5,25.5],ru=[-179,66.5]),flota=['bs'],gritos=dict(mx='WHAT?!',ca='SORRY?!',cu='EH?!',bs='HELLO??'),vuelta=['PHEW!','SERIOUSLY?','MY CAR!','MY GUESTS!'],mar=[[-135,35],[-70,33],[-125,28]],
  L=[('us','miedo',A,"Uh... guys? I'm floating!"),('na','',N,'Three hundred forty-two million people, gone by lunch.'),
  ('mx','triste',T,'Three quarters of my exports... return to sender.',('76%',"of Mexico's exports go to the USA",G('package','cae',q=6),{})),
@@ -45,7 +45,7 @@ P['it']=dict(EN,n='Italy',nom='ITALY',C=[12.5,42.3],caja=[6.6,18.6,36.6,47.1],bo
  vec=dict(sm=[12.45,43.94],mt=[14.4,35.4],at=[14,47.9],tn=[9.6,35.6],hr=[16.8,45.2],fr=[4.6,45.2]),tam=dict(sm=0.8),gritos=dict(at='WAS?!',tn='WHAT?!',fr='QUOI?!',hr='HELLO??'),vuelta=['PHEW!','THE LIGHTS!','OF COURSE.'],mar=[[7.5,40.6],[18.5,39]],
  L=[('it','miedo',A,'Hey... why is my boot taking off?'),('na','',N,'Fifty-nine million people, and one giant boot.'),
  ('sm','feliz','surprised, amused',"I was surrounded. Now I'm an island!",('61 km²','San Marino, inside Italy on all sides',G('tropical-fish','orbita',q=5,acc='ring-buoy',s=110),{'mar':[12.6,42.6]})),
- ('mt','nervioso','worried, conversational','Um... that was my power cable.',('1/3',"of Malta's power comes from Sicily",G('electric-plug','cuelga',acc='flashlight',amb='noche'),{'mar':[14.4,37.4]})),
+ ('mt','nervioso','worried, conversational','Um... that was my power cable.',('1/3',"of Malta's power comes from Sicily",G('electric-plug','cuelga',dx=-250,acc='flashlight',amb='noche'),{'mar':[14.4,37.4]})),
  ('at','duda',Q,'My trucks are all making a U-turn.',('6.2%',"of Austria's exports go to Italy (2017)",G('delivery-truck','pasa',s=160),{'mar':[12.3,46]})),
  ('tn','chulo','proud, amused',"Second in pasta... so now I'm first?",('16 kg','of pasta per Tunisian a year',G('spaghetti','malabar',q=4,gorro='1st-place-medal',s=130),{'mar':[9.2,38.8]})),
  ('na','',N,'The top pasta exporter just left the table.',('23.5 kg','of pasta per Italian a year',G('spaghetti','iman',i2='tomato',s=170),{})),
