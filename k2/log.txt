@@ -1,0 +1,17 @@
+frames p59b 184
+frames p59b 186
+frames p73 140
+frames p75 130
+frames p73 140
+frames p73 140
+frames p75 132
+frames p75 132
+frames p75 132
+frames p77b 158
+frames p77b 158
+frames p77b 158
+frames p77b 158
+p59b 370
+p73 420
+p75 526
+p77b 632
