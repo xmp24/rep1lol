@@ -1,3 +1,3 @@
 set -e
-python3 tools/geo.py N1 in & python3 tools/geo.py N2 us & wait
-mkdir -p salida/p; cp -r sp/public/shorts/N1_in sp/public/shorts/N2_us salida/p/; rm -f salida/p/*/*.wav; cp sp/src/shorts/*_geo.json salida/
+cd sp && npm ci --no-audit --no-fund --silent && npx remotion browser ensure >/dev/null && node herramientas/fotos2.mjs ../fx N1-in:0,0.8,1.6,1.85,2.1,2.6,3.6,4.7,5.2,6,7,7.6,8.4,9.2,10,10.8,11.6,12.6,13.4,14.2,15.2,16.3,17.4,18.8,19.6,20.4,21.2,22.2,23,23.6,24.6,25.6,26.4,27.2,27.8 N2-us:0,0.8,1.6,2.6,3.6,4.4,5.0,5.8,6.6,7.2,7.8,8.6,9.4,10.2,11,11.6,12.4,13.2,14,14.8,15.6,16.2,17,17.8,18.6,19.6,20.4,21.4,22.4,23.4,24.4,25.2,26.2,27.2,28.2,29.2 && cd ..
+for n in N1-in N2-us ; do python3 tools/hoja.py fx $n salida/$n.jpg 8 240; done
