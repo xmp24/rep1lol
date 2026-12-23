@@ -1,0 +1,10 @@
+name: asr
+on: {push: {branches: [pul141asr]}}
+permissions: {contents: read}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q faster-whisper && python3 a.py > out.txt && echo ==INI== && cat out.txt && echo ==FIN==
