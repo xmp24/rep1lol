@@ -1,0 +1,8 @@
+T1=w('l2',0)+.1;GO=w('l4',0)
+pon(silba(1.1),0,.05);pon(posa(),1.1,.9);pon(silba(.45,900,300),T1,.05);pon(posa(),T1+.45,1.1);pon(retumbo(.8),T1+.45,.25)
+for i in('l3','l5','l6'): pon(aire(.7),a(i)-.35,.05)
+for k in range(4): pon(pup(240),a('l3')+.3+k*.35,.1)
+pon(silba(.6,500,900),GO-.7,.03);pon(posa(),GO,1);pon(pup(330),GO+.02,.25);trocea(z('l4')+.05,.5,22);trocea(z('l4')+.2,.2,9);trocea(z('l5')-.15,.4);trocea(z('l6')-.25,.4);pon(silba(.6),a('l7')-.25,.04);pon(posa(),a('l7')+.45,.7);trocea(z('l7')-.1,.25,10);pon(campana(),z('l7')+.8,.14)
+pon(aire(1.),a('l9')-.4,.06);pon(retumbo(1.2),a('l9')-.1,.25);pon(aire(.6),w('l11',1)-.15,.06)
+for k in range(4): pon(posa(),w('l11',3)+(k+.8)*.42,.55);pon(pup(340+70*k),w('l11',3)+(k+.8)*.42,.16)
+pon(aire(.7),a('l13')-.5,.05)

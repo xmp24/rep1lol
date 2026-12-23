@@ -1,0 +1,1052 @@
+{
+ "msgs": [
+  {
+   "id": "hilang1",
+   "ch": "hilang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Jam enam pagi. Seorang nelayan di Bali buka pintu, mau berangkat ke laut."
+  },
+  {
+   "id": "hilang2",
+   "ch": "hilang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Tapi lautnya sudah nggak ada."
+  },
+  {
+   "id": "hilang3",
+   "ch": "hilang",
+   "quien": "id",
+   "cara": "miedo",
+   "antes": 0.3,
+   "texto": "Lho? Kenapa ada harimau di halamanku?"
+  },
+  {
+   "id": "hilang4",
+   "ch": "hilang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Semalam, semua pulau Indonesia bergerak, lalu menempel jadi satu."
+  },
+  {
+   "id": "hilang5",
+   "ch": "hilang",
+   "quien": "my",
+   "cara": "miedo",
+   "antes": 0.25,
+   "texto": "Tetangga! Kamu pindah nggak bilang-bilang!"
+  },
+  {
+   "id": "hilang6",
+   "ch": "hilang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Kedengarannya enak, kan? Satu pulau. Tanpa selat, tanpa kapal, tanpa ombak."
+  },
+  {
+   "id": "hilang7",
+   "ch": "hilang",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.15,
+   "texto": "Enak banget! Ke mana-mana tinggal jalan kaki!"
+  },
+  {
+   "id": "hilang8",
+   "ch": "hilang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Tapi sebelum malam tiba, Indonesia bakal kehilangan sesuatu yang lebih luas dari semua daratannya."
+  },
+  {
+   "id": "hilang9",
+   "ch": "hilang",
+   "quien": "id",
+   "cara": "miedo",
+   "antes": 0.15,
+   "texto": "Hah? Kehilangan apa?"
+  },
+  {
+   "id": "puzzle1",
+   "ch": "puzzle",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Kita putar ulang dulu, ke malam sebelumnya."
+  },
+  {
+   "id": "puzzle2",
+   "ch": "puzzle",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Indonesia punya tujuh belas ribu tiga ratus delapan puluh pulau."
+  },
+  {
+   "id": "puzzle3",
+   "ch": "puzzle",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0.2,
+   "texto": "Semua siap? Geser!"
+  },
+  {
+   "id": "puzzle4",
+   "ch": "puzzle",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Sumatra duluan. Panjangnya hampir seribu delapan ratus kilometer."
+  },
+  {
+   "id": "puzzle5",
+   "ch": "puzzle",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Jawa menyusul, sambil membawa seratus lima puluh delapan juta orang."
+  },
+  {
+   "id": "puzzle6",
+   "ch": "puzzle",
+   "quien": "id",
+   "cara": "nervioso",
+   "antes": 0.15,
+   "texto": "Pelan-pelan! Ada yang lagi masak!"
+  },
+  {
+   "id": "puzzle7",
+   "ch": "puzzle",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Kalimantan masuk ke tengah. Klik!"
+  },
+  {
+   "id": "puzzle8",
+   "ch": "puzzle",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Sulawesi? Nah, ini yang paling susah dipasang."
+  },
+  {
+   "id": "puzzle9",
+   "ch": "puzzle",
+   "quien": "id",
+   "cara": "enfado",
+   "antes": 0.15,
+   "texto": "Kakinya banyak banget! Putar dulu!"
+  },
+  {
+   "id": "puzzle10",
+   "ch": "puzzle",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Lalu Bali, Lombok, Flores, Maluku, dan ribuan pulau kecil."
+  },
+  {
+   "id": "puzzle11",
+   "ch": "puzzle",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Terakhir, Papua. Klik!"
+  },
+  {
+   "id": "puzzle12",
+   "ch": "puzzle",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.5,
+   "texto": "Jadilah satu pulau raksasa. Bentuknya cuma karangan, tapi luasnya nyata."
+  },
+  {
+   "id": "luas1",
+   "ch": "luas",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.35,
+   "texto": "Satu koma sembilan juta kilometer persegi."
+  },
+  {
+   "id": "luas2",
+   "ch": "luas",
+   "quien": "mx",
+   "cara": "duda",
+   "antes": 0.2,
+   "texto": "Lho, itu hampir sebesar aku!"
+  },
+  {
+   "id": "luas3",
+   "ch": "luas",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Benar. Meksiko cuma sedikit lebih luas."
+  },
+  {
+   "id": "luas4",
+   "ch": "luas",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Dan kalau dihitung sebagai pulau, Indonesia langsung lompat ke peringkat dua dunia."
+  },
+  {
+   "id": "luas5",
+   "ch": "luas",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Madagaskar? Lewat. Borneo? Lewat. Pulau Papua? Lewat."
+  },
+  {
+   "id": "luas6",
+   "ch": "luas",
+   "quien": "dk",
+   "cara": "chulo",
+   "antes": 0.2,
+   "texto": "Greenland masih nomor satu, ya!"
+  },
+  {
+   "id": "luas7",
+   "ch": "luas",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Betul. Dua koma satu juta. Bedanya tipis!"
+  },
+  {
+   "id": "luas8",
+   "ch": "luas",
+   "quien": "au",
+   "cara": "chulo",
+   "antes": 0.2,
+   "texto": "Kok aku nggak dihitung?"
+  },
+  {
+   "id": "luas9",
+   "ch": "luas",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "Kamu benua, Australia. Duduk dulu."
+  },
+  {
+   "id": "pantai1",
+   "ch": "pantai",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Masalah pertama muncul jam tujuh pagi. Pantainya hilang."
+  },
+  {
+   "id": "pantai2",
+   "ch": "pantai",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Dulu, garis pantai Indonesia lebih dari lima puluh empat ribu kilometer. Lebih panjang dari keliling Bumi!"
+  },
+  {
+   "id": "pantai3",
+   "ch": "pantai",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Sekarang? Kalau pulaunya bulat rapi, cuma sekitar lima ribu kilometer."
+  },
+  {
+   "id": "pantai4",
+   "ch": "pantai",
+   "quien": "id",
+   "cara": "miedo",
+   "antes": 0.2,
+   "texto": "Hah? Sembilan puluh persennya ke mana?"
+  },
+  {
+   "id": "pantai5",
+   "ch": "pantai",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Terjepit di tengah daratan. Pantai Kuta sekarang jadi lapangan bola."
+  },
+  {
+   "id": "pantai6",
+   "ch": "pantai",
+   "quien": "au",
+   "cara": "triste",
+   "antes": 0.2,
+   "texto": "Terus, aku berselancar di mana?"
+  },
+  {
+   "id": "pantai7",
+   "ch": "pantai",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Pelabuhan nggak punya air. Mercusuar menyinari sawah."
+  },
+  {
+   "id": "pantai8",
+   "ch": "pantai",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Dan jutaan nelayan bangun pagi di kota tanpa laut."
+  },
+  {
+   "id": "pantai9",
+   "ch": "pantai",
+   "quien": "id",
+   "cara": "triste",
+   "antes": 0.2,
+   "texto": "Jaringku dipakai buat jemuran."
+  },
+  {
+   "id": "jalan1",
+   "ch": "jalan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Tapi ada juga kabar baik. Sekarang semuanya bisa naik kereta!"
+  },
+  {
+   "id": "jalan2",
+   "ch": "jalan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Dulu, dari Sabang ke Merauke jaraknya lima ribu dua ratus kilometer, menyeberangi laut."
+  },
+  {
+   "id": "jalan3",
+   "ch": "jalan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Sekarang, dari ujung ke ujung cuma sekitar seribu enam ratus."
+  },
+  {
+   "id": "jalan4",
+   "ch": "jalan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Pakai kereta cepat, kurang dari lima jam!"
+  },
+  {
+   "id": "jalan5",
+   "ch": "jalan",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.2,
+   "texto": "Sarapan mi Aceh, makan siang di Papua!"
+  },
+  {
+   "id": "jalan6",
+   "ch": "jalan",
+   "quien": "my",
+   "cara": "duda",
+   "antes": 0.15,
+   "texto": "Memangnya relnya sudah ada?"
+  },
+  {
+   "id": "jalan7",
+   "ch": "jalan",
+   "quien": "id",
+   "cara": "nervioso",
+   "antes": 0.15,
+   "texto": "Ehm, nanti dibangun."
+  },
+  {
+   "id": "jalan8",
+   "ch": "jalan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Lalu datanglah musim mudik. Nggak ada lagi kapal. Semua orang lewat jalan yang sama."
+  },
+  {
+   "id": "jalan9",
+   "ch": "jalan",
+   "quien": "id",
+   "cara": "enfado",
+   "antes": 0.2,
+   "texto": "Sudah tiga hari, baru maju dua meter!"
+  },
+  {
+   "id": "jalan10",
+   "ch": "jalan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Dan kapal-kapal ferinya? Parkir di tengah sawah."
+  },
+  {
+   "id": "tetangga1",
+   "ch": "tetangga",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Jam sembilan, telepon mulai berdering."
+  },
+  {
+   "id": "tetangga2",
+   "ch": "tetangga",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Selat Malaka, salah satu jalur laut paling sibuk di dunia, mendadak jadi laut lepas."
+  },
+  {
+   "id": "tetangga3",
+   "ch": "tetangga",
+   "quien": "sg",
+   "cara": "miedo",
+   "antes": 0.2,
+   "texto": "Kapalnya nggak perlu mampir ke sini lagi?"
+  },
+  {
+   "id": "tetangga4",
+   "ch": "tetangga",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Dulu, kapal-kapal raksasa harus antre lewat celah sempit. Sekarang tinggal lurus."
+  },
+  {
+   "id": "tetangga5",
+   "ch": "tetangga",
+   "quien": "sg",
+   "cara": "triste",
+   "antes": 0.15,
+   "texto": "Pelabuhanku jadi sepi."
+  },
+  {
+   "id": "tetangga6",
+   "ch": "tetangga",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Kalimantan juga pergi. Malaysia dan Brunei tertinggal di secuil Borneo."
+  },
+  {
+   "id": "tetangga7",
+   "ch": "tetangga",
+   "quien": "my",
+   "cara": "triste",
+   "antes": 0.2,
+   "texto": "Sepi banget di sini."
+  },
+  {
+   "id": "tetangga8",
+   "ch": "tetangga",
+   "quien": "bn",
+   "cara": "pasota",
+   "antes": 0.15,
+   "texto": "Kan masih ada aku."
+  },
+  {
+   "id": "tetangga9",
+   "ch": "tetangga",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Dan Papua Nugini? Pulaunya tinggal separuh."
+  },
+  {
+   "id": "tetangga10",
+   "ch": "tetangga",
+   "quien": "pg",
+   "cara": "miedo",
+   "antes": 0.2,
+   "texto": "Hei! Itu dinding rumahku!"
+  },
+  {
+   "id": "kota1",
+   "ch": "kota",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Jam sepuluh, semua kota berebut jadi ibu kota."
+  },
+  {
+   "id": "kota2",
+   "ch": "kota",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Padahal Indonesia sudah punya rencana: Nusantara, di Kalimantan Timur."
+  },
+  {
+   "id": "kota3",
+   "ch": "kota",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Salah satu alasannya, letaknya kira-kira di tengah negara."
+  },
+  {
+   "id": "kota4",
+   "ch": "kota",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Sekarang Kalimantan benar-benar ada di tengah. Rencananya jadi makin pas!"
+  },
+  {
+   "id": "kota5",
+   "ch": "kota",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0.15,
+   "texto": "Tuh, kan! Sudah kuduga!"
+  },
+  {
+   "id": "kota6",
+   "ch": "kota",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Jakarta juga lega. Selama ini, kota itu berjuang melawan air laut. Sekarang, lautnya jauh."
+  },
+  {
+   "id": "kota7",
+   "ch": "kota",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.15,
+   "texto": "Banjirnya tinggal kenangan!"
+  },
+  {
+   "id": "kota8",
+   "ch": "kota",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Eits, sungainya masih ada. Dan sekarang, semua sungai harus mencari jalan baru ke laut."
+  },
+  {
+   "id": "kota9",
+   "ch": "kota",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Sungai Kapuas sudah lebih dari seribu kilometer. Sebentar lagi, dia bakal jauh lebih panjang."
+  },
+  {
+   "id": "kota10",
+   "ch": "kota",
+   "quien": "br",
+   "cara": "duda",
+   "antes": 0.2,
+   "texto": "Hei, jangan saingi Amazon!"
+  },
+  {
+   "id": "arus1",
+   "ch": "arus",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Tapi yang paling besar justru terjadi di bawah laut."
+  },
+  {
+   "id": "arus2",
+   "ch": "arus",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Setiap detik, sekitar lima belas juta meter kubik air hangat mengalir dari Pasifik ke Samudra Hindia, lewat sela-sela pulau Indonesia."
+  },
+  {
+   "id": "arus3",
+   "ch": "arus",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Itu hampir tujuh puluh kali Sungai Amazon!"
+  },
+  {
+   "id": "arus4",
+   "ch": "arus",
+   "quien": "br",
+   "cara": "miedo",
+   "antes": 0.2,
+   "texto": "Tujuh puluh? Sungaiku yang terbesar, lho!"
+  },
+  {
+   "id": "arus5",
+   "ch": "arus",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Pulau-pulau itu ibarat keran. Dan kerannya baru saja dicopot."
+  },
+  {
+   "id": "arus6",
+   "ch": "arus",
+   "quien": "au",
+   "cara": "nervioso",
+   "antes": 0.2,
+   "texto": "Lautku jadi panas atau dingin, nih?"
+  },
+  {
+   "id": "arus7",
+   "ch": "arus",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Nggak ada yang tahu pasti. Tapi arus, ikan, dan cuaca di sekitarnya kemungkinan besar ikut berubah."
+  },
+  {
+   "id": "hujan1",
+   "ch": "hujan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Siang hari, giliran langit yang bingung."
+  },
+  {
+   "id": "hujan2",
+   "ch": "hujan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Pulau-pulau tropis itu mesin hujan. Darat memanas, angin laut masuk, awan naik, lalu byur!"
+  },
+  {
+   "id": "hujan3",
+   "ch": "hujan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Makin banyak pantai, makin banyak mesinnya."
+  },
+  {
+   "id": "hujan4",
+   "ch": "hujan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Sekarang, titik tengah pulaunya hampir delapan ratus kilometer dari laut."
+  },
+  {
+   "id": "hujan5",
+   "ch": "hujan",
+   "quien": "id",
+   "cara": "triste",
+   "antes": 0.2,
+   "texto": "Gerah! Angin lautnya nggak sampai sini!"
+  },
+  {
+   "id": "hujan6",
+   "ch": "hujan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Apa Indonesia jadi gurun? Belum tentu."
+  },
+  {
+   "id": "hujan7",
+   "ch": "hujan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Hutan Amazon dan Kongo jauh dari laut, tapi tetap basah. Hutannya ikut membuat hujan."
+  },
+  {
+   "id": "hujan8",
+   "ch": "hujan",
+   "quien": "br",
+   "cara": "chulo",
+   "antes": 0.2,
+   "texto": "Jaga pohonmu, Bro!"
+  },
+  {
+   "id": "gunung1",
+   "ch": "gunung",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Sore hari, tanahnya mulai bergetar."
+  },
+  {
+   "id": "gunung2",
+   "ch": "gunung",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Seratus dua puluh tujuh gunung api aktif sekarang tinggal di satu pulau."
+  },
+  {
+   "id": "gunung3",
+   "ch": "gunung",
+   "quien": "id",
+   "cara": "nervioso",
+   "antes": 0.2,
+   "texto": "Jangan dekat-dekat, dong!"
+  },
+  {
+   "id": "gunung4",
+   "ch": "gunung",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Merapi, Krakatau, Tambora, Rinjani. Semuanya tetanggaan!"
+  },
+  {
+   "id": "gunung5",
+   "ch": "gunung",
+   "quien": "jp",
+   "cara": "miedo",
+   "antes": 0.2,
+   "texto": "Kamu bisa tidur nyenyak di situ?"
+  },
+  {
+   "id": "gunung6",
+   "ch": "gunung",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.15,
+   "texto": "Sudah biasa!"
+  },
+  {
+   "id": "gunung7",
+   "ch": "gunung",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Untungnya, abu gunung api membuat tanah jadi subur. Itu salah satu alasan Jawa begitu padat."
+  },
+  {
+   "id": "hewan1",
+   "ch": "hewan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Terus, harimau di halaman tadi datang dari mana?"
+  },
+  {
+   "id": "hewan2",
+   "ch": "hewan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Dulu, ada garis tak terlihat di laut. Namanya Garis Wallace."
+  },
+  {
+   "id": "hewan3",
+   "ch": "hewan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Harimau dan gajah di barat. Komodo dan kakatua di timur."
+  },
+  {
+   "id": "hewan4",
+   "ch": "hewan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Garis itu hilang dalam semalam."
+  },
+  {
+   "id": "hewan5",
+   "ch": "hewan",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0.2,
+   "texto": "Harimau ketemu komodo! Tolong, pisahkan!"
+  },
+  {
+   "id": "hewan6",
+   "ch": "hewan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Hewan yang sangat lama terpisah, sekarang berebut makanan yang sama."
+  },
+  {
+   "id": "hewan7",
+   "ch": "hewan",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Yang menang cuma sedikit. Yang hilang bisa banyak sekali."
+  },
+  {
+   "id": "orang1",
+   "ch": "orang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Kalau manusianya? Dua ratus delapan puluh tujuh juta orang, di satu pulau."
+  },
+  {
+   "id": "orang2",
+   "ch": "orang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Anehnya, malah jadi lebih lega! Dulu, lebih dari separuhnya tinggal di Jawa."
+  },
+  {
+   "id": "orang3",
+   "ch": "orang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Kalau dibagi rata, cuma seratus lima puluh orang per kilometer persegi. Di Jawa, sekitar seribu dua ratus."
+  },
+  {
+   "id": "orang4",
+   "ch": "orang",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.2,
+   "texto": "Akhirnya, punya halaman!"
+  },
+  {
+   "id": "orang5",
+   "ch": "orang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Zona waktunya? Dulu tiga. Sekarang, satu saja cukup."
+  },
+  {
+   "id": "orang6",
+   "ch": "orang",
+   "quien": "id",
+   "cara": "triste",
+   "antes": 0.15,
+   "texto": "Yah, tahun baruannya cuma sekali."
+  },
+  {
+   "id": "orang7",
+   "ch": "orang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Tapi ada yang nggak akan pernah lahir: ratusan bahasa."
+  },
+  {
+   "id": "orang8",
+   "ch": "orang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Indonesia punya lebih dari tujuh ratus bahasa. Laut, gunung, dan hutan memisahkan orang, dan setiap tempat tumbuh dengan ceritanya sendiri."
+  },
+  {
+   "id": "sunda1",
+   "ch": "sunda",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Oh ya, sebagian dari ini pernah benar-benar terjadi."
+  },
+  {
+   "id": "sunda2",
+   "ch": "sunda",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Dua puluh ribu tahun lalu, laut sekitar seratus dua puluh meter lebih rendah."
+  },
+  {
+   "id": "sunda3",
+   "ch": "sunda",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Sumatra, Jawa, dan Kalimantan menyatu dengan Asia. Namanya Sundaland."
+  },
+  {
+   "id": "sunda4",
+   "ch": "sunda",
+   "quien": "my",
+   "cara": "feliz",
+   "antes": 0.2,
+   "texto": "Dulu kita serumah!"
+  },
+  {
+   "id": "sunda5",
+   "ch": "sunda",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Lalu es mencair, laut naik, dan lahirlah pulau-pulau yang kita kenal."
+  },
+  {
+   "id": "laut1",
+   "ch": "laut",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.45,
+   "texto": "Menjelang malam, datanglah tagihan terbesar."
+  },
+  {
+   "id": "laut2",
+   "ch": "laut",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Ingat? Ada yang hilang, lebih luas dari semua daratannya."
+  },
+  {
+   "id": "laut3",
+   "ch": "laut",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Lautnya."
+  },
+  {
+   "id": "laut4",
+   "ch": "laut",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.35,
+   "texto": "Setiap negara berhak mengelola laut sampai tiga ratus tujuh puluh kilometer dari pantainya."
+  },
+  {
+   "id": "laut5",
+   "ch": "laut",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Dengan ribuan pulau yang tersebar, Indonesia dapat lebih dari enam juta kilometer persegi. Tiga kali daratannya!"
+  },
+  {
+   "id": "laut6",
+   "ch": "laut",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Satu pulau bulat? Cuma sekitar dua juta dua ratus ribu."
+  },
+  {
+   "id": "laut7",
+   "ch": "laut",
+   "quien": "id",
+   "cara": "miedo",
+   "antes": 0.2,
+   "texto": "Hampir empat juta kilometer persegi hilang?"
+  },
+  {
+   "id": "laut8",
+   "ch": "laut",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Itu dua kali luas daratannya sendiri."
+  },
+  {
+   "id": "laut9",
+   "ch": "laut",
+   "quien": "id",
+   "cara": "triste",
+   "antes": 0.2,
+   "texto": "Ikanku! Terumbu karangku!"
+  },
+  {
+   "id": "laut10",
+   "ch": "laut",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Kapal negara lain boleh menangkap ikan di sana. Indonesia cuma bisa melihat dari jauh."
+  },
+  {
+   "id": "pulang1",
+   "ch": "pulang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.45,
+   "texto": "Jam sebelas malam. Indonesia duduk sendirian di tengah pulau barunya. Luas. Sepi. Gerah."
+  },
+  {
+   "id": "pulang2",
+   "ch": "pulang",
+   "quien": "id",
+   "cara": "triste",
+   "antes": 0.3,
+   "texto": "Aku kangen pantai."
+  },
+  {
+   "id": "pulang3",
+   "ch": "pulang",
+   "quien": "my",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "Aku kangen tetangga."
+  },
+  {
+   "id": "pulang4",
+   "ch": "pulang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Orang bilang, laut memisahkan Indonesia. Padahal, laut yang menghubungkannya."
+  },
+  {
+   "id": "pulang5",
+   "ch": "pulang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Makanya, orang Indonesia menyebut negerinya tanah air."
+  },
+  {
+   "id": "pulang6",
+   "ch": "pulang",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0.3,
+   "texto": "Oke! Semuanya, pulang!"
+  },
+  {
+   "id": "pulang7",
+   "ch": "pulang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Sumatra ke barat! Jawa ke selatan! Papua ke timur!"
+  },
+  {
+   "id": "pulang8",
+   "ch": "pulang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Tujuh belas ribu pulau, kembali ke laut."
+  },
+  {
+   "id": "pulang9",
+   "ch": "pulang",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Besok paginya, nelayan itu membuka pintu lagi. Dan lautnya ada di sana."
+  },
+  {
+   "id": "pulang10",
+   "ch": "pulang",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.4,
+   "texto": "Kalau pulaunya jadi satu, kamu kasih nama apa?"
+  }
+ ]
+}

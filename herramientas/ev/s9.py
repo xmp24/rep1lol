@@ -1,0 +1,10 @@
+V1=a('l5')+.05;V2=a('l6')+.3;CA=z('l6')+.15
+for i in('l2','l3','l8','l10','l12'): pon(aire(1.),a(i)-.35,.05)
+pon(posa(),a('l4')+.45,.7)
+for k in range(34): pon(ficha(500+rng.uniform(0,500)),V1+.35+1.1*k/34,.07)
+for k in range(44): pon(ficha(600+rng.uniform(0,600)),V2+.35+1.6*k/44,.07)
+pon(posa(),V1+.6,.5);pon(posa(),V2+1.9,.9);pon(posa(),CA,1);pon(silba(.7,700,250),CA+.05,.05)
+for k in range(6): pon(ficha(1600+200*k),CA+.05+k*.07,.12)
+d=w('l9',5)-w('l9',0)
+for k in range(40): pon(ficha(480+18*k),w('l9',0)+d*k/40,.08)
+pon(campana(),w('l9',5),.15)

@@ -1,0 +1,108 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0,
+   "texto": "Semua, gandengan tangan!",
+   "voz": "Semua, gandengan tangan!"
+  },
+  {
+   "id": "l2",
+   "quien": "my",
+   "cara": "duda",
+   "antes": 0.2,
+   "texto": "Keliling Bumi? Memangnya cukup?",
+   "voz": "Keliling Bumi? Memangnya cukup?"
+  },
+  {
+   "id": "l3",
+   "quien": "my",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "Aku duluan! Tarik!",
+   "voz": "Aku duluan! Tarik!"
+  },
+  {
+   "id": "l4",
+   "quien": "my",
+   "cara": "triste",
+   "antes": 0.6,
+   "texto": "Yah, cuma satu putaran lebih!",
+   "voz": "Yah, cuma satu putaran lebih!"
+  },
+  {
+   "id": "l5",
+   "quien": "jp",
+   "cara": "chulo",
+   "antes": 0.3,
+   "texto": "Jepang! Empat putaran!",
+   "voz": "Jepang! Empat putaran!"
+  },
+  {
+   "id": "l6",
+   "quien": "ru",
+   "cara": "decidido",
+   "antes": 0.5,
+   "texto": "Rusia! Lima putaran!",
+   "voz": "Rusia! Lima putaran!"
+  },
+  {
+   "id": "l7",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.5,
+   "texto": "Sekarang giliranku! Siap?",
+   "voz": "Sekarang giliranku! Siap?"
+  },
+  {
+   "id": "l8",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0.2,
+   "texto": "Satu! Dua! Tiga! Empat!",
+   "voz": "Satu! Dua! Tiga! Empat!"
+  },
+  {
+   "id": "l9",
+   "quien": "ru",
+   "cara": "miedo",
+   "antes": 0.4,
+   "texto": "Lho, kok belum berhenti?",
+   "voz": "Lho, kok belum berhenti?"
+  },
+  {
+   "id": "l10",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0.3,
+   "texto": "Sepuluh putaran! Masih sisa!",
+   "voz": "Sepuluh putaran! Masih sisa!"
+  },
+  {
+   "id": "l11",
+   "quien": "jp",
+   "cara": "miedo",
+   "antes": 0.2,
+   "texto": "Buminya jadi bola benang!",
+   "voz": "Buminya jadi bola benang!"
+  },
+  {
+   "id": "l12",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.2,
+   "texto": "Jangan ada yang bersin, ya!",
+   "voz": "Jangan ada yang bersin, ya!"
+  },
+  {
+   "id": "l13",
+   "quien": "in",
+   "cara": "feliz",
+   "antes": 0.4,
+   "texto": "Kalau aku, berapa putaran?",
+   "voz": "Kalau aku, berapa putaran?"
+  }
+ ]
+}

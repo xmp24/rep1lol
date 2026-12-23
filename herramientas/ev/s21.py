@@ -1,0 +1,7 @@
+pon(retumbo(2),0,.25);pon(llama(),z('l2'),.4)
+for i,k in(('l3',1),('l4',0),('l4',1),('l4',2),('l6',0),('l6',1),('l6',2)): pon(llama(),w(i,k),.8);pon(posa(),w(i,k)+.02,.5)
+for k in range(24): pon(llama(),z('l4')+.05+k*.062,.22);pon(ficha(500+25*k),z('l4')+.05+k*.062,.05)
+for k in range(34): pon(llama(),z('l6')+.05+k*.047,.2);pon(ficha(480+22*k),z('l6')+.05+k*.047,.05)
+L_=w('l9',4)-a('l9')
+for k in range(26): pon(ficha(600+30*k),a('l9')+L_*k/26,.07)
+pon(aire(1.6),a('l8')-.1,.07);pon(retumbo(1.5),a('l8'),.25);pon(campana(),w('l9',4),.16);pon(retumbo(1.2),w('l9',4),.3);pon(silba(.5,420,220),w('l10',0),.04);pon(aire(.9,40,10),w('l12',0),.09);pon(aire(.7),a('l13')-.5,.05)

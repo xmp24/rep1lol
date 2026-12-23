@@ -1,0 +1,21 @@
+name: taller120
+on:
+  push:
+    branches: [s120t]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: |
+          mkdir -p salida; pip install -q numpy pillow soundfile pyloudnorm scipy; npm ci --no-audit --no-fund --silent
+          bash tarea.sh 2>&1 | tee salida/log.txt
+      - if: always()
+        run: |
+          cd salida && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          for t in 1 2 3 4 5; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/s120-out && break; sleep $((t*4)); done

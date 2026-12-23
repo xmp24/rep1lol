@@ -1,0 +1,10 @@
+VA=[w('l3',1),w('l3',3),w('l5',0),w('l5',2)+.1,w('l6',0)+.15];pon(retumbo(1.6),.9,.3)
+for k in range(16): pon(pup(200+20*(k%5)),.95+k*.13,.07)
+for k,q in enumerate(VA):
+    pon(aire(.8),q,.07);pon(posa(),q+.78,.75 if k<3 else .95)
+    for i in range(12): pon(ficha(600+60*i),q+.35+i*.04,.07)
+pon(splash(),a('l4')-.2,.13);pon(campana(),VA[4]+1.1,.17);pon(aire(.8),w('l8',1)-.1,.05)
+for k in range(9): pon(splash(),a('l10')+.1+k*.17,.06);pon(pup(420+40*(k%4)),a('l10')+.12+k*.17,.07)
+pon(aire(1.3),a('l12')+.1,.08)
+for i in range(16): pon(ficha(1300-50*i),a('l12')+.3+i*.045,.06)
+pon(aire(.7),a('l13')-.45,.05)

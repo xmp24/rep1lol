@@ -1,0 +1,11 @@
+C=a('l3')+.1
+pon(pup(240),.1,.2);pon(aire(.7),w('l1',4)-.35,.06);pon(pup(300),a('l2')+.1,.2)
+for k in range(30): pon(ficha(420+22*k),C+1.9*k/30,.06)
+pon(campana(),w('l4',1),.15);pon(posa(),a('l4')+.1,.7)
+for i,(l,k) in enumerate((('l5',1),('l5',2),('l5',3),('l6',1),('l6',2),('l6',4))): pon(pup(220+35*i),w(l,k)-.1,.22);pon(posa(),w(l,k)-.05,.3)
+pon(aire(1.,50,12),a('l7')-.1,.08);pon(ficha(700),a('l7')+.85,.12);pon(ficha(900),a('l7')+1.1,.12);pon(campana((784,988,1175)),w('l8',1),.12)
+pon(aire(2.2,24,8),a('l10')-.1,.1)
+for k in range(4): pon(splash(),a('l10')+.2+k*.45,.07)
+pon(aire(1.1,40,12),a('l11')-.05,.07)
+for k in range(5): pon(pup(300+30*k),a('l11')+.2+k*.1,.1)
+pon(campana((659,784,988)),w('l12',3),.12);pon(aire(.9),a('l13')-.45,.05)

@@ -1,0 +1,5 @@
+for k in(1,2,4): pon(pup(420+80*k),w('l1',k),.12)
+pon(silba(.8),a('l2')-.25,.05);pon(posa(),a('l2')+.55,1.1)
+for i in('l4','l7','l8','l10'): pon(aire(.7),a(i)-.35,.05)
+trocea(a('l4')-.1,.45);pon(pup(260),a('l5')-.35,.15);trocea(z('l5'),.45);trocea(z('l7')-.1,.35);trocea(z('l8')-.15,.35);trocea(z('l10')-.15,.25,10);pon(silba(.5),a('l11')-.25,.04);pon(posa(),a('l11')+.35,.8);trocea(z('l11')-.1,.2,8)
+pon(silba(.35,500,260),a('l8')+1.5,.04);pon(silba(.35,500,260),a('l10')+1.3,.04);pon(campana(),w('l12',0),.16);pon(aire(.7),a('l13')-.5,.05)

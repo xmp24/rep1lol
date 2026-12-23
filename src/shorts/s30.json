@@ -1,0 +1,108 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "id",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Kenapa harimau nggak ada di Papua?",
+   "voz": "Kenapa harimau nggak ada di Papua?"
+  },
+  {
+   "id": "l2",
+   "quien": "my",
+   "cara": "duda",
+   "antes": 0.2,
+   "texto": "Dan kanguru nggak ada di Jawa?",
+   "voz": "Dan kanguru nggak ada di Jawa?"
+  },
+  {
+   "id": "l3",
+   "quien": "id",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "Ada garis rahasia di laut!",
+   "voz": "Ada garis rahasia di laut!"
+  },
+  {
+   "id": "l4",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0.3,
+   "texto": "Namanya Garis Wallace!",
+   "voz": "Namanya Garis Wallace!"
+  },
+  {
+   "id": "l5",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.4,
+   "texto": "Barat: harimau, gajah, orang utan!",
+   "voz": "Barat: harimau, gajah, orang utan!"
+  },
+  {
+   "id": "l6",
+   "quien": "au",
+   "cara": "chulo",
+   "antes": 0.3,
+   "texto": "Timur: kakatua, kanguru pohon, komodo!",
+   "voz": "Timur: kakatua, kanguru pohon, komodo!"
+  },
+  {
+   "id": "l7",
+   "quien": "my",
+   "cara": "miedo",
+   "antes": 0.3,
+   "texto": "Lho, Bali dan Lombok dekat banget!",
+   "voz": "Lho, Bali dan Lombok dekat banget!"
+  },
+  {
+   "id": "l8",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Cuma tiga puluh lima kilometer!",
+   "voz": "Cuma tiga puluh lima kilometer!"
+  },
+  {
+   "id": "l9",
+   "quien": "my",
+   "cara": "duda",
+   "antes": 0.2,
+   "texto": "Kenapa nggak menyeberang saja?",
+   "voz": "Kenapa nggak menyeberang saja?"
+  },
+  {
+   "id": "l10",
+   "quien": "id",
+   "cara": "nervioso",
+   "antes": 0.2,
+   "texto": "Lautnya dalam, arusnya kencang!",
+   "voz": "Lautnya dalam, arusnya kencang!"
+  },
+  {
+   "id": "l11",
+   "quien": "id",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "Zaman es pun, tetap laut!",
+   "voz": "Zaman es pun, tetap laut!"
+  },
+  {
+   "id": "l12",
+   "quien": "gb",
+   "cara": "chulo",
+   "antes": 0.3,
+   "texto": "Wallace menggambarnya tahun 1859!",
+   "voz": "Wallace menggambarnya tahun 1859!"
+  },
+  {
+   "id": "l13",
+   "quien": "pg",
+   "cara": "feliz",
+   "antes": 0.4,
+   "texto": "Kamu tinggal di sisi mana?",
+   "voz": "Kamu tinggal di sisi mana?"
+  }
+ ]
+}

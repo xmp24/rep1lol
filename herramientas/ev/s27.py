@@ -1,0 +1,10 @@
+R=w('l3',1)
+pon(retumbo(1.4),.3,.45);pon(aire(1.2,50,14),.4,.07);pon(aire(.35),a('l2')+.2,.08);pon(aire(.35),a('l2')+.5,.08);pon(ficha(300),a('l2')+.55,.15);pon(ficha(300),a('l2')+.85,.15)
+for k in range(5): pon(ficha(200+15*k),w('l2',1)+k*.18,.09)
+pon(posa(),R,.9);pon(ficha(900),R,.2);pon(aire(.6),R,.08)
+k=a('l5')
+while k<z('l8'): pon(splash(),k,.045);k+=.62
+pon(aire(1.7,40,12),a('l7')-.3,.06);pon(campana((784,988,1175)),w('l7',5),.13)
+pon(aire(3.2,20,8),a('l9'),.09);pon(aire(3.4,20,8),a('l10')+1.2,.08);pon(posa(),w('l10',4),.9);pon(retumbo(1.),w('l10',4),.5)
+for k in range(12): pon(ficha(1500+60*(k%3)),a('l11')+.05*k,.06)
+pon(aire(1.7,50,12),a('l12')+.1,.12);pon(silba(1.2,500,1150),a('l12')+.2,.03);pon(posa(),a('l13')-.12,.7)
