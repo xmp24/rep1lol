@@ -1,0 +1,2867 @@
+{
+"s4us": {
+"cod": "us",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND THE *USA?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "ca",
+"n": "CANADA",
+"frase": "a2",
+"palabra": 0
+},
+{
+"c": "mx",
+"n": "MEXICO",
+"frase": "a2",
+"palabra": 1
+}
+],
+[
+{
+"c": "ru",
+"n": "RUSSIA",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "ru",
+"n": "RUSSIA",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "ca",
+"n": "CANADA",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "jm",
+"n": "JAMAICA",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "mx",
+"n": "MEXICO",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+2
+],
+[
+2,
+"a6",
+3
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4id": {
+"cod": "id",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *INDONESIA?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "my",
+"n": "MALAYSIA",
+"frase": "a2",
+"palabra": 0
+},
+{
+"c": "pg",
+"n": "PAPUA N.G.",
+"frase": "a2",
+"palabra": 1
+},
+{
+"c": "tl",
+"n": "TIMOR-LESTE",
+"frase": "a2",
+"palabra": 2
+},
+{
+"c": "sg",
+"n": "SINGAPORE",
+"frase": "a2",
+"palabra": 3
+},
+{
+"c": "ph",
+"n": "PHILIPPINES",
+"frase": "a2",
+"palabra": 4
+},
+{
+"c": "au",
+"n": "AUSTRALIA",
+"frase": "a2",
+"palabra": 5
+}
+],
+[
+{
+"c": "us",
+"n": "USA",
+"frase": "a5",
+"palabra": 0
+},
+{
+"c": "cn",
+"n": "CHINA",
+"frase": "a5",
+"palabra": 2
+}
+],
+[
+{
+"c": "ru",
+"n": "RUSSIA",
+"frase": "a7",
+"palabra": 0
+},
+{
+"c": "us",
+"n": "USA",
+"frase": "a7",
+"palabra": 1
+},
+{
+"c": "sg",
+"n": "SINGAPORE",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "my",
+"n": "MALAYSIA",
+"frase": "a11",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a3",
+0
+],
+[
+1,
+"a5",
+4
+],
+[
+2,
+"a7",
+4
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a11",
+"cierra": "a12",
+"escapa": "a13",
+"preg": "a14"
+}
+},
+"s4br": {
+"cod": "br",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *BRAZIL?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "ru",
+"n": "RUSSIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "us",
+"n": "USA",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "cn",
+"n": "CHINA",
+"frase": "a4",
+"palabra": 2
+}
+],
+[
+{
+"c": "uy",
+"n": "URUGUAY",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "ar",
+"n": "ARGENTINA",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "py",
+"n": "PARAGUAY",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "bo",
+"n": "BOLIVIA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "pe",
+"n": "PERU",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a6",
+"palabra": 5
+},
+{
+"c": "ve",
+"n": "VENEZUELA",
+"frase": "a6",
+"palabra": 6
+},
+{
+"c": "gy",
+"n": "GUYANA",
+"frase": "a6",
+"palabra": 7
+},
+{
+"c": "sr",
+"n": "SURINAME",
+"frase": "a6",
+"palabra": 8
+},
+{
+"c": "ec",
+"n": "ECUADOR",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "cl",
+"n": "CHILE",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+5
+],
+[
+1,
+"a4",
+4
+],
+[
+2,
+"a7",
+0
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4ru": {
+"cod": "ru",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *RUSSIA?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "cn",
+"n": "CHINA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "us",
+"n": "USA",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "ca",
+"n": "CANADA",
+"frase": "a4",
+"palabra": 2
+}
+],
+[
+{
+"c": "us",
+"n": "USA",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "ca",
+"n": "CANADA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "cn",
+"n": "CHINA",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "br",
+"n": "BRAZIL",
+"frase": "a6",
+"palabra": 5
+},
+{
+"c": "au",
+"n": "AUSTRALIA",
+"frase": "a6",
+"palabra": 6
+},
+{
+"c": "lu",
+"n": "LUXEMBOURG",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "kz",
+"n": "KAZAKHSTAN",
+"frase": "a11",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+4
+],
+[
+2,
+"a7",
+0
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a11",
+"cierra": "a12",
+"escapa": "a13",
+"preg": "a14"
+}
+},
+"s4it": {
+"cod": "it",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *ITALY?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "in",
+"n": "INDIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "fr",
+"n": "FRANCE",
+"frase": "a4",
+"palabra": 2
+},
+{
+"c": "ch",
+"n": "SWITZERLAND",
+"frase": "a4",
+"palabra": 3
+},
+{
+"c": "at",
+"n": "AUSTRIA",
+"frase": "a4",
+"palabra": 4
+},
+{
+"c": "si",
+"n": "SLOVENIA",
+"frase": "a4",
+"palabra": 5
+}
+],
+[
+{
+"c": "mx",
+"n": "MEXICO",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "sm",
+"n": "SAN MARINO",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "ch",
+"n": "SWITZERLAND",
+"frase": "a10",
+"palabra": 5
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+2
+],
+[
+1,
+"a4",
+6
+],
+[
+2,
+"a6",
+2
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4de": {
+"cod": "de",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *GERMANY?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "jp",
+"n": "JAPAN",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "fr",
+"n": "FRANCE",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "tr",
+"n": "TURKEY",
+"frase": "a4",
+"palabra": 1
+}
+],
+[
+{
+"c": "dk",
+"n": "DENMARK",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "pl",
+"n": "POLAND",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "cz",
+"n": "CZECHIA",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "at",
+"n": "AUSTRIA",
+"frase": "a6",
+"palabra": 5
+},
+{
+"c": "ch",
+"n": "SWITZERLAND",
+"frase": "a6",
+"palabra": 6
+},
+{
+"c": "lu",
+"n": "LUXEMBOURG",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "nl",
+"n": "NETHERLANDS",
+"frase": "a11",
+"palabra": 5
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+2
+],
+[
+1,
+"a4",
+3
+],
+[
+2,
+"a7",
+0
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a11",
+"cierra": "a12",
+"escapa": "a13",
+"preg": "a14"
+}
+},
+"s4fr": {
+"cod": "fr",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *FRANCE?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "in",
+"n": "INDIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "mx",
+"n": "MEXICO",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "be",
+"n": "BELGIUM",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "lu",
+"n": "LUXEMBOURG",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "de",
+"n": "GERMANY",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "ch",
+"n": "SWITZERLAND",
+"frase": "a6",
+"palabra": 5
+},
+{
+"c": "it",
+"n": "ITALY",
+"frase": "a6",
+"palabra": 6
+},
+{
+"c": "ad",
+"n": "ANDORRA",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "es",
+"n": "SPAIN",
+"frase": "a11",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+2
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a7",
+0
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a11",
+"cierra": "a12",
+"escapa": "a13",
+"preg": "a14"
+}
+},
+"s4tr": {
+"cod": "tr",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *TURKEY?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "in",
+"n": "INDIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "br",
+"n": "BRAZIL",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "gr",
+"n": "GREECE",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "bg",
+"n": "BULGARIA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "ge",
+"n": "GEORGIA",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "am",
+"n": "ARMENIA",
+"frase": "a6",
+"palabra": 5
+},
+{
+"c": "az",
+"n": "AZERBAIJAN",
+"frase": "a6",
+"palabra": 6
+},
+{
+"c": "iq",
+"n": "IRAQ",
+"frase": "a6",
+"palabra": 7
+},
+{
+"c": "lu",
+"n": "LUXEMBOURG",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "sy",
+"n": "SYRIA",
+"frase": "a11",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+2
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a7",
+0
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a11",
+"cierra": "a12",
+"escapa": "a13",
+"preg": "a14"
+}
+},
+"s4pk": {
+"cod": "pk",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *PAKISTAN?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "au",
+"n": "AUSTRALIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "id",
+"n": "INDONESIA",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "af",
+"n": "AFGHANISTAN",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "ir",
+"n": "IRAN",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "tr",
+"n": "TURKEY",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "sg",
+"n": "SINGAPORE",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "lk",
+"n": "SRI LANKA",
+"frase": "a10",
+"palabra": 2
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+2
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a6",
+3
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4gb": {
+"cod": "gb",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *THE UK?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "in",
+"n": "INDIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "mx",
+"n": "MEXICO",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "ie",
+"n": "IRELAND",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "fr",
+"n": "FRANCE",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "nl",
+"n": "NETHERLANDS",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "be",
+"n": "BELGIUM",
+"frase": "a6",
+"palabra": 5
+},
+{
+"c": "de",
+"n": "GERMANY",
+"frase": "a6",
+"palabra": 6
+},
+{
+"c": "dk",
+"n": "DENMARK",
+"frase": "a6",
+"palabra": 7
+},
+{
+"c": "lu",
+"n": "LUXEMBOURG",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "is",
+"n": "ICELAND",
+"frase": "a11",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+2
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a7",
+0
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a11",
+"cierra": "a12",
+"escapa": "a13",
+"preg": "a14"
+}
+},
+"s4ca": {
+"cod": "ca",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *CANADA?*",
+"pide": "WHO IS NEXT? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "us",
+"n": "USA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "ru",
+"n": "RUSSIA",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "us",
+"n": "USA",
+"frase": "a4",
+"palabra": 1
+}
+],
+[
+{
+"c": "ru",
+"n": "RUSSIA",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "us",
+"n": "USA",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "mx",
+"n": "MEXICO",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "jm",
+"n": "JAMAICA",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "dk",
+"n": "DENMARK",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+2
+],
+[
+1,
+"a4",
+4
+],
+[
+2,
+"a6",
+5
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4au": {
+"cod": "au",
+"titulo": "HOW MANY COUNTRIES/TO SURROUND *AUSTRALIA?*",
+"pide": "WHO'S NEXT, MATE? 👇",
+"sep": ",",
+"intento": "TRY",
+"cerrado": "CLOSED!",
+"intentos": [
+[
+{
+"c": "nz",
+"n": "NEW ZEALAND",
+"frase": "a2",
+"palabra": 0
+},
+{
+"c": "pg",
+"n": "PAPUA N.G.",
+"frase": "a2",
+"palabra": 2
+},
+{
+"c": "id",
+"n": "INDONESIA",
+"frase": "a2",
+"palabra": 3
+},
+{
+"c": "tl",
+"n": "TIMOR-LESTE",
+"frase": "a2",
+"palabra": 4
+},
+{
+"c": "fj",
+"n": "FIJI",
+"frase": "a2",
+"palabra": 5
+},
+{
+"c": "sb",
+"n": "SOLOMON IS.",
+"frase": "a2",
+"palabra": 6
+},
+{
+"c": "vu",
+"n": "VANUATU",
+"frase": "a2",
+"palabra": 7
+}
+],
+[
+{
+"c": "ru",
+"n": "RUSSIA",
+"frase": "a5",
+"palabra": 0
+},
+{
+"c": "us",
+"n": "USA",
+"frase": "a5",
+"palabra": 1
+}
+],
+[
+{
+"c": "us",
+"n": "USA",
+"frase": "a7",
+"palabra": 0
+},
+{
+"c": "cn",
+"n": "CHINA",
+"frase": "a7",
+"palabra": 2
+},
+{
+"c": "br",
+"n": "BRAZIL",
+"frase": "a7",
+"palabra": 3
+},
+{
+"c": "sg",
+"n": "SINGAPORE",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "nz",
+"n": "NEW ZEALAND",
+"frase": "a11",
+"palabra": 5
+}
+]
+],
+"carteles": [
+[
+0,
+"a3",
+0
+],
+[
+1,
+"a5",
+4
+],
+[
+2,
+"a7",
+4
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a11",
+"cierra": "a12",
+"escapa": "a13",
+"preg": "a14"
+}
+},
+"s4mx": {
+"cod": "mx",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *MÉXICO?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "ru",
+"n": "RUSIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "br",
+"n": "BRASIL",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "ca",
+"n": "CANADÁ",
+"frase": "a4",
+"palabra": 1
+}
+],
+[
+{
+"c": "us",
+"n": "EE. UU.",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "gt",
+"n": "GUATEMALA",
+"frase": "a6",
+"palabra": 5
+},
+{
+"c": "bz",
+"n": "BELICE",
+"frase": "a6",
+"palabra": 6
+},
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a6",
+"palabra": 7
+},
+{
+"c": "pe",
+"n": "PERÚ",
+"frase": "a6",
+"palabra": 8
+},
+{
+"c": "gd",
+"n": "GRANADA",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "hn",
+"n": "HONDURAS",
+"frase": "a11",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+3
+],
+[
+2,
+"a7",
+0
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a11",
+"cierra": "a12",
+"escapa": "a13",
+"preg": "a14"
+}
+},
+"s4gt": {
+"cod": "gt",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *GUATEMALA?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "it",
+"n": "ITALIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "bz",
+"n": "BELICE",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "hn",
+"n": "HONDURAS",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "sv",
+"n": "EL SALVADOR",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "jm",
+"n": "JAMAICA",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "mx",
+"n": "MÉXICO",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a6",
+6
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4hn": {
+"cod": "hn",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *HONDURAS?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "es",
+"n": "ESPAÑA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "th",
+"n": "TAILANDIA",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "gt",
+"n": "GUATEMALA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "sv",
+"n": "EL SALVADOR",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "ni",
+"n": "NICARAGUA",
+"frase": "a6",
+"palabra": 6
+},
+{
+"c": "bz",
+"n": "BELICE",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "cr",
+"n": "COSTA RICA",
+"frase": "a10",
+"palabra": 3
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a6",
+7
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4sv": {
+"cod": "sv",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *EL SALVADOR?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "pt",
+"n": "PORTUGAL",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "pl",
+"n": "POLONIA",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "gt",
+"n": "GUATEMALA",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "ag",
+"n": "ANTIGUA Y B.",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "hn",
+"n": "HONDURAS",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+2
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a6",
+3
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4ni": {
+"cod": "ni",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *NICARAGUA?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "it",
+"n": "ITALIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "vn",
+"n": "VIETNAM",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "hn",
+"n": "HONDURAS",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "cr",
+"n": "COSTA RICA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "sv",
+"n": "EL SALVADOR",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "pa",
+"n": "PANAMÁ",
+"frase": "a10",
+"palabra": 3
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a6",
+6
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4cr": {
+"cod": "cr",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *COSTA RICA?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "fr",
+"n": "FRANCIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "cu",
+"n": "CUBA",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "ni",
+"n": "NICARAGUA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "pa",
+"n": "PANAMÁ",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "bb",
+"n": "BARBADOS",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "hn",
+"n": "HONDURAS",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a6",
+6
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4pa": {
+"cod": "pa",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *PANAMÁ?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "tr",
+"n": "TURQUÍA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "no",
+"n": "NORUEGA",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "cr",
+"n": "COSTA RICA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a6",
+"palabra": 5
+},
+{
+"c": "mc",
+"n": "MÓNACO",
+"frase": "a10",
+"palabra": 0
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a7",
+0
+]
+],
+"mom": {
+"zoom": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4cu": {
+"cod": "cu",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *CUBA?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "jp",
+"n": "JAPÓN",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "es",
+"n": "ESPAÑA",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a4",
+"palabra": 1
+}
+],
+[
+{
+"c": "ht",
+"n": "HAITÍ",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "do",
+"n": "R. DOMINICANA",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "jm",
+"n": "JAMAICA",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "bs",
+"n": "BAHAMAS",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "cr",
+"n": "COSTA RICA",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "bz",
+"n": "BELICE",
+"frase": "a6",
+"palabra": 6
+},
+{
+"c": "bb",
+"n": "BARBADOS",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "mx",
+"n": "MÉXICO",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+5
+],
+[
+1,
+"a4",
+3
+],
+[
+2,
+"a7",
+0
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4do": {
+"cod": "do",
+"titulo": "¿CUÁNTOS PAÍSES PARA RODEAR/*REP. DOMINICANA?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "de",
+"n": "ALEMANIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "gb",
+"n": "REINO UNIDO",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "ht",
+"n": "HAITÍ",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "bs",
+"n": "BAHAMAS",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "bb",
+"n": "BARBADOS",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "jm",
+"n": "JAMAICA",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+2
+],
+[
+2,
+"a6",
+6
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4co": {
+"cod": "co",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *COLOMBIA?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "id",
+"n": "INDONESIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "es",
+"n": "ESPAÑA",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "cn",
+"n": "CHINA",
+"frase": "a4",
+"palabra": 1
+}
+],
+[
+{
+"c": "pa",
+"n": "PANAMÁ",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "ec",
+"n": "ECUADOR",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "ve",
+"n": "VENEZUELA",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "pe",
+"n": "PERÚ",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "cr",
+"n": "COSTA RICA",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "br",
+"n": "BRASIL",
+"frase": "a10",
+"palabra": 3
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+4
+],
+[
+1,
+"a4",
+3
+],
+[
+2,
+"a6",
+4
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4ve": {
+"cod": "ve",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *VENEZUELA?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "ar",
+"n": "ARGENTINA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "cn",
+"n": "CHINA",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "gy",
+"n": "GUYANA",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "tt",
+"n": "TRINIDAD",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "cu",
+"n": "CUBA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "do",
+"n": "R. DOMINICANA",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "jm",
+"n": "JAMAICA",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "br",
+"n": "BRASIL",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a6",
+6
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4ec": {
+"cod": "ec",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *ECUADOR?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "jp",
+"n": "JAPÓN",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "es",
+"n": "ESPAÑA",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "cu",
+"n": "CUBA",
+"frase": "a4",
+"palabra": 1
+}
+],
+[
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "cr",
+"n": "COSTA RICA",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "pe",
+"n": "PERÚ",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+3
+],
+[
+2,
+"a6",
+5
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4pe": {
+"cod": "pe",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *PERÚ?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "id",
+"n": "INDONESIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "us",
+"n": "EE. UU.",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a4",
+"palabra": 2
+}
+],
+[
+{
+"c": "ec",
+"n": "ECUADOR",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "br",
+"n": "BRASIL",
+"frase": "a10",
+"palabra": 0
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+4
+],
+[
+2,
+"a6",
+5
+]
+],
+"mom": {
+"zoom": "a7",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4bo": {
+"cod": "bo",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *BOLIVIA?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "br",
+"n": "BRASIL",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "us",
+"n": "EE. UU.",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "pe",
+"n": "PERÚ",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "py",
+"n": "PARAGUAY",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "ec",
+"n": "ECUADOR",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "uy",
+"n": "URUGUAY",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "cr",
+"n": "COSTA RICA",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "ar",
+"n": "ARGENTINA",
+"frase": "a10",
+"palabra": 6
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+2
+],
+[
+2,
+"a6",
+5
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4cl": {
+"cod": "cl",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *CHILE?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "ru",
+"n": "RUSIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "ca",
+"n": "CANADÁ",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "br",
+"n": "BRASIL",
+"frase": "a4",
+"palabra": 1
+}
+],
+[
+{
+"c": "pe",
+"n": "PERÚ",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "bo",
+"n": "BOLIVIA",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "ar",
+"n": "ARGENTINA",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "uy",
+"n": "URUGUAY",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "py",
+"n": "PARAGUAY",
+"frase": "a10",
+"palabra": 5
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+2
+],
+[
+1,
+"a4",
+3
+],
+[
+2,
+"a6",
+5
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4ar": {
+"cod": "ar",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *ARGENTINA?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "ru",
+"n": "RUSIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "us",
+"n": "EE. UU.",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "cl",
+"n": "CHILE",
+"frase": "a4",
+"palabra": 2
+}
+],
+[
+{
+"c": "cl",
+"n": "CHILE",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "bo",
+"n": "BOLIVIA",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "py",
+"n": "PARAGUAY",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "uy",
+"n": "URUGUAY",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "ec",
+"n": "ECUADOR",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "br",
+"n": "BRASIL",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+4
+],
+[
+2,
+"a6",
+5
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4uy": {
+"cod": "uy",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *URUGUAY?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "es",
+"n": "ESPAÑA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "tr",
+"n": "TURQUÍA",
+"frase": "a4",
+"palabra": 0
+}
+],
+[
+{
+"c": "py",
+"n": "PARAGUAY",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "cr",
+"n": "COSTA RICA",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "jm",
+"n": "JAMAICA",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "ar",
+"n": "ARGENTINA",
+"frase": "a10",
+"palabra": 5
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+1
+],
+[
+2,
+"a6",
+4
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4py": {
+"cod": "py",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *PARAGUAY?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "jp",
+"n": "JAPÓN",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "fr",
+"n": "FRANCIA",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "jp",
+"n": "JAPÓN",
+"frase": "a4",
+"palabra": 1
+}
+],
+[
+{
+"c": "bo",
+"n": "BOLIVIA",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "uy",
+"n": "URUGUAY",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "ec",
+"n": "ECUADOR",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "jm",
+"n": "JAMAICA",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "ar",
+"n": "ARGENTINA",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+3
+],
+[
+2,
+"a6",
+4
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+},
+"s4bres": {
+"cod": "br",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *BRASIL?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "ru",
+"n": "RUSIA",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "us",
+"n": "EE. UU.",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "cn",
+"n": "CHINA",
+"frase": "a4",
+"palabra": 2
+}
+],
+[
+{
+"c": "uy",
+"n": "URUGUAY",
+"frase": "a6",
+"palabra": 0
+},
+{
+"c": "ar",
+"n": "ARGENTINA",
+"frase": "a6",
+"palabra": 1
+},
+{
+"c": "py",
+"n": "PARAGUAY",
+"frase": "a6",
+"palabra": 2
+},
+{
+"c": "bo",
+"n": "BOLIVIA",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "pe",
+"n": "PERÚ",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "co",
+"n": "COLOMBIA",
+"frase": "a6",
+"palabra": 5
+},
+{
+"c": "ve",
+"n": "VENEZUELA",
+"frase": "a6",
+"palabra": 6
+},
+{
+"c": "gy",
+"n": "GUYANA",
+"frase": "a6",
+"palabra": 7
+},
+{
+"c": "sr",
+"n": "SURINAM",
+"frase": "a6",
+"palabra": 8
+},
+{
+"c": "ec",
+"n": "ECUADOR",
+"frase": "a9",
+"palabra": 0
+},
+{
+"c": "cl",
+"n": "CHILE",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+4
+],
+[
+2,
+"a7",
+0
+]
+],
+"mom": {
+"zoom": "a8",
+"mete": "a9",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+}
+}
+}

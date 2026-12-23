@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién rodea a la República Dominicana?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Alemania lo intenta: ¡setenta y cuatro por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "do",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Muy seria para bailar!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Reino Unido! ¡Noventa y ocho!"
+  },
+  {
+   "id": "a5",
+   "quien": "do",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¡Veinticinco kilómetros! ¡Nada más!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Ahora el Caribe! Haití y Bahamas: ¡noventa y cinco!"
+  },
+  {
+   "id": "a7",
+   "quien": "do",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Se me acerca la fiesta!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Barbados mete el hombro!"
+  },
+  {
+   "id": "a9",
+   "quien": "do",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Veintisiete? ¿Quién los tiene?"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Al ritmo de reggae! ¡Jamaica!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Cuatro países!"
+  },
+  {
+   "id": "a12",
+   "quien": "do",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Dale volumen, que no me voy!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién rodeamos ahora?"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Se puede rodear Costa Rica?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Francia lo intenta: ¡setenta y seis por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "cr",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Tranquilo, mae, sin prisa."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Cuba! ¡Noventa y uno!"
+  },
+  {
+   "id": "a5",
+   "quien": "cr",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Casi, pero pura vida!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Los dos vecinos! Nicaragua y Panamá: ¡noventa y dos!"
+  },
+  {
+   "id": "a7",
+   "quien": "cr",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Faltan ciento cuatro kilómetros!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Barbados pone treinta y dos!"
+  },
+  {
+   "id": "a9",
+   "quien": "cr",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Qué detalle, mae!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y salta por encima... ¡Honduras!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Cuatro países!"
+  },
+  {
+   "id": "a12",
+   "quien": "cr",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Perfecto, así nadie me despierta!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país rodeamos ahora?"
+  }
+ ]
+}

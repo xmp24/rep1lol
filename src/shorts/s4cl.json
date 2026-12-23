@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Cómo se rodea un país tan largo?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Con Rusia: ¡noventa por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "cl",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Soy demasiado largo!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Canadá y Brasil: ¡noventa y nueve!"
+  },
+  {
+   "id": "a5",
+   "quien": "cl",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Ciento doce kilómetros! ¡Uf!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Perú, Bolivia, Argentina y Colombia: ¡noventa y cuatro!"
+  },
+  {
+   "id": "a7",
+   "quien": "cl",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Siempre sobra Chile!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Uruguay se estira todo!"
+  },
+  {
+   "id": "a9",
+   "quien": "cl",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Veinticuatro kilómetros! ¡No!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y aparece de la nada... ¡Paraguay!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Seis países!"
+  },
+  {
+   "id": "a12",
+   "quien": "cl",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Ya, los invito a tomar once!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién rodeamos ahora?"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Es fácil rodear El Salvador?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Portugal prueba: ¡setenta y ocho por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "sv",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Chiquito, pero no tanto!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Polonia! ¡Noventa y cinco!"
+  },
+  {
+   "id": "a5",
+   "quien": "sv",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Te faltó una pupusa!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Guatemala, la vecina! ¡Sesenta y seis!"
+  },
+  {
+   "id": "a7",
+   "quien": "sv",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Sigo viendo el mar."
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Antigua y Barbuda se apunta!"
+  },
+  {
+   "id": "a9",
+   "quien": "sv",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Y ustedes de dónde salieron?"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y el otro vecino... ¡Honduras!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Tres países!"
+  },
+  {
+   "id": "a12",
+   "quien": "sv",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Bueno, al menos me abrazan!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Cuál país sigue?"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién puede rodear a Perú?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Indonesia lo intenta: ¡ochenta y dos por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "pe",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Te faltaron islas!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Estados Unidos y Colombia: ¡noventa y ocho!"
+  },
+  {
+   "id": "a5",
+   "quien": "pe",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Se salvó mi ceviche!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Solo vecinos! Ecuador y Colombia: ¡treinta y cinco!"
+  },
+  {
+   "id": "a7",
+   "quien": "pe",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Uy, qué miedo!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Faltan cuatro mil cuarenta y siete kilómetros..."
+  },
+  {
+   "id": "a9",
+   "quien": "pe",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Nadie mide eso. ¿O sí?"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Brasil! ¡Cuatro mil cuarenta y nueve!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Por dos kilómetros!"
+  },
+  {
+   "id": "a12",
+   "quien": "pe",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡No puede ser tan exacto!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién medimos ahora?"
+  }
+ ]
+}

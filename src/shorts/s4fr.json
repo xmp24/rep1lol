@@ -1,0 +1,102 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Can anybody surround France?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "India stretches... eighty-nine percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "fr",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Pff. Not even close."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Mexico! Ninety-seven!"
+  },
+  {
+   "id": "a5",
+   "quien": "fr",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Hmm. Not bad. Next!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The neighbors! Belgium, Luxembourg, Germany, Switzerland, Italy!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Eighty-one percent!"
+  },
+  {
+   "id": "a8",
+   "quien": "fr",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Still time for a croissant!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Tiny Andorra climbs down!"
+  },
+  {
+   "id": "a10",
+   "quien": "fr",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Aww, so cute."
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And over the Pyrenees... Spain!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Closed! Seven neighbors!"
+  },
+  {
+   "id": "a13",
+   "quien": "fr",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "At least leave me the cheese!"
+  },
+  {
+   "id": "a14",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should be next?"
+  }
+ ]
+}

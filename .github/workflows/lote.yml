@@ -14,6 +14,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: {node-version: 22, cache: npm}
       - run: npm ci --no-audit --no-fund
+      - run: pip install -q numpy pillow && N=4 python3 geo/mapas.py geo src/shorts public/shorts $(python3 -c "import json;print(' '.join({x[2:].replace('bres','br') for x in json.load(open('tools/lote.json')) if x[:2]=='s4'}) or 'nada')")
       - run: npx remotion bundle src/index-hw.ts --out-dir=build && tar -cf bundle.tar build
       - uses: actions/upload-artifact@v4
         with: {name: bundle, path: bundle.tar, retention-days: 1, compression-level: 0}
