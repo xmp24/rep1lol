@@ -571,10 +571,10 @@ const Bubble: React.FC<{f: number}> = ({f}) => {
   const cpl = (wB - 56) / (fs * 0.52); const nl = Math.max(1, Math.ceil(l.text.length / cpl)); const hB = nl * fs * 1.22 + 84;
   const shout = ['angry', 'furious', 'shock'].includes(l.o.expr || l.o.emo || '') || /!!|!$/.test(l.text) && ((l as any).tag === 'shouting');
   let bx: number, by: number, tx: number, ty: number;
-  if (P.card) { bx = P.cx - 240 - wB; by = clamp(P.cy - 150, 150, 1000 - hB); tx = P.cx - 236; ty = by + hB * 0.62; }
+  if (P.card) { bx = P.cx - 240 - wB; by = CFG.hosp ? Math.max(150, 500 - hB) : clamp(P.cy - 150, 150, 1000 - hB); tx = P.cx - 236; ty = by + hB * 0.62; }
   else {
     const rulesS = SCENES.some((s) => s.type === 'rules' && f >= s.start && f < s.end); const crowdS = crowdScene && f >= crowdScene.start; const cardUp = WINS.some((w) => f >= w.a && f < w.b + 34); const right = l.spk === HOST && cardUp ? false : l.spk === 'SM' && !crowdS ? true : px < 1000; bx = right ? px + pr * 0.25 : px - pr * 0.25 - wB; bx = clamp(bx, 30, 1890 - wB);
-    by = clamp(py - pr * 1.25 - hB - 40, 170, 1040 - hB); if (crowdS) by = Math.min(by, 590 - hB); if (rulesS) { bx = 40; by = clamp(py - pr * 1.25 - hB - 40, 190, 1040 - hB); } tx = px + (right ? 0.25 : -0.25) * pr; ty = py - pr * 1.0;
+    by = clamp(py - pr * 1.25 - hB - 40, 170, 1040 - hB); if (crowdS) by = Math.min(by, 590 - hB); if (rulesS) { bx = 40; by = clamp(py - pr * 1.25 - hB - 40, 190, 1040 - hB); } if (CFG.hosp && l.spk !== HOST && l.spk !== 'ALL' && !crowdS && px > 1000) { bx = clamp(px - wB * 0.42, 900, 1890 - wB); } tx = px + (right ? 0.25 : -0.25) * pr; ty = py - pr * 1.0;
   }
   const ax = clamp(tx, bx + 50, bx + wB - 50), ay = by + hB - 6;
   const col = l.spk === HOST ? '#fff8d6' : '#ffffff';
@@ -1325,10 +1325,10 @@ const ChatScene: React.FC<{s: any; f: number}> = ({s, f}) => {
   return <AbsoluteFill style={{overflow: 'hidden', background: '#0b1230'}}>
     <AbsoluteFill style={{transform: `scale(${1.1 + k * 0.00008})`, filter: 'blur(6px) brightness(.62)'}}><Img src={staticFile(BGS.night)} style={{position: 'absolute', width: W, height: H}} /></AbsoluteFill>{night}
     <Motes f={f} n={24} col="#9fd3ff" y0={100} y1={1000} sz={5} up={0.4} />
-    <div style={{position: 'absolute', left: 860, top: lerp(1150, 60, eOut(k / 30)), width: 860, height: 970, transform: `rotate(${1 + Math.sin(f * 0.02) * 0.6}deg) scale(${1 + zT})`, transformOrigin: '50% 90%', background: '#1b1430', borderRadius: 70, border: `8px solid ${INK}`, boxShadow: '0 0 120px rgba(150,200,255,.35)', padding: 26, boxSizing: 'border-box'}}>
+    <div style={{position: 'absolute', left: 1050, top: lerp(1150, 60, eOut(k / 30)), width: 820, height: 970, transform: `rotate(${1 + Math.sin(f * 0.02) * 0.6}deg) scale(${1 + zT})`, transformOrigin: '50% 90%', background: '#1b1430', borderRadius: 70, border: `8px solid ${INK}`, boxShadow: '0 0 120px rgba(150,200,255,.35)', padding: 26, boxSizing: 'border-box'}}>
       <div style={{position: 'relative', width: '100%', height: '100%', borderRadius: 46, overflow: 'hidden', background: '#e8eef7'}}>
         <div style={{position: 'absolute', left: 34, right: 34, top: 118 - scr}}>
-          {hasPhoto && <div style={{height: 320, marginBottom: 10, borderRadius: 24, border: `5px solid ${INK}`, overflow: 'hidden', position: 'relative'}}><Img src={staticFile(C.photo)} style={{position: 'absolute', width: 820, height: 461, left: -30, top: -120}} /><div style={{position: 'absolute', left: 300, top: 110}}><Ball c={HOST} r={56} e="proud" t={0} look={0} /></div><div style={{position: 'absolute', right: 18, bottom: 14, padding: '4px 18px', borderRadius: 20, background: '#fff', border: `4px solid ${INK}`, fontFamily: 'Lilita, NoteEL, NoteJP', fontSize: 34, color: '#e63946'}}>♥ 2,000,000</div></div>}
+          {hasPhoto && <div style={{height: 320, marginBottom: 10, borderRadius: 24, border: `5px solid ${INK}`, overflow: 'hidden', position: 'relative'}}><Img src={staticFile(C.photo)} style={{position: 'absolute', width: 820, height: 461, left: -30, top: -120}} /><div style={{position: 'absolute', left: 270, top: 110}}><Ball c={HOST} r={56} e="proud" t={0} look={0} /></div><div style={{position: 'absolute', right: 18, bottom: 14, padding: '4px 18px', borderRadius: 20, background: '#fff', border: `4px solid ${INK}`, fontFamily: 'Lilita, NoteEL, NoteJP', fontSize: 34, color: '#e63946'}}>♥ 2,000,000</div></div>}
           {msgs.map(([w, t], i) => bub(i, w, t, !composing && i === cur ? 1 : 0))}{(C.replies as string[][]).map(([w, t], i) => bub('r' + i, w, t, 0))}
         </div>
         <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 104, background: '#2a9d8f', borderBottom: `6px solid ${INK}`, padding: '12px 40px', boxSizing: 'border-box'}}><div style={{fontFamily: 'Lilita, NoteEL, NoteJP', fontSize: 42, color: '#fff'}}>{C.title}</div><div style={{fontFamily: 'Fredoka, NoteEL, NoteJP', fontWeight: 600, fontSize: 24, color: '#d8fff6'}}>{C.sub}</div></div>
@@ -1339,8 +1339,7 @@ const ChatScene: React.FC<{s: any; f: number}> = ({s, f}) => {
       </div>
     </div>
     {(() => { XT.f = f; XT.ox = 0; XT.oy = 0; XT.tx = 0; XT.ty = 0; XT.z = 1; return null; })()}
-    <Char a={{c: HOST, x: 440, y: 800, r: 185, e, look: 1.1, lookY: -0.1}} f={f} ex={{acc: HACC}} />
-    <div style={{position: 'absolute', left: 240, top: 600, width: 620, height: 460, background: 'radial-gradient(ellipse at 80% 40%, rgba(170,215,255,.22), rgba(170,215,255,0) 65%)', mixBlendMode: 'screen'}} />
+    <Char a={{c: HOST, x: 500, y: 800, r: 185, e, look: 1.1, lookY: -0.1}} f={f} ex={{acc: HACC}} />
     <Bubble f={f} />
   </AbsoluteFill>;
 };
