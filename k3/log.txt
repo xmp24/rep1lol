@@ -1,0 +1,12 @@
+frames p50 144
+frames p50b 166
+frames p50b 168
+frames p50b 166
+frames p51 152
+frames p50b 168
+frames p51 152
+frames p51 152
+frames p51 154
+p50 144
+p50b 668
+p51 610
