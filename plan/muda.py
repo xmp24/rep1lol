@@ -9,21 +9,21 @@ URL=dict(M_es_b=u+'e1ad34802f724bf2ba9093411ac31ee2.mp3',M_ar_b=u+'3ddba238103f4
 M={}
 M['M_es']=dict(k='es',nom='ESPAÑA',tit=['¿Y SI','SE MUDA A','LATINOAMÉRICA?'],n='Spain',caja=[-10,5,35.9,44],o=[-3.6,40.2],d=[-79.3,14.2],C=[-42,28],zo=2.35,zd=2.3,cae='l5',pum='¡PLOF!',pide='¿Quién se muda ahora?',
  via=[['l3',.35,-13,35],['l4',.5,-21,28.8]],patO=1500,patD=1900,ppD=.8,
- bolas=dict(pt=[-8.3,39.7],fr=[1.8,46],ad=[1.6,42.55],ma=[-6,33],ic=[-15.6,27.6],jm=[-77.2,18.3],ni=[-85.3,12.9],hn=[-86.6,15],co=[-74.6,7.4],pa=[-81,8.3],cr=[-84.2,9.9],cu=[-78.6,21.9],ht=[-72.6,19],ve=[-68.5,8.5],mx=[-90,19.6]),
+ bolas=dict(pt=[-8.3,39.7],fr=[1.8,46],ad=[1.6,42.55],ma=[-6,30.4],ic=[-15.6,27.6],jm=[-77.2,18.3],ni=[-85.3,12.9],hn=[-86.6,15],co=[-74,5.3],pa=[-81,8.3],cr=[-84.2,9.9],cu=[-78.6,21.9],ht=[-72.6,19],ve=[-68.5,8.5],mx=[-90,19.6]),
  ar=dict(id='ar',l='l11',junto=[-74.2,12.4]),gritos=dict(jm='¿QUÉ ES ESO?',ni='¡CUIDADO!',cu='¡OYE!',co='¿¡QUÉ!?',pa='¡AY!'),
  L=[('b1','es','grito',0,'¡Venga, me mudo a Latinoamérica!','O',{}),('b2','na','',.05,'España entera se arranca y cruza el Atlántico.','sigue',dict(dato=dict(k='es',n='7.800 km',pie='de mudanza en línea recta'))),
  ('b3','pt','miedo',.05,'Espera... ¿ahora soy una isla?',[-5.6,40.4,2.25,34],dict(dato=dict(k='pt',n='1.224 km',pie='tenía su única frontera, y era con España'),g=G('beach-with-umbrella','flota',q=4,s=120),mar=[-2.9,39.6])),
  ('b4','ic','grito',.05,'¡Oye! ¡Que nos dejan aquí!',[-16.4,28.6,2.2,30],dict(g=G('luggage','salta',q=0,acc='luggage'),mar=[-18,29.5])),
  ('b5','na','',.05,'Y cabe justa entre Nicaragua y Jamaica.',[-79.3,14.6,2.05,26],dict(dato=dict(k='es',n='505.370 km²',pie='a tamaño real en el Caribe'))),
- ('b6','co','duda',.15,'Parce, ¿quién pidió una península?',[-76.2,10.6,2.5,34],dict(g=G('eyes','orbita',q=0,acc='telescope'),mar=[-77,11])),
+ ('b6','co','duda',.15,'Parce, ¿quién pidió una península?',[-75.6,8.6,2.4,34],dict(g=G('eyes','orbita',q=0,acc='telescope'),mar=[-77,9])),
  ('b7','na','',.05,'Noveno en tamaño, cuarto en población y tercero en dinero.',[-79.3,14.8,2.15,24],dict(puestos=[['9.º','en tamaño','4'],['4.º','en población','7'],['3.º','en economía','10']],pp='Entre los países latinoamericanos')),
  ('b8','na','',.05,'Con seis horas menos, su cena cae a las cuatro de la tarde.',[-79.3,14.4,2.45,30],dict(reloj=['22:00','16:00'],pp='6 horas menos: de UTC+1 a UTC-5')),
  ('b9','es','enfado',.05,'¿Cenar con sol? Ni hablar.','B',dict(g=G('shallow-pan-of-food','orbita',q=3,s=130,amb='calor',acc='sunglasses'))),
- ('b10','cu','risa',.05,'Tranquilo, el huracán te baja la persiana.',[-78.8,19.7,2.35,34],dict(dato=dict(k='cu',n='Junio-noviembre',pie='temporada de huracanes en el Caribe'),g=G('cyclone','crece',s=130,amb='lluvia'),mar=[-81.5,17.6])),
+ ('b10','cu','risa',.05,'Tranquilo, el huracán te baja la persiana.',[-78.8,19.7,2.35,34],dict(dato=dict(k='cu',n='Jun - nov',pie='temporada de huracanes en el Caribe'),g=G('cyclone','crece',s=130,amb='lluvia'),mar=[-82.6,20])),
  ('a6','ar','chulo',.05,'Cuatro Eurocopas, ¿no? Acá empezás de cero.','J',dict(dato=dict(k='es',n='4 a 0',pie='Eurocopas ganadas y Copas América'),g=G('trophy','malabar',q=4,s=120))),
- ('b11','es','feliz',.05,'Vale... digo, ¡dale!','B',dict(g=G('maracas','orbita',q=4,s=120,gorro='')) ),('b12','na','',.05,'¿Qué país debería mudarse después?',[-79.3,14.9,1.95,24],{})])
-M['M_ar']=dict(k='ar',nom='ARGENTINA',tit=['¿Y SI','SE MUDA A','EUROPA?'],n='Argentina',caja=[-74,-53.5,-55.5,-21.5],o=[-65,-37],d=[14,50],C=[-27,6],zo=.92,zd=.84,cae='l5',pum='¡CRASH!',pide='¿Quién se muda ahora?',
- via=[['l3',.4,-47,-22],['l3',1,-36,-5],['l4',.3,-8,34]],patO=3000,patD=3300,ppD=.68,
+ ('b11','es','feliz',.05,'Vale... digo, ¡dale!',[-77.2,13.8,2.2,30],dict(g=G('maracas','orbita',q=4,s=120,gorro='')) ),('b12','na','',.05,'¿Qué país debería mudarse después?',[-79.3,14.9,1.95,24],{})])
+M['M_ar']=dict(k='ar',nom='ARGENTINA',tit=['¿Y SI','SE MUDA A','EUROPA?'],n='Argentina',caja=[-74,-53.5,-55.5,-21.5],o=[-65,-37],d=[14,50],C=[-24,16],zo=.92,zd=.84,cae='l5',pum='¡CRASH!',pide='¿Quién se muda ahora?',
+ via=[['l3',.4,-47,-22],['l3',1,-36,-5],['l4',.35,-22,20],['l4',.95,-5,38]],patO=3000,patD=3300,ppD=.68,
  bolas=dict(cl=[-72.6,-34.5],uy=[-55.8,-32.8],br=[-51,-23],py=[-58.3,-23],bo=[-65,-18.5],de=[10,51.2],es=[-3.8,40.2],it=[15.8,41.3],fr=[2.2,47],gb=[-1.5,52.8],pt=[-8.2,39.6],ro=[25.3,45.8],ru=[38,55.5],se=[17.5,65]),
  huyen=dict(de=[3.2,52.6],pl=[27.5,52.8],cz=[-1.5,55.4],at=[4.6,44.6],ch=[0.4,43.6],sk=[25.2,48.3],dk=[0.8,58]),sale=dict(de=[10,51.2],pl=[19.4,52],cz=[15.3,49.8],at=[14.3,47.6],ch=[8.2,46.8],sk=[19.6,48.7],dk=[9.4,56]),
  gritos=dict(gb='OH DEAR!',fr='MAIS NON!',ro='¿QUÉ?!',ru='HM.'),
@@ -37,14 +37,16 @@ M['M_ar']=dict(k='ar',nom='ARGENTINA',tit=['¿Y SI','SE MUDA A','EUROPA?'],n='Ar
  ('a3','ar','risa',.05,'¿Navidad con nieve? Yo llevo la pileta igual.','B',dict(g=G('ring-buoy','orbita',i2='snowflake',q=6,s=110,amb='frio',acc='tropical-drink'))),
 ('b10','es','duda',.05,'Una cosa. ¿A qué hora se cena?',[0.8,43,2.05,34],dict(g=G('fork-and-knife-with-plate','orbita',q=3,s=130))),
  ('a4','ar','feliz',.05,'A las diez, ¿no?','J',dict(reloj2='22:00')),('a5','ar','risa',.05,'¡Hermano!','J',dict(abrazo=1)),('b11','na','',.05,'¿Quién debería mudarse después?',[13,50.5,.84,14],{})])
-M['M_ar']['ar']=dict(id='es',l='l10',junto=[6.5,43.6])
+M['M_ar']['ar']=dict(id='es',l='l10',junto=[2.5,43.4])
 ARG=['¡Che, me mudo a Europa!','Perdón, no entro. Córranse un poquito.','¿Navidad con nieve? Yo llevo la pileta igual.','A las diez, ¿no?','¡Hermano!','Cuatro Eurocopas, ¿no? Acá empezás de cero.']
+# frases grabadas en la toma pero quitadas del montaje (hacen falta para alinear)
+FUERA=[('b3','Bo... ¿y ahora quién trae la carne?'),('b7','Segundo de Europa en tamaño, solo detrás de Rusia.'),('b9','Dieciséis Copas América... y cero Eurocopas.')]
 if __name__=='__main__':
     os.makedirs(W+'plan/guiones',exist_ok=True);f=W+'plan/voces.json';v=json.load(open(f));v.update(URL);json.dump(v,open(f,'w'),indent=1);J=lambda p,o:json.dump(o,open(p,'w'),ensure_ascii=False)
     ms=lambda T:{'msgs':[dict(id=i,quien='na',cara='neutral',antes=.1,texto=t) for i,t in T]}
     J(R+'M_arg.json',ms([(f'a{i+1}',t) for i,t in enumerate(ARG)]));ic=set();fl=set()
     for K,p in M.items():
-        J(R+K+'_b.json',ms([(l[0],l[4]) for l in p['L'] if l[0][0]=='b']));L=[];E=[];O=[]
+        J(R+K+'_b.json',ms(sorted([(l[0],l[4]) for l in p['L'] if l[0][0]=='b']+(FUERA if K=='M_ar' else []),key=lambda x:int(x[0][1:]))));L=[];E=[];O=[]
         for i,l in enumerate(p['L'],1):
             assert l[0][0]=='b' or ARG[int(l[0][1:])-1]==l[4];L.append(dict(id=f'l{i}',quien=l[1],cara=l[2] or 'neutral',antes=l[3],texto=l[4]));O.append([f'l{i}',('M_arg' if l[0][0]=='a' else K+'_b'),l[0]]);E.append(dict(l=f'l{i}',id=None if l[1]=='na' else l[1],cam=l[5],**l[6]))
             g=l[6].get('g',{});ic|={g[x] for x in('i','i2','acc','gorro') if g.get(x)}
