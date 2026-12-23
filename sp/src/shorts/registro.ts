@@ -2,6 +2,9 @@
 import {desaparece} from './N1';
 import {desapareceG} from './N1g';
 import {regresan} from './N2';
+import {muda} from './Muda';
+import SMar from './M_ar.json'; import DMar from './M_ar_dur.json'; import PMar from './M_ar_pal.json'; import GMar from './M_ar_geo.json'; import CMar from './M_ar_cfg.json';
+import SMes from './M_es.json'; import DMes from './M_es_dur.json'; import PMes from './M_es_pal.json'; import GMes from './M_es_geo.json'; import CMes from './M_es_cfg.json';
 import SN1ar from './N1_ar.json'; import DN1ar from './N1_ar_dur.json'; import PN1ar from './N1_ar_pal.json'; import GN1ar from './N1_ar_geo.json'; import CN1ar from './N1_ar_cfg.json';
 import SN1au from './N1_au.json'; import DN1au from './N1_au_dur.json'; import PN1au from './N1_au_pal.json'; import GN1au from './N1_au_geo.json'; import CN1au from './N1_au_cfg.json';
 import SN1bo from './N1_bo.json'; import DN1bo from './N1_bo_dur.json'; import PN1bo from './N1_bo_pal.json'; import GN1bo from './N1_bo_geo.json'; import CN1bo from './N1_bo_cfg.json';
@@ -36,6 +39,8 @@ import SN1uy from './N1_uy.json'; import DN1uy from './N1_uy_dur.json'; import P
 import SN1ve from './N1_ve.json'; import DN1ve from './N1_ve_dur.json'; import PN1ve from './N1_ve_pal.json'; import GN1ve from './N1_ve_geo.json'; import CN1ve from './N1_ve_cfg.json';
 import SN2us from './N2_us.json'; import DN2us from './N2_us_dur.json'; import PN2us from './N2_us_pal.json'; import GN2us from './N2_us_geo.json'; import CN2us from './n2_us_cfg.json';
 export const CORTOS: Record<string, {Comp: React.FC; DUR: number}> = {
+  'M-ar': muda('M_ar', CMar, SMar, DMar, PMar, GMar),
+  'M-es': muda('M_es', CMes, SMes, DMes, PMes, GMes),
   'N1-ar': desapareceG('N1_ar', CN1ar, SN1ar, DN1ar, PN1ar, GN1ar),
   'N1-au': desapareceG('N1_au', CN1au, SN1au, DN1au, PN1au, GN1au),
   'N1-bo': desapareceG('N1_bo', CN1bo, SN1bo, DN1bo, PN1bo, GN1bo),

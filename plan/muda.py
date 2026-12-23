@@ -22,25 +22,22 @@ M['M_es']=dict(k='es',nom='ESPAÑA',tit=['¿Y SI','SE MUDA A','LATINOAMÉRICA?']
  ('b10','cu','risa',.05,'Tranquilo, el huracán te baja la persiana.',[-78.8,19.7,2.35,34],dict(dato=dict(k='cu',n='Junio-noviembre',pie='temporada de huracanes en el Caribe'),g=G('cyclone','crece',s=130,amb='lluvia'),mar=[-81.5,17.6])),
  ('a6','ar','chulo',.05,'Cuatro Eurocopas, ¿no? Acá empezás de cero.','J',dict(dato=dict(k='es',n='4 a 0',pie='Eurocopas ganadas y Copas América'),g=G('trophy','malabar',q=4,s=120))),
  ('b11','es','feliz',.05,'Vale... digo, ¡dale!','B',dict(g=G('maracas','orbita',q=4,s=120,gorro='')) ),('b12','na','',.05,'¿Qué país debería mudarse después?',[-79.3,14.9,1.95,24],{})])
-M['M_ar']=dict(k='ar',nom='ARGENTINA',tit=['¿Y SI','SE MUDA A','EUROPA?'],n='Argentina',caja=[-74,-53.5,-55.5,-21.5],o=[-65,-37],d=[14,50],C=[-27,6],zo=.92,zd=.84,cae='l6',pum='¡CRASH!',pide='¿Quién se muda ahora?',
- via=[['l3',.4,-47,-22],['l4',.5,-33,0],['l5',.3,-3,37]],patO=3000,patD=3300,ppD=.68,
+M['M_ar']=dict(k='ar',nom='ARGENTINA',tit=['¿Y SI','SE MUDA A','EUROPA?'],n='Argentina',caja=[-74,-53.5,-55.5,-21.5],o=[-65,-37],d=[14,50],C=[-27,6],zo=.92,zd=.84,cae='l5',pum='¡CRASH!',pide='¿Quién se muda ahora?',
+ via=[['l3',.4,-47,-22],['l3',1,-36,-5],['l4',.3,-8,34]],patO=3000,patD=3300,ppD=.68,
  bolas=dict(cl=[-72.6,-34.5],uy=[-55.8,-32.8],br=[-51,-23],py=[-58.3,-23],bo=[-65,-18.5],de=[10,51.2],es=[-3.8,40.2],it=[15.8,41.3],fr=[2.2,47],gb=[-1.5,52.8],pt=[-8.2,39.6],ro=[25.3,45.8],ru=[38,55.5],se=[17.5,65]),
  huyen=dict(de=[3.2,52.6],pl=[27.5,52.8],cz=[-1.5,55.4],at=[4.6,44.6],ch=[0.4,43.6],sk=[25.2,48.3],dk=[0.8,58]),sale=dict(de=[10,51.2],pl=[19.4,52],cz=[15.3,49.8],at=[14.3,47.6],ch=[8.2,46.8],sk=[19.6,48.7],dk=[9.4,56]),
  gritos=dict(gb='OH DEAR!',fr='MAIS NON!',ro='¿QUÉ?!',ru='HM.'),
  L=[('a1','ar','grito',0,'¡Che, me mudo a Europa!','O',{}),('b1','na','',.05,'Tres mil seiscientos kilómetros de país, volando.','sigue',dict(dato=dict(k='ar',n='3.600 km',pie='de punta a punta, a tamaño real'))),
  ('b2','cl','duda',.05,'Oye, ¿y la mitad de mis montañas?',[-70.2,-34.2,1.75,36],dict(dato=dict(k='cl',n='6.691 km',pie='de frontera que ahora es costa'),g=G('snow-capped-mountain','flota',q=4,s=150),mar=[-67.4,-35.4])),
- ('b3','uy','triste',.05,'Bo... ¿y ahora quién trae la carne?',[-58,-33,1.95,34],dict(g=G('cut-of-meat','globo',i2='meat-on-bone',q=5,s=140,acc='mate'),mar=[-60.6,-33.5])),
- ('b4','de','grito',.05,'Nein, nein. ¡Eso aquí no cabe!',[9.6,50.2,1.45,30],dict(sombra=1)),
+('b4','de','grito',.05,'Nein, nein. ¡Eso aquí no cabe!',[9.6,50.2,1.45,30],dict(sombra=1)),
  ('a2','ar','nervioso',.1,'Perdón, no entro. Córranse un poquito.',[14,49.5,.8,14],{}),
- ('b5','na','',.05,'Tapa siete países enteros, de Dinamarca a Suiza.',[14,50.5,.82,14],dict(flags=['de','pl','at','cz','sk','dk','ch'],pp='tapados enteros, y toca muchos más')),
+ ('b5','na','',.05,'Tapa siete países enteros, de Dinamarca a Suiza.',[14,50.5,.82,14],dict(flags=['de','pl','at','cz','sk','dk','ch'],pp='tapados casi al completo (95 % o más)')),
  ('b6','it','triste',.05,'Perdona, ¿has visto mi casa?',[14.6,42.4,1.8,34],dict(dato=dict(k='it',n='65%',pie='de Italia queda debajo'),g=G('house','cae',q=5,s=120),mar=[18.6,39.6])),
- ('b7','na','',.05,'Segundo de Europa en tamaño, solo detrás de Rusia.',[19,51,.8,14],dict(puestos=[['1.º','Rusia','ru'],['2.º','Argentina','ar'],['3.º','Francia','fr']],pp='Países con territorio en Europa, por superficie')),
- ('b8','na','',.05,'Y el Aconcagua deja al Elbrus en ridículo.',[10.5,54.5,1.2,34],dict(dato=dict(k='ar',n='6.962 m',pie='contra los 5.642 m del Elbrus, el techo europeo'),picos=1)),
+('b8','na','',.05,'Y el Aconcagua deja al Elbrus en ridículo.',[10.5,54.5,1.2,34],dict(dato=dict(k='ar',n='6.962 m',pie='contra los 5.642 m del Elbrus, el techo europeo'),picos=1)),
  ('a3','ar','risa',.05,'¿Navidad con nieve? Yo llevo la pileta igual.','B',dict(g=G('ring-buoy','orbita',i2='snowflake',q=6,s=110,amb='frio',acc='tropical-drink'))),
- ('b9','es','chulo',.05,'Dieciséis Copas América... y cero Eurocopas.',[-1.2,42.6,1.9,34],dict(dato=dict(k='ar',n='16 a 0',pie='Copas América ganadas y Eurocopas'),g=G('trophy','malabar',q=5,s=120))),
- ('b10','es','duda',.05,'Una cosa. ¿A qué hora se cena?',[0.8,43,2.05,34],dict(g=G('fork-and-knife-with-plate','orbita',q=3,s=130))),
+('b10','es','duda',.05,'Una cosa. ¿A qué hora se cena?',[0.8,43,2.05,34],dict(g=G('fork-and-knife-with-plate','orbita',q=3,s=130))),
  ('a4','ar','feliz',.05,'A las diez, ¿no?','J',dict(reloj2='22:00')),('a5','ar','risa',.05,'¡Hermano!','J',dict(abrazo=1)),('b11','na','',.05,'¿Quién debería mudarse después?',[13,50.5,.84,14],{})])
-M['M_ar']['ar']=dict(id='es',l='l14',junto=[6.5,43.6])
+M['M_ar']['ar']=dict(id='es',l='l10',junto=[6.5,43.6])
 ARG=['¡Che, me mudo a Europa!','Perdón, no entro. Córranse un poquito.','¿Navidad con nieve? Yo llevo la pileta igual.','A las diez, ¿no?','¡Hermano!','Cuatro Eurocopas, ¿no? Acá empezás de cero.']
 if __name__=='__main__':
     os.makedirs(W+'plan/guiones',exist_ok=True);f=W+'plan/voces.json';v=json.load(open(f));v.update(URL);json.dump(v,open(f,'w'),indent=1);J=lambda p,o:json.dump(o,open(p,'w'),ensure_ascii=False)
