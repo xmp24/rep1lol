@@ -1,0 +1,19 @@
+frames p26 114
+frames p26 114
+frames p27 134
+frames p27 134
+frames p27 134
+frames p27 136
+frames p28 142
+frames p28 144
+frames p28 142
+frames p28 144
+frames p28 144
+frames p28b 154
+frames p28b 156
+frames p28b 156
+frames p28b 156
+p26 228
+p27 538
+p28 716
+p28b 622
