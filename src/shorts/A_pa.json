@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "pa",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Ya hice un canal! ¡Ahora, un túnel!"
+  },
+  {
+   "id": "h2",
+   "quien": "cr",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿Un túnel? ¿Y a dónde, mae?"
+  },
+  {
+   "id": "a1",
+   "quien": "pa",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Chuleta, qué calooor!"
+  },
+  {
+   "id": "a2",
+   "quien": "pa",
+   "cara": "feliz",
+   "antes": 1.0,
+   "texto": "¡Otro océano! ¡Ya tengo tres!"
+  },
+  {
+   "id": "a3",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "El Índico. ¿También vas a cobrar peaje?"
+  },
+  {
+   "id": "b1",
+   "quien": "nz",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Yo voy al revés, desde Auckland!"
+  },
+  {
+   "id": "b2",
+   "quien": "nz",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Toros y guitarras? ¿Dónde estoy?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡En Andalucía! Auckland sale en España."
+  },
+  {
+   "id": "c1",
+   "quien": "pa",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Ahora, desde el Darién!"
+  },
+  {
+   "id": "c2",
+   "quien": "pa",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡Chuzo! ¡Más maaar!"
+  },
+  {
+   "id": "c3",
+   "quien": "id",
+   "cara": "pasota",
+   "antes": 0.12,
+   "texto": "La isla más cercana, a doscientos cincuenta kilómetros."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Todo Panamá sale en el Índico. ¡Tres océanos!"
+  },
+  {
+   "id": "e1",
+   "quien": "pa",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y tú? ¿Dónde sales?"
+  }
+ ]
+}

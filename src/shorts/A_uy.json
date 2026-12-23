@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "uy",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Bo, yo cavo y salgo en China!"
+  },
+  {
+   "id": "h2",
+   "quien": "ar",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿Vos? ¡Yo te gané de mano, che!"
+  },
+  {
+   "id": "a1",
+   "quien": "uy",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Se me hierve el mateee!"
+  },
+  {
+   "id": "a2",
+   "quien": "uy",
+   "cara": "duda",
+   "antes": 1.0,
+   "texto": "¡Agua! ¿Esto es China, bo?"
+  },
+  {
+   "id": "a3",
+   "quien": "kr",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "El mar Amarillo. Corea, a ciento cincuenta kilómetros."
+  },
+  {
+   "id": "b1",
+   "quien": "uy",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Otra! ¡Desde Cebollatí, en Rocha!"
+  },
+  {
+   "id": "b2",
+   "quien": "uy",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Un volcán y mandarinas, bo?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡La isla de Jeju, en Corea del Sur!"
+  },
+  {
+   "id": "c1",
+   "quien": "uy",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡La última! ¡Desde Bella Unión!"
+  },
+  {
+   "id": "c2",
+   "quien": "uy",
+   "cara": "feliz",
+   "antes": 1.6,
+   "texto": "¡Tierra! ¿Dónde estoy ahora?"
+  },
+  {
+   "id": "c3",
+   "quien": "cn",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¡En China! Te costó, ¿eh?"
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Menos del uno por ciento de Uruguay sale en tierra."
+  },
+  {
+   "id": "e1",
+   "quien": "uy",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y vos, bo? ¿Dónde salís?"
+  }
+ ]
+}

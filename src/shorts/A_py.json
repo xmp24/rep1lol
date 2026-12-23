@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "py",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Preparo el tereré y cavo hasta Asia!"
+  },
+  {
+   "id": "h2",
+   "quien": "uy",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿Hasta Asia? ¡Llevate otro termo!"
+  },
+  {
+   "id": "a1",
+   "quien": "py",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Se me calentó el terereee!"
+  },
+  {
+   "id": "a2",
+   "quien": "py",
+   "cara": "feliz",
+   "antes": 1.0,
+   "texto": "¡Mar! ¡Y yo sin malla!"
+  },
+  {
+   "id": "a3",
+   "quien": "jp",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Taiwán está a solo cincuenta kilómetros."
+  },
+  {
+   "id": "b1",
+   "quien": "py",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Cerquita! ¡Ahora, desde Pozo Colorado!"
+  },
+  {
+   "id": "b2",
+   "quien": "py",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Montañas? ¡Si el Chaco es plano!"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Taiwán! Derechito a sus montañas."
+  },
+  {
+   "id": "c1",
+   "quien": "tw",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Me toca! Cavo desde Taipéi."
+  },
+  {
+   "id": "c2",
+   "quien": "tw",
+   "cara": "duda",
+   "antes": 1.6,
+   "texto": "¿Vacas? ¿Esto es Paraguay?"
+  },
+  {
+   "id": "c3",
+   "quien": "ar",
+   "cara": "risa",
+   "antes": 0.12,
+   "texto": "¡Casi! Es Formosa, Argentina, che."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Y Taiwán también se llamó Formosa. ¡Frente a frente!"
+  },
+  {
+   "id": "e1",
+   "quien": "py",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y vos? ¿Dónde salís?"
+  }
+ ]
+}

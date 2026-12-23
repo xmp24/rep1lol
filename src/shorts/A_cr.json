@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "cr",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Pura vida! ¡Me voy a China cavando!"
+  },
+  {
+   "id": "h2",
+   "quien": "pa",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿Cavando? ¡Haz un canal, vecino!"
+  },
+  {
+   "id": "a1",
+   "quien": "cr",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Mae, qué calooor!"
+  },
+  {
+   "id": "a2",
+   "quien": "cr",
+   "cara": "duda",
+   "antes": 1.0,
+   "texto": "¿Mar? Bueno… ¡pura vida!"
+  },
+  {
+   "id": "a3",
+   "quien": "au",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Cerca hay unas islas que se llaman Cocos."
+  },
+  {
+   "id": "b1",
+   "quien": "ec",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Voy yo, desde Morona Santiago!"
+  },
+  {
+   "id": "b2",
+   "quien": "ec",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Y esta ciudad gigante?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Malasia, cerquita de Kuala Lumpur."
+  },
+  {
+   "id": "c1",
+   "quien": "cr",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¿Cocos? ¡Yo tengo Isla del Coco!"
+  },
+  {
+   "id": "c2",
+   "quien": "cr",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡Y también sale en el maaar!"
+  },
+  {
+   "id": "c3",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.12,
+   "texto": "Mucho coco y poca tierra, amigo."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Toda Costa Rica sale en altamar, en el Índico."
+  },
+  {
+   "id": "e1",
+   "quien": "cr",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y tu ciudad, mae? ¿Dónde sale?"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "ni",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Me voy a China por debajo, chele!"
+  },
+  {
+   "id": "h2",
+   "quien": "cr",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿Por debajo? ¡Suerte con eso, mae!"
+  },
+  {
+   "id": "a1",
+   "quien": "ni",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Más caliente que un nacatamaaal!"
+  },
+  {
+   "id": "a2",
+   "quien": "ni",
+   "cara": "duda",
+   "antes": 1.0,
+   "texto": "¡Agua! ¡Y ni un barquito!"
+  },
+  {
+   "id": "a3",
+   "quien": "au",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Aquí en el Índico solo pasan ballenas."
+  },
+  {
+   "id": "b1",
+   "quien": "br",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Permiso! Voy yo, desde Pará."
+  },
+  {
+   "id": "b2",
+   "quien": "br",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Cocos, cocos y más cocos?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Filipinas: la isla de Mindanao."
+  },
+  {
+   "id": "c1",
+   "quien": "ni",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡La última! ¡Desde Corn Island!"
+  },
+  {
+   "id": "c2",
+   "quien": "ni",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡Agua! Pero… ¡veo palmeras!"
+  },
+  {
+   "id": "c3",
+   "quien": "au",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¡Las islas Cocos! A solo tres kilómetros."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Nadie en Centroamérica queda tan cerca de tierra."
+  },
+  {
+   "id": "e1",
+   "quien": "ni",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y vos? ¿Dónde salís?"
+  }
+ ]
+}

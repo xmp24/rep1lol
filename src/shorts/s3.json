@@ -1,0 +1,166 @@
+{
+ "titulo": "¿CUÁNTOS PAÍSES CABEN EN EL SALVADOR?",
+ "_fuentes": "km² por comprobar en una fuente oficial: sv 21041, jm 10991, tt 5128, ws 2842, sg 719, ad 468, mt 316. Suma 97.26 %",
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "uy",
+   "cara": "grito",
+   "antes": 0,
+   "texto": "¡Que no quepo! ¡Que no quepo!",
+   "voz": "[screaming, panicking, falling, Jamaican accent, speaking Spanish] ¡Que no quepo! ¡Que no quepo!",
+   "estab": 0.0,
+   "voz_de": "us"
+  },
+  {
+   "id": "h2",
+   "quien": "uy",
+   "cara": "nervioso",
+   "antes": 0.5,
+   "texto": "Ah… pues sí quepo.",
+   "voz": "[surprised, then relieved, Jamaican accent, speaking Spanish] Ah... pues sí quepo.",
+   "estab": 0.5,
+   "voz_de": "us"
+  },
+  {
+   "id": "m1",
+   "quien": "es",
+   "cara": "risa",
+   "antes": 0.08,
+   "texto": "¡Jamaica cabe! ¿Quién más?",
+   "voz": "[laughing, excited, Salvadoran accent, speaking Spanish] ¡Jamaica cabe! ¿Quién más?",
+   "estab": 0.5,
+   "voz_de": "co"
+  },
+  {
+   "id": "a2",
+   "quien": "pt",
+   "cara": "feliz",
+   "antes": 0.03,
+   "texto": "¡Yo, yo, yo!",
+   "voz": "[very excited, shouting, Trinidadian accent, speaking Spanish] ¡Yo, yo, yo!",
+   "estab": 0.5,
+   "voz_de": "de"
+  },
+  {
+   "id": "a3",
+   "quien": "pt",
+   "cara": "miedo",
+   "antes": 0.4,
+   "texto": "¡Ay! ¡Mis pies, en el agua!",
+   "voz": "[panicking, Trinidadian accent, speaking Spanish] ¡Ay! ¡Mis pies, en el agua!",
+   "estab": 0.5,
+   "voz_de": "de"
+  },
+  {
+   "id": "a4",
+   "quien": "cu",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Cuidado, que voy yo!",
+   "voz": "[shouting, excited,  accent, speaking Spanish] ¡Cuidado, que voy yo!",
+   "estab": 0.5,
+   "voz_de": "mx"
+  },
+  {
+   "id": "a5",
+   "quien": "uy",
+   "cara": "enfado",
+   "antes": 0.12,
+   "texto": "¡Ay! ¡Quita ese brazo!",
+   "voz": "[angry, shouting, Jamaican accent, speaking Spanish] ¡Ay! ¡Quita ese brazo!",
+   "estab": 0.5,
+   "voz_de": "us"
+  },
+  {
+   "id": "b1",
+   "quien": "ch",
+   "cara": "enfado",
+   "antes": 0.03,
+   "texto": "¡Orden! ¡Todos en trocitos!",
+   "voz": "[shouting, firm,  accent, speaking Spanish] ¡Orden! ¡Todos, en trocitos!",
+   "estab": 0.5,
+   "voz_de": "mx"
+  },
+  {
+   "id": "b2",
+   "quien": "cu",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "¿¡En qué!?",
+   "voz": "[shocked, panicking,  accent, speaking Spanish] ¿¡En qué!?",
+   "estab": 0.5,
+   "voz_de": "mx"
+  },
+  {
+   "id": "c1",
+   "quien": "es",
+   "cara": "feliz",
+   "antes": 1.35,
+   "texto": "¡Ya van cuatro! ¿Y ese hueco?",
+   "voz": "[excited, amused, Salvadoran accent, speaking Spanish] ¡Ya van cuatro! ¿Y ese hueco?",
+   "estab": 0.5,
+   "voz_de": "co"
+  },
+  {
+   "id": "c2",
+   "quien": "be",
+   "cara": "pasota",
+   "antes": 0.03,
+   "texto": "Permiso, permiso…",
+   "voz": "[calm, polite, Catalan accent, speaking Spanish] Permiso, permiso...",
+   "estab": 0.5,
+   "voz_de": "de"
+  },
+  {
+   "id": "c3",
+   "quien": "cr",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Voy yo! ¡Que quepo!",
+   "voz": "[cheerful, excited, Maltese accent, speaking Spanish] ¡Voy yo! ¡Que quepo!",
+   "estab": 0.5,
+   "voz_de": "de"
+  },
+  {
+   "id": "c4",
+   "quien": "es",
+   "cara": "risa",
+   "antes": 0.5,
+   "texto": "¡Seis países! ¡Y ni así me lleno!",
+   "voz": "[laughing, proud, excited, Salvadoran accent, speaking Spanish] ¡Seis países! ¡Y ni así me lleno!",
+   "estab": 0.5,
+   "voz_de": "co"
+  },
+  {
+   "id": "d1",
+   "quien": "pt",
+   "cara": "duda",
+   "antes": 0.03,
+   "texto": "¿Y el Vaticano?",
+   "voz": "[curious, Trinidadian accent, speaking Spanish] ¿Y el Vaticano?",
+   "estab": 0.5,
+   "voz_de": "de"
+  },
+  {
+   "id": "d2",
+   "quien": "es",
+   "cara": "chulo",
+   "antes": 0.03,
+   "texto": "De esos, ¡cuarenta y tres mil!",
+   "voz": "[smug, then excited, Salvadoran accent, speaking Spanish] De esos, ¡cuarenta y tres mil!",
+   "estab": 0.5,
+   "voz_de": "co"
+  },
+  {
+   "id": "e1",
+   "quien": "hn",
+   "cara": "feliz",
+   "antes": 0.22,
+   "texto": "¿Y en mí? ¿Cuántos caben?",
+   "voz": "[excited, cheerful, Honduran accent, speaking Spanish] ¿Y en mí? ¿Cuántos caben?",
+   "estab": 0.5,
+   "voz_de": "mx"
+  }
+ ]
+}

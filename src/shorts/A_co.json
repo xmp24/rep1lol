@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "co",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Parce, hago un hueco y llego a China!"
+  },
+  {
+   "id": "h2",
+   "quien": "ec",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿A China? ¡Qué va, vecino!"
+  },
+  {
+   "id": "a1",
+   "quien": "co",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Uy, quema, quemaaa!"
+  },
+  {
+   "id": "a2",
+   "quien": "co",
+   "cara": "miedo",
+   "antes": 1.0,
+   "texto": "¿Tigres? ¡Esto no es China!"
+  },
+  {
+   "id": "a3",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Es Sumatra, Indonesia. Justo bajo Cali."
+  },
+  {
+   "id": "b1",
+   "quien": "co",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "Listo, ahora desde Bucaramanga."
+  },
+  {
+   "id": "b2",
+   "quien": "co",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Y estos volcanes, parce?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Es Java, la isla más poblada del mundo."
+  },
+  {
+   "id": "c1",
+   "quien": "co",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡La última! ¡Desde Bogotá!"
+  },
+  {
+   "id": "c2",
+   "quien": "co",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡Agua! ¡Me ahogo, parceee!"
+  },
+  {
+   "id": "c3",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.12,
+   "texto": "¡Casi! La playa está a cinco kilómetros."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Casi el treinta por ciento de Colombia sale en tierra."
+  },
+  {
+   "id": "e1",
+   "quien": "co",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y tú, parce? ¿Dónde sales?"
+  }
+ ]
+}

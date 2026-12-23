@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "mx",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Dicen que abajo de México está China!"
+  },
+  {
+   "id": "h2",
+   "quien": "us",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿China? ¿Apostamos, amigo?"
+  },
+  {
+   "id": "a1",
+   "quien": "mx",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Pica más que el chileee!"
+  },
+  {
+   "id": "a2",
+   "quien": "mx",
+   "cara": "duda",
+   "antes": 1.0,
+   "texto": "¿Agua? ¿Y China, güey?"
+  },
+  {
+   "id": "a3",
+   "quien": "au",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Océano Índico, amigo. China queda lejísimos."
+  },
+  {
+   "id": "b1",
+   "quien": "us",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Me toca! Salgo desde Hawái."
+  },
+  {
+   "id": "b2",
+   "quien": "us",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "Eh… ¿por qué hay elefantes?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Justo al otro lado de Hawái está Botsuana."
+  },
+  {
+   "id": "c1",
+   "quien": "mx",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Otra vez! ¡Ahora desde Cancún!"
+  },
+  {
+   "id": "c2",
+   "quien": "mx",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡Puro mar! ¡Otra veeez!"
+  },
+  {
+   "id": "c3",
+   "quien": "au",
+   "cara": "pasota",
+   "antes": 0.12,
+   "texto": "Te guardé un flotador, amigo."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Ni un solo pedazo de México sale en tierra."
+  },
+  {
+   "id": "e1",
+   "quien": "mx",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y tu ciudad? ¿Dónde sale?"
+  }
+ ]
+}

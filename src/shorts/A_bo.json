@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "bo",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Si cavo desde La Paz, encuentro el mar!"
+  },
+  {
+   "id": "h2",
+   "quien": "pe",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿El mar? ¡Si vives en las nubes!"
+  },
+  {
+   "id": "a1",
+   "quien": "bo",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Quema más que la llajuaaa!"
+  },
+  {
+   "id": "a2",
+   "quien": "bo",
+   "cara": "feliz",
+   "antes": 1.0,
+   "texto": "¡Mar! ¡Muchísimo mar!"
+  },
+  {
+   "id": "a3",
+   "quien": "my",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Mar de la China Meridional. ¡Al agua, amigo!"
+  },
+  {
+   "id": "b1",
+   "quien": "bo",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Otra! ¡Desde la Laguna Colorada!"
+  },
+  {
+   "id": "b2",
+   "quien": "bo",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Y mis flamencos? ¿Dónde estoy?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡En China! El sur de Bolivia sí lo logra."
+  },
+  {
+   "id": "c1",
+   "quien": "bo",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡La última! ¡Desde San Matías!"
+  },
+  {
+   "id": "c2",
+   "quien": "bo",
+   "cara": "feliz",
+   "antes": 1.6,
+   "texto": "¿Búfalos y arroz? ¡Qué rico!"
+  },
+  {
+   "id": "c3",
+   "quien": "ph",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¡Bienvenido a Filipinas, amigo!"
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Pero el noventa y cinco por ciento de Bolivia sale al mar."
+  },
+  {
+   "id": "e1",
+   "quien": "bo",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y tú? ¿Dónde sales?"
+  }
+ ]
+}

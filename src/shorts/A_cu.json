@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "cu",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Asere, abajo de La Habana está China!"
+  },
+  {
+   "id": "h2",
+   "quien": "es",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¡Venga ya! ¿Te apuestas un café?"
+  },
+  {
+   "id": "a1",
+   "quien": "cu",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Esto es un hornooo!"
+  },
+  {
+   "id": "a2",
+   "quien": "cu",
+   "cara": "duda",
+   "antes": 1.0,
+   "texto": "¡Agua! Bueno… ya estoy acostumbrado."
+  },
+  {
+   "id": "a3",
+   "quien": "au",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Mi casa está a mil quinientos kilómetros."
+  },
+  {
+   "id": "b1",
+   "quien": "es",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Aparta, tío! ¡Desde Madrid!"
+  },
+  {
+   "id": "b2",
+   "quien": "es",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "Esa oveja me mira raro."
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Nueva Zelanda: casi lo opuesto a España."
+  },
+  {
+   "id": "c1",
+   "quien": "cu",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Ahora, desde Santiago de Cuba!"
+  },
+  {
+   "id": "c2",
+   "quien": "cu",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡Más agua! ¡Me arrugooo!"
+  },
+  {
+   "id": "c3",
+   "quien": "au",
+   "cara": "pasota",
+   "antes": 0.12,
+   "texto": "Tranquilo: sigues siendo una isla."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Cuba entera sale en medio del Índico."
+  },
+  {
+   "id": "e1",
+   "quien": "cu",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y tú, asere? ¿Dónde sales?"
+  }
+ ]
+}
