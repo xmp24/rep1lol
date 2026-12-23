@@ -7,4 +7,4 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q faster-whisper && python3 a.py > out.txt && echo ==INI== && cat out.txt && echo ==FIN==
+      - run: pip install -q faster-whisper "av<17" && python3 a.py > out.txt && echo ==INI== && cat out.txt && echo ==FIN==
