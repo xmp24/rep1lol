@@ -1,0 +1,61 @@
+frames p20b 168
+frames p20b 168
+frames p20b 168
+frames p21 144
+frames p21b 138
+frames p21 146
+frames p21 146
+frames p22 152
+frames p22 154
+frames p22 154
+frames p21b 140
+frames p21b 140
+frames p21b 140
+frames p23 138
+frames p23 138
+frames p23 138
+frames p23 140
+frames p23b 136
+frames p23b 138
+frames p23b 136
+frames p23b 138
+frames p24 134
+frames p24 136
+frames p24 136
+frames p24 136
+frames p25 132
+frames p25 132
+frames p25 132
+frames p25 134
+frames p25b 146
+frames p25b 146
+frames p25b 146
+frames p26 114
+frames p25b 148
+frames p26 114
+frames p27 134
+frames p27 134
+frames p27 134
+frames p27 136
+frames p28 142
+frames p28 144
+frames p28 142
+frames p28 144
+frames p28 144
+frames p28b 154
+frames p28b 156
+frames p28b 156
+frames p28b 156
+p20b 504
+p21 436
+p21b 558
+p22 460
+p23 554
+p23b 548
+p24 542
+p25 530
+p25b 586
+p26 228
+p27 538
+p28 716
+p28b 622
