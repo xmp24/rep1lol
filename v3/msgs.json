@@ -1,0 +1,634 @@
+{
+"msgs": [
+{
+"id": "h1",
+"quien": "na",
+"texto": "Se acaba de fundir una bombilla en Uruguay."
+},
+{
+"id": "h2",
+"quien": "uy",
+"texto": "Bueno... la cambio mañana."
+},
+{
+"id": "h3",
+"quien": "na",
+"texto": "Mala idea. Porque esta oscuridad se contagia."
+},
+{
+"id": "h4",
+"quien": "na",
+"texto": "Salta de país en país, por los cables que unen a toda América Latina. Cables que existen de verdad."
+},
+{
+"id": "h5",
+"quien": "na",
+"texto": "¿Puede una bombilla de Montevideo dejar a oscuras a México?"
+},
+{
+"id": "h6",
+"quien": "mx",
+"texto": "¿Y por qué me miran a mí?"
+},
+{
+"id": "h7",
+"quien": "na",
+"texto": "Son diecisiete países conectados. Bueno... casi todos. Y ese \"casi\" lo va a cambiar todo."
+},
+{
+"id": "h8",
+"quien": "na",
+"texto": "Arriba tienes las diecisiete luces. ¿Cuántas sobreviven? Di un número."
+},
+{
+"id": "h9",
+"quien": "na",
+"texto": "Ya son dieciséis."
+},
+{
+"id": "r1",
+"quien": "na",
+"texto": "Una sola regla: la oscuridad solo viaja por cables reales. Y los países pueden cortarlos... si llegan a tiempo."
+},
+{
+"id": "r2",
+"quien": "na",
+"texto": "Cada línea amarilla de este mapa es una conexión de verdad. Represas y torres que cruzan ríos, montañas y selvas."
+},
+{
+"id": "a1",
+"quien": "na",
+"texto": "Primer cable: la represa de Salto Grande. La comparten Uruguay y Argentina."
+},
+{
+"id": "a2",
+"quien": "ar",
+"texto": "Che, Uruguay. ¿Todo bien? Te veo... poco."
+},
+{
+"id": "a3",
+"quien": "uy",
+"texto": "Se me fue la luz. ¿Me prestás un poquito?"
+},
+{
+"id": "a4",
+"quien": "na",
+"texto": "No lo hagas."
+},
+{
+"id": "a5",
+"quien": "ar",
+"texto": "Dale. Tomá."
+},
+{
+"id": "a6",
+"quien": "na",
+"texto": "Lo hizo."
+},
+{
+"id": "a7",
+"quien": "ar",
+"texto": "¡Che! ¡Justo en el penal!"
+},
+{
+"id": "a8",
+"quien": "na",
+"texto": "Y no es ciencia ficción. El dieciséis de junio de dos mil diecinueve, un fallo dejó sin luz a Uruguay y a casi toda Argentina. El mismo día. A la misma hora."
+},
+{
+"id": "a9",
+"quien": "na",
+"texto": "Encima era domingo. Y en Argentina, el Día del Padre. Nadie necesitó excusa para quedarse en la cama."
+},
+{
+"id": "a10",
+"quien": "uy",
+"texto": "Yo dije que la cambiaba mañana."
+},
+{
+"id": "b1",
+"quien": "na",
+"texto": "Quince luces. Y el apagón ya corre por otra represa: Yacyretá, entre Argentina y Paraguay."
+},
+{
+"id": "b2",
+"quien": "py",
+"texto": "A mí no me va a tocar. Yo tengo la represa más poderosa de la región."
+},
+{
+"id": "b3",
+"quien": "br",
+"texto": "Tenemos."
+},
+{
+"id": "b3b",
+"quien": "py",
+"texto": "Bueno... tenemos. Pero mi mitad brilla más."
+},
+{
+"id": "b4",
+"quien": "na",
+"texto": "Itaipú. Mitad de Paraguay, mitad de Brasil. Ninguna central del mundo ha producido más electricidad en su historia."
+},
+{
+"id": "b4b",
+"quien": "na",
+"texto": "A Paraguay le sobra tanta electricidad, que le vende la mayor parte a sus vecinos."
+},
+{
+"id": "b5",
+"quien": "na",
+"texto": "Si la oscuridad entra aquí... cae el gigante."
+},
+{
+"id": "b6",
+"quien": "br",
+"texto": "Tranquilos. Mi corriente y la de Argentina ni siquiera laten al mismo ritmo."
+},
+{
+"id": "b7",
+"quien": "na",
+"texto": "Y tiene razón. La electricidad de Brasil vibra sesenta veces por segundo. La de Argentina, cincuenta. Para hablarse necesitan un traductor."
+},
+{
+"id": "b8",
+"quien": "br",
+"texto": "¿Ven? Estoy protegido."
+},
+{
+"id": "b9",
+"quien": "na",
+"texto": "Pero Itaipú habla los dos idiomas."
+},
+{
+"id": "b10",
+"quien": "br",
+"texto": "Ah."
+},
+{
+"id": "b11",
+"quien": "na",
+"texto": "Se apaga Paraguay. Y se apaga Brasil: más de doscientos millones de personas."
+},
+{
+"id": "b12",
+"quien": "br",
+"texto": "¿Quién apagó la música?"
+},
+{
+"id": "c1",
+"quien": "na",
+"texto": "Trece luces. Los que quedan hacen una videollamada de emergencia."
+},
+{
+"id": "c1b",
+"quien": "pe",
+"texto": "¿Me escuchan? Creo que tengo el micrófono apagado."
+},
+{
+"id": "c1c",
+"quien": "co",
+"texto": "Se le oye cortado, parce."
+},
+{
+"id": "c1d",
+"quien": "ec",
+"texto": "¿Quién está masticando?"
+},
+{
+"id": "c2",
+"quien": "cl",
+"texto": "Yo corto mi cable con Argentina. Ya mismo."
+},
+{
+"id": "c3",
+"quien": "na",
+"texto": "Es una línea que cruza la cordillera, desde el norte de Argentina hasta el desierto de Atacama."
+},
+{
+"id": "c4",
+"quien": "cl",
+"texto": "¿Corto el rojo o el azul?"
+},
+{
+"id": "c5",
+"quien": "bo",
+"texto": "¡El azul!"
+},
+{
+"id": "c6",
+"quien": "co",
+"texto": "¡El rojo!"
+},
+{
+"id": "c7",
+"quien": "na",
+"texto": "Eran los dos."
+},
+{
+"id": "c8",
+"quien": "na",
+"texto": "Esto también pasó. En febrero de dos mil veinticinco, un fallo dejó a oscuras al noventa y nueve por ciento de Chile."
+},
+{
+"id": "c8b",
+"quien": "cl",
+"texto": "Ese día me acordé de todas mis velas."
+},
+{
+"id": "c9",
+"quien": "bo",
+"texto": "Yo casi ni estoy conectado. Tengo un solo cablecito con Argentina. Uno."
+},
+{
+"id": "c10",
+"quien": "na",
+"texto": "Con uno alcanza."
+},
+{
+"id": "c11",
+"quien": "bo",
+"texto": "Era chiquito..."
+},
+{
+"id": "d1",
+"quien": "na",
+"texto": "Once luces. Y ahora, el cable más solitario del continente. Cruza la selva entre Brasil y Venezuela."
+},
+{
+"id": "d2",
+"quien": "na",
+"texto": "Estuvo seis años sin usarse. Volvió a funcionar en dos mil veinticinco."
+},
+{
+"id": "d3",
+"quien": "ve",
+"texto": "¡Justo ahora!"
+},
+{
+"id": "d3b",
+"quien": "na",
+"texto": "Venezuela tiene Guri, una de las represas más grandes del planeta. Le duró un segundo."
+},
+{
+"id": "d4",
+"quien": "na",
+"texto": "De Venezuela, a Colombia. De Colombia, a Ecuador. De Ecuador, a Perú."
+},
+{
+"id": "d5",
+"quien": "co",
+"texto": "¡Corten, corten, corten!"
+},
+{
+"id": "d6",
+"quien": "ec",
+"texto": "Un momento, estoy buscando las tije..."
+},
+{
+"id": "d7",
+"quien": "pe",
+"texto": "Por lo menos ya terminé de cocinar. ¿Qué cociné?"
+},
+{
+"id": "d8",
+"quien": "na",
+"texto": "Sudamérica entera, a oscuras."
+},
+{
+"id": "d8b",
+"quien": "na",
+"texto": "Más de cuatrocientos millones de personas. Y ni un semáforo."
+},
+{
+"id": "d9",
+"quien": "na",
+"texto": "Y entonces pasa algo hermoso. Sin luces, desde las ciudades más grandes se vuelve a ver la Vía Láctea."
+},
+{
+"id": "d10",
+"quien": "ar",
+"texto": "Che... ¿eso estuvo siempre ahí?"
+},
+{
+"id": "d11",
+"quien": "na",
+"texto": "Un continente entero, en silencio, mirando hacia arriba. Y alguien, en algún lado, buscando una vela."
+},
+{
+"id": "e1",
+"quien": "na",
+"texto": "Quedan siete luces. Y el apagón llega a la frontera entre Colombia y Panamá."
+},
+{
+"id": "e2",
+"quien": "na",
+"texto": "Y se detiene."
+},
+{
+"id": "e3",
+"quien": "na",
+"texto": "No hay cable."
+},
+{
+"id": "e4",
+"quien": "na",
+"texto": "Los dos países llevan años planeando una línea para unirse. Pero todavía no está construida."
+},
+{
+"id": "e5",
+"quien": "na",
+"texto": "Cien kilómetros de selva, sin carretera y sin cable, acaban de salvar a medio continente."
+},
+{
+"id": "e5b",
+"quien": "na",
+"texto": "¿Y las islas? Cuba, República Dominicana y Puerto Rico no están conectadas con nadie. Miran todo desde la playa."
+},
+{
+"id": "e5c",
+"quien": "do",
+"texto": "O sea que nunca nos invitan... y hoy es una suerte."
+},
+{
+"id": "e6",
+"quien": "pa",
+"texto": "¡Bendito papeleo!"
+},
+{
+"id": "e7",
+"quien": "na",
+"texto": "Siete países celebran. Hay fiesta, hay música, hay luces."
+},
+{
+"id": "e7b",
+"quien": "cr",
+"texto": "¡Brindo por la selva, mae!"
+},
+{
+"id": "e8",
+"quien": "mx",
+"texto": "¿Ven? Yo nunca estuve preocupado."
+},
+{
+"id": "e9",
+"quien": "na",
+"texto": "Y entonces, del otro lado de la selva, se asoma Colombia."
+},
+{
+"id": "e10",
+"quien": "co",
+"texto": "Vecino... ¿me presta un alargador? Es para cargar el celular. Cinco minuticos."
+},
+{
+"id": "e11",
+"quien": "na",
+"texto": "No."
+},
+{
+"id": "e12",
+"quien": "pa",
+"texto": "Ay, pobrecito..."
+},
+{
+"id": "e13",
+"quien": "na",
+"texto": "No, no, no."
+},
+{
+"id": "e14",
+"quien": "pa",
+"texto": "Toma."
+},
+{
+"id": "e15",
+"quien": "na",
+"texto": "Cien kilómetros de selva... vencidos por un alargador."
+},
+{
+"id": "f1",
+"quien": "na",
+"texto": "Seis luces. Y ahora todo va rapidísimo, porque Centroamérica es una sola línea."
+},
+{
+"id": "f2",
+"quien": "na",
+"texto": "Se llama SIEPAC: mil ochocientos kilómetros de cable, de Panamá a Guatemala."
+},
+{
+"id": "f2b",
+"quien": "na",
+"texto": "Sirve para que un país le compre luz a otro... como quien pide una taza de azúcar."
+},
+{
+"id": "f3",
+"quien": "cr",
+"texto": "Bueno, mae, pura vi..."
+},
+{
+"id": "f4",
+"quien": "ni",
+"texto": "¿Qué fue eso?"
+},
+{
+"id": "f5",
+"quien": "hn",
+"texto": "¿Quién está ahí?"
+},
+{
+"id": "f6",
+"quien": "sv",
+"texto": "Yo me apago solo. Gracias."
+},
+{
+"id": "f6b",
+"quien": "na",
+"texto": "Seis. Cinco. Cuatro. Tres. Dos. En lo que tardas en decirlo."
+},
+{
+"id": "f7",
+"quien": "na",
+"texto": "También pasó. En dos mil veinticinco, un apagón en Panamá se sintió por esta línea hasta México."
+},
+{
+"id": "f8",
+"quien": "na",
+"texto": "Queda Guatemala. Y un último cable, hacia el norte."
+},
+{
+"id": "f9",
+"quien": "gt",
+"texto": "¡Yo lo sostengo! ¡México, corre!"
+},
+{
+"id": "f10",
+"quien": "mx",
+"texto": "¿Correr adónde?"
+},
+{
+"id": "g1",
+"quien": "na",
+"texto": "Una luz. La última de diecisiete."
+},
+{
+"id": "g2",
+"quien": "na",
+"texto": "México tiene las tijeras en la mano. La oscuridad ya está en la frontera."
+},
+{
+"id": "g2b",
+"quien": "na",
+"texto": "Detrás de él hay unos ciento treinta millones de personas. Y un montón de celulares al uno por ciento."
+},
+{
+"id": "g2c",
+"quien": "mx",
+"texto": "¿Y el manual? ¿Quién tiene el manual?"
+},
+{
+"id": "g3",
+"quien": "mx",
+"texto": "A ver. Cable rojo. Cable verde. Cable... ¿por qué hay tantos cables?"
+},
+{
+"id": "g4",
+"quien": "na",
+"texto": "Cinco. Cuatro. Tres. Dos..."
+},
+{
+"id": "g5",
+"quien": "mx",
+"texto": "¡Ya!"
+},
+{
+"id": "g6",
+"quien": "na",
+"texto": "Lo cortó. México se salva."
+},
+{
+"id": "g7",
+"quien": "mx",
+"texto": "¡Eso! ¡Se los dije! ¡Se los dije!"
+},
+{
+"id": "g7b",
+"quien": "mx",
+"texto": "¡Prendan todo! ¡La tele, la licuadora, el ventilador!"
+},
+{
+"id": "g8",
+"quien": "na",
+"texto": "Y mientras celebra, se apoya en la pared. Justo en el interruptor."
+},
+{
+"id": "g9",
+"quien": "mx",
+"texto": "Ups."
+},
+{
+"id": "j1",
+"quien": "na",
+"texto": "Diecisiete de diecisiete. Una sola bombilla apagó América Latina."
+},
+{
+"id": "j1b",
+"quien": "co",
+"texto": "¿Y mi celular? Quedó en tres por ciento."
+},
+{
+"id": "j2",
+"quien": "na",
+"texto": "¿Y ahora? Porque encender un país no es apretar un botón."
+},
+{
+"id": "j3",
+"quien": "na",
+"texto": "Se llama arranque en negro. Una central arranca sola, sin ayuda de nadie, y va despertando a las demás. Una por una."
+},
+{
+"id": "j3b",
+"quien": "na",
+"texto": "Primero un hospital. Después un barrio. Después, una ciudad entera. Y con cuidado: si enciendes todo de golpe, se vuelve a caer."
+},
+{
+"id": "j4",
+"quien": "na",
+"texto": "Las mejores para eso son las represas. El agua no necesita enchufe."
+},
+{
+"id": "j4b",
+"quien": "na",
+"texto": "Pero para eso hay que coordinar a diecisiete países. A oscuras. Y sin videollamada."
+},
+{
+"id": "j5",
+"quien": "uy",
+"texto": "Esperen. ¿Y si antes de todo eso... reviso la bombilla?"
+},
+{
+"id": "j6",
+"quien": "na",
+"texto": "No estaba quemada."
+},
+{
+"id": "j7",
+"quien": "uy",
+"texto": "Estaba floja."
+},
+{
+"id": "j8",
+"quien": "na",
+"texto": "Y la luz vuelve por el mismo camino: la represa, la cordillera, la selva... y el alargador."
+},
+{
+"id": "j8b",
+"quien": "py",
+"texto": "¡Volvió!"
+},
+{
+"id": "j8c",
+"quien": "br",
+"texto": "¡La música!"
+},
+{
+"id": "j8d",
+"quien": "ar",
+"texto": "¿Y el penal? ¿Cómo terminó el penal?"
+},
+{
+"id": "j8e",
+"quien": "uy",
+"texto": "Lo erraste."
+},
+{
+"id": "j9",
+"quien": "pa",
+"texto": "¿Me lo devuelven?"
+},
+{
+"id": "j10",
+"quien": "co",
+"texto": "Cinco minuticos más."
+},
+{
+"id": "j11",
+"quien": "na",
+"texto": "Diecisiete luces otra vez. Todo este lío... por no apretar una bombilla."
+},
+{
+"id": "j12",
+"quien": "uy",
+"texto": "Listo. Me voy a dormir. Apago la del baño y..."
+},
+{
+"id": "j13",
+"quien": "na",
+"texto": "¡No!"
+},
+{
+"id": "z1",
+"quien": "na",
+"texto": "¿Cuánto aguantarías tú sin luz?"
+}
+]
+}
