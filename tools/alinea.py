@@ -6,12 +6,13 @@ W='/home/claude/pN';U=json.load(open(W+'/plan/voces.json'));os.makedirs(W+'/take
 MD=WhisperModel(os.environ.get('WM','medium'),device='cpu',compute_type='int8',cpu_threads=4)
 nz=lambda s:''.join(c for c in unicodedata.normalize('NFKD',s.lower()) if c.isalnum())
 for a in sys.argv[1:]:
-    K,_,lg=a.partition(':');lg=lg or 'en';f=f'{W}/takes/{K}.mp3'
+    K,_,lg=a.partition(':');lg=lg or 'en';f=f'{W}/takes/{K}.mp3';h=f'{W}/plan/takes/{K}.mp3'
+    if os.path.exists(h): import shutil;shutil.copy(h,f)
     if not os.path.exists(f):
         r=urllib.request.Request(U[K],headers={'User-Agent':'Mozilla/5.0'});open(f,'wb').write(urllib.request.urlopen(r,timeout=60).read())
     g=f'{W}/plan/guiones/{K}.json';g=g if os.path.exists(g) else f'{W}/sp/src/shorts/{K}.json';ms=json.load(open(g))['msgs']
     AU=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
-    sg,_=MD.transcribe(AU,language=lg,word_timestamps=True,beam_size=5,condition_on_previous_text=False,initial_prompt=' '.join(m['texto'] for m in ms)[:600]);ws=[w for s in sg for w in s.words]
+    sg,_=MD.transcribe(AU,language=lg,word_timestamps=True,beam_size=5,condition_on_previous_text=False);ws=[w for s in sg for w in s.words]
     A='';TA=[];TE=[]
     for w in ws:
         n=nz(w.word)
