@@ -32,7 +32,7 @@ jobs:
           npx remotion bundle src/index-hw.ts --out-dir=build --log=error
           for t in 1 2 3; do npx remotion render build Short$C raw.mp4 --muted --concurrency=4 --crf=15 --x264-preset=veryfast --jpeg-quality=92 --log=error && [ "$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 raw.mp4)" = "$F" ] && break; rm -f raw.mp4; done
           for p in 1 2; do ffmpeg -v error -y -i raw.mp4 -c:v libx264 -preset medium -b:v 12000k -maxrate 24000k -bufsize 48000k -pix_fmt yuv420p -pass $p -an $([ $p = 1 ] && echo "-f mp4 /dev/null" || echo v.mp4); done
-          mkdir -p out; ffmpeg -v error -y -i v.mp4 -i mix/$K.flac -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -ar 48000 -shortest -movflags +faststart out/$K.mp4
+          mkdir -p out; ffmpeg -v error -y -i v.mp4 -i mix/$K.flac -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/$K.mp4
           W=$PWD python3 qa131.py $K $F | tee out/$K.qa.txt
           openssl rand -hex 32 > k.txt; openssl pkeyutl -encrypt -pubin -inkey render_pub.pem -in k.txt -out out/k.enc; openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in out/$K.mp4 -out out/v.bin; rm -f k.txt out/$K.mp4
           cd out && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm $K
