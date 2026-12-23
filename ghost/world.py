@@ -63,7 +63,7 @@ def tank(M,puff=True,lod=0,name='tank'):
     b.lathe([(.0,.16),(.22,.16),(.34,.1),(.36,0),(.36,-.1)],mt,Matrix.Translation((-.25,.42,2.78)));b.lathe([(.0,.12),(.2,.12),(.3,.06),(.3,-.1)],mt,Matrix.Translation((.35,-.42,2.76)))
     b.cyl((-.25,.42,2.9),(-.25,.42,3.1),.035,mt);b.tube([(-.6,.42,3.13),(.75,.42,3.16)],.045 if puff else .03,M['seam'] if puff else M['black']);b.box((-.45,.42,3.12),(.5,.12,.14),mt,bev=.04)
     for s in (-1,1):
-        b.lathe([(0,.09),(.16,.08),(.24,0),(.24,-.06)],mt,Matrix.Translation((1.35,s*.7,1.93)));b.pillow((2.45,s*1.02,1.45),(.22,.24,.24),M['white'],2.5,5)
+        pass
         # orugas
         y=s*1.12;path=[]
         L=[(-2.35,.72,.36,1),( 2.35,.78,.36,1)];pts=[]
@@ -73,7 +73,8 @@ def tank(M,puff=True,lod=0,name='tank'):
         for t in np.linspace(0,1,14)[1:-1]: pts.append((1.9-3.9*t,1.17-.03*math.sin(t*pi*3)))
         # remuestreo uniforme
         q=np.array(pts+[pts[0]]);d=np.r_[0,np.cumsum(np.hypot(*np.diff(q,axis=0).T))];np_=46 if not lod else 26;u=np.linspace(0,d[-1],np_+1)[:-1];xs=np.interp(u,d,q[:,0]);zs=np.interp(u,d,q[:,1])
-        for i in range(np_):
+        globals()['TRK']=pts
+        for i in range(np_ if puff else 0):
             j=(i+1)%np_;k=i-1;a=math.atan2(zs[j]-zs[k],xs[j]-xs[k]);w=d[-1]/np_
             if puff: b.pillow((xs[i],y,zs[i]),(w*1.08,.56,.17),tk,3.5,4 if not lod else 2,r=(0,-a,0))
             else:
@@ -83,14 +84,14 @@ def tank(M,puff=True,lod=0,name='tank'):
         for x in (-1.45,0,1.4): b.pillow((x,y+s*.02,.74),(.55,.3,.36),mt,4,6)
         b.pillow((2.25,y,.76),(.66,.34,.66),mt,2.4,8);b.pillow((-2.3,y,.72),(.62,.34,.62),mt,2.4,8)
         if puff:
-            b.tube([(x,s*1.375,1.52+.0*x) for x in np.linspace(-2.5,.9,12)],.022,M['seam'],6)
-            for x in (-1.5,-.2,.88): b.tube([(x,s*(1.36-.0),1.18),(x,s*1.385,1.5),(x,s*1.31,1.84)],.018,M['seam'],6)
+            b.tube([(x,s*1.375,1.52+.0*x) for x in np.linspace(-2.5,.35,12)],.018,M['seam'],6)
+            for x in (-1.5,-.35): b.tube([(x,s*1.355,1.20),(x,s*1.38,1.5),(x,s*1.33,1.74)],.016,M['seam'],6)
     if not puff:
         for y in (-.8,.8): b.box((-1.9,y,2.08),(.9,.45,.28),M['canvas'],bev=.1)
     bv=BVHTree.FromPolygons([V(v) for v in b.v],b.f)
     for s in (-1,1): star(b,bv,M['white'],(.1,0,2.3),0,.36,s);star(b,bv,M['white'],(-1.0,0,1.5),0,.27,s)
     if puff and not lod:
-        c=V((.55,-1.375,1.5));b.lathe([(.0,0),(.13,0),(.13,.03),(.085,.045),(.085,.12)],M['brass'],Matrix.Translation(c)@rot(pi/2));b.box((1.38,-1.36,1.44),(.72,.05,.38),M['canvas'],bev=.012);
+        c=V((.55,-1.375,1.5));b.lathe([(.0,0),(.13,0),(.13,.03),(.085,.045),(.085,.12)],M['brass'],Matrix.Translation(c)@rot(pi/2));b.box((1.38,-1.375,1.44),(.74,.03,.40),M['canvas'],bev=.008);[b.pillow((1.38+q*.33,-1.395,1.44+r*.16),(.035,.02,.035),M['brass'],2,2) for q in(-1,1) for r in(-1,1)];
     return b.finish(name)
 def plug(M):
     b=B();b.lathe([(0,.13),(.06,.12),(.075,.07),(.07,0),(.0,0)],M['red']);b.tube([(math.cos(t)*.07,0,.17+math.sin(t)*.07) for t in np.linspace(0,2*pi,14)[:-1]],.014,M['red'],8,True);return b.finish('plug')
@@ -179,7 +180,7 @@ def house(M,w=9,d=6,h=4.2,roof='tile',wall='stone',barn=False):
         for i in range(rows):
             t=(i+.5)/rows;y=s*(d/2+.45)*(1-t);z=h+rh*(1-abs(y)/(d/2))+.1
             for j in range(cols):
-                x=-w/2-.35+(j+.5)*(w+.7)/cols;b.box((x,y+random.uniform(-.03,.03),z+random.uniform(-.015,.025)),((w+.7)/cols*.97,L/rows*1.25,.07),M[roof],(s*(a+.07)*-1*-1 if s<0 else -(a+.07),0,random.uniform(-.02,.02)),bev=.02,seg=1)
+                x=-w/2-.35+(j+.5)*(w+.7)/cols;b.box((x,y+random.uniform(-.03,.03),z+random.uniform(-.015,.025)),((w+.7)/cols*.97,L/rows*1.25,.07),M[roof],(-s*(a-.075),0,random.uniform(-.02,.02)),bev=.02,seg=1)
     b.box((0,0,h+rh+.17),(w+.8,.3,.16),M[roof],bev=.05)
     if not barn:
         for x in (-w/2+.7,): b.box((x,0,h+rh+.3),(.9,.7,1.5),W,bev=.04);b.cyl((x,0,h+rh+1.0),(x,0,h+rh+1.4),.17,M['tile'])
@@ -256,7 +257,7 @@ def terrain(M):
         while x>a:s=min(s*g,9);x-=s;c.append(x)
         return np.array(sorted(c))
     q=.2 if kit.STAGE>1 else 1.5
-    xs=ax(-330,300,-24,54,q);ys=ax(-190,400,-15,36,q);X,Y=np.meshgrid(xs,ys);Z=H(X,Y)
+    xs=ax(-330,300,-24,54,q);ys=ax(-190,400,-15,36,q);(xs,ys)=(np.unique(np.r_[xs[(xs<-176)|(xs>-126)],np.arange(-176,-125.9,.5)]),np.unique(np.r_[ys[(ys<53)|((ys>67)&(ys<90))|(ys>108)],np.arange(53,67,.5),np.arange(90,108,.4)])) if kit.STAGE>1 else (xs,ys);X,Y=np.meshgrid(xs,ys);Z=H(X,Y)
     if kit.STAGE>1: Z=Z+(fbm(X*1.7,Y*1.7,3,11)-.5)*.10*ss(3,1,np.abs(Y+9)*0+1)
     nx,ny=len(xs),len(ys);v=np.stack([X,Y,Z],-1).reshape(-1,3);i=np.arange(nx*ny).reshape(ny,nx);f=np.stack([i[:-1,:-1],i[:-1,1:],i[1:,1:],i[1:,:-1]],-1).reshape(-1,4)
     me=bpy.data.meshes.new('suelo');me.vertices.add(len(v));me.vertices.foreach_set('co',v.ravel());me.loops.add(f.size);me.loops.foreach_set('vertex_index',f.ravel());me.polygons.add(len(f));me.polygons.foreach_set('loop_start',np.arange(0,f.size,4));me.update()
@@ -273,7 +274,10 @@ def build():
     W['ground']=terrain(M)
     b=B();b.add([(-330,55,-1.5),(300,55,-1.5),(300,102,-1.5),(-330,102,-1.5)],[(0,1,2,3)],M['water']);W['water']=b.finish('rio')
     W['tank']=tank(M);W['plug']=plug(M);W['plug'].parent=W['tank'];W['plug'].location=(.55,-1.44,1.5);W['plug'].rotation_euler=(pi/2,0,0)
-    l=text('93 LBS',M['black'],.19,'peso');l.parent=W['tank'];l.location=(1.38,-1.392,1.44);l.rotation_euler=(pi/2,0,0)
+    l=text('93 LBS',M['black'],.19,'peso',.0008);l.parent=W['tank'];l.location=(1.38,-1.392,1.44);l.rotation_euler=(pi/2,0,0)
+    b=B();b.box((0,0,-.23),(.84,.035,.48),M['tarp'],bev=.012);b.tube([(-.42,-.012,0),(0,-.02,.008),(.42,-.012,0)],.014,M['rope'],6);[b.tube([(q*.34,-.02,-.42),(q*.34,-.03,-.50),(q*.32,-.02,-.55)],.010,M['rope'],5) for q in(-1,1)];W['flap']=b.finish('solapa');W['flap'].parent=W['tank'];W['flap'].location=(1.38,-1.405,1.67)
+    for tx,x,z,sz in(('U.S.A.',-2.02,1.66,.115),('3017492',-2.02,1.53,.105)):
+        l2=text(tx,M['white'],sz,'mat',.0006);l2.parent=W['tank'];l2.location=(x,-1.372,z);l2.rotation_euler=(pi/2,0,0)
     W['ptank']=inst(W['tank'],P(-13,5),rz=-.35,name='tpint')
     lo=tank(M,True,1,'tanklo');flat_keys(lo);rows=[];d2=lo.data.copy()
     for j,y in enumerate((5,15,25,36)):
@@ -282,7 +286,16 @@ def build():
             if o is not lo: o.data=lo.data.copy() if j<2 else d2;C.objects.link(o)
             o.location=P(19+i*8.6+(j%2)*2,y,-.03);o.rotation_euler[2]=pi/2+random.uniform(-.08,.08);rows.append(o)
     W['rows']=rows
-    rt=tank(M,False,0,'treal');W['real']=[rt]+[inst(rt,(0,0,0),name='treal') for _ in range(5)]
+    rt=tank(M,False,0,'treal');W['real']=[rt]+[inst(rt,(0,0,0),name='treal') for _ in range(5)];W['rph']=[]
+    import world2
+    for ph in range(4):
+        c=B()
+        for s in(-1,1):
+            d=world2.pads(M,TRK,s*1.12,.54,M['strack'],ph/4,58,.92,.07);k=len(c.v);c.v+=d.v;c.f+=[tuple(i+k for i in f) for f in d.f];c.m+=d.m;c.sm+=d.sm;c.mats=d.mats
+        W['rph'].append(c.finish('orugaR%d'%ph))
+    W['rtr']=[]
+    for o in W['real']: t=bpy.data.objects.new('orugaR',W['rph'][0].data);C.objects.link(t);t.parent=o;W['rtr'].append(t)
+    for o in W['rph']: o.hide_render=True;o.location=(0,-520,0)
     W['truck'],W['horns']=truck(M);W['truck'].location=P(40,-1);W['truck'].rotation_euler[2]=-pi/2-.12
     W['dozer']=dozer(M);W['guns']=[gun(M)];W['guns']+=[inst(W['guns'][0],(0,0,0)) for _ in range(3)]
     for k,o in enumerate(W['guns']): o.location=P(24.5+k*7.2,106.2,0);o.rotation_euler[2]=-pi/2
@@ -290,22 +303,26 @@ def build():
     h=house(M);h.location=P(-21,19);h.rotation_euler[2]=.35;q=house(M,11,7,4.6,'tile','plaster',True);q.location=P(-37,9);q.rotation_euler[2]=.9
     h2=inst(h,P(70,-32),2.9);W['houses']=[h,q,h2]
     vil=house(M,8,6,4,'slate','plaster');vil.location=P(-60,150)
-    for i in range(16): inst(vil if i%2 else h,P(-90+i*13+random.uniform(-4,4),146+random.uniform(0,38)),random.uniform(-.6,.6)+(0 if i%3 else 1.5),random.uniform(.9,1.3))
-    ch=church(M);ch.location=P(6,172)
+    for i in range(22): inst(vil if i%2 else h,P((-112+i*11.5+random.uniform(-3,3)),(136 if i%3==0 else 156 if i%3==1 else 190)+random.uniform(-3,3)),random.uniform(-.6,.6)+(0 if i%3 else 1.5),random.uniform(.9,1.3))
+    ch=church(M);ch.location=P(12,174);ch.scale=(1.15,)*3
     # arboles
     T=[blob_tree(M,None,6.5,2.5),blob_tree(M,None,5.2,2.1,k='leafd'),blob_tree(M,None,13,2.6,True,'leafd'),blob_tree(M,None,11,2.4,True)]
     for t in T:t.location=(0,-400,0)
     for i in range(16): inst(T[2+i%2],P(-78+i*10.5,-17.5+random.uniform(-.6,.6)),random.random()*6,random.uniform(.85,1.15))
     for x,y,k,s in ((-29,27,0,1.1),(-12.5,25,1,1),(-31,-1,1,1.0),(-8,38,0,1.2),(5,46,1,1.1),(-24,41,0,1.3),(14,52,0,1),(-46,24,0,1.3),(-52,-3,1,1.2),(66,20,0,1.2),(72,6,1,1.1),(66,38,0,1.3),(84,-20,0,1.2),(76,48,1,1.2)): inst(T[k],P(x,y),random.random()*6,s)
-    for i in range(110):
-        x=random.uniform(-210,190);y=random.uniform(122,230) if i%4 else random.uniform(-110,-32);inst(T[random.randrange(4)],P(x,y),random.random()*6,random.uniform(.9,1.7))
+    for i in range(230):
+        x=random.uniform(-210,190);y=random.uniform(124,300) if i%4 else random.uniform(-130,-32)
+        if abs(x-12)<16 and 150<y<186: continue
+        if abs(x+150)<9: continue
+        inst(T[random.randrange(4)],P(x,y),random.random()*6,random.uniform(.8,1.45))
+    for i in range(26): inst(T[(i*7)%4],P(-262+i*8.5+random.uniform(-2,2),128+random.uniform(-3,9)) if abs(-262+i*8.5+150)>9 else P(-300,150),random.random()*6,random.uniform(.6,1.1))
     for i in range(24): inst(T[i%2],P(-215+i*17+random.uniform(-4,4),50+random.uniform(-3,3)) if abs(-215+i*17-34)>26 and abs(-215+i*17+150)>14 else P(-270,40+i*3),random.random()*6,random.uniform(.7,1.1))
     # muro del camino, vallas, postes
     b=B()
     for x in np.arange(-60,62,.62 if kit.STAGE>1 else 4):
         if -4<x<-1:continue
         for r in range(4):
-            b.pillow((x+(r%2)*.3+random.uniform(-.05,.05),-13+random.uniform(-.05,.05),hz(x,-13)+.13+r*.25),((.66 if kit.STAGE>1 else 4)*random.uniform(.9,1.08),.5,.29),M['wall'],4,3,r=(0,random.uniform(-.06,.06),random.uniform(-.06,.06)))
+            b.pillow((x+(r%2)*.3+random.uniform(-.05,.05),-13+random.uniform(-.05,.05),hz(x,-13)+.10+r*.23),((.66 if kit.STAGE>1 else 4)*random.uniform(.75,1.15),.5,random.uniform(.22,.33)),M['wall'],3.2,5,noise=.10,r=(0,random.uniform(-.06,.06),random.uniform(-.06,.06)))
     b.finish('muro');b=B()
     for i in range(15):
         x=-58+i*2.4;z=hz(x,-5.6);b.cyl((x,-5.6,z-.3),(x,-5.6,z+1.05),.07,M['woodd'],bev=.02)
@@ -320,11 +337,31 @@ def build():
     b.finish('postes');b=B()
     for x,y,s in ((-29,13,1),(-27,11.3,.8),(-43,17,1.2)):
         z=hz(x,y);b.lathe([(1.25*s,0),(1.45*s,.7*s),(1.3*s,1.6*s),(.75*s,2.5*s),(.12,3.1*s),(0,3.15*s)],M['hay'],Matrix.Translation((x,y,z)),28)
+        rn_=np.random.RandomState(int(x*-7));vs=[];fs=[]
+        for i in range(2600):
+            t=rn_.rand();zz=3.1*s*t;q=np.interp(t,[0,.23,.52,.8,1],[1.25*s,1.45*s,1.3*s,.75*s,.1]);a=rn_.rand()*6.28;c=(x+math.cos(a)*q,y+math.sin(a)*q,z+zz);dx,dy,dz=rn_.normal(size=3)*.16;k=len(vs);vs+=[(c[0]-dx,c[1]-dy,c[2]-dz),(c[0]+dx+math.cos(a)*.1,c[1]+dy+math.sin(a)*.1,c[2]+dz-.05),(c[0]+dx+.012,c[1]+dy+.012,c[2]+dz)];fs.append((k,k+1,k+2))
+        b.add(vs,fs,M['hay'])
     # atrezo del rodaje
-    for x,y,rz,s in ((-3.9,3.4,.3,(1.1,.7,.55)),(-4.0,3.5,.5,(.8,.6,.45)),(4.9,2.9,-.4,(1.0,.6,.5)),(-16.8,1.2,.2,(1,.7,.55)),(-9.2,2.0,.6,(.9,.6,.45)),(14.6,2.0,.2,(1.1,.7,.6)),(14.8,2.1,-.2,(.8,.55,.45)),(37.0,-4.6,.3,(1,.7,.55)),(43.6,-3.5,-.3,(1,.7,.55))):
+    for x,y,rz,s in ((-3.9,3.4,.3,(1.1,.7,.55)),(-4.0,3.5,.5,(.8,.6,.45)),(4.9,2.9,-.4,(1.0,.6,.5)),(-16.8,1.2,.2,(1,.7,.55)),(-7.6,5.6,.6,(.9,.6,.45)),(14.6,2.0,.2,(1.1,.7,.6)),(14.8,2.1,-.2,(.8,.55,.45)),(37.0,-4.6,.3,(1,.7,.55)),(43.6,-3.5,-.3,(1,.7,.55))):
         z=hz(x,y)+(.55 if (x,y) in ((-4.0,3.5),) else .6 if (x,y)==(14.8,2.1) else 0);crate(b,M,(x,y,z),s,rz)
-    for x,y in ((-3.0,4.2),(-9.7,2.9),(-10.1,3.0),(15.6,2.7),(16.1,2.5),(36.4,-3.4)): z=hz(x,y);b.box((x,y,z+.24),(.36,.17,.48),M['steel'],(0,0,random.random()),bev=.04);b.box((x,y,z+.5),(.2,.04,.07),M['steel'],bev=.01)
-    for x,y,k in ((-10.6,2.2,'white'),(-10.3,1.95,'red'),(-10.9,1.9,'rubber'),(-15.6,1.6,'white')): z=hz(x,y);b.lathe([(0,0),(.13,0),(.13,.26),(.115,.26),(.115,.21),(0,.21)],M['chrome'],Matrix.Translation((x,y,z)));b.lathe([(0,.22),(.114,.22)],M[k],Matrix.Translation((x,y,z)))
+    import world2
+    for x,y in ((-3.0,4.2),(-2.6,4.35),(-8.5,5.7),(-8.1,5.9),(-7.9,5.5),(15.6,2.7),(16.1,2.5),(36.4,-3.4),(36.0,-3.2),(12.9,3.0)): world2.jerry(b,M,(x,y,hz(x,y)-.01),random.uniform(-.6,.6))
+    for x,y,k in ((-11.9,1.75,'white'),(-12.3,1.95,'pred'),(-11.6,2.0,'rubber'),(-15.9,1.9,'white'),(-15.55,1.7,'steel')):
+        z=hz(x,y)-.01;T=Matrix.Translation((x,y,z));b.lathe([(0,0),(.12,0),(.135,.27),(.142,.28),(.128,.28),(.122,.20),(0,.20)],M['iron'],T,24);b.lathe([(0,.215),(.123,.215)],M[k],T,24);b.tube([(x+.137*math.cos(t),y+.02*math.sin(t),z+.26+.13*math.sin(t)) for t in np.linspace(0,pi,12)],.006,M['strack'],5)
+        for q in range(5): a=random.random()*6.28;l=random.uniform(.05,.17);b.box((x+math.cos(a)*.140,y+math.sin(a)*.140,z+.27-l/2),(.012,.035,l),M[k],(0,0,a),bev=.005,seg=1)
+    for x,y,r0,h0,k in((-5.6,6.2,.29,.88,'steel'),(-6.3,6.6,.29,.88,'rust'),(13.6,3.6,.29,.88,'steel'),(44.6,-4.4,.29,.88,'rust')):
+        T=Matrix.Translation((x,y,hz(x,y)-.02));b.lathe([(0,.02),(r0-.02,0),(r0,.02),(r0,.28),(r0+.018,.30),(r0,.32),(r0,.58),(r0+.018,.60),(r0,.62),(r0,h0-.02),(r0-.02,h0),(r0-.03,h0-.03),(0,h0-.03)],M[k],T,30);b.cyl((x+.14,y,hz(x,y)+h0-.05),(x+.14,y,hz(x,y)+h0),.04,M['iron'],seg=12)
+    # tienda de lona y red
+    for x,y,rz in((-4.5,16.5,.25),(3.5,18.5,-.1),(11,17.5,.1)):
+        T=b.M;b.M=Matrix.Translation(P(x,y))@rot(0,0,rz);nx,ny=16,14;vs=[];fs=[]
+        for i in range(nx+1):
+            for q in range(ny+1): u=q/ny*2-1;xx=-2.4+4.8*i/nx;sg=.10*math.sin(pi*i/nx)*(1-abs(u))+.05*math.sin(i*1.9)*abs(u)*(1-abs(u));vs.append((xx,u*1.75,2.35*(1-abs(u)**1.08)-sg+.02))
+        fs=[(i*(ny+1)+q,i*(ny+1)+q+1,(i+1)*(ny+1)+q+1,(i+1)*(ny+1)+q) for i in range(nx) for q in range(ny)];b.add(vs,fs,M['tarp'],True)
+        b.add([(2.36,-1.7,0),(2.36,-.35,0),(2.36,-.05,2.25)],[(0,1,2)],M['tarp']);b.add([(2.36,1.7,0),(2.36,.35,0),(2.36,.05,2.25)],[(0,1,2)],M['tarp']);b.add([(-2.36,-1.7,0),(-2.36,1.7,0),(-2.36,0,2.28)],[(0,1,2)],M['tarp']);b.add([(2.1,-1.6,0),(2.1,1.6,0),(2.1,0,2.2)],[(0,1,2)],M['soot'])
+        for sx in(-1,1):
+            b.cyl((sx*2.4,0,0),(sx*2.4,0,2.5),.035,M['woodd'])
+            for sy in(-1,1): b.tube([(sx*2.4,sy*.05,2.4),(sx*3.1,sy*2.3,.05)],.010,M['rope'],4);b.cyl((sx*3.1,sy*2.3,-.1),(sx*3.15,sy*2.35,.16),.025,M['wood'],seg=6)
+        b.M=T
     # caballete con plano
     z=hz(-9.4,4.6);b.box((-9.4,4.6,z+1.15),(1.25,.05,.9),M['wood'],(.18,0,-.35),bev=.02);b.box((-9.41,4.56,z+1.15),(1.1,.03,.76),M['paper'],(.18,0,-.35),bev=.004)
     T=b.M;b.M=T@Matrix.Translation((-9.41,4.535,z+1.15))@rot(.18,0,-.35);ink=mat('azul','#1f4f9a','#1f4f9a',cav=0,bump=0)
@@ -336,14 +373,17 @@ def build():
     # escalera del pintor
     z=hz(-12.2,2.6)
     # compresor
-    z=hz(16.6,1.0);b.pillow((16.6,1.0,z+.62),(1.3,.6,.55),M['red'],3,8);b.box((16.6,1.0,z+1.05),(.6,.4,.4),M['steel'],bev=.05);wheel(b,(16.3,.6,z+.3),.3,.14,M);wheel(b,(16.3,1.4,z+.3),.3,.14,M);b.cyl((17.0,1,z+1.2),(17.0,1,z+1.6),.04,M['black'])
+    z=hz(16.6,1.0);b.pillow((16.6,1.0,z+.62),(1.35,.56,.54),M['red'],3.2,12);[b.lathe([(.275,-.012),(.29,0),(.275,.012)],M['strack'],Matrix.Translation((16.6+q,1.0,z+.62))@rot(0,pi/2),26) for q in(-.42,.42)]
+    b.box((16.55,1.0,z+1.05),(.55,.36,.34),M['steel'],bev=.03);[b.box((16.32+.055*q,1.0,z+1.08),(.018,.42,.36),M['iron'],bev=.004,seg=1) for q in range(9)];b.lathe([(0,0),(.20,0),(.21,.02),(.21,.05),(0,.05)],M['strack'],Matrix.Translation((16.55,.78,z+1.05))@rot(pi/2),26);b.lathe([(0,0),(.075,0),(.08,.03),(.07,.04),(0,.04)],M['white'],Matrix.Translation((17.05,.86,z+1.0))@rot(pi/2),20);b.cyl((17.05,.92,z+.8),(17.05,.90,z+.98),.015,M['brass'])
+    b.cyl((15.95,.86,z+.9),(15.95,.86,z+1.02),.02,M['iron']);b.tube([(15.98,1.0,z+.70),(15.4,1.0,z+.72)],.022,M['iron'],8);wheel(b,(16.3,.6,z+.3),.3,.14,M);wheel(b,(16.3,1.4,z+.3),.3,.14,M);b.cyl((17.0,1,z+1.2),(17.0,1,z+1.6),.04,M['black'])
     b.tube([(17.2,1.0,z+.6),(17.6,1.4,z+.1),(18.2,1.6,z+.06),(18.6,2.4,z+.06),(18.9,2.6,z+.5)],.05,M['black'],8)
     b.finish('atrezo')
     # orilla alemana
     b=B();zt=hz(34,103.2);yf=100.9
     bagwall(b,M,[(16,yf,hz(16,yf)-.1),(28,yf-.3,hz(28,yf)-.1),(40,yf-.3,hz(40,yf)-.1),(52,yf,hz(52,yf)-.1)],4)
     bagwall(b,M,[(16,yf+.32,hz(16,yf)-.1),(52,yf+.32,hz(52,yf)-.1)],2)
-    for x in np.arange(12,56,.42 if kit.STAGE>1 else 6): b.box((x,102.05,zt+.75),((.38 if kit.STAGE>1 else 5.5),.09,1.9),M['wood'],(random.uniform(-.02,.02),0,random.uniform(-.015,.015)),bev=.015)
+    for x in np.arange(12,56,.42 if kit.STAGE>1 else 6): b.box((x,102.05,zt+.75),((.38 if kit.STAGE>1 else 5.5),.09,1.9),M['wood'],(random.uniform(-.03,.03),random.uniform(-.03,.03),random.uniform(-.015,.015)),bev=.012)
+    for x in np.arange(12.2,56,2.1): b.cyl((x,101.96,zt-.2),(x,101.94,zt+1.95),.06,M['bark'],seg=10)
     for x in np.arange(12,56,.5 if kit.STAGE>1 else 8): b.box((x,103.2,zt+.03),((.42 if kit.STAGE>1 else 7),1.9,.07),M['woodd'],(0,0,random.uniform(-.02,.02)),bev=.012)
     for x,rz in ((29.3,.1),(39.4,-.2)): crate(b,M,(x,102.8,zt+.05),(.9,.55,.5),rz,'grey')
     for x in (22,46): b.box((x,104.5,zt+2.2),(3.2,2.4,.14),M['woodd'],(.08,0,0),bev=.03);[b.cyl((x+q,103.6,zt),(x+q,103.6,zt+2.2),.08,M['woodd']) for q in (-1.4,1.4)]
@@ -353,27 +393,32 @@ def build():
         if i<17: b.tube([(x+3*t,98.6+math.cos(t*40)*.22,z+.6+math.sin(t*40)*.22) for t in np.linspace(0,1,64)],.011,M['strack'],4)
     b.box((34,102.75,zt+.72),(42,1.1,.12),M['wood'],bev=.02)
     for x in np.arange(14,55,4): b.box((x,102.75,zt+.33),(.16,1.0,.7),M['woodd'],bev=.02)
+    for k in range(4): # municion junto a cada cañon
+        x=26.6+k*7.2;y=107.6;crate(b,M,(x,y,hz(x,y)-.03),(.95,.42,.32),.2*k,'grey');crate(b,M,(x+.08,y+.04,hz(x,y)+.30),(.95,.42,.32),.2*k-.1,'grey')
+        for q in range(5): b.lathe([(0,0),(.052,0),(.052,.34),(.045,.36),(.045,.42),(.03,.52),(0,.58)],M['brass'],Matrix.Translation((x-.95+.13*q,y+.25+.05*(q%2),hz(x,y)-.01)),14)
+    b.lathe([(0,0),(.10,0),(.11,.06),(.085,.16),(.03,.17)],M['iron'],Matrix.Translation((36.7,102.45,zt+.79)),18);b.cyl((33.4,102.35,zt+.79),(33.4,102.35,zt+.92),.045,M['white'],seg=16)
     b.finish('trinchera')
     # puente de pontones
     b=B();x0=-150;zb=-.75
     for y in np.arange(60,100.5,2.35): b.pillow((x0,y,-1.3),(8.2,1.35,.95),M['canvas'],4,9,lambda p:V((p.x,p.y*(1-.35*abs(p.x/4.1)**3),p.z+.35*abs(p.x/4.1)**4)));b.tube([(x0-4.05,y,-.85),(x0,y-.7,-1.0),(x0+4.05,y,-.85)],.045,M['white'],6);b.box((x0,y,-.83),(4.6,.3,.12),M['strack'],bev=.02)
     for y in np.arange(56,104,.5 if kit.STAGE>1 else 4): b.box((x0,y,zb),(4.2,(.45 if kit.STAGE>1 else 4),.1),M['wood'],(0,random.uniform(-.01,.01),0),bev=.015)
     for s in (-1,1): b.box((x0+s*2.0,80,zb+.14),(.18,48,.18),M['steel'],bev=.02)
-    b.finish('puente');q=B();q.pillow((0,0,.25),(5.0,1.9,.75),M['steel'],4,9,lambda p:V((p.x,p.y*(1-.45*ss(1.2,2.5,p.x)),p.z+.25*ss(1.2,2.5,p.x))));q.box((-.2,0,.62),(3.9,1.35,.12),M['woodd'],bev=.02);q.box((-2.6,0,.6),(.4,.5,.7),M['black'],bev=.08);bo=q.finish('barca');W['boats']=[bo]+[inst(bo,(0,0,0)) for _ in range(6)]
+    for s in(-1,1):
+        for y in np.arange(58,103,2.35): b.cyl((x0+s*2.12,y,zb),(x0+s*2.12,y,zb+.95),.03,M['woodd'],seg=8)
+        b.tube([(x0+s*2.12,58+45*t,zb+.88-.12*abs(math.sin(t*pi*19.15))) for t in np.linspace(0,1,150)],.018,M['rope'],5);b.box((x0+s*1.12,80,zb+.075),(.62,48,.05),M['iron'],bev=.01)
+    b.finish('puente');import world2;bo=world2.boatmesh(M);W['boats']=[bo]+[inst(bo,(0,0,0)) for _ in range(6)]
     # carpeta secreta sobre cajas
-    b=B();b.box((0,0,0),(1,1,1),M['wood']) if False else None
-    crate(b,M,(-3.2,-3.2,hz(-3.2,-3.2)),(1.5,1.0,.75),.12);b.finish('mesa');W['folder']=folder(M);W['folder'].location=(-3.2,-3.2,hz(-3.2,-3.2)+.76);W['folder'].rotation_euler[2]=.25
-    red=mat('tinta','#c81e1e','#a51414',rough=.8,cav=0,bump=0);W['st1']=text('TOP SECRET',red,.088,'st1',.001);W['st2']=text('OPENED 1996',M['black'],.07,'st2',.001)
-    for o,dx,dy,r in((W['st1'],-.02,.07,.12),(W['st2'],.03,-.09,-.08)): o.parent=W['folder'];o.location=(dx,dy,.053);o.rotation_euler[2]=r
+    dk=world2.desk(M);dk.location=P(-3.2,-3.2,-.02);dk.rotation_euler[2]=.12;W['desk']=dk;W['tampon']=world2.stamp(M);W['tampon'].parent=dk
+    W['folder']=folder(M);W['folder'].location=(-3.2,-3.2,hz(-3.2,-3.2)+.772);W['folder'].rotation_euler[2]=.25
+    red=mat('tinta','#c81e1e','#a51414',rough=.8,cav=0,bump=0);W['st1']=text('TOP SECRET',red,.082,'st1',.0003);W['st2']=text('OPENED 1996',M['black'],.07,'st2',.0003)
+    for o,dx,dy,r in((W['st1'],-.02,.07,.12),(W['st2'],.03,-.09,-.08)): o.parent=W['folder'];o.location=(dx,dy,.0575);o.rotation_euler[2]=r
     W['lantern']=[];l0=lantern(M)
-    for x,y,dz in ((15.0,2.1,1.05),(24,1.6,0),(33,1.7,0),(42.3,-3.6,.0),(42.9,1.9,0),(42.0,5.0,0),(29.4,102.8,zt+.55-hz(29.4,102.8)),(52,1.5,0)):
+    for x,y,dz in ((15.0,2.1,1.05),(24,1.6,0),(33,1.7,0),(42.3,-3.6,.0),(43.1,2.7,0),(39.2,4.4,0),(29.4,102.8,zt+.55-hz(29.4,102.8)),(52,1.5,0)):
         o=l0 if not W['lantern'] else inst(l0,(0,0,0));o.location=P(x,y,dz);W['lantern'].append(o);L=bpy.data.lights.new('fl','POINT');L.color=(1,.55,.2);L.energy=0;L.shadow_soft_size=.12;q=bpy.data.objects.new('fl',L);q.location=V(o.location)+V((0,0,.45));C.objects.link(q);o['L']=q.name
     # rodadas del bulldozer (se destapan con la x)
-    tm=mat('huella','#54351f','#3a2412',rough=.9,scale=8,bump=.4);W['ruts']=[]
+    tm=M['huella'];W['ruts']=[]
     for s in (-1,1):
-        b=B();n=int(46/.27) if kit.STAGE>1 else 20
-        for i in range(n):
-            x=i*46/n;z=hz(14+x,-1.6+s*.85);b.box((x,s*.85,z-.015),(46/n*.5,.46,.035),tm,(0,0,random.uniform(-.03,.03)),bev=.02)
+        b=world2.rutstrip(M,s)
         o=b.finish('rodada');o.location=(14,-1.6,0);W['ruts'].append(o)
     n=N.__new__(N);n.t=tm.node_tree;out=[q for q in n.t.nodes if q.type=='OUTPUT_MATERIAL'][0];sh=out.inputs[0].links[0].from_socket;cv=n.t.nodes.new('ShaderNodeValue');cv.name='cut';cv.outputs[0].default_value=-99;xx=n('ShaderNodeSeparateXYZ',{0:n('ShaderNodeTexCoord').outputs['Object']}).outputs[0];ms=n('ShaderNodeMixShader',{0:n.ma('LESS_THAN',xx,cv.outputs[0]),1:sh,2:n('ShaderNodeBsdfTransparent').outputs[0]});n.t.links.new(ms.outputs[0],out.inputs[0]);W['tm']=tm
     if kit.STAGE>1:
@@ -383,16 +428,21 @@ def build():
             k&=np.abs(y+9)>1.75+.5*rn.rand(n);k&=np.hypot(x/1.5,y)>2.6+1.8*rn.rand(n);k&=np.hypot((x+13)/1.4,y-4)>2.6+1.6*rn.rand(n);k&=~((np.abs(y+2)<1.9)&(x>13)&(x<62)&(rn.rand(n)<.93));k&=~((y>59)&(y<100))
             k&=~((np.abs(x-34)<30)&(y>99)&(y<108)&(rn.rand(n)<.93));k&=np.abs(x+150)>4;k&=~((np.abs(x+3.2)<1.1)&(np.abs(y+3.2)<1.0));k&=fbm(x*.25,y*.25,3,21)+rn.rand(n)*.45>.56
             x,y=x[k],y[k];return np.stack([x,y,H(x,y),rn.uniform(s0,s1,len(x)),rn.rand(len(x))*6.28],1)
-        near=field(52000,-40,64,-16,46,.16,.42);far=field(26000,-190,110,40,130,.3,.6)
-        for i in range(3): scatter('hierba%d'%i,g[i],near[i::3].tolist())
-        g2=tuft(M,15,1,9);scatter('hierbaL',g2,far.tolist())
+        near=field(14500,-34,58,-15.5,34,.55,1.0);mid=field(9000,-40,72,30,58,.7,1.3);far=field(15000,-190,110,99,150,.7,1.4);bk=field(6000,-60,80,-34,-13.5,.6,1.2)
+        for i in range(3): scatter('hierba%d'%i,g[i],np.vstack([near[i::3],bk[i::3]]).tolist())
+        g2=tuft(M,15,1,9);scatter('hierbaL',g2,np.vstack([mid,far]).tolist())
         # piedras y flores
         b=B();b.pillow((0,0,.1),(1,.8,.6),M['wall'],2.6,5,noise=.12);r0=b.finish('piedra');k=rn.uniform(0,1,(420,4));scatter('piedras',r0,[(-40+a*100,-11.3+c*4.4 if i%2 else -8+c*50,hz(-40+a*100,-11.3+c*4.4 if i%2 else -8+c*50)-.02,.06+.16*d*d,e*6) for i,(a,c,d,e) in enumerate(k)])
-        fl=mat('flor','#e02a22','#f0562a',rough=.6,cav=0,scale=.8,bump=0)
-        b=B()
-        for i in range(5):
-            a=i*2.4;r=.35*(i/5)**.5;x,y=math.cos(a)*r,math.sin(a)*r;b.cyl((x,y,0),(x*1.3,y*1.3,.55),.012,M['grass'],seg=4,cap=False);b.lathe([(0,.0),(.07,.03),(.075,.075),(.095,.11)],fl,Matrix.Translation((x*1.3,y*1.3,.53)),11)
-        f0=b.finish('amapola');p=near[::29][:900].copy();p[:,3]=.35+p[:,3]*.8;scatter('flores',f0,p.tolist())
+        import world2
+        cx=rn.uniform(-32,58,150);cy=rn.uniform(-15,46,150)
+        for v in range(8):
+            kd='p' if v<5 else 'd';f0=world2.flower(M,kd,v+1);pt=[]
+            for i in range(v,150,8):
+                for _ in range(rn.randint(5,13) if kd=='p' else rn.randint(8,18)):
+                    x,y=cx[i]+rn.normal()*1.1,cy[i]+rn.normal()*1.1
+                    if abs(y+9)<1.9 or math.hypot(x/1.5,y)<3.6 or math.hypot((x+13)/1.4,y-4)<3.4 or (abs(y+2)<2 and 13<x<62) or math.hypot(x+3.2,y+3.2)<1.2: continue
+                    pt.append((x,y,hz(x,y)-.02,rn.uniform(.8,1.25),rn.rand()*6.28))
+            scatter('flores%d'%v,f0,pt)
     for o in W['real']+W['bikes']+W['boats']+[W['dozer']]: o.location=(0,-500,0)
     for o in W['rows']: o.data.shape_keys.key_blocks['flat'].value=0
     return W

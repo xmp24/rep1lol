@@ -91,7 +91,7 @@ def clay_mat(c=.62,flat=False):
     n('ShaderNodeOutputMaterial',{'Surface':n('ShaderNodeBsdfPrincipled',{'Base Color':col,'Roughness':.85}).outputs[0]});return m
 MOOD={ # zenit, horizonte, nube luz, nube sombra, cobertura, fuerza cielo, sol color, sol fuerza, azimut, elevacion
  'day':('#0d5fd6','#a8d4f2','#ffffff','#8d92c9',.50,.80,'#ffe2b4',5.2,-128,34),
- 'night':('#0a1a4a','#335a92','#6f86bb','#1f2c5c',.50,.85,'#a9c2ff',3.0,-48,40),
+ 'night':('#0a1a4a','#335a92','#6f86bb','#1f2c5c',.50,1.25,'#b4c9ff',4.4,-48,40),
  'dawn':('#4a6fc4','#ffb877','#ffe3b8','#a77fb0',.52,.80,'#ffb468',4.8,62,17),
  'gold':('#2f74d8','#ffe0ae','#fff4d6','#a493c8',.48,.82,'#ffd093',5.4,-125,36)}
 def set_world(sc,mood,t=0,plain=False):
