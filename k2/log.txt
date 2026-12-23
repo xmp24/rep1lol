@@ -1,0 +1,17 @@
+frames p20 140
+frames p18 152
+frames p18 152
+frames p18 152
+frames p20 142
+frames p20 142
+frames p20 142
+frames p20b 168
+frames p20b 168
+frames p20b 168
+frames p22 154
+frames p22 152
+frames p22 154
+p18 456
+p20 566
+p20b 504
+p22 460
