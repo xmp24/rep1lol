@@ -1,0 +1,54 @@
+frames p74 142
+frames p74 142
+frames p74 142
+frames p74 140
+frames p74b 148
+frames p74b 148
+frames p74b 150
+frames p74b 150
+frames p75 130
+frames p75 132
+frames p75 132
+frames p75 132
+frames p75b 166
+frames p75b 166
+frames p75b 166
+frames p75b 168
+frames p76 138
+frames p76 138
+frames p76 140
+frames p77 144
+frames p77 146
+frames p77 144
+frames p77 146
+frames p77b 158
+frames p77b 158
+frames p77b 158
+frames p78 138
+frames p77b 158
+frames p78 138
+frames p78 140
+frames p79 150
+frames p79 150
+frames p79 150
+frames p80 156
+frames p80 158
+frames p80 158
+frames p82 128
+frames p82 130
+frames p83 170
+frames p80 158
+frames p81 192
+p74 566
+p74b 596
+p75 526
+p75b 666
+p76 416
+p77 580
+p77b 632
+p78 416
+p79 450
+p80 630
+p81 192
+p82 258
+p83 170
