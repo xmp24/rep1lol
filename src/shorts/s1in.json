@@ -1,0 +1,102 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "How many Indias does it take to circle the Earth?"
+  },
+  {
+   "id": "a2",
+   "quien": "in",
+   "cara": "chulo",
+   "antes": 0.12,
+   "texto": "Easy! One... two... three!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Each one is twenty-nine hundred kilometers wide!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Four! Africa? Completely covered!"
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Six lands right on Brazil!"
+  },
+  {
+   "id": "a6",
+   "quien": "in",
+   "cara": "risa",
+   "antes": 0.08,
+   "texto": "Sorry, Brazil!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And the Pacific swallows five more!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Thirteen crashes into Indonesia!"
+  },
+  {
+   "id": "a9",
+   "quien": "id",
+   "cara": "enfado",
+   "antes": 0.15,
+   "texto": "Hey! Those are my islands!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "One gap left. Nineteen hundred kilometers!"
+  },
+  {
+   "id": "a11",
+   "quien": "in",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "I can fit! Just squeeze me!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Thirteen and two thirds Indias!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "Russia? Only five. Luxembourg? Seven hundred!"
+  },
+  {
+   "id": "a14",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "How many of your country?"
+  }
+ ]
+}
