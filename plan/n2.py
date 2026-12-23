@@ -74,7 +74,7 @@ def ficha(k):
     fl=[x for x in d['flujo'].split()]
     for j,s in enumerate(S): s['p']=[round(c[0]+(c[1]-c[0])*fr[j][0],2),round(imd(Y0+(Y1-Y0)*fr[j][1]),2)];s['ban']=[fl[(j*3+q)%len(fl)] for q in range(max(4,s['de'][0]))]
     ds=[dict(id=x,p=P[x],n=v,nom=NM[x],en='a' if j==0 else 'b') for j,(x,v) in enumerate(d['via'][2])];b=ds[1:];lo=[x['p'][0] for x in b];la=[md(x['p'][1]) for x in b];top=max(b,key=lambda x:x['p'][1]);top['arriba']=1
-    zb=min(38.4/((max(lo)-min(lo))*1.45+6),38.4/((max(la)-min(la))*1.0+6),1.15)
+    zb=min(38.4/((max(lo)-min(lo))*1.45+6),38.4/((max(la)-min(la))*1.0+6),1.15)*(.84 if k=='nl' else 1)
     cb=[round((max(lo)+min(lo))/2,2),round(imd((max(la)+min(la))/2),2)]
     cf=dict(k=k,nom=d['nom'],kU=U,caja=c,casa=CASA[k],zoom=ZO.get(k,.6),vuelta=10080 if d.get('vuelta') else 0,flujo=fl,total=dict(l='l2',n=d['tot'][1],pie=d['tot'][2]),uno=dict(l='l3',n=d['uno'][1],de=d['uno'][2],van=d['uno'][3]),viaje=dict(l='l4',w2=d['via'][1],a=dict(p=ds[0]['p'],z=d['via'][3]),b=dict(p=cb,z=round(zb,3)),dest=ds),sect=S,calma=f'l{n-4}',giro=dict(l=f'l{n-3}',n=d['giro'][1],pie=d['giro'][2]),susto=f'l{n-2}',fin=f'l{n-1}',fondoB={'de':'#ffce00','es':'#c60b1e','it':'#fff','fr':'#fff','gb':'#012169','sa':'#006c35','ae':'#00732f','ch':'#d52b1e','nl':'#fff','ca':'#fff','au':'#00008b'}[k])
     if d.get('nota'): cf['nota']=d['nota']

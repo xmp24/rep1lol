@@ -3,6 +3,9 @@ import json,sys,subprocess,os,re,numpy as np
 W='/home/claude/pN';
 K=sys.argv[1];OBJ=float(sys.argv[2]) if len(sys.argv)>2 else 29.5;SR=44100;MK=json.load(open(f'{W}/plan/marcas/{K}.json'));f=f'{W}/takes/{K}.mp3'
 DUB=K.endswith('_dub');B=K[:-4] if DUB else K;ms=json.load(open(f'{W}/plan/guiones/{K}.json' if DUB else f'{W}/sp/src/shorts/{K}.json'))['msgs'];P=list(zip(MK['ini'],MK['fin']));assert len(P)==len(ms)
+for i,m in enumerate(ms): # «?» y «!» sueltos del francés: no cuentan como palabra al buscar el corte
+    if len(P[i][0])>1 and not any(c.isalnum() for c in m['texto'].split(' ')[-1]): P[i]=(P[i][0][:-1]+[P[i][0][-2]],P[i][0][-2]+.3)
+SAL={'N2_de_dub':{'l7':20.08}}.get(K,{}) # frase que empieza más tarde en la toma (se quita la primera palabra)
 a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=70','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
 h=441;e=np.array([np.sqrt(np.mean(a[i:i+h]**2)+1e-12) for i in range(0,len(a)-h,h)]);db=20*np.log10(e/np.percentile(e,95))
 C=[0]
@@ -10,6 +13,7 @@ for i in range(len(ms)-1):
     i0=int(max(P[i][0][-1]+.12,P[i][1]-.35)*100);i1=int((P[i+1][0][0]+.12)*100);i0=max(0,min(i0,i1-20));k=i0+int(np.convolve(e[i0:i1],np.ones(5)/5,'same').argmin());C.append(k*h);print(ms[i]['id'],'corte',k/100,round(float(db[k]),1),'dB','⚠' if db[k]>-28 else '')
 C.append(len(a));S=[]
 for i,m in enumerate(ms):
+    if m['id'] in SAL: C[i]=int(SAL[m['id']]*100)*h
     x=a[C[i]:C[i+1]];q=db[C[i]//h:C[i]//h+len(x)//h]<-36;on=np.nonzero(~q)[0];k0,k1=max(0,on[0]-2),min(len(q),on[-1]+5);keep=np.zeros(len(q),bool);keep[k0:k1]=True;k=k0
     while k<k1:
         if q[k]:
