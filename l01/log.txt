@@ -1,0 +1,58 @@
+frames n14 160
+frames n14 162
+frames n14 162
+frames n15 168
+frames n16 162
+frames n16 162
+frames n16 164
+frames n17 144
+frames n17 146
+frames n15 168
+frames n15 168
+frames n18 158
+frames n18 160
+frames n18 160
+frames n17 144
+frames n17 146
+frames n19 172
+frames n19 172
+frames n20 148
+frames n19 172
+frames n21 156
+frames n21 156
+frames n20 148
+frames n21 158
+frames n20 148
+frames n20 150
+frames n22 150
+frames n22 150
+frames n22 150
+frames n22 152
+frames n24 146
+frames n24 146
+frames n24 146
+frames n24 148
+frames n23 170
+frames n23 170
+frames n23 170
+frames n25 138
+frames n25 140
+frames n25 138
+frames n25 140
+frames n26 140
+frames n26 140
+frames n26 140
+frames n26 140
+n14 484
+n15 504
+n16 488
+n17 580
+n18 478
+n19 516
+n20 594
+n21 470
+n22 602
+n23 510
+n24 586
+n25 556
+n26 560
