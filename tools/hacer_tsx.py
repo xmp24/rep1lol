@@ -1,0 +1,69 @@
+import re
+s=open('/home/claude/p120/sp/src/shorts/Agujero2.tsx').read()
+def R(a,b,n=1):
+    global s
+    assert s.count(a)>=1,a[:80]; s=s.replace(a,b)
+def corta(a,b,x): # sustituye desde a hasta justo antes de b
+    global s;i=s.index(a);j=s.index(b,i);s=s[:i]+x+s[j:]
+s=s[s.index('import React'):]
+R("import S9 from './s2.json';\nimport D9 from './s2_dur.json';\nimport P9 from './s2_pal.json';\n","import {RB as RBX} from './CabeMundo';\nimport IC from './iconos.json';\n")
+corta("type Quien =","const FPS","type Quien = string;\n")
+R("const PAL = P9 as Record<string, number[]>;","type Viaje = {p: Quien; o: [number, number]; d: [number, number]; mar?: boolean; res: Quien; ro?: [number, number]; an?: string[]; ae?: number; nieve?: boolean; txt: string};\nexport type FichaA = {nom: string; tcol: string; v: Viaje[]; mof: Quien; esp: Quien; mof2: Quien; esp3: Quien; gen: [string, string]; ovw: [number, number]; ovz: number; card: string[]; sal: [Quien, number, number, number, string, boolean?][]; dist?: {a: [number, number]; b: [number, number]; t: string}; forma: number[][][]; col: string; pide?: string; barco?: [number, number]; b2z?: number};\nexport function agujero(CF: FichaA, S9: any, D9: any, P9: any) {\nconst PAL = P9 as Record<string, number[]>;")
+R("export const DURACION","const DURACION")
+corta("const JA = G(","const ANIM","const [Q1, Q2, Q3] = CF.v;\nconst JA = G(...Q1.o), EP = G(...Q1.d), CL = G(...Q2.o), CN = G(...Q2.d), KT = G(...Q3.o), AG = G(...Q3.d);\nconst ro = (q: Viaje, D: [number, number], k = 1): [number, number] => [D[0] + (q.ro?.[0] ?? (q.mar ? 90 : -112)) * k, D[1] + (q.ro?.[1] ?? (q.mar ? 34 : 34)) * k];\nconst AU1 = ro(Q1, EP), RB = ro(Q2, CN, Q2.mar ? 1 : 0.92), US2 = ro(Q3, AG);\nconst KSA = EP, NZ = CN, MX = KT;\nconst MOF = CF.mof, ESP = CF.esp, MOF2 = CF.mof2, ESP3 = CF.esp3;\nconst RES: Quien[] = CF.v.map((q) => q.res); const RPOS: [number, number][] = [AU1, RB, US2];\n")
+corta("const ANIM","// los tres viajes","")
+for a,b in (("{p: 'id', de: JA, a: EP","{p: Q1.p, de: JA, a: EP"),("{p: 'id', de: CL","{p: Q2.p, de: CL"),("{p: 'id', de: KT","{p: Q3.p, de: KT"),("a2.t0 - 0.22, mar: false","a2.t0 - 0.22, mar: Q1.mar"),("b2.t0 - 0.42, mar: false","b2.t0 - 0.42, mar: Q2.mar"),("c2.t0 - 0.3, mar: true","c2.t0 - 0.3, mar: Q3.mar")): R(a,b)
+R("C(NZ, -10, -24, 2.75 + d * 0.08, 42, 2 - d * 1.5)","C(NZ, Q2.mar ? 30 : -34, -24, (Q2.mar ? 1.8 : 2.35) + d * 0.08, 42, 2 - d * 1.5)")
+R("C(G(-62, 3), 0, 0, 0.55 + d * 0.015, 34, 0, 880)","C(G(...CF.ovw), 0, 0, CF.ovz * (1 + d * 0.03), 30, 0, 860)")
+R("C(AG, 0, -38, 1.75 + d * 0.06, 42, 0)","C(AG, Q3.mar ? 0 : -20, -38, 1.75 + d * 0.06, 42, 0)")
+R("f: (d) => C(US2, 10, -55, 1.75 + d * 0.06, 42, 6)","f: (d) => C([(US2[0] + AG[0]) / 2, (US2[1] + AG[1]) / 2], 0, -45, 1.9 + d * 0.06, 42, 5)")
+# banderas
+corta("const IDF =","// vaca de la Pampa","const TWF = (R: number) => <g><rect x={-R} y={-R} width={2 * R} height={2 * R} fill=\"#fe0000\" /><rect x={-R} y={-R} width={R * 1.05} height={R * 1.05} fill=\"#000095\" /><path d={estrella(-0.42 * R, -0.42 * R, 0.32 * R).replace('Z', 'Z')} fill=\"none\" />{Array.from({length: 12}, (_, k) => {const a = (k * Math.PI) / 6; return <path key={k} d={`M${-0.42 * R + Math.cos(a - 0.25) * R * 0.2},${-0.42 * R + Math.sin(a - 0.25) * R * 0.2}L${-0.42 * R + Math.cos(a) * R * 0.36},${-0.42 * R + Math.sin(a) * R * 0.36}L${-0.42 * R + Math.cos(a + 0.25) * R * 0.2},${-0.42 * R + Math.sin(a + 0.25) * R * 0.2}Z`} fill=\"#fff\" />;})}<circle cx={-0.42 * R} cy={-0.42 * R} r={R * 0.18} fill=\"#fff\" /></g>;\n")
+corta("const FLG:","// elefante","const FLG: Record<string, (R: number) => React.ReactNode> = {...(RBX as Record<string, (R: number) => React.ReactNode>), cn: CNF, nz: NZF, in: INF, au: AUF, bw: BWF, tw: TWF};\nconst IB = IC as unknown as {i: Record<string, string>};\nconst Obj: React.FC<{n: string; s: number; d?: number}> = ({n, s, d = 1}) => {const h = IB.i[n]; if (!h) return null; const e = s / 32; return <g transform={`scale(${d < 0 ? -e : e} ${e}) translate(-16 -30)`}><g stroke={O} strokeWidth={2.4} strokeLinejoin=\"round\" strokeLinecap=\"round\" dangerouslySetInnerHTML={{__html: h}} /><g dangerouslySetInnerHTML={{__html: h}} /></g>;};\n")
+R("import {INF, NPF, BDF, LKF, Turbante, Topi, Moai, Panda} from './extrasIN';","import {INF, Turbante} from './extrasIN';")
+R("p === 'in' ? <Turbante R={R} /> : p === 'np' ? <Topi R={R} /> : FLG[p]","p === 'in' ? <Turbante R={R} /> : FLG[p]")
+# capas
+for a,b in (("KERAK BUMI","CORTEZA"),("'MANTEL'","'MANTO'"),("INTI LUAR","NÚCLEO EXTERNO"),("INTI DALAM","NÚCLEO INTERNO")): R(a,b)
+corta("  const C3: [","  return <div style={{position: 'absolute', left: 40","  const C3 = CF.v.map((q) => [q.p, q.mar ? 'mar' : q.res, q.txt] as [Quien, string, string]);\n")
+R("b === 'mar' ? <MiniMar","CF.v[i].mar ? <MiniMar");R("fontSize: n.length > 9 ? 34 : 44","fontSize: n.length > 12 ? 30 : n.length > 9 ? 36 : 44")
+corta("const SALPICA:","export const Vista","")
+R("export const Vista","const Vista")
+corta("  const animales = (","  const nieve = (","""  const animales = (A: [number, number], s: number, idx: number) => {const q = CF.v[idx], an = q.an; if (!an) return; (an.length > 1 || q.ae ? FONDO : REBANO).forEach(([x, y, e, d], k) => {const n = an[k % an.length], fijo = /tree|castle|tower|volcano|building|city|temple|lantern|shrine|snow-|mountain|house|moai|cooked|sheaf|office/.test(n), asusta = s > 0 ? Math.exp(-s * 2.2) : 0, gr = an.length > 1 || q.ae ? 0.62 : 0.75, X = A[0] + x * gr * (1 + (fijo ? 0 : asusta * 0.35)), Y = A[1] + y * gr * (1 + (fijo ? 0 : asusta * 0.3)), g = pr(X, Y, 0); if (g && dentro(g)) {const bal = fijo ? 0 : Math.abs(Math.sin(t * (3.2 + (k % 3) * 0.6) + k * 1.4)) * 7 + Math.abs(Math.sin(s * 9 + k)) * 40 * asusta * (s > 0 ? 1 : 0), ent = back((s + 0.15 - k * 0.03) / 0.3); if (ent > 0) items.push({o: g.y, n: <svg key={'an' + idx + k} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}} width={10} height={10}><ellipse cx={g.x} cy={g.y} rx={g.e * 20 * e} ry={g.e * 7 * e} fill="#1a1208" opacity={0.25} /><g transform={`translate(${g.x} ${g.y - bal}) rotate(${fijo ? Math.sin(t * 1.3 + k) * 1.2 : Math.sin(t * (4 + (k % 4)) + k) * 5}) scale(${ent})`}>{n === 'oveja' ? <Oveja t={t} s={g.e * 0.62 * e} d={d} k={k} /> : n === 'vaca' ? <Vaca t={t} s={g.e * 0.55 * e} d={d} k={k} /> : n === 'elefante' ? <Elefante t={t} s={g.e * 0.55 * e} d={d} k={k} /> : <Obj n={n} s={g.e * 56 * e * (q.ae ?? 1)} d={d} />}</g></svg>});}});};
+""")
+R("animales(v.a, s, idx); if (ANIM[idx] === 'pino') nieve(","animales(v.a, s, idx); if (CF.v[idx].nieve) nieve(")
+R("g && dentro(g, 700)","s0(g)");R("  const nieve = (","  const s0 = (g: {x: number; y: number; e: number} | null): g is {x: number; y: number; e: number} => !!g && dentro(g, 700);\n  const nieve = (")
+# remate: silueta del país al otro lado
+i=s.index("  if (t > d1.t0 - 0.3 && t < e1.t0 + 0.25) SALPICA.forEach(");j=s.index("  items.sort(")
+s=s[:i]+"""  if (t > d1.t0 - 0.3 && t < e1.t0 + 0.05) CF.sal.forEach(([p, lo, la, r, nm, arriba], k) => {const s2 = t - d1.t0 - r + 0.1, [X, Y] = G(lo, la), u2 = cl(s2 / 0.6), sale = 1 - suave((t - e1.t0 + 0.3) / 0.25); if (s2 <= 0 || sale <= 0) return; poner(p, X, Y, 46 / Math.max(1, CF.ovz / 0.95) * sale, u2 < 1 ? 'grito' : 'nervioso', {k: 'sal' + k, h: (u2 < 1 ? Math.sin(Math.PI * u2) * 420 : Math.sin(t * 5 + k) * 6) / Math.max(1, CF.ovz / 0.6), rot: u2 < 1 ? 180 + 180 * u2 : Math.sin(t * 5 + k) * 8, sinSombra: true, agua: ['#ffb81f', '#e4233b', '#1fae6a', '#6ab7ea'][k], manos: 1}); const g = pr(X, Y, 0); if (g && s2 < 0.8) items.push({o: g.y + 1, n: <svg key={'ch' + k} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}} width={10} height={10}>{Array.from({length: 12}, (_, j) => {const q = s2 / 0.8, a = (rnd(j + k * 9) - 0.5) * 2; return <circle key={j} cx={g.x + a * 130 * q} cy={g.y - Math.sin(Math.PI * q) * (60 + rnd(j + 3) * 130)} r={11 * (1 - q * 0.6)} fill="#dff4ff" stroke={O} strokeWidth={3} />;})}</svg>}); if (g && u2 >= 1) items.push({o: 99990 + k, n: <div key={'et' + k} style={{position: 'absolute', left: g.x, top: arriba ? g.y - 190 : g.y + 26, transform: `translate(-50%,0) scale(${back((s2 - 0.6) / 0.3) * sale})`, background: '#fff6df', border: `4px solid ${O}`, borderRadius: 12, padding: '2px 12px', fontFamily: 'Rubik', fontWeight: 900, fontSize: 32, color: '#b3201f', whiteSpace: 'nowrap'}}>{nm}</div>});});
+"""+s[j:]
+R("shorts/s2/region.jpg","shorts/mundo_ag.jpg")
+i=s.index('          <Ballena t={t + 2}');j=s.index('        </svg>\n      </div>',i)
+s=s[:i]+"""          {t > d1.t0 - 0.35 && t < e1.t0 + 0.1 && <g opacity={suave((t - d1.t0 + 0.1) / 0.35) * (1 - suave((t - e1.t0 + 0.3) / 0.25))} strokeLinejoin="round">{CF.forma.map((r, k) => {const p = r.map(([a, b]) => G(a, b).map((x) => x.toFixed(1)).join(',')).join(' '), g = 1 / Math.max(0.45, CF.ovz); return <g key={k}><polygon points={p} fill={CF.col} fillOpacity={0.62} stroke={O} strokeWidth={9 * g} /><polygon points={p} fill="none" stroke="#fff" strokeWidth={4.5 * g} strokeDasharray={`${16 * g} ${10 * g}`} strokeDashoffset={-t * 40 * g} /></g>;})}</g>}
+          {CF.v.map((q, k) => {const [X, Y] = [EP, CN, AG][k]; return q.mar && <g key={'ba' + k}><Ballena t={t + k * 2} x={X + (k ? 300 : -310)} y={Y + 165} /><Barco t={t + k} x={X - (k ? 260 : -270)} y={Y - 175} /></g>;})}
+          {boquete(...JA, t < V1.i + 0.6 || fin ? 0.85 + 0.3 * cl(t / V1.i) * (fin ? 0 : 1) : 1, 1)}{t > a3.t0 && t < e1.t0 - 0.35 && boquete(...CL, 0.85, 7)}{t > b3.t0 && t < e1.t0 - 0.35 && boquete(...KT, 0.85, 9)}
+          {CF.v.map((q, k) => {const D = [EP, CN, AG][k], V = VIAJE[k], te = [a3.t0, b2.t0, c3.t0][k], ap = 1 - suave((t - d1.t0 + 0.25) / 0.3); if (ap <= 0) return null; return <g key={'de' + k} opacity={ap}>{q.mar ? t > V.o - 0.2 && remolino(...D, back((t - V.o) / 0.3) * 1.3, t, k * 2 + 2) : t > V.o - 0.4 && boquete(...D, 0.68 * back((t - V.o + 0.02) / 0.25), k * 2 + 6)}{q.mar && remolino(...RPOS[k], t > te - 0.5 ? cl((t - te + 0.5) / 0.3) : 0, t + k, k + 11)}</g>;})}
+"""+s[j:]
+corta('    {gen > 0.25 && pE && pZ && (["BALI"' if '(["BALI"' in s else '    {gen > 0.25 && pE && pZ && ([["BALI"',"  </AbsoluteFill>;\n  const tit","""    {gen > 0.25 && pE && pZ && ([[CF.gen[0], Math.min(Math.max(pE.x, CF.gen[0].length * 17 + 50), 1030 - CF.gen[0].length * 17), pE.y + 90, '#3c3b6e'], [CF.gen[1], Math.min(Math.max(pZ.x, CF.gen[1].length * 17 + 50), 1030 - CF.gen[1].length * 17), pZ.y - 90, '#1d6fa8']] as [string, number, number, string][]).map(([n, x, y, col]) => <div key={n} style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) scale(${back(gen)})`, background: '#fff6df', border: `6px solid ${O}`, borderRadius: 16, padding: '6px 22px', fontFamily: 'Rubik', fontWeight: 900, fontSize: 50, color: col, whiteSpace: 'nowrap', boxShadow: '0 10px 18px rgba(0,0,0,.35)'}}>{n}</div>)}
+    {CF.dist && t > c3.t0 && t < d1.t0 && (() => {const e = suave((t - c3.t0 - 0.35) / 0.3) * (1 - suave((t - d1.t0 + 0.3) / 0.2)), a = pr(...G(...CF.dist!.a)), b = pr(...G(...CF.dist!.b)); if (!a || !b || e <= 0) return null; return <><svg style={{position: 'absolute', left: 0, top: 0}} width={1080} height={1920} opacity={e}><path d={`M${a.x},${a.y}L${b.x},${b.y}`} stroke={O} strokeWidth={18} strokeLinecap="round" /><path d={`M${a.x},${a.y}L${b.x},${b.y}`} stroke="#ffd84a" strokeWidth={9} strokeDasharray="24 18" strokeDashoffset={-t * 120} strokeLinecap="round" /></svg></>;})()}
+""")
+corta("{tit > 0 && <div","      {t > W('d1', 0) + 0.1","""{tit > 0 && <div style={{position: 'absolute', left: 0, right: 0, top: 118, textAlign: 'center', fontFamily: 'Luckiest Guy', fontSize: CF.nom.length > 9 ? 72 : 84, lineHeight: 1.08, color: '#fff', WebkitTextStroke: `20px ${O}`, paintOrder: 'stroke fill', opacity: tit, textShadow: '0 12px 22px rgba(0,0,0,.4)', whiteSpace: 'nowrap'}}>SI CAVAS DESDE{CF.nom.length > 14 ? <br /> : ' '}<span style={{color: CF.tcol}}>{CF.nom}</span><br /><span style={{fontSize: 116, color: '#ffd84a'}}>¿DÓNDE SALES?</span></div>}
+""")
+i=s.index("color: '#1c6ea4', boxShadow: '0 10px 18px rgba(0,0,0,.35)'}}>Keb");i=s.index("Keb",i);j=s.index("</span></div>}",i)
+s=s[:i]+"{CF.card.map((l, k) => <React.Fragment key={k}>{k > 0 && <br />}{l[0] === '*' ? <span style={{color: '#d62f2a', fontSize: 58}}>{l.slice(1)}</span> : l}</React.Fragment>)}"+s[j:]
+R("top: 1120, textAlign","top: 1130, textAlign");R("Tulis kotamu 👇","{CF.pide ?? 'Escribe tu ciudad'} 👇")
+corta("      {TS.map((m) => <Sequence","    </AbsoluteFill>\n  );\n};","")
+R("import {AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame} from 'remotion';","import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';")
+corta("export const Agujero2 =","\u0000" if False else "Agujero2 =","return ") if False else None
+s=s[:s.index("export const Agujero2 =")]+"return {Comp: Vista, DUR: DURACION};\n}\n"
+R("{a: e1.t0 - 0.6, d: 0.72, dip: 0.35","{a: e1.t0 - 0.32, d: 0.6, dip: 0.3")
+R("const fin = t > e1.t0 - 0.6;","const fin = t > e1.t0 - 0.32;")
+R("destino(V3, 2, e1.t0 + 0.25,","destino(V3, 2, d1.t0 + 0.02,")
+R("destino(V2, 1, W('b3', 1) + 0.9,","destino(V2, 1, W('b3', 1) + 0.35,")
+R("ap = 1 - suave((t - d1.t0 + 0.25) / 0.3)","ap = 1 - suave((t - (k < 2 ? VIAJE[k + 1].i + 0.3 : d1.t0 - 0.2)) / 0.3)")
+R("return q.mar && <g key={'ba' + k}>","return q.mar && t > VIAJE[k].i + 0.3 && t < (k < 2 ? VIAJE[k + 1].i + 0.3 : d1.t0) && <g key={'ba' + k}>")
+R("y={Y - 175} /></g>;})}","y={Y - 250} /></g>;})}")
+R("fillOpacity={0.62}","fillOpacity={0.85}")
+R("suave((t - e1.t0 + 0.3) / 0.25)","suave((t - e1.t0 + 0.1) / 0.2)")
+R("t < e1.t0 - 0.35 && boquete","t < d1.t0 - 0.1 && boquete")
+R("<g key={'ba' + k}><Ballena","<g key={'ba' + k}>{!(q as any).sinb && <Ballena");R("y={Y + 165} />","y={Y + 165} />}")
+open('/home/claude/ag/sp/src/shorts/Agujero.tsx','w').write(s)

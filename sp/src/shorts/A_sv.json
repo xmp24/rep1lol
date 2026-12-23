@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "sv",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Soy chiquito, pero llego a China!"
+  },
+  {
+   "id": "h2",
+   "quien": "hn",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿A China? ¡Yo acabé en el mar!"
+  },
+  {
+   "id": "a1",
+   "quien": "sv",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Estoy como pupusa en comaaal!"
+  },
+  {
+   "id": "a2",
+   "quien": "sv",
+   "cara": "feliz",
+   "antes": 1.0,
+   "texto": "¡Qué olas! ¿Y mi tabla?"
+  },
+  {
+   "id": "a3",
+   "quien": "au",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Pleno Índico, amigo. ¡Súbete a la mía!"
+  },
+  {
+   "id": "b1",
+   "quien": "cl",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Oye, po! ¡Desde Isla de Pascua!"
+  },
+  {
+   "id": "b2",
+   "quien": "cl",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Camellos? ¿Y mis moáis, po?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Es la India, en el desierto de Thar."
+  },
+  {
+   "id": "c1",
+   "quien": "sv",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Ahora, desde el volcán de Santa Ana!"
+  },
+  {
+   "id": "c2",
+   "quien": "sv",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡Agua! ¡Se apagó el volcáaan!"
+  },
+  {
+   "id": "c3",
+   "quien": "au",
+   "cara": "pasota",
+   "antes": 0.12,
+   "texto": "Al menos aquí hay buenas olas."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "El Salvador es pequeño: cae enterito al agua."
+  },
+  {
+   "id": "e1",
+   "quien": "sv",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y vos? ¿Dónde salís?"
+  }
+ ]
+}

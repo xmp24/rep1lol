@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "ec",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Mitad del mundo! ¿Qué habrá abajo?"
+  },
+  {
+   "id": "h2",
+   "quien": "pe",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿Abajo? ¡La otra mitad, causa!"
+  },
+  {
+   "id": "a1",
+   "quien": "ec",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Arrarray, que me quemooo!"
+  },
+  {
+   "id": "a2",
+   "quien": "ec",
+   "cara": "duda",
+   "antes": 1.0,
+   "texto": "¡Selva! ¿Sigo en el Oriente?"
+  },
+  {
+   "id": "a3",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Es Sumatra. ¡Aquí también pasa la línea ecuatorial!"
+  },
+  {
+   "id": "b1",
+   "quien": "ec",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Ahora, desde el Yasuní!"
+  },
+  {
+   "id": "b2",
+   "quien": "ec",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Rascacielos? ¿Y mis monos?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Singapur: un país más chico que el Yasuní."
+  },
+  {
+   "id": "c1",
+   "quien": "ec",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Y ahora, desde Galápagos!"
+  },
+  {
+   "id": "c2",
+   "quien": "ec",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡Solo agua! ¡Y sin tortugaaas!"
+  },
+  {
+   "id": "c3",
+   "quien": "in",
+   "cara": "pasota",
+   "antes": 0.12,
+   "texto": "Océano Índico, amigo. Hay sitio de sobra."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Dos tercios de Ecuador sí salen en tierra firme."
+  },
+  {
+   "id": "e1",
+   "quien": "ec",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y tú? ¿Dónde sales?"
+  }
+ ]
+}

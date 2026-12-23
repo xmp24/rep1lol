@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "hn",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Maje, hagamos un hoyo hasta China!"
+  },
+  {
+   "id": "h2",
+   "quien": "gt",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿Hasta China? ¡Yo caí al mar!"
+  },
+  {
+   "id": "a1",
+   "quien": "hn",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Se me tuestan las baleadaaas!"
+  },
+  {
+   "id": "a2",
+   "quien": "hn",
+   "cara": "duda",
+   "antes": 1.0,
+   "texto": "¡Puro mar, maje! ¿Y ahora?"
+  },
+  {
+   "id": "a3",
+   "quien": "au",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Busca las islas Cocos. ¡Están cerca!"
+  },
+  {
+   "id": "b1",
+   "quien": "id",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Yo voy al revés! ¡Desde Yakarta!"
+  },
+  {
+   "id": "b2",
+   "quien": "id",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Vacas y montañas? ¿Dónde estoy?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡En Colombia! Yakarta sale en Santander."
+  },
+  {
+   "id": "c1",
+   "quien": "hn",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Va la última! ¡Desde Roatán!"
+  },
+  {
+   "id": "c2",
+   "quien": "hn",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡A bucear otra veeez!"
+  },
+  {
+   "id": "c3",
+   "quien": "au",
+   "cara": "risa",
+   "antes": 0.12,
+   "texto": "¿Trajiste el snorkel? ¡Qué profesional!"
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Honduras entera sale en el océano Índico."
+  },
+  {
+   "id": "e1",
+   "quien": "hn",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y vos? ¿Dónde salís?"
+  }
+ ]
+}

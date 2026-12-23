@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "do",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Dame un pico, que llego a China!"
+  },
+  {
+   "id": "h2",
+   "quien": "cu",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿Y vas en guagua, asere?"
+  },
+  {
+   "id": "a1",
+   "quien": "do",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Diache, qué calooor!"
+  },
+  {
+   "id": "a2",
+   "quien": "do",
+   "cara": "feliz",
+   "antes": 1.0,
+   "texto": "¡Tremenda playa! ¿Y la arena?"
+  },
+  {
+   "id": "a3",
+   "quien": "au",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Nada quinientos kilómetros y llegas a mi casa."
+  },
+  {
+   "id": "b1",
+   "quien": "pe",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Voy yo, causa! ¡Desde Cusco!"
+  },
+  {
+   "id": "b2",
+   "quien": "pe",
+   "cara": "duda",
+   "antes": 1.8,
+   "texto": "¿Arrozales? ¿Y Machu Picchu?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Vietnam: justo al otro lado de Cusco."
+  },
+  {
+   "id": "c1",
+   "quien": "do",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Ahora, desde Punta Cana!"
+  },
+  {
+   "id": "c2",
+   "quien": "do",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡De playa en playaaa!"
+  },
+  {
+   "id": "c3",
+   "quien": "au",
+   "cara": "risa",
+   "antes": 0.12,
+   "texto": "¡Mejor! Estás cien kilómetros más cerca."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Todo el país sale al mar, frente a Australia."
+  },
+  {
+   "id": "e1",
+   "quien": "do",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y tú? ¿Dónde caes?"
+  }
+ ]
+}

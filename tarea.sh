@@ -1,0 +1,1 @@
+(cd sp && npm ci --no-audit --no-fund --silent && npx remotion browser ensure >/dev/null); python3 tools/registro.py; cd sp; node herramientas/fotos2.mjs ../fx $(python3 ../tools/momentos.py C_sv C_pa C_cl); cd ..; python3 tools/hoja2.py fx salida

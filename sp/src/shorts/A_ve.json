@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "ve",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Epa! ¿Qué hay debajo de Caracas?"
+  },
+  {
+   "id": "h2",
+   "quien": "co",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿Debajo? ¡El metro, vecino!"
+  },
+  {
+   "id": "a1",
+   "quien": "ve",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Naguará, qué calooor!"
+  },
+  {
+   "id": "a2",
+   "quien": "ve",
+   "cara": "duda",
+   "antes": 1.0,
+   "texto": "¡Agua! ¿Y ahora qué, pana?"
+  },
+  {
+   "id": "a3",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Estás al sur de Java. ¡Nada doscientos kilómetros!"
+  },
+  {
+   "id": "b1",
+   "quien": "ve",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡No me rindo! ¡Desde Anzoátegui!"
+  },
+  {
+   "id": "b2",
+   "quien": "ve",
+   "cara": "feliz",
+   "antes": 1.8,
+   "texto": "¿Palmeras y templos? ¡Qué chévere!"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Es Bali! Anzoátegui se llevó el premio."
+  },
+  {
+   "id": "c1",
+   "quien": "ve",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Y ahora, desde el Salto Ángel!"
+  },
+  {
+   "id": "c2",
+   "quien": "ve",
+   "cara": "grito",
+   "antes": 1.6,
+   "texto": "¡De una cascada, al maaar!"
+  },
+  {
+   "id": "c3",
+   "quien": "id",
+   "cara": "pasota",
+   "antes": 0.12,
+   "texto": "Mar de Flores, amigo. Suena bonito."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Casi una cuarta parte de Venezuela sale en Indonesia."
+  },
+  {
+   "id": "e1",
+   "quien": "ve",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y tú, pana? ¿Dónde sales?"
+  }
+ ]
+}

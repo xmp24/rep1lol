@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "h1",
+   "quien": "br",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡Voy a cavar hasta Japón, meu amigo!"
+  },
+  {
+   "id": "h2",
+   "quien": "ar",
+   "cara": "risa",
+   "antes": 0,
+   "texto": "¿Hasta Japón? ¡Estás loco, che!"
+  },
+  {
+   "id": "a1",
+   "quien": "br",
+   "cara": "grito",
+   "antes": 0.7,
+   "texto": "¡Ay, ay, qué calooor!"
+  },
+  {
+   "id": "a2",
+   "quien": "br",
+   "cara": "duda",
+   "antes": 1.0,
+   "texto": "¿Y Japón? ¡Esto es puro mar!"
+  },
+  {
+   "id": "a3",
+   "quien": "ph",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Es el Pacífico. Filipinas queda a ochocientos kilómetros."
+  },
+  {
+   "id": "b1",
+   "quien": "br",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡Otra vez! ¡Ahora desde el sur!"
+  },
+  {
+   "id": "b2",
+   "quien": "br",
+   "cara": "feliz",
+   "antes": 1.8,
+   "texto": "¡Un castillo! ¿Será que sí?"
+  },
+  {
+   "id": "b3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Okinawa! El sur de Brasil sí sale en Japón."
+  },
+  {
+   "id": "c1",
+   "quien": "br",
+   "cara": "decidido",
+   "antes": 0.2,
+   "texto": "¡La última! ¡Desde la Amazonía!"
+  },
+  {
+   "id": "c2",
+   "quien": "br",
+   "cara": "feliz",
+   "antes": 1.6,
+   "texto": "¡Orangutanes! ¡Qué lindos, gente!"
+  },
+  {
+   "id": "c3",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "Bienvenido a Borneo, vecino de abajo."
+  },
+  {
+   "id": "d1",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Solo el once por ciento de Brasil sale en tierra."
+  },
+  {
+   "id": "e1",
+   "quien": "br",
+   "cara": "feliz",
+   "antes": 0.12,
+   "texto": "¿Y tú? ¿Dónde sales?"
+  }
+ ]
+}
