@@ -3,7 +3,7 @@ import json,math,sys,os
 import numpy as np
 R='/home/claude/pN/sp/';src=open(R+'herramientas/mapa_laea.py').read();src=src[:src.index('K,O0,A0,X0,X1,Y0,Y1')]
 CFG=json.load(open('/home/claude/pN/plan/paises.json'));modo,k=sys.argv[1:3];c=CFG[modo][k]
-sys.argv=['x',R+'datos/paises_mapa.json','/tmp','/tmp'];exec(src)
+sys.argv=['x',R+'datos/paises_mapa.json','/tmp','/tmp'];exec(src);c=CFG[modo][k]
 D=R+f'public/shorts/{modo}_{k}';os.makedirs(D,exist_ok=True)
 def simp(r,tol):
     o=[r[0]]
