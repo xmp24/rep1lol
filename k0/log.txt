@@ -1,0 +1,20 @@
+frames n24 148
+frames n24 146
+frames n24 146
+frames n24 146
+frames n28 142
+frames n28 142
+frames n28 142
+frames n28 142
+frames n29 144
+frames n29 146
+frames n29 146
+frames n29 146
+frames n31 154
+frames n31 156
+frames n31 156
+frames n31 156
+n24 586
+n28 568
+n29 582
+n31 622
