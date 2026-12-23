@@ -1,0 +1,17 @@
+frames p69 150
+frames p69 150
+frames p69 150
+frames p74 140
+frames p74 142
+frames p74 142
+frames p74 142
+frames p74b 148
+frames p74b 150
+frames p74b 148
+frames p74b 150
+frames p82 128
+frames p82 130
+p69 450
+p74 566
+p74b 596
+p82 258
