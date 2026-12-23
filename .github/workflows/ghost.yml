@@ -1,0 +1,45 @@
+name: ghost
+on:
+  push:
+    branches: [ghost]
+    paths: ['ghost/job.json']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/pip, key: pip-bpy-5.3.1-py313}
+      - name: Install
+        run: |
+          python -m pip install -q bpy==5.3.1 cairocffi imageio-ffmpeg
+          sudo apt-get -qq update; sudo apt-get -qq install -y --no-install-recommends libcairo2 libxrender1 libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 >/dev/null
+          python -c "import bpy,cairocffi; print(bpy.app.version_string)"
+      - name: Render
+        run: |
+          set -e
+          RES=$(jq -r .res ghost/job.json); SPP=$(jq -r .spp ghost/job.json); MB=$(jq -r .mb ghost/job.json)
+          python ghost/plan.py ${{ matrix.i }} > plan.txt; wc -l plan.txt
+          while read -r J; do for t in 1 2; do python ghost/render.py --st 7 --jobs "$J" --res $RES --spp $SPP --mb $MB --out f 2>&1 | grep -E "OK|rror|Killed" || true; done; done < plan.txt
+          WANT=$(tr ',' '\n' < plan.txt | grep -c '#'); GOT=$(ls f | wc -l); echo "$GOT/$WANT"; [ "$GOT" = "$WANT" ]
+          ls f | sort > list.txt; ls f | sort | sed "s#^#file '#;s#\$#'#" | sed "s#file '#file 'f/#" > c.txt
+          FF=$(python -c "import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())")
+          $FF -v error -y -r 30 -f concat -safe 0 -i c.txt -c:v libx264 -crf $(jq -r .crf ghost/job.json) -preset medium -pix_fmt yuv444p -r 30 seg.mp4; ls -la seg.mp4
+      - name: Push
+        run: |
+          set -e
+          TAG=$(jq -r .tag ghost/job.json); mkdir out; openssl rand -hex 32 > k.txt
+          openssl pkeyutl -encrypt -pubin -inkey ghost/pub.pem -in k.txt -out out/k.enc
+          tar cf - seg.mp4 list.txt | openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt | split -b 90m - out/seg.
+          cd out; git init -q -b out; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm seg
+          for t in 1 2 3 4 5 6 7 8; do git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:refs/heads/out-$TAG-${{ matrix.i }} && exit 0; sleep $((RANDOM%20+t*4)); done; exit 1
