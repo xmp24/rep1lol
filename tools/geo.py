@@ -38,10 +38,10 @@ if modo=='N1':
     pr=lambda o,a:(lambda p:None if p is None else ((p[0]-X0)*K,(p[1]-Y0)*K))(km(o,a))
     rings=[pol[0] for x in P if x['n']==c['n'] for pol in x['p']]
     sil=[simp([[round((p[0]-X0)*E,1),round((p[1]-Y0)*E,1)] for p in (km(o,a) for o,a in r) if p],1.2) for r in rings];sil=[r for r in sil if len(r)>3 and area(r)>12]
-    rng=np.random.default_rng(7);im=hacer(W,H,pr,LON,LAT,K*111);im.save(D+'/region.jpg',quality=86)
-    xs=[(x0-X0)*E,(x1-X0)*E];ys=[(y0-Y0)*E,(y1-Y0)*E];b=[min(xs)-90,min(ys)-90,max(xs)+90,max(ys)+90]
+    rng=np.random.default_rng(7);im=hacer(W,H,pr,LON,LAT,K*111 if k=='in' else min(K*111,55));im.save(D+'/region.jpg',quality=86)
+    xs=[(x0-X0)*E,(x1-X0)*E];ys=[(y0-Y0)*E,(y1-Y0)*E];mg=90 if k=='in' else 200;b=[min(xs)-mg,min(ys)-mg,max(xs)+mg,max(ys)+mg]
     P[:]=[x for x in P if x['n']!=c['n'] and x['n'] not in c.get('tambien',[])]
-    rng=np.random.default_rng(7);im=hacer(W,H,pr,LON,LAT,K*111);f=K/E;L_=2*H0*E;b=[max(0,b[0]),max(0,b[1]),min(L_,b[2]),min(L_,b[3])];im.crop([int(v*f) for v in b]).save(D+'/sin.jpg',quality=88)
+    rng=np.random.default_rng(7);im=hacer(W,H,pr,LON,LAT,K*111 if k=='in' else min(K*111,55));f=K/E;L_=2*H0*E;b=[max(0,b[0]),max(0,b[1]),min(L_,b[2]),min(L_,b[3])];im.crop([int(v*f) for v in b]).save(D+'/sin.jpg',quality=88)
     b=[int(v*f)/f for v in b];json.dump({'C':c['C'],'rect':[X0,H0,Y0,H0],'E':E,'es':sil,'caja':[min(xs),min(ys),max(xs),max(ys)],'sin':b},open(R+f'src/shorts/N1_{k}_geo.json','w'),separators=(',',':'))
 else:
     K0=28.;m66=math.degrees(math.log(math.tan(math.pi/4+math.radians(66)/2)));my=lambda a:(m66-math.degrees(math.log(math.tan(math.pi/4+math.radians(max(-84,min(84,a)))/2))))*K0;mx=lambda o:(o+132)*K0
