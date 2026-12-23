@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+A_do 0.946 ¡Dame un pico! ¡Que llego a China! ¿Y vas en Guagua a hacerle? ¡Diache! ¡Qué calor! ¡Tremenda playa! ¿Y la arena? Nada 500 kilómetros y llegas a mi casa. Voy yo, Causa, desde Cusco. ¿A Rosales? ¿Y Machu Picchu? Vietnam, justo al otro lado de Cusco. ¡Ahora desde Punta Cana! ¡De playa en playa! Mejor, estás 100 kilómetros más cerca. Todo el país sale al mar, frente a Australia. Y tú, ¿dónde caes?
+A_cu 0.961 ¡Azere! ¡Abajo de La Habana está China! Venga ya. ¿Te apuestas un café? ¡Esto es un horno! ¡Agua! Bueno, ya estoy acostumbrado. Mi casa está a 1500 kilómetros. ¡Aparta, tío! ¡Desde Madrid! Esa oveja me mira raro. Nueva Zelanda. Casi lo opuesto a España. ¡Ahora! ¡Desde Santiago de Cuba! ¡Más agua! ¡Me arrugo! Tranquilo, sigue siendo una isla. Cuba entera sale en medio del Índico. ¿Y tú, Ásere? ¿Dónde sales?
+A_hn 0.994 ¡Maje, hagamos un hoyo hasta China! ¿Hasta China? ¡Yo caí al mar! ¡Se me tuestan las baleadas! ¡Puro mar, maje! ¿Y ahora? Busca las Islas Cocos, están cerca. Yo voy al revés, desde Yakarta. ¿Vacas y montañas? ¿Dónde estoy? En Colombia, Yakarta sale en Santander. ¡Va la última, desde Roatán! ¡A bucear otra vez! ¿Trajiste el snorkel? ¡Qué profesional! Honduras entera sale en el océano índico ¿Y vos? ¿Dónde salís?
+A_py 0.96 Preparo el tereré y cabo hasta Asia ¿Hasta Asia? Llevate otro termo ¡Se me calentó el tereré! ¡Mar! ¡Y yo sin malla! Taiwán está a solo 50 km ¡Cerquita! ¡Ahora! ¡Desde Pozo Colorado! ¿Montañas? ¡Si el Chaco es plano! ¡Taiwán! ¡Derechito a sus montañas! ¡Me toca! ¡Cabo desde Taipei! ¿Vacas? ¿Esto es Paraguay? Casi. Es Formosa. Argentina, che. Y Taiwán también se llamó Formosa. ¡Frente a frente! ¿Y vos? ¿Dónde salís?
+A_do tempo 1.053 total 30.03
+{"short": "A_do", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -26.7, "voice_lufs": -13.7, "dur": 30.033}
+A_cu tempo 1.126 total 30.06
+{"short": "A_cu", "music": "The Drama", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -26.9, "voice_lufs": -13.6, "dur": 30.067}
+A_hn tempo 1.109 total 30.07
+{"short": "A_hn", "music": "Managing Mischief", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -26.9, "voice_lufs": -13.9, "dur": 30.083}
+A_py tempo 1.216 total 30.05
+{"short": "A_py", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -13.7, "dur": 30.067}
+7
+src/shorts/CabeGen.tsx(301,9): error TS2739: Type '{ uy: "duda" | "nervioso" | "grito" | "enfado" | "pasota"; pt: "feliz" | "duda" | "nervioso" | "grito" | "triste" | "risa"; cu: "neutral" | "feliz" | "duda" | "miedo" | "decidido"; ch: "neutral" | ... 2 more ... | "enfado"; be: "neutral" | "pasota"; cr: "neutral" | "feliz"; }' is missing the following properties from type 'Record<Id, Cara>': x1, x2, x3, x4
+A-do 1802
+A-cu 1804
+A-hn 1805
+A-py 1804
