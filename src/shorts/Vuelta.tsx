@@ -4,7 +4,7 @@ import {staticFile, useCurrentFrame} from 'remotion';
 import {ponSep, back, Bicho, Cara, cl, Confeti, ease, FPS, letra, Marco, mez, miles, O, ORO, Panel, Pide, pulso, rnd, Rostro, suave, suave5, Svg, tiempos, Titulo, vis} from './kit';
 import {enGlobo, Globo, Vista} from './util5';
 import SIL from './siluetas.json';
-export type FichaV = {cod: string; W: number; lo0: number; la0: number; titulo: string; pide: string; ecuador: string; sep: string; hitos: [number, string, number][]; mom: Record<'mide' | 'hueco' | 'aprieta' | 'final' | 'gira' | 'preg', string>; victimas: {id: string; cara: Cara; en: string}[]; otros: {cod: string; W: number; txt: string; frase: string; palabra: number}[]; n: number; resto: number; res: string};
+export type FichaV = {cod: string; W: number; lo0: number; la0: number; titulo: string; nota?: string; pide: string; ecuador: string; sep: string; hitos: [number, string, number][]; mom: Record<'mide' | 'hueco' | 'aprieta' | 'final' | 'gira' | 'preg', string>; victimas: {id: string; cara: Cara; en: string}[]; otros: {cod: string; W: number; txt: string; frase: string; palabra: number}[]; n: number; resto: number; res: string};
 const EC = 40075, KG = 111.32;
 type Sil = {W: number; H: number; r: number[][][]; c: number[]; cr: number};
 export const crearV = (SN: string, S: any, D: any, P: any, F: FichaV) => {
@@ -55,6 +55,7 @@ export const crearV = (SN: string, S: any, D: any, P: any, F: FichaV) => {
       {OT.map((o) => o.v > 0.02 && <div key={o.cod} style={{position: 'absolute', left: 0, right: 0, top: 350, transform: `scale(${o.v}) rotate(-3deg)`, ...letra(150, '#ffd84a', 26)}}>{o.txt}</div>)}
       {t > tFit && t < a(gira) && <div style={{position: 'absolute', left: 0, right: 0, top: 350, transform: `scale(${back((t - tFit) / 0.3) * (1 - suave((t - a(gira) + 0.2) / 0.18))}) rotate(-3deg)`, ...letra(190, '#ffd84a', 30)}}>{F.sep === '.' ? '¡' : ''}{F.res}!</div>}
       {([] as {t: string; frase: string; palabra: number}[]).map((q, i) => {const x = t - W(q.frase, q.palabra); return x > 0 && x < 0.8 ? <div key={i} style={{position: 'absolute', left: 0, right: 0, top: 360, ...letra(150, '#ffd84a', 26), transform: `rotate(${i % 2 ? 4 : -5}deg) scale(${back(x / 0.18) * (1 - suave((x - 0.58) / 0.2))})`}}>{q.t}</div> : null;})}
+      {F.nota && (() => {const vv = vis(t, a(mide) - 0.3, a(mide) + 5.2, 0.3, 0.25); return vv > 0.02 && <div style={{position: 'absolute', left: 0, right: 0, top: 335, display: 'flex', justifyContent: 'center', opacity: vv, transform: `scale(${0.85 + 0.15 * vv})`}}><span style={{fontFamily: 'Luckiest Guy', fontSize: 46, color: O, background: '#fff6dc', border: `6px solid ${O}`, borderRadius: 22, padding: '14px 26px 6px', whiteSpace: 'nowrap'}}>{F.nota}</span></div>;})()}
       <Confeti t={t} a={tFit + 0.05} y={900} /><Pide T={T} t={t} a={a(preg) + 0.1} top={360}>{F.pide}</Pide></>}>
       <Svg>{Array.from({length: 90}, (_, k) => <circle key={k} cx={(((rnd(k) * 1300 + c.lo * 2.2) % 1080) + 1080) % 1080} cy={rnd(k + 90) * 1920} r={1.5 + rnd(k + 40) * 3} fill="#fff" opacity={0.45 + 0.4 * Math.sin(t * 3 + k)} />)}
         <Globo c={c} />

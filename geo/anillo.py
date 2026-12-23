@@ -19,7 +19,7 @@ main=max(ps,key=lambda q:q.area)
 if H=='RU': ps=[q for q in ps if q.centroid.x>0]
 km=[tf(q,lae) for q in ps];mk=max(km,key=lambda q:q.area) # y hacia abajo
 k=min(1.6,max(.25,math.sqrt((1.9e6 if H=='ID' else mk.area)/3.14e6)));CL,GAP,SM=330*k,70*k,60*k
-TODO=H in('ID','GB','CA','AU') # países de varias islas: el anillo abraza todas las cercanas
+TODO=H in('ID','GB','CA','AU','ES') # países de varias islas: el anillo abraza todas las cercanas
 base=unary_union([Polygon(q.exterior).simplify(1) for q in km if q.area>30*k and abs(q.centroid.x)<M['ew']/2+50 and abs(q.centroid.y)<M['ns']/2+50]) if TODO else Polygon(mk.exterior).simplify(1)
 if H=='ID': CL=520;GAP=90
 if H=='GB': CL=160
@@ -35,6 +35,8 @@ i0=int(np.argmin(np.hypot(*(xy-lae(np.array([[float(v) for v in ini.split(',')]]
 xy=np.roll(xy,-i0,0)
 _,L=rem(xy,2.);_b=base.bounds;ANC=max(220*k,.07*max(_b[2]-_b[0],.8*(_b[3]-_b[1])));N=round(L/(ANC/6));P,_=rem(xy,L/N+1e-9);P=P[:N] if len(P)>=N else np.r_[P,P[-1:]]
 t=np.roll(P,-1,0)-np.roll(P,1,0);t/=np.hypot(*t.T)[:,None];nn=np.c_[t[:,1],-t[:,0]]
+REV=H=='ES' # sentido contrario: cada vecino en su lado real
+if REV: P,nn=P[::-1],nn[::-1]
 # mapa
 b=base.bounds;w=b[2]-b[0]+2*ANC+300*k;h=b[3]-b[1]+2*ANC+300*k;R=max(w*1.5,h*1.15);X0,X1,Y0,Y1=-R,R,-R*1.15,R*1.15;E=4200/(X1-X0)
 f=lambda a:[[round((x-X0)*E,1),round((y-Y0)*E,1)] for x,y in a]
@@ -51,7 +53,7 @@ for c in OT:
     pais[c]=dict(L=o['L'],w=round((m1-m0)[0]/sc,3),h=round((m1-m0)[1]/sc,3),r=[[[round(x,4),round(y,4)] for x,y in q] for q in pr],g=g)
 import shapely
 ic=shapely.maximum_inscribed_circle(Polygon(mk.exterior).simplify(5)).coords
-O=dict(cod=H,cara=f([ic[0]])[0],cr=round(math.dist(*ic)*E,1),C=[lo,la],rect=[round(v,1) for v in(X0,X1,Y0,Y1)],E=round(E,5),L=round(L,1),N=N,anc=round(ANC*E,2),gap=round(GAP*E,2),P=f(P),n=[[round(x,4),round(y,4)] for x,y in nn],host=[f(q.exterior.coords) for q in isl],caja=f([(b[0],b[1]),(b[2],b[3])]),pais=pais)
+O=dict(**({'rev':1} if REV else {}),cod=H,cara=f([ic[0]])[0],cr=round(math.dist(*ic)*E,1),C=[lo,la],rect=[round(v,1) for v in(X0,X1,Y0,Y1)],E=round(E,5),L=round(L,1),N=N,anc=round(ANC*E,2),gap=round(GAP*E,2),P=f(P),n=[[round(x,4),round(y,4)] for x,y in nn],host=[f(q.exterior.coords) for q in isl],caja=f([(b[0],b[1]),(b[2],b[3])]),pais=pais)
 json.dump(O,open(f'{W}/sp/src/shorts/rod_{H.lower()}.json','w'),separators=(',',':'))
 print(H,'anillo km',round(L),'celdas',N,'k',round(k,2),'E',round(E,4),{c:p['L'] for c,p in pais.items()},'suma',round(sum(p['L'] for p in pais.values())),os.path.getsize(f'{W}/sp/src/shorts/rod_{H.lower()}.json'))
 if os.environ.get('MAPA','1')=='1':

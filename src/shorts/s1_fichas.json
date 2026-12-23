@@ -2366,5 +2366,75 @@
 "resto": 0.2875848802985015,
 "res": "9,3",
 "carteles": []
+},
+"s1es": {
+"cod": "es",
+"W": 1137.5,
+"lo0": -2.319,
+"la0": 39.985,
+"titulo": "¿CUÁNTAS *ESPAÑAS*/PARA RODEAR LA TIERRA?",
+"pide": "¿Y TU PAÍS? 👇",
+"ecuador": "ecuador",
+"sep": ".",
+"hitos": [
+[
+1,
+"a1",
+0
+],
+[
+2,
+"a2",
+5
+],
+[
+3,
+"a2",
+7
+],
+[
+22,
+"a5",
+0
+],
+[
+27,
+"a7",
+0
+],
+[
+32,
+"a7",
+1
+],
+[
+35,
+"a7",
+3
+]
+],
+"mom": {
+"mide": "a3",
+"hueco": "a8",
+"aprieta": "a9",
+"final": "a10",
+"gira": "a11",
+"preg": "a13"
+},
+"victimas": [],
+"otros": [
+{
+"cod": "pt",
+"W": 280.1,
+"txt": "×143,1",
+"frase": "a11",
+"palabra": 2
+}
+],
+"n": 35,
+"resto": 0.2307692307692335,
+"res": "35,2",
+"carteles": [],
+"nota": "Península + Baleares"
 }
 }

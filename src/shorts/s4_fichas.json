@@ -2863,5 +2863,95 @@
 "escapa": "a12",
 "preg": "a13"
 }
+},
+"s4es": {
+"cod": "es",
+"titulo": "¿CUÁNTOS PAÍSES/PARA RODEAR *ESPAÑA?*",
+"pide": "¿QUIÉN SIGUE? 👇",
+"sep": ".",
+"intento": "INTENTO",
+"cerrado": "¡CERRADO!",
+"intentos": [
+[
+{
+"c": "mx",
+"n": "MÉXICO",
+"frase": "a2",
+"palabra": 0
+}
+],
+[
+{
+"c": "de",
+"n": "ALEMANIA",
+"frase": "a4",
+"palabra": 0
+},
+{
+"c": "gb",
+"n": "REINO UNIDO",
+"frase": "a4",
+"palabra": 1
+},
+{
+"c": "se",
+"n": "SUECIA",
+"frase": "a4",
+"palabra": 3
+}
+],
+[
+{
+"c": "pt",
+"n": "PORTUGAL",
+"frase": "a6",
+"palabra": 3
+},
+{
+"c": "ma",
+"n": "MARRUECOS",
+"frase": "a6",
+"palabra": 4
+},
+{
+"c": "ad",
+"n": "ANDORRA",
+"frase": "a8",
+"palabra": 0
+},
+{
+"c": "fr",
+"n": "FRANCIA",
+"frase": "a10",
+"palabra": 4
+}
+]
+],
+"carteles": [
+[
+0,
+"a2",
+3
+],
+[
+1,
+"a4",
+5
+],
+[
+2,
+"a6",
+6
+]
+],
+"mom": {
+"zoom": "a7",
+"mete": "a8",
+"suelta": "a10",
+"cierra": "a11",
+"escapa": "a12",
+"preg": "a13"
+},
+"nota": "Península + Baleares"
 }
 }

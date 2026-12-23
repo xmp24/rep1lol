@@ -93,6 +93,9 @@ import P_s1py from './s1py_pal.json';
 import S_s1bres from './s1bres.json';
 import D_s1bres from './s1bres_dur.json';
 import P_s1bres from './s1bres_pal.json';
+import S_s1es from './s1es.json';
+import D_s1es from './s1es_dur.json';
+import P_s1es from './s1es_pal.json';
 const f = F as any;
 export const S1 = {
   s1id: crearV('s1id', S_s1id, D_s1id, P_s1id, f.s1id),
@@ -126,4 +129,5 @@ export const S1 = {
   s1uy: crearV('s1uy', S_s1uy, D_s1uy, P_s1uy, f.s1uy),
   s1py: crearV('s1py', S_s1py, D_s1py, P_s1py, f.s1py),
   s1bres: crearV('s1bres', S_s1bres, D_s1bres, P_s1bres, f.s1bres),
+  s1es: crearV('s1es', S_s1es, D_s1es, P_s1es, f.s1es),
 };

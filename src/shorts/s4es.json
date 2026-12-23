@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Cuántos países hacen falta para rodear España?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "México, él solito: ¡noventa y tres por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "es",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Uy! ¡Casi, primo!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Alemania, Reino Unido y Suecia: ¡noventa y nueve!"
+  },
+  {
+   "id": "a5",
+   "quien": "es",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Esto es Mallorca en agosto!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Ahora los vecinos: Portugal y Marruecos: ¡setenta y cinco!"
+  },
+  {
+   "id": "a7",
+   "quien": "es",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Queda el de arriba... ¡disimulad!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Andorra se cuela por la montaña!"
+  },
+  {
+   "id": "a9",
+   "quien": "es",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¡Anda, si vienen todos los youtubers!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y por los Pirineos... ¡Francia!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Cuatro países!"
+  },
+  {
+   "id": "a12",
+   "quien": "es",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "Vale, ¡pero la tortilla, con cebolla!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Y ahora, a quién encerramos?"
+  }
+ ]
+}

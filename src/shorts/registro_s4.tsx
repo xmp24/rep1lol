@@ -124,6 +124,10 @@ import S_s4bres from './s4bres.json';
 import D_s4bres from './s4bres_dur.json';
 import P_s4bres from './s4bres_pal.json';
 import G_s4bres from './rod_s4bres.json';
+import S_s4es from './s4es.json';
+import D_s4es from './s4es_dur.json';
+import P_s4es from './s4es_pal.json';
+import G_s4es from './rod_s4es.json';
 const f = F as any;
 export const S4 = {
   s4us: crearR('s4us', S_s4us, D_s4us, P_s4us, G_s4us as any, f.s4us),
@@ -157,4 +161,5 @@ export const S4 = {
   s4uy: crearR('s4uy', S_s4uy, D_s4uy, P_s4uy, G_s4uy as any, f.s4uy),
   s4py: crearR('s4py', S_s4py, D_s4py, P_s4py, G_s4py as any, f.s4py),
   s4bres: crearR('s4bres', S_s4bres, D_s4bres, P_s4bres, G_s4bres as any, f.s4bres),
+  s4es: crearR('s4es', S_s4es, D_s4es, P_s4es, G_s4es as any, f.s4es),
 };
