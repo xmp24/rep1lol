@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "How high is a tower made of all of Germany?"
+  },
+  {
+   "id": "eiffel",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "The Eiffel Tower? One hundred ninety-one people. They're tall!"
+  },
+  {
+   "id": "peak",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The Zugspitze? Seventeen hundred."
+  },
+  {
+   "id": "iss",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The Space Station? Two hundred thirty-six thousand."
+  },
+  {
+   "id": "max",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "The last German climbs on at one hundred forty-five thousand kilometers!"
+  },
+  {
+   "id": "target",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "The Moon? Not even halfway."
+  },
+  {
+   "id": "target2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "You'd need more than two and a half Germanys."
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Could Turkey climb higher than Germany?"
+  }
+ ]
+}

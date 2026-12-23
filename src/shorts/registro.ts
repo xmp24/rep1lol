@@ -1,14 +1,29 @@
+import React from 'react';
 import {torre} from './Torre';
-import S2 from './s2_in.json'; import D2 from './s2_in_dur.json'; import P2 from './s2_in_pal.json';
-import {trozos} from './Trozos';
-import S3 from './s3_in.json'; import D3 from './s3_in_dur.json'; import P3 from './s3_in_pal.json'; import G3 from './s3_in_geo.json';
+import F from './s2_fichas.json';
+import A0 from './s2_us.json'; import B0 from './s2_us_dur.json'; import C0 from './s2_us_pal.json';
+import A1 from './s2_id.json'; import B1 from './s2_id_dur.json'; import C1 from './s2_id_pal.json';
+import A2 from './s2_pk.json'; import B2 from './s2_pk_dur.json'; import C2 from './s2_pk_pal.json';
+import A3 from './s2_br.json'; import B3 from './s2_br_dur.json'; import C3 from './s2_br_pal.json';
+import A4 from './s2_ru.json'; import B4 from './s2_ru_dur.json'; import C4 from './s2_ru_pal.json';
+import A5 from './s2_it.json'; import B5 from './s2_it_dur.json'; import C5 from './s2_it_pal.json';
+import A6 from './s2_de.json'; import B6 from './s2_de_dur.json'; import C6 from './s2_de_pal.json';
+import A7 from './s2_tr.json'; import B7 from './s2_tr_dur.json'; import C7 from './s2_tr_pal.json';
+import A8 from './s2_fr.json'; import B8 from './s2_fr_dur.json'; import C8 from './s2_fr_pal.json';
+import A9 from './s2_gb.json'; import B9 from './s2_gb_dur.json'; import C9 from './s2_gb_pal.json';
+import A10 from './s2_ca.json'; import B10 from './s2_ca_dur.json'; import C10 from './s2_ca_pal.json';
+import A11 from './s2_au.json'; import B11 from './s2_au_dur.json'; import C11 from './s2_au_pal.json';
 export const CORTOS: Record<string, {Comp: React.FC; DUR: number}> = {
-  S2in: torre({SN: 's2_in', iso: 'in', nombre: 'INDIA', gent: 'Indians', pop: 1476625576, alt: 1.6085, lon: 79, lat: 22, col: ['#ff9933', '#ffffff', '#2f9e44'], txt: '', rival: 'cn', S: S2, D: D2, P: P2, meta: 'venus', w: {eiffel: 4, everest: 3, karman: 1, iss: 4, max: 4, target: 4, nMeta: 16}}),
-  S3in: trozos({SN: 's3_in', iso: 'in', nombre: 'INDIA', casa: 'as', col: '#e07b1e', S: S3, D: D3, P: P3, G: G3, conts: [
-    {k: 'sa', linea: 'sa', nombre: 'S. AMERICA', rompe: 2, nLinea: 'sa', nW: 5, dichos: [['co', 'sa', 3], ['ve', 'sa', 4]]},
-    {k: 'na', linea: 'na', nombre: 'N. AMERICA', rompe: 1, nLinea: 'na', nW: 9, dichos: [['mx', 'na', 2], ['pa', 'na', 8]]},
-    {k: 'as', linea: 'as', nombre: 'ASIA', rompe: 1, nLinea: 'as', nW: 5, dichos: [['tm', 'as', 2], ['lb', 'as', 4]]},
-    {k: 'af', linea: 'af', nombre: 'AFRICA', rompe: 1, nLinea: 'af', nW: 5, dichos: [['sn', 'af', 2], ['ga', 'af', 4]]},
-    {k: 'eu', linea: 'eu', nombre: 'EUROPE', rompe: 3, nLinea: 'eu3', nW: 0, dichos: [['de', 'eu2', 0], ['fr', 'eu2', 1], ['it', 'eu2', 2], ['pl', 'eu2', 3], ['gr', 'eu2', 4]]},
-    {k: 'oc', linea: 'oc', nombre: 'OCEANIA', rompe: 0, nLinea: 'oc', nW: 1}]}),
+  S2us: torre({SN: 's2_us', ...(F as any).s2_us, S: A0, D: B0, P: C0}),
+  S2id: torre({SN: 's2_id', ...(F as any).s2_id, S: A1, D: B1, P: C1}),
+  S2pk: torre({SN: 's2_pk', ...(F as any).s2_pk, S: A2, D: B2, P: C2}),
+  S2br: torre({SN: 's2_br', ...(F as any).s2_br, S: A3, D: B3, P: C3}),
+  S2ru: torre({SN: 's2_ru', ...(F as any).s2_ru, S: A4, D: B4, P: C4}),
+  S2it: torre({SN: 's2_it', ...(F as any).s2_it, S: A5, D: B5, P: C5}),
+  S2de: torre({SN: 's2_de', ...(F as any).s2_de, S: A6, D: B6, P: C6}),
+  S2tr: torre({SN: 's2_tr', ...(F as any).s2_tr, S: A7, D: B7, P: C7}),
+  S2fr: torre({SN: 's2_fr', ...(F as any).s2_fr, S: A8, D: B8, P: C8}),
+  S2gb: torre({SN: 's2_gb', ...(F as any).s2_gb, S: A9, D: B9, P: C9}),
+  S2ca: torre({SN: 's2_ca', ...(F as any).s2_ca, S: A10, D: B10, P: C10}),
+  S2au: torre({SN: 's2_au', ...(F as any).s2_au, S: A11, D: B11, P: C11}),
 };

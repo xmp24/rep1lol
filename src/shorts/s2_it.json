@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "How high can all of Italy climb?"
+  },
+  {
+   "id": "eiffel",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "The Eiffel Tower? One hundred ninety-seven Italians."
+  },
+  {
+   "id": "peak",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Mont Blanc? Twenty-nine hundred."
+  },
+  {
+   "id": "iss",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The Space Station? Two hundred forty thousand."
+  },
+  {
+   "id": "max",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "And the tower ends at ninety-nine thousand kilometers!"
+  },
+  {
+   "id": "target",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "The Moon is still far away."
+  },
+  {
+   "id": "target2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "You'd need almost four Italys!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Could Spain climb higher?"
+  }
+ ]
+}

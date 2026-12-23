@@ -1,0 +1,74 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "What if all of Indonesia stood on one tower?"
+  },
+  {
+   "id": "l2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.08,
+   "texto": "That's two hundred eighty-eight million people!"
+  },
+  {
+   "id": "eiffel",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "The Eiffel Tower? Two hundred and six."
+  },
+  {
+   "id": "peak",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Puncak Jaya, their highest peak? Three thousand."
+  },
+  {
+   "id": "karman",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.08,
+   "texto": "Space? Sixty-two thousand."
+  },
+  {
+   "id": "iss",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The Space Station? A quarter of a million."
+  },
+  {
+   "id": "moon",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "So, can they reach the Moon?"
+  },
+  {
+   "id": "moon2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "They can!"
+  },
+  {
+   "id": "max",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And there are still forty-eight million people left to climb!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Could Brazil make it too?"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "What if every single American climbed one tower?"
+  },
+  {
+   "id": "l2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.08,
+   "texto": "Three hundred forty-nine million people!"
+  },
+  {
+   "id": "eiffel",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "The Eiffel Tower? One hundred ninety-four people."
+  },
+  {
+   "id": "peak",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Denali, their highest mountain? Thirty-six hundred."
+  },
+  {
+   "id": "karman",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.08,
+   "texto": "Space? Fifty-nine thousand."
+  },
+  {
+   "id": "iss",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The Space Station? Two hundred forty thousand."
+  },
+  {
+   "id": "moon",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And the Moon?"
+  },
+  {
+   "id": "moon2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "They fly right past it!"
+  },
+  {
+   "id": "max",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "One and a half times farther, with every American on board!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Could Indonesia climb higher than the USA?"
+  }
+ ]
+}
