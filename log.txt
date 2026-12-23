@@ -1,0 +1,4 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+N1_fr_dub 0.965 Oh, je vole ! Quelle élégance ! 69 millions de personnes dans les airs. J 'étais minuscule, me voilà minuscule et seul. Le tunnel est devenu un plongeoir. 11 millions de voyages. Je garde mes frites. Attendez, votre président était mon prince ? Le pays le plus visité du monde est fermé. Doucement, le pain était encore chaud. Qui devrait s 'en voler ensuite ?
+N1_fr_dub tempo doblaje OK 
+{"short": "N1_fr_dub", "music": "Managing Mischief", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 24.05}
