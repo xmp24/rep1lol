@@ -1,1 +1,1 @@
-[{"x":"pip install -q faster-whisper; python3 py/alinea.py v3/msgs.json https://platform.r2.fish.audio/tasks/2026-12-23/e9822eaafc094b37abd8c09d4fb8fab6.mp3 salida/marcas.json","o":"cur-o-m3"}]
+[{"x":"pip install -q faster-whisper; python3 py/alinea.py v3b/msgs.json https://platform.r2.fish.audio/tasks/2026-12-23/73dbffa271804edfbcda90b7d7881c35.mp3 salida/marcas.json","o":"cur-o-m4"}]

@@ -1,0 +1,8 @@
+a10|uy|calm, deadpan|Yo dije que la cambiaba mañana.
+c8b|cl|rueful|Ese día me acordé de todas mis velas.
+d8b|na|quiet, serious|Más de cuatrocientos millones de personas. Y ni un semáforo.
+e7b|cr|festive|¡Brindo por la selva, mae!
+f2b|na|warm, clear|Sirve para que un país le compre luz a otro... como quien pide una taza de azúcar.
+g2c|mx|nervous|¿Y el manual? ¿Quién tiene el manual?
+j1b|co|disappointed|¿Y mi celular? Quedó en tres por ciento.
+j3b|na|clear, careful|Primero un hospital. Después un barrio. Después, una ciudad entera. Y con cuidado: si enciendes todo de golpe, se vuelve a caer.

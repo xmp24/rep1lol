@@ -1,0 +1,44 @@
+{
+"msgs": [
+{
+"id": "a10",
+"quien": "uy",
+"texto": "Yo dije que la cambiaba mañana."
+},
+{
+"id": "c8b",
+"quien": "cl",
+"texto": "Ese día me acordé de todas mis velas."
+},
+{
+"id": "d8b",
+"quien": "na",
+"texto": "Más de cuatrocientos millones de personas. Y ni un semáforo."
+},
+{
+"id": "e7b",
+"quien": "cr",
+"texto": "¡Brindo por la selva, mae!"
+},
+{
+"id": "f2b",
+"quien": "na",
+"texto": "Sirve para que un país le compre luz a otro... como quien pide una taza de azúcar."
+},
+{
+"id": "g2c",
+"quien": "mx",
+"texto": "¿Y el manual? ¿Quién tiene el manual?"
+},
+{
+"id": "j1b",
+"quien": "co",
+"texto": "¿Y mi celular? Quedó en tres por ciento."
+},
+{
+"id": "j3b",
+"quien": "na",
+"texto": "Primero un hospital. Después un barrio. Después, una ciudad entera. Y con cuidado: si enciendes todo de golpe, se vuelve a caer."
+}
+]
+}
