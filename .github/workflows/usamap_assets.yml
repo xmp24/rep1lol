@@ -1,0 +1,79 @@
+name: usamap_assets
+run-name: usamap assets ${{ inputs.tag }}
+on:
+  workflow_dispatch:
+    inputs:
+      tag: {required: true}
+      what: {default: 'all'}
+      voice: {default: ''}
+      speed: {default: ''}
+permissions:
+  contents: write
+jobs:
+  nasa:
+    if: inputs.what == 'all' || inputs.what == 'nasa'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: usamap}
+      - run: |
+          cd usamap
+          pip install -q pillow numpy && python3 fetch_map.py
+          mkdir -p ../o && mv sat_merc.jpg sat_merc_small.jpg source.txt ../o/
+      - run: |
+          cd o && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm nasa
+          for t in 1 2 3 4 5; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/usa-nasa-${{ inputs.tag }} && exit 0; sleep 10; done; exit 1
+  tts:
+    if: inputs.what == 'all' || inputs.what == 'tts'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        v: [af_heart, am_michael]
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: usamap}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get install -y -qq espeak-ng >/dev/null && pip install -q torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q kokoro soundfile && (pip uninstall -y -q spacy-curated-transformers curated-transformers || true)
+      - run: cd usamap && SCRIPT=${{ inputs.voice != '' && inputs.voice || 'script.json' }} python gen_kokoro.py ${{ matrix.v }} ${{ inputs.speed != '' && inputs.speed || '1.05' }} && mkdir -p ../o && mv vo ../o/
+      - run: |
+          cd o && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm tts
+          for t in 1 2 3 4 5; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/usa-tts-${{ inputs.tag }}-${{ matrix.v }} && exit 0; sleep $(( 5 + RANDOM % 10 )); done; exit 1
+  img:
+    if: inputs.what == 'img'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: usamap}
+      - run: python3 usamap/commons.py && mkdir -p o && mv img o/
+      - run: |
+          cd o && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm img
+          for t in 1 2 3 4 5; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/usa-img-${{ inputs.tag }} && exit 0; sleep 10; done; exit 1
+  sfx:
+    if: inputs.what == 'sfx'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: {sh: [0, 1, 2, 3, 4, 5]}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: usamap}
+      - env: {SH: '${{ matrix.sh }}', NS: '6'}
+        run: timeout 600 python3 -u usamap/freesound.py || true; mkdir -p o && mv sfx o/
+      - run: |
+          cd o && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm sfx
+          for t in 1 2 3 4 5; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/usa-sfx-${{ inputs.tag }}-${{ matrix.sh }} && exit 0; sleep $(( 5 + RANDOM % 10 )); done; exit 1
+  cartesia:
+    if: inputs.what == 'cartesia'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: usamap}
+      - env:
+          CARTESIA_API_KEY: ${{ secrets.CARTESIA_API_KEY }}
+          SPEED: ${{ inputs.speed }}
+        run: python3 usamap/cartesia_tts.py ${{ inputs.voice == '' && 'samples' || 'full' }} ${{ inputs.voice }} && mkdir -p o && mv vo o/
+      - run: |
+          cd o && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm vo
+          for t in 1 2 3 4 5; do git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/usa-cart-${{ inputs.tag }} && exit 0; sleep 10; done; exit 1
