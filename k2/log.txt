@@ -1,0 +1,19 @@
+frames p12b 138
+frames p12b 138
+frames p12b 138
+frames p12b 138
+frames p12b 138
+frames p14 162
+frames p14 164
+frames p14 164
+frames p14b 152
+frames p14b 154
+frames p14b 154
+frames p14b 154
+frames p15 150
+frames p15 152
+frames p15 152
+p12b 690
+p14 490
+p14b 614
+p15 454
