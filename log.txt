@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+A_ve 0.991 ¡Epa! ¿Qué hay debajo de Caracas? ¿Debajo? ¡El metro, vecino! ¡Naguará! ¡Qué calor! ¡Agua! ¿Y ahora qué, pana? Estás al sur de Java. Nada doscientos kilómetros. ¡No me rindo! ¡Desde Anzuategui! ¿Palmeras y templos? ¡Qué chévere! ¡Es Bali! Anzuategui se llevó el premio. ¡Y ahora desde el Salto Ángel! ¡De una cascada al maaar! Mar de flores, amigo. Suena bonito. Casi una cuarta parte de Venezuela sale en Indonesia. ¿Y tú, pana, dónde sales?
+A_ec 0.989 ¡Mitad del mundo! ¿Qué habrá abajo? ¿Abajo? La otra mitad causa... ¡Arraray! ¡Que me quemo! ¡Selva! ¿Sigo en el oriente? Es Sumatra. Aquí también pasa la línea ecuatorial. ¡Ahora desde el Yasuní! ¿Rascacielos? ¿Y mis monos? Singapur, un país más chico que el Yasuní. ¡Y ahora desde Galápagos! ¡Solo agua y sin tortugas! Océano Índico, amigo. Hay sitio de sobra. Dos tercios de Ecuador sí salen en tierra firme. ¿Y tú? ¿Dónde sales? Si
+A_bo 0.947 Si cabo desde la paz, ¡encuentro el mar! ¿El mar? Si vives en las nubes. ¡Quema más que la Yajua! ¡Mar! ¡Muchísimo mar! Mar de la China Meridional. ¡Al agua, amigo! ¡Otra! ¡Desde la Laguna Colorado! ¿Y mis flamencos? ¿Dónde estoy? En China, el sur de Bolivia sí lo logra. ¡La última! ¡Desde San Matías! ¿Búfalos y arroz? ¡Qué rico! Bienvenido a Filipinas, amigo. Pero el 95 % de Bolivia sale al mar. ¿Y tú? ¿Dónde sales?
+A_gt 0.978 ¡Este hoyo sale en China, boss! Yo ya probé, wey, y no. ¡Esto parece un volcán! ¡Agua por todos lados, boss! La ciudad de Guatemala sale en pleno índico. Permiso, yo voy desde Punta Arenas. ¿Más nieve? ¿Sigo en Casapo? Es Siberia, junto al lago Baikal. ¡Ahora yo, desde Tikal! ¡Ni los mayas me salvan! ¿Otra vez tú? Toma, un coco. Toda Guatemala sale en el Océano Índico. ¿Y vos, dónde salís?
+A_ve tempo 1.22 total 30.36
+{"short": "A_ve", "music": "Busybody", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -13.8, "dur": 30.367}
+A_ec tempo 1.194 total 30.1
+{"short": "A_ec", "music": "The Drama", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -26.6, "voice_lufs": -13.6, "dur": 30.1}
+A_bo tempo 1.22 total 30.17
+{"short": "A_bo", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -26.7, "voice_lufs": -13.7, "dur": 30.183}
+A_gt tempo 1.042 total 30.03
+{"short": "A_gt", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.0, "voice_lufs": -13.8, "dur": 30.033}
+7
+src/shorts/CabeGen.tsx(301,9): error TS2739: Type '{ uy: "duda" | "nervioso" | "grito" | "enfado" | "pasota"; pt: "feliz" | "duda" | "nervioso" | "grito" | "triste" | "risa"; cu: "neutral" | "feliz" | "duda" | "miedo" | "decidido"; ch: "neutral" | ... 2 more ... | "enfado"; be: "neutral" | "pasota"; cr: "neutral" | "feliz"; }' is missing the following properties from type 'Record<Id, Cara>': x1, x2, x3, x4
+A-ve 1822
+A-ec 1806
+A-bo 1811
+A-gt 1802
