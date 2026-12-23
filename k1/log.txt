@@ -1,0 +1,21 @@
+frames p17b 140
+frames p17b 140
+frames p17b 140
+frames p17b 140
+frames p19 136
+frames p19 136
+frames p19 136
+frames p17b 142
+frames p19 136
+frames p19 138
+frames p19b 156
+frames p19b 158
+frames p19b 156
+frames p19b 158
+frames p21 144
+frames p21 146
+frames p21 146
+p17b 702
+p19 682
+p19b 628
+p21 436
