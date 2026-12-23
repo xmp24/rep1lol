@@ -11,5 +11,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          pip install -q faster-whisper; mkdir -p o; python3 a.py | tee o/log.txt
+          set -o pipefail; which ffmpeg || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; } >/dev/null 2>&1; pip install -q faster-whisper; mkdir -p o; python3 a.py | tee o/log.txt
           cd o && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/us12-asr-out
