@@ -1,0 +1,20 @@
+frames p44 166
+frames p44 166
+frames p44 168
+frames p44 168
+frames p44b 152
+frames p44b 154
+frames p44b 154
+frames p44b 154
+frames p45 154
+frames p45 154
+frames p45 154
+frames p45 156
+frames p45b 154
+frames p45b 154
+frames p45b 154
+frames p45b 154
+p44 668
+p44b 614
+p45 618
+p45b 616
