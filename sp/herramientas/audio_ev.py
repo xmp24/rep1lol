@@ -31,7 +31,7 @@ def motor(d,f=92): x=X(d);u=x/d;return (np.sin(2*np.pi*f*x)+.5*np.sin(2*np.pi*f*
 def trocea(t0,d,n=18): # país que se deshace y llena casillas
     s=baja(rng.normal(0,1,int(.16*SR)),3);pon(s*np.hanning(len(s)),t0-.04,.2)
     for k in range(n): pon(ficha(700+900*k/n+rng.uniform(-60,60)),t0+.5+d*k/n,.12)
-exec(open(f'{raiz}/herramientas/ev/{'N1g' if SN[:2]=='N1' and SN!='N1_in' else SN[:2]}.py').read())
+exec(open(f'{raiz}/herramientas/ev/{'M' if SN[:2]=='M_' else 'N1g' if SN[:2]=='N1' and SN!='N1_in' else SN[:2]}.py').read())
 pon(aire(.8),TOT-.8,.03);fx=np.tanh(fx*.85);fx[-int(.1*SR):]*=np.linspace(1,0,int(.1*SR));pcm=(np.repeat(fx[:,None],2,1)*32767).astype('<i2')
 with wave.open(f'{raiz}/public/shorts/{SN}/fx.wav','w') as f: f.setnchannels(2);f.setsampwidth(2);f.setframerate(SR);f.writeframes(pcm.tobytes())
 print('ok',round(TOT,2),'pico',round(float(np.abs(fx).max()),2))

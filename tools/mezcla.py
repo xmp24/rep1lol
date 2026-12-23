@@ -2,7 +2,7 @@
 # Música bajo voz -12 dB; música sola (ya con ducking) a -35 LUFS en el master; master -14 LUFS, TP <= -1.5
 import json,os,sys,subprocess,numpy as np,pyloudnorm as pyln
 N=sys.argv[1];FR=int(sys.argv[2]);W='/home/claude/pN';SP=W+'/sp';SR=48000;DUB=N.endswith('_dub');N0=N;N=N[:-4] if DUB else N;SN=N;LIM=os.environ.get('LIM','0.76')
-MUS=os.environ.get('MUS') or ({'N2':'Hopeful'}.get(N[:2]) or ('The Drama' if N=='N1_in' else ['The Drama','Lurking Sloth','Managing Mischief','Busybody'][sum(map(ord,N))%4]))
+MUS=os.environ.get('MUS') or ({'N2':'Hopeful','M_':'Managing Mischief' if N=='M_es' else 'Busybody'}.get(N[:2]) or ('The Drama' if N=='N1_in' else ['The Drama','Lurking Sloth','Managing Mischief','Busybody'][sum(map(ord,N))%4]))
 def lee(f): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).astype(np.float64)
 fx_py='audio_ev.py'
 subprocess.run(['python3',f'{SP}/herramientas/{fx_py}',SP],env={**os.environ,'SN':SN,'SOLO_FX':'1'},check=True)
