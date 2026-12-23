@@ -1,0 +1,19 @@
+frames p01b 154
+frames p01b 156
+frames p01b 156
+frames p01b 156
+frames p02 142
+frames p02 144
+frames p02 144
+frames p04 160
+frames p04b 140
+frames p04 162
+frames p04 160
+frames p04 162
+frames p04b 142
+frames p04b 142
+frames p04b 142
+p01b 622
+p02 430
+p04 644
+p04b 566
