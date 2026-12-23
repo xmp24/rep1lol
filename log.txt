@@ -1,0 +1,2 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0.9716290106262251 460.4343125 [('h7', 0.84), ('a8', 0.0), ('c3', 0.82), ('j1', 0.57), ('l1', 0.81), ('m2', 0.8), ('n1', 0.76), ('n5', 0.0), ('q1', 0.78), ('q5', 0.81), ('q6', 0.78)]
