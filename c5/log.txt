@@ -1,0 +1,14 @@
+frames n32 166
+frames n32 166
+frames n32 166
+frames n32 168
+frames n33 140
+frames n33 140
+frames n33 142
+frames n33 142
+frames n35 174
+frames n35 174
+frames n35 174
+n32 666
+n33 564
+n35 522
