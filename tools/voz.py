@@ -7,7 +7,7 @@ a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=7
 h=441;e=np.array([np.sqrt(np.mean(a[i:i+h]**2)+1e-12) for i in range(0,len(a)-h,h)]);db=20*np.log10(e/np.percentile(e,95))
 C=[0]
 for i in range(len(ms)-1):
-    i0=int(max(P[i][0][-1]+.12,P[i][1]-.35)*100);i1=int((P[i+1][0][0]+.12)*100);k=i0+int(np.convolve(e[i0:i1],np.ones(5)/5,'same').argmin());C.append(k*h);print(ms[i]['id'],'corte',k/100,round(float(db[k]),1),'dB','⚠' if db[k]>-28 else '')
+    i0=int(max(P[i][0][-1]+.12,P[i][1]-.35)*100);i1=int((P[i+1][0][0]+.12)*100);i0=max(0,min(i0,i1-20));k=i0+int(np.convolve(e[i0:i1],np.ones(5)/5,'same').argmin());C.append(k*h);print(ms[i]['id'],'corte',k/100,round(float(db[k]),1),'dB','⚠' if db[k]>-28 else '')
 C.append(len(a));S=[]
 for i,m in enumerate(ms):
     x=a[C[i]:C[i+1]];q=db[C[i]//h:C[i]//h+len(x)//h]<-36;on=np.nonzero(~q)[0];k0,k1=max(0,on[0]-2),min(len(q),on[-1]+5);keep=np.zeros(len(q),bool);keep[k0:k1]=True;k=k0
