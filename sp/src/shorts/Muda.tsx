@@ -7,11 +7,11 @@ import {BANDERAS, Ico} from './Ico';
 import {Ambiente, gagSvg} from './movs';
 import {back, C, Cam, camara, camino, cl, Confeti, ease, enMapa, FPS, Golpe, letra, Marco, mez, O, OpB, orden, Pide, Plano, proy, pulso, RB, rnd, Seg, suave, suave5, Svg, tiempos, Titulo, vis} from './kit';
 Object.entries(BANDERAS).forEach(([k, f]) => {if (!(RB as any)[k]) (RB as any)[k] = f;});
-const r = Math.PI / 180, E = 0.3, H0 = 9000, DEG = 180 / Math.PI;
+const r = Math.PI / 180, E = 0.3, DEG = 180 / Math.PI;
 const azd = (o1: number, a1: number, o2: number, a2: number) => {const f1 = a1 * r, f2 = a2 * r, dl = (o2 - o1) * r; return [Math.atan2(Math.sin(dl) * Math.cos(f2), Math.cos(f1) * Math.sin(f2) - Math.sin(f1) * Math.cos(f2) * Math.cos(dl)), Math.acos(cl(Math.sin(f1) * Math.sin(f2) + Math.cos(f1) * Math.cos(f2) * Math.cos(dl), -1, 1))];};
 const ir = (o: number, a: number, az: number, d: number) => {const f = a * r, f2 = Math.asin(Math.sin(f) * Math.cos(d) + Math.cos(f) * Math.sin(d) * Math.cos(az)); return [o + DEG * Math.atan2(Math.sin(az) * Math.sin(d) * Math.cos(f), Math.cos(d) - Math.sin(f) * Math.sin(f2)), f2 * DEG];};
 export const muda = (SN: string, F: any, S: any, D: any, P: any, GEO: any) => {
-  const T = tiempos(SN, S, D, P, 0.45), a = (i: string) => T.L(i).t0, z = (i: string) => T.L(i).t1, FIN = T.FIN, f0 = GEO.C[1] * r;
+  const T = tiempos(SN, S, D, P, 0.45), a = (i: string) => T.L(i).t0, z = (i: string) => T.L(i).t1, FIN = T.FIN, f0 = GEO.C[1] * r, H0 = GEO.H ?? 9000;
   const g = (p: number[]) => {const l = (p[0] - GEO.C[0]) * r, f = p[1] * r, k = Math.sqrt(2 / Math.max(0.02, 1 + Math.sin(f0) * Math.sin(f) + Math.cos(f0) * Math.cos(f) * Math.cos(l))) * 6371; return [(k * Math.cos(f) * Math.sin(l) + H0) * E, (-k * (Math.cos(f0) * Math.sin(f) - Math.sin(f0) * Math.cos(f) * Math.cos(l)) + H0) * E];};
   const LOC = GEO.es.map((p: number[][]) => p.map((q) => azd(F.o[0], F.o[1], q[0], q[1]))), all = LOC.flat(), ex = all.map(([az, d]: number[]) => Math.sin(az) * d * 6371), ny = all.map(([az, d]: number[]) => Math.cos(az) * d * 6371), bx = [Math.min(...ex), Math.max(...ex), Math.min(...ny), Math.max(...ny)];
   // ruta: claves [t, lon, lat], suavizada
