@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "cl",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Oigan, ¿quién desabrochó la cremallera?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Veinte millones de personas, en fila y para arriba."
+  },
+  {
+   "id": "l3",
+   "quien": "ar",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Che, tengo playa en el Pacífico!"
+  },
+  {
+   "id": "l4",
+   "quien": "bo",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Qué raro... de repente huele a sal."
+  },
+  {
+   "id": "l5",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "El desierto más seco del mundo acaba de mojarse."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y el país más largo se quedó en cero centímetros."
+  },
+  {
+   "id": "l7",
+   "quien": "cl",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Calma. Se me había acabado la palta."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería despegar después?"
+  }
+ ]
+}

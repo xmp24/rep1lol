@@ -1,0 +1,67 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "br",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "¿Por qué el suelo está bailando samba?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Doscientos catorce millones de personas, fuera del mapa."
+  },
+  {
+   "id": "l3",
+   "quien": "pe",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Yo mando un río... ¿y quién lo recibe?"
+  },
+  {
+   "id": "l4",
+   "quien": "fr",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Espera, ¿mi frontera más larga era con Brasil?"
+  },
+  {
+   "id": "l5",
+   "quien": "uy",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Se llevó una quinta parte de mis compras."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Uno de cada tres cafés del mundo, cancelado."
+  },
+  {
+   "id": "l7",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y la selva se fue con todos sus árboles."
+  },
+  {
+   "id": "l8",
+   "quien": "br",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Perdón, la pelota se fue a la calle."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería bailar después?"
+  }
+ ]
+}

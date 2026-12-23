@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "cu",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Oye, ¿quién soltó la isla?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Nueve millones de personas, a la deriva y con música."
+  },
+  {
+   "id": "l3",
+   "quien": "jm",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Subí un puesto en el Caribe!"
+  },
+  {
+   "id": "l4",
+   "quien": "bs",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Genial. Más mar. Justo lo que me faltaba."
+  },
+  {
+   "id": "l5",
+   "quien": "us",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Y todos esos coches clásicos?"
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "El níquel también se fue de paseo."
+  },
+  {
+   "id": "l7",
+   "quien": "cu",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Ya, ya. Solo fui por un cafecito."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería zarpar después?"
+  }
+ ]
+}

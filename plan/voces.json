@@ -31,5 +31,35 @@
    "N1_ca",
    "N1_au"
   ]
+ },
+ "N1ES2": {
+  "url": "https://platform.r2.fish.audio/tasks/2026-12-23/924d1b3da951476e850d3cd46b049e24.mp3",
+  "de": [
+   "N1_ni",
+   "N1_cr",
+   "N1_pa",
+   "N1_cu",
+   "N1_do"
+  ]
+ },
+ "N1ES3": {
+  "url": "https://platform.r2.fish.audio/tasks/2026-12-23/4a7f19d9001443da8e225df5fab8d578.mp3",
+  "de": [
+   "N1_co",
+   "N1_ve",
+   "N1_ec",
+   "N1_pe",
+   "N1_bo"
+  ]
+ },
+ "N1ES4": {
+  "url": "https://platform.r2.fish.audio/tasks/2026-12-23/f0deaac2e2d043a4aba41a019b8d7424.mp3",
+  "de": [
+   "N1_cl",
+   "N1_ar",
+   "N1_uy",
+   "N1_py",
+   "N1_bres"
+  ]
  }
 }

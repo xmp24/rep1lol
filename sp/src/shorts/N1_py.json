@@ -1,0 +1,60 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "py",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "¿Mar? ¡Pero si yo no tengo mar!"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Seis millones de personas, estrenando océano."
+  },
+  {
+   "id": "l3",
+   "quien": "br",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Eh... ¿quién bajó la luz?"
+  },
+  {
+   "id": "l4",
+   "quien": "bo",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Por fin, una playa cerca!"
+  },
+  {
+   "id": "l5",
+   "quien": "ar",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Dos mil quinientos kilómetros... y ni un tereré."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y las vacas aprendieron a nadar."
+  },
+  {
+   "id": "l7",
+   "quien": "py",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Ya está. Fui a enfriar el tereré."
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién debería hundirse después?"
+  }
+ ]
+}
