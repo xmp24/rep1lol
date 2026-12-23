@@ -1,0 +1,64 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+N1 us 4800 4800 0.198 43 3568
+N1 id 4800 4800 0.178 70 2533
+N1 br 4800 4800 0.209 11 1591
+crimea 1
+N1 ru 4800 4800 0.173 44 4776
+N1 it 4800 4800 0.868 8 601
+N1_us 0.948 Uh, guys? I'm floating! 342 million people gone by lunch. Three quarters of my exports return to Sender. My beach is so quiet now. Where do I get parts for my old car? The longest border on Earth is a beach. My neighbor was four kilometers away. What? I went for a burger. Which country should disappear next?
+N1_id 0.956 Wait, my islands are drifting! 288 million people, sailing off. Um, was that my gas supplier? Two and a half million trips, cancelled. But I already packed for Bali, so the whole island is mine? Half the world's palm oil just left the kitchen. And most of the nickel. Sorry, batteries. Relax, I was making fried rice. Who should sail away next?
+N1_br 0.961 Hey, why is my floor dancing? 214 million people. Out the door. So, who buys my cars now? Wait, my longest border was with Brazil? Half of that dam was yours, you know. A quarter of my shopping came from you. One in three coffees on Earth. Gone. And the Amazon took its trees along. Sorry, the ball went over the fence. Who should disappear next?
+N1_ru 0.965 Hmm, why am I getting smaller? The biggest country on Earth. Gone in a blink. 7 ,000 kilometers of beach? Mine. My sauna finally has a sea view. A quarter of my imports just vanished. I could see you from my window! The longest railway now ends in the water, and the deepest lake just joined the ocean. Relax, I was looking for my scarf. Who should disappear next?
+N1_it 0.977 Hey, why is my boot taking off? 59 million people and one giant boot. I was surrounded! Now I'm an island! Um, that was my power cable. My trucks are all making a U -turn. Second in pasta. So now I'm first? The top pasta exporter just left the table. Relax. The water wasn't boiling yet. Who should disappear next?
+N1_de 0.945 This was not on my schedule! 83 million people. Gone. Exactly on time. 40 % of my shopping was German. Who ordered all these parts then? More water? I know what to do. Half my office didn't show up today. And five thousand beers with nobody to pour them. I'm back, two minutes early. Who should disappear next?
+N1_fr 0.957 Oh, I'm flying? How elegant. 69 million people up in the air. I was tiny. Now I'm tiny and alone. The tunnel is a diving board now. 11 million trips. I'll stay with my fries. Hold on, your president was my prince. The most visited country on earth is closed. Please, the bread was still warm. Who should fly away next? Is
+N1_tr 0.996 it me, or is everything spinning? Eighty -six million people spun off the map. Two million visitors lost at sea. My tiny exit to the ocean got huge. No, no! My hazelnut chocolate! The world's top tea drinkers left the kettle on. And two continents lost their bridge. Sorry, I was stirring my tea. Who should disappear next?
+N1_pk 0.911 Hey, who lit that rocket? 241 million people, liftoff. We share a national fruit, so all mine? My highest road ends in the sky, 43 ,000 containers, now what? No more hand -sewn footballs, sorry kids. And that pink Himalayan salt? Also Pakistani. Relax, I was looking for my bat. Who should liftoff next?
+N1_gb 0.975 I say, are we moving? 69 million people, drifting away. Lovely and quiet. But where's my tea? The tunnel leads to...fish. Fifteen countries just lost the same king. And over a billion people lost their English teacher. Terribly sorry. I was in a queue. Who should drift away next?
+N1_ca 0.998 Sorry. I think I'm shrinking. Sorry! Forty -two million very polite people. Gone. My pancakes. There's no syrup. Hello? My tiny islands are all alone. Who will leave me whiskey on the rock now? Two million lakes just became one, and the moose have nowhere to walk. Sorry, I was holding the door. Who should disappear next?
+N1_au 1.0 Mate, why am I upside down? Twenty -eight million people, down under the water. Hey, my cousins live there! Four in ten of my guests, gone. My corner shop just closed. Why are kangaroos swimming to my beach? over a third of the world's iron ore, gone. Sorry, had to feed the crocodile. Who should disappear next?
+N1_us tempo 1.0 total 22.24
+{"short": "N1_us", "music": "Managing Mischief", "I": -14.2, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.0, "voice_lufs": -14.0, "dur": 22.25}
+N1_id tempo 1.0 total 23.81
+{"short": "N1_id", "music": "Busybody", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.4, "voice_lufs": -14.0, "dur": 23.817}
+N1_br tempo 1.0 total 22.35
+{"short": "N1_br", "music": "Managing Mischief", "I": -14.2, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.0, "voice_lufs": -14.0, "dur": 22.35}
+N1_ru tempo 1.0 total 24.29
+{"short": "N1_ru", "music": "Lurking Sloth", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.0, "voice_lufs": -14.0, "dur": 24.3}
+N1_it tempo 1.0 total 22.01
+{"short": "N1_it", "music": "Busybody", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.0, "voice_lufs": -14.0, "dur": 22.017}
+N1_de tempo 1.0 total 20.52
+{"short": "N1_de", "music": "Busybody", "I": -14.2, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.3, "voice_lufs": -14.1, "dur": 20.517}
+N1_fr tempo 1.0 total 24.05
+{"short": "N1_fr", "music": "Managing Mischief", "I": -14.2, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.0, "voice_lufs": -14.0, "dur": 24.05}
+N1_tr tempo 1.0 total 22.64
+{"short": "N1_tr", "music": "The Drama", "I": -14.2, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 22.65}
+N1_pk tempo 1.0 total 23.66
+{"short": "N1_pk", "music": "Lurking Sloth", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.0, "voice_lufs": -14.0, "dur": 23.667}
+N1_gb tempo 1.0 total 19.14
+N1 de 4800 4800 1.178 6 558
+{"short": "N1_gb", "music": "Busybody", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 19.15}
+N1_ca tempo 1.0 total 21.6
+{"short": "N1_ca", "music": "Managing Mischief", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.1, "voice_lufs": -14.1, "dur": 21.617}
+N1_au tempo 1.0 total 20.23
+{"short": "N1_au", "music": "The Drama", "I": -14.2, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.0, "voice_lufs": -14.0, "dur": 20.233}
+N1 fr 4800 4800 0.807 10 815
+N1 tr 4800 4800 0.553 3 557
+N1 pk 4800 4800 0.592 1 565
+N1 gb 4800 4800 0.851 23 967
+N1 ca 4800 4800 0.173 65 6475
+N1 au 4800 4800 0.226 18 1453
+N1_au N1_br N1_ca N1_de N1_fr N1_gb N1_id N1_in N1_it N1_pk N1_ru N1_tr N1_us N2_us
+N1-us 1335
+N1-id 1429
+N1-br 1342
+N1-ru 1458
+N1-it 1321
+N1-de 1231
+N1-fr 1443
+N1-tr 1359
+N1-pk 1420
+N1-gb 1149
+N1-ca 1297
+N1-au 1214
+(2090, 4056)
