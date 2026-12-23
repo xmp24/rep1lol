@@ -1,0 +1,15 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C_cl 0.995 ¡Que no quepo, maje! ¡Que no quepo! Ah, pues sí quepo. Honduras, entera. ¿Quién más, po? Yo, yo, amigo. ¡Ay! ¡Mis pies! ¡En el Pacífico! Con permiso, voy yo también. ¡Ey! ¡Me pisas con Jokaido! Orden, todos en trocitos. ¿En qué? Ya van cuatro. ¿Y ese hueco? Permiso, permiso, asere. Voy yo, chiquito pero cabal. Seis países. Quedé llenito, po. ¿Y el Vaticano? De esos, ¡un millón y medio! ¿Y en miche cuántos caben?
+C_pa 0.992 ¡Puchica, que no quepo! ¡Que no quepo! Ah, pues sí quepo vos. ¡El Salvador entero! ¿Quién sigue? ¡Yo, yo vecino! ¡Ay, medio cuerpo en el agua! Tranquilos, que llego yo, man. ¡Ey, cuidado con mis volcanes! ¡Orden! Todos en trocitos. ¿En qué? Ya van cuatro. ¿Y ese hueco? Permiso, permiso. Vengo de lejos. Voy yo, chiquito, con rascacielos. ¡Ses países y mi canal tapado! ¿Y el Vaticano? De esos, cientos cincuenta mil. ¿Y en Mima, eh? ¿Cuántos caben? ¡No,
+C_sv 0.948 ¡No, man! ¡Que no quepo! Ah, tranquilo, sí quepo. ¡Jamaica cabentera! ¿Quién más vos? ¡Yo, yo! ¡Somos dos islas! ¡Ay! ¡Tobago se cayó al mar! ¡Ahí voy yo, desde Samoa! ¡Ey! ¡Me pisas la playa! ¡Orden! ¡Todos en trocitos! ¿En qué? Ya van cuatro. ¿Y ese hueco? Permiso, permiso. Bajo de la montaña. Y yo, el más chiquito. ¡6 países! ¡Y me dicen pulgarcito! ¿Y el Vaticano? De esos... ¡43 .000! ¿Y en mi imagen? ¿Cuántos caben?
+C_cl tempo 1.067 total 30.08
+{"short": "C_cl", "music": "Lurking Sloth", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.8, "voice_lufs": -13.9, "dur": 30.083}
+C_pa tempo 1.185 total 30.09
+{"short": "C_pa", "music": "Busybody", "I": -14.0, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.2, "voice_lufs": -13.9, "dur": 30.1}
+C_sv tempo 1.159 total 30.09
+{"short": "C_sv", "music": "Busybody", "I": -14.1, "TP": -2.4, "music_lufs": -30.5, "fx_lufs": -27.8, "voice_lufs": -13.9, "dur": 30.1}
+6
+src/shorts/CabeGen.tsx(301,9): error TS2739: Type '{ uy: "duda" | "nervioso" | "grito" | "enfado" | "pasota"; pt: "feliz" | "duda" | "nervioso" | "grito" | "triste" | "risa"; cu: "neutral" | "feliz" | "duda" | "miedo" | "decidido"; ch: "neutral" | ... 2 more ... | "enfado"; be: "neutral" | "pasota"; cr: "neutral" | "feliz"; }' is missing the following properties from type 'Record<Id, Cara>': x1, x2, x3, x4
+C-cl 1805
+C-pa 1806
+C-sv 1806
