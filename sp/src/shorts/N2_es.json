@@ -1,0 +1,116 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "es",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Wait! It's not even dinner time!"
+  },
+  {
+   "id": "lq",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "What if all the immigrants left Spain?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Almost nine million people here were born abroad."
+  },
+  {
+   "id": "l3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Nearly one in five!"
+  },
+  {
+   "id": "l4",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "A million to Morocco. Eight hundred thousand to Colombia."
+  },
+  {
+   "id": "l5",
+   "quien": "es",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "My back hurts. Doctor?"
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "One in six doctors just left."
+  },
+  {
+   "id": "l7",
+   "quien": "es",
+   "cara": "duda",
+   "antes": 0.05,
+   "texto": "Fine. Tapas?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Almost half of bar and hotel staff."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Almost one in three builders."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Three in ten farm workers."
+  },
+  {
+   "id": "l11",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "And seven in ten home helpers."
+  },
+  {
+   "id": "l12",
+   "quien": "es",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "Even the plaza is empty."
+  },
+  {
+   "id": "l13",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Plot twist: almost three million are already citizens!"
+  },
+  {
+   "id": "l14",
+   "quien": "es",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "Wait, citizens?!"
+  },
+  {
+   "id": "l15",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should we try next?"
+  }
+ ]
+}

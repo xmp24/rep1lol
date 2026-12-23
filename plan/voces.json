@@ -73,5 +73,26 @@
  "N1_pk_dub": "https://platform.r2.fish.audio/tasks/2026-12-23/87caaffc7ee14a4fb383f876b730cbbe.mp3",
  "M_es_b": "https://platform.r2.fish.audio/tasks/2026-12-23/e1ad34802f724bf2ba9093411ac31ee2.mp3",
  "M_ar_b": "https://platform.r2.fish.audio/tasks/2026-12-23/3ddba238103f4577a2c21f6903767bd5.mp3",
- "M_arg": "https://platform.r2.fish.audio/tasks/2026-12-23/99cec5c249d149ceb55a5c4923bfb6a0.mp3"
+ "M_arg": "https://platform.r2.fish.audio/tasks/2026-12-23/99cec5c249d149ceb55a5c4923bfb6a0.mp3",
+ "N2EN1": {
+  "url": "https://platform.r2.fish.audio/tasks/2026-12-23/09ac1ff28728478bb36f755603023d67.mp3",
+  "de": [
+   "N2_de",
+   "N2_sa",
+   "N2_fr",
+   "N2_es",
+   "N2_it",
+   "N2_ch"
+  ]
+ },
+ "N2EN2": {
+  "url": "https://platform.r2.fish.audio/tasks/2026-12-23/5cde4459ace64ea8ad35128e51465f29.mp3",
+  "de": [
+   "N2_gb",
+   "N2_ca",
+   "N2_ae",
+   "N2_au",
+   "N2_nl"
+  ]
+ }
 }

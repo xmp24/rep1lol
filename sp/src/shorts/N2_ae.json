@@ -1,0 +1,109 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "ae",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Wait... the whole skyline is leaving?"
+  },
+  {
+   "id": "lq",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "What if all the immigrants left the UAE?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Eight million people here are foreign citizens."
+  },
+  {
+   "id": "l3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "That's three in four!"
+  },
+  {
+   "id": "l4",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Eight hundred thousand to Egypt. Three million to India."
+  },
+  {
+   "id": "l5",
+   "quien": "ae",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Okay. Let's finish this tower."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Practically every builder just left."
+  },
+  {
+   "id": "l7",
+   "quien": "ae",
+   "cara": "duda",
+   "antes": 0.05,
+   "texto": "Fine. Room service?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Also ninety-nine percent."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Over nine in ten health workers."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "And nine in ten in education."
+  },
+  {
+   "id": "l11",
+   "quien": "ae",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "Hello? ... Echo?"
+  },
+  {
+   "id": "l12",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Plot twist: they outnumber you almost three to one!"
+  },
+  {
+   "id": "l13",
+   "quien": "ae",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "Wait, three to one?!"
+  },
+  {
+   "id": "l14",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should we try next?"
+  }
+ ]
+}

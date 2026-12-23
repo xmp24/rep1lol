@@ -1,0 +1,109 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "ch",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Excuse me. This exit was not scheduled."
+  },
+  {
+   "id": "lq",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "What if all the immigrants left Switzerland?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Almost three million people here were born abroad."
+  },
+  {
+   "id": "l3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "That's three in ten!"
+  },
+  {
+   "id": "l4",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Nearly four hundred thousand to Germany. Almost three to Italy."
+  },
+  {
+   "id": "l5",
+   "quien": "ch",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "I need a doctor. On time."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Half of all doctors just left."
+  },
+  {
+   "id": "l7",
+   "quien": "ch",
+   "cara": "duda",
+   "antes": 0.05,
+   "texto": "Fondue, then?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Half of hotel and restaurant staff."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Almost four in ten builders."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "And over four in ten home helpers."
+  },
+  {
+   "id": "l11",
+   "quien": "ch",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "I can hear every single clock."
+  },
+  {
+   "id": "l12",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Plot twist: almost half of the long-timers are citizens!"
+  },
+  {
+   "id": "l13",
+   "quien": "ch",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "Wait, citizens?!"
+  },
+  {
+   "id": "l14",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should we try next?"
+  }
+ ]
+}

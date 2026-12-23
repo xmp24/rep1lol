@@ -1,4 +1,5 @@
-F=json.load(open(f'{raiz}/src/shorts/{SN.lower()}_cfg.json'));V=F['viaje']['l'];tb=w(V,F['viaje']['w2'])
+import os
+F=json.load(open(next(x for x in (f'{raiz}/src/shorts/{SN}_cfg.json',f'{raiz}/src/shorts/{SN.lower()}_cfg.json') if os.path.exists(x))));V=F['viaje']['l'];tb=w(V,F['viaje']['w2'])
 for k in range(26): pon(pup(330+40*(k%6)),.02+k*.165,.075);pon(aire(.45),.02+k*.165,.018)
 for k in range(10): pon(tic(),a('l2')+.25+k*.06,.06)
 pon(pup(640),a('l3'),.12);pon(sube(.7,380,980),w('l3',1),.05)

@@ -1,0 +1,109 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "au",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Oi! Where's everybody off to?"
+  },
+  {
+   "id": "lq",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "What if all the immigrants left Australia?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Eight million people here were born overseas."
+  },
+  {
+   "id": "l3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "That's three in ten!"
+  },
+  {
+   "id": "l4",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Six hundred thousand to New Zealand. A million to the UK."
+  },
+  {
+   "id": "l5",
+   "quien": "au",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "I'd better see a doctor."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "More than half of doctors just left."
+  },
+  {
+   "id": "l7",
+   "quien": "au",
+   "cara": "duda",
+   "antes": 0.05,
+   "texto": "Right. Flat white?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Nearly four in ten hospitality workers."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Nearly four in ten in finance."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "And one in four miners."
+  },
+  {
+   "id": "l11",
+   "quien": "au",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "Just me and the kangaroos."
+  },
+  {
+   "id": "l12",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Plot twist: four in five long-timers are citizens!"
+  },
+  {
+   "id": "l13",
+   "quien": "au",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "Wait, citizens?!"
+  },
+  {
+   "id": "l14",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should we try next?"
+  }
+ ]
+}

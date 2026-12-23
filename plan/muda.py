@@ -26,7 +26,7 @@ M['M_ar']=dict(k='ar',nom='ARGENTINA',tit=['¿Y SI','SE MUDA A','EUROPA?'],n='Ar
  via=[['l3',.4,-47,-22],['l3',1,-36,-5],['l4',.35,-22,20],['l4',.95,-5,38]],patO=3000,patD=3300,ppD=.68,
  bolas=dict(cl=[-72.6,-34.5],uy=[-55.8,-32.8],br=[-51,-23],py=[-58.3,-23],bo=[-65,-18.5],de=[10,51.2],es=[-3.8,40.2],it=[15.8,41.3],fr=[2.2,47],gb=[-1.5,52.8],pt=[-8.2,39.6],ro=[25.3,45.8],ru=[38,55.5],se=[17.5,65]),
  huyen=dict(de=[3.2,52.6],pl=[27.5,52.8],cz=[-1.5,55.4],at=[-11.5,47.6],ch=[-6.2,45.4],sk=[25.2,48.3],dk=[0.8,58]),sale=dict(de=[10,51.2],pl=[19.4,52],cz=[15.3,49.8],at=[14.3,47.6],ch=[8.2,46.8],sk=[19.6,48.7],dk=[9.4,56]),
- gritos=dict(gb='OH DEAR!',fr='MAIS NON!',ro='¿QUÉ?!',ru='HM.'),
+ gritos=dict(gb='OH DEAR!',fr='MAIS NON!',ro='¿QUÉ?',ru='HM.'),
  L=[('a1','ar','grito',0,'¡Che, me mudo a Europa!','O',{}),('b1','na','',.05,'Tres mil seiscientos kilómetros de país, volando.','sigue',dict(dato=dict(k='ar',n='3.600 km',pie='de punta a punta, a tamaño real'))),
  ('b2','cl','duda',.05,'Oye, ¿y la mitad de mis montañas?',[-70.2,-34.2,1.75,36],dict(dato=dict(k='cl',n='6.691 km',pie='de frontera que ahora es costa'),g=G('snow-capped-mountain','flota',q=4,s=150),mar=[-67.4,-35.4])),
 ('b4','de','grito',.05,'Nein, nein. ¡Eso aquí no cabe!',[9.6,50.2,1.45,30],dict(sombra=1)),

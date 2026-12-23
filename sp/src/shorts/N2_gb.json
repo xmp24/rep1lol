@@ -1,0 +1,116 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "gb",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Hang on. Where's everyone off to?"
+  },
+  {
+   "id": "lq",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "What if all the immigrants left the UK?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Nearly twelve million people here were born abroad."
+  },
+  {
+   "id": "l3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "That's one in six!"
+  },
+  {
+   "id": "l4",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Nine hundred thousand to Poland. A million to India."
+  },
+  {
+   "id": "l5",
+   "quien": "gb",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Right. I'll ring my doctor."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Two in five doctors just left."
+  },
+  {
+   "id": "l7",
+   "quien": "gb",
+   "cara": "duda",
+   "antes": 0.05,
+   "texto": "A sandwich, then?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Two in five food factory workers."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Three in five packers."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "One in four care workers."
+  },
+  {
+   "id": "l11",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "And three in ten researchers."
+  },
+  {
+   "id": "l12",
+   "quien": "gb",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "Well. The queue is very short now."
+  },
+  {
+   "id": "l13",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Plot twist: most of the long-timers are citizens!"
+  },
+  {
+   "id": "l14",
+   "quien": "gb",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "Hold on, citizens?!"
+  },
+  {
+   "id": "l15",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should we try next?"
+  }
+ ]
+}

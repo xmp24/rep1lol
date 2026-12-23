@@ -1,0 +1,116 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "sa",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Hey... why did the whole city stop?"
+  },
+  {
+   "id": "lq",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "What if all the immigrants left Saudi Arabia?"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Almost fourteen million people here are foreign citizens."
+  },
+  {
+   "id": "l3",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "That's two in five!"
+  },
+  {
+   "id": "l4",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Two million to Yemen. Even more to Bangladesh."
+  },
+  {
+   "id": "l5",
+   "quien": "sa",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Okay. Let's finish that tower."
+  },
+  {
+   "id": "l6",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Almost nine in ten builders just left."
+  },
+  {
+   "id": "l7",
+   "quien": "sa",
+   "cara": "duda",
+   "antes": 0.05,
+   "texto": "Fine. Lunch?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Four in five restaurant workers."
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Nine in ten farm workers."
+  },
+  {
+   "id": "l10",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "More than three in four shop workers."
+  },
+  {
+   "id": "l11",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "And almost half of health workers."
+  },
+  {
+   "id": "l12",
+   "quien": "sa",
+   "cara": "triste",
+   "antes": 0.25,
+   "texto": "I can hear the sand."
+  },
+  {
+   "id": "l13",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Plot twist: at work, they outnumber you three to one!"
+  },
+  {
+   "id": "l14",
+   "quien": "sa",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "Wait, three to one?!"
+  },
+  {
+   "id": "l15",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should we try next?"
+  }
+ ]
+}
