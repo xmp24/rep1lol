@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.0,
+   "texto": "What if all of India climbed onto each other's heads?"
+  },
+  {
+   "id": "l2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.08,
+   "texto": "That's almost one and a half billion people, in one tower!"
+  },
+  {
+   "id": "eiffel",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.12,
+   "texto": "The Eiffel Tower? Just two hundred and six people."
+  },
+  {
+   "id": "everest",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Mount Everest? Five and a half thousand."
+  },
+  {
+   "id": "karman",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.08,
+   "texto": "Space? Sixty-two thousand!"
+  },
+  {
+   "id": "iss",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The Space Station? A quarter of a million."
+  },
+  {
+   "id": "moon",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And the Moon?"
+  },
+  {
+   "id": "moon2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "India flies right past it!"
+  },
+  {
+   "id": "max",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Six times farther! Two point four million kilometers!"
+  },
+  {
+   "id": "target",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "So, can they touch Venus, the closest planet?"
+  },
+  {
+   "id": "target2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.25,
+   "texto": "Not even close. You'd need sixteen Indias!"
+  },
+  {
+   "id": "q",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.2,
+   "texto": "Could China stack higher than India?"
+  }
+ ]
+}
