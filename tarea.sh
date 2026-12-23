@@ -1,3 +1,4 @@
 set -e
-cd sp && npm ci --no-audit --no-fund --silent && npx remotion browser ensure >/dev/null && node herramientas/fotos2.mjs ../fx N1-in:0,1.2,5.6,7.8,9.6,10.4,14.8,16.6,17.6,19.2,20.2,21.4,22.2,24.4,26.2,27.4 N2-us:0,2.4,6.4,7.0,7.3,7.8,8.4,10.8,11.7,12.0,12.4,13.8,14.4,14.8,16.4,17.6,19.4,21.6,22.4,23.6,24.4,25.2,26.4,28.2,29.0 && cd ..
+cd sp && npm ci --no-audit --no-fund --silent && npx remotion browser ensure >/dev/null && node herramientas/fotos2.mjs ../fx N1-in:12.0,12.6,13.2,14.2,14.5,14.8,15.1,15.6 N2-us:7.0,7.2,8.4,8.8,11.5,11.9,14.2,14.5,16.2,16.5,17.9,18.3,19.9,20.6,28.6,29.2 && cd ..
 for n in N1-in N2-us ; do python3 tools/hoja.py fx $n salida/$n.jpg 8 240; done
+if [ -n "1" ]; then python3 tools/mezcla.py N1_in 1673; python3 tools/mezcla.py N2_us 1762; mkdir -p salida/mix; cp mix/*.wav salida/mix/; fi
