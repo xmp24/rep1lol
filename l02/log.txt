@@ -1,0 +1,53 @@
+frames n27 144
+frames n27 146
+frames n27 146
+frames n27 146
+frames n28 142
+frames n28 142
+frames n28 142
+frames n28 142
+frames n29 144
+frames n29 146
+frames n29 146
+frames n29 146
+frames n30 144
+frames n30 144
+frames n30 144
+frames n30 144
+frames n31 154
+frames n31 156
+frames n31 156
+frames n31 156
+frames n32 166
+frames n32 166
+frames n32 166
+frames n32 168
+frames n33 140
+frames n33 140
+frames n33 142
+frames n33 142
+frames n34 172
+frames n34 174
+frames n34 174
+frames n36 132
+frames n36 134
+frames n36 134
+frames n36 134
+frames n35 174
+frames n35 174
+frames n35 174
+frames n37 156
+frames n37 158
+frames n37 158
+frames n37 158
+n27 582
+n28 568
+n29 582
+n30 576
+n31 622
+n32 666
+n33 564
+n34 520
+n35 522
+n36 534
+n37 630
