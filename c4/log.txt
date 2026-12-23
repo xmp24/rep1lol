@@ -1,0 +1,15 @@
+frames n26 140
+frames n26 140
+frames n26 140
+frames n26 140
+frames n27 144
+frames n27 146
+frames n27 146
+frames n27 146
+frames n30 144
+frames n30 144
+frames n30 144
+frames n30 144
+n26 560
+n27 582
+n30 576
