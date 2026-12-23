@@ -1,0 +1,1 @@
+{"frames": 1275, "esperado": 1275, "res": "1080x1920", "fps": "60/1", "dur_v": 21.25, "dur_a": 21.25, "negros": 0, "congelado_max_s": 0.0, "duplicados": 1, "dup_pct": 0.08, "alternancia_media": 0.099, "mov_medio": 2.94, "LUFS": -14.0, "TP": -2.1, "desorden": 0, "ok": true}
