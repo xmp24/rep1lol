@@ -1,0 +1,137 @@
+{
+ "k": "in",
+ "nom": "INDIA",
+ "pob": 1476600000,
+ "mundo": 8300000000,
+ "bola": [
+  78,
+  22
+ ],
+ "mares": [
+  72,
+  88,
+  9,
+  27
+ ],
+ "zoom": 0.98,
+ "vecinos": {
+  "np": [
+   84.2,
+   28.9
+  ],
+  "bt": [
+   93.6,
+   28.9
+  ],
+  "bd": [
+   90.6,
+   22.6
+  ],
+  "lk": [
+   80.8,
+   7.0
+  ],
+  "pk": [
+   68.2,
+   29.6
+  ],
+  "cn": [
+   101,
+   34.5
+  ],
+  "mm": [
+   97.5,
+   19
+  ]
+ },
+ "gritos": {
+  "np": "BRO?!",
+  "bd": "WHAT?!",
+  "pk": "HELLO??",
+  "lk": "HUH?!",
+  "cn": "WHERE IS HE?",
+  "mm": "OH NO!"
+ },
+ "esc": [
+  {
+   "l": "l3",
+   "id": "np",
+   "gag": "camion",
+   "n": "≈100%",
+   "pie": "of Nepal's fuel comes via India",
+   "mar": [
+    82.6,
+    25.4
+   ]
+  },
+  {
+   "l": "l4",
+   "id": "bd",
+   "gag": "luces",
+   "n": "15%+",
+   "pie": "of its power comes from India",
+   "mar": [
+    88.2,
+    24.2
+   ]
+  },
+  {
+   "l": "l5",
+   "id": "bt",
+   "gag": "cajas",
+   "n": "2/3",
+   "pie": "of Bhutan's trade is with India",
+   "mar": [
+    87.2,
+    25.3
+   ]
+  },
+  {
+   "l": "l6",
+   "id": "lk",
+   "gag": "maletas",
+   "n": "531,511",
+   "pie": "Indian visitors in 2025: its No. 1",
+   "mar": [
+    79.5,
+    11
+   ]
+  },
+  {
+   "l": "l7",
+   "id": "pk",
+   "gag": "criquet",
+   "n": "206 million",
+   "pie": "TV viewers: India v Pakistan, 2025",
+   "mar": [
+    74.5,
+    26
+   ]
+  }
+ ],
+ "export": {
+  "l": "l8",
+  "n": "40%",
+  "pie": "of world rice exports are Indian",
+  "de": [
+   4,
+   10
+  ]
+ },
+ "hecho": {
+  "l": "l9",
+  "n": "40-50 million years",
+  "pie": "ago, India crashed into Asia"
+ },
+ "monte": {
+  "l": "l10",
+  "id": "np",
+  "p": [
+   87,
+   28.2
+  ],
+  "nom": "EVEREST"
+ },
+ "vuelve": "l11",
+ "fin": "l12"
+}

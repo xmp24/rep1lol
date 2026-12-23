@@ -1,0 +1,216 @@
+{
+ "k": "us",
+ "nom": "THE USA",
+ "caja": [
+  -125,
+  -66.5,
+  24.3,
+  49.5
+ ],
+ "casa": [
+  -97,
+  38.5
+ ],
+ "zoom": 0.6,
+ "vuelta": 10080,
+ "flujo": [
+  "mx",
+  "in",
+  "cn",
+  "ph",
+  "cu",
+  "sv",
+  "vn",
+  "gt",
+  "do",
+  "co"
+ ],
+ "total": {
+  "l": "l2",
+  "n": "50.2 million",
+  "pie": "people in the USA, born abroad (2024)"
+ },
+ "uno": {
+  "l": "l3",
+  "n": "1 in 7",
+  "de": 7
+ },
+ "viaje": {
+  "l": "l4",
+  "w2": 4,
+  "a": {
+   "p": [
+    -102.5,
+    23
+   ],
+   "z": 0.72
+  },
+  "b": {
+   "p": [
+    99,
+    22
+   ],
+   "z": 0.32
+  },
+  "dest": [
+   {
+    "id": "mx",
+    "p": [
+     -102.5,
+     22.6
+    ],
+    "n": "11.1M",
+    "nom": "MEXICO",
+    "en": "a"
+   },
+   {
+    "id": "in",
+    "p": [
+     78,
+     20.5
+    ],
+    "n": "3.2M",
+    "nom": "INDIA",
+    "en": "b"
+   },
+   {
+    "id": "cn",
+    "p": [
+     107,
+     38
+    ],
+    "n": "2.6M",
+    "nom": "CHINA",
+    "en": "b",
+    "arriba": 1
+   },
+   {
+    "id": "ph",
+    "p": [
+     123.5,
+     10
+    ],
+    "n": "2M",
+    "nom": "PHILIPPINES",
+    "en": "b"
+   }
+  ]
+ },
+ "sect": [
+  {
+   "h": "l5",
+   "l": "l6",
+   "va": 4,
+   "p": [
+    -78,
+    40
+   ],
+   "casa": "hospital",
+   "gorro": "medico",
+   "de": [
+    1,
+    4
+   ],
+   "n": "27%",
+   "pie": "of US doctors were born abroad",
+   "ban": [
+    "gt"
+   ]
+  },
+  {
+   "h": "l7",
+   "l": "l8",
+   "va": 1,
+   "p": [
+    -90,
+    34.5
+   ],
+   "casa": "diner",
+   "gorro": "chef",
+   "de": [
+    4,
+    9
+   ],
+   "n": "44%",
+   "pie": "of US chefs were born abroad",
+   "ban": [
+    "cn",
+    "cu",
+    "in",
+    "vn"
+   ]
+  },
+  {
+   "l": "l9",
+   "va": 2,
+   "p": [
+    -117.5,
+    37.5
+   ],
+   "casa": "campo",
+   "gorro": "paja",
+   "de": [
+    4,
+    6
+   ],
+   "n": "68%",
+   "pie": "of crop farmworkers: born abroad",
+   "ban": [
+    "ph",
+    "mx",
+    "sv",
+    "in"
+   ]
+  },
+  {
+   "l": "l10",
+   "va": 2,
+   "p": [
+    -99,
+    32
+   ],
+   "casa": "obra",
+   "gorro": "casco",
+   "de": [
+    1,
+    4
+   ],
+   "n": "26%",
+   "pie": "of US builders: born abroad",
+   "ban": [
+    "co"
+   ]
+  },
+  {
+   "l": "l11",
+   "va": 2,
+   "p": [
+    -76,
+    42.5
+   ],
+   "casa": "lab",
+   "gorro": "lab",
+   "de": [
+    5,
+    11
+   ],
+   "n": "46%",
+   "pie": "of PhD scientists & engineers",
+   "ban": [
+    "mx",
+    "in",
+    "sv",
+    "cn",
+    "ph"
+   ]
+  }
+ ],
+ "calma": "l12",
+ "giro": {
+  "l": "l13",
+  "n": "25.8 million",
+  "pie": "of them are already US citizens"
+ },
+ "susto": "l14",
+ "fin": "l15"
+}

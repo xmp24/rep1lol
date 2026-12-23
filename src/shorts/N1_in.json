@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "l1",
+   "quien": "in",
+   "cara": "miedo",
+   "antes": 0,
+   "texto": "Guys? I'm disappearing!"
+  },
+  {
+   "id": "l2",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.45,
+   "texto": "More than one in six humans, gone!"
+  },
+  {
+   "id": "l3",
+   "quien": "np",
+   "cara": "grito",
+   "antes": 0.05,
+   "texto": "My fuel truck! Where's the road?"
+  },
+  {
+   "id": "l4",
+   "quien": "bd",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Hey! Who turned off the lights?"
+  },
+  {
+   "id": "l5",
+   "quien": "bt",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "Two thirds of my trade just sank!"
+  },
+  {
+   "id": "l6",
+   "quien": "lk",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "My number one tourists! Cancelled?!"
+  },
+  {
+   "id": "l7",
+   "quien": "pk",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Great. Who do I play cricket with?"
+  },
+  {
+   "id": "l8",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And forty percent of the world's rice exports!"
+  },
+  {
+   "id": "l9",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.05,
+   "texto": "Oh, and India's crash built the Himalayas."
+  },
+  {
+   "id": "l10",
+   "quien": "np",
+   "cara": "miedo",
+   "antes": 0.05,
+   "texto": "Then who's holding up Everest?!"
+  },
+  {
+   "id": "l11",
+   "quien": "in",
+   "cara": "feliz",
+   "antes": 0.3,
+   "texto": "Relax! I just went for tea!"
+  },
+  {
+   "id": "l12",
+   "quien": "na",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should disappear next?"
+  }
+ ]
+}
