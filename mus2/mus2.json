@@ -1,0 +1,434 @@
+[
+[
+"h01",
+"00_ReadyAimFire.ogg",
+1,
+"c",
+"Ready Aim Fire",
+0.2
+],
+[
+"h09",
+"01_RynosTheme.ogg",
+1,
+"g",
+"Ryno’s Theme",
+18.77
+],
+[
+"q001",
+"02_SavannahSketch.ogg",
+0,
+"c",
+"Savannah (Sketch)",
+8.79
+],
+[
+"q004",
+"03_TafiMaradinovoice.ogg",
+0,
+"c",
+"Tafi Maradi no voice",
+0.01
+],
+[
+"q007",
+"04_Investigations.ogg",
+0,
+"c",
+"Investigations",
+0.02
+],
+[
+"r01",
+"05_BlueSka.ogg",
+0,
+"c",
+"Blue Ska",
+0.01
+],
+[
+"q011",
+"06_IndustrialRevolution.ogg",
+0,
+"c",
+"Industrial Revolution",
+8.59
+],
+[
+"q013",
+"07_DreamCatcher.ogg",
+0,
+"s",
+"Dream Catcher",
+0.01
+],
+[
+"q016",
+"08_Satiate.ogg",
+0.5,
+"g",
+"Satiate",
+5.85
+],
+[
+"q020",
+"09_LostTime.ogg",
+0,
+"s",
+"Lost Time",
+0.68
+],
+[
+"q023",
+"10_HandTrolley.ogg",
+0,
+"c",
+"Hand Trolley",
+0.61
+],
+[
+"r03",
+"11_BattyMcFaddin.ogg",
+0,
+"c",
+"Batty McFaddin",
+0.01
+],
+[
+"q027",
+"12_CasaBossaNova.ogg",
+0,
+"s",
+"Casa Bossa Nova",
+2.09
+],
+[
+"q031",
+"13_ForOriginz.ogg",
+0.5,
+"s",
+"For Originz",
+0.03
+],
+[
+"q034",
+"14_WinterChimes.ogg",
+0,
+"s",
+"Winter Chimes",
+13.16
+],
+[
+"q036",
+"15_Klockworx.ogg",
+0,
+"c",
+"Klockworx",
+0.01
+],
+[
+"q039",
+"16_DeadDrop.ogg",
+0,
+"c",
+"Dead Drop",
+0.19
+],
+[
+"q043",
+"17_SpaceFighterLoop.ogg",
+1,
+"s",
+"Space Fighter Loop",
+0.01
+],
+[
+"q078",
+"18_GraveBlow.ogg",
+1.5,
+"g",
+"Grave Blow",
+1.87
+],
+[
+"q083",
+"19_SuonatorediLiuto.ogg",
+0,
+"s",
+"Suonatore di Liuto",
+0.43
+],
+[
+"q088",
+"20_DarkTimes.ogg",
+1,
+"s",
+"Dark Times",
+4.32
+],
+[
+"q092",
+"21_LivingVoyage.ogg",
+0,
+"s",
+"Living Voyage",
+5.18
+],
+[
+"q096",
+"22_LookBusy.ogg",
+0,
+"c",
+"Look Busy",
+15.91
+],
+[
+"q099",
+"23_BumbaCrossing.ogg",
+0,
+"c",
+"Bumba Crossing",
+0.01
+],
+[
+"r05",
+"24_MerryGo.ogg",
+0,
+"c",
+"Merry Go",
+0.12
+],
+[
+"q102",
+"25_Ripples.ogg",
+0,
+"s",
+"Ripples",
+97.61
+],
+[
+"r20",
+"26_SchemingWeaselfasterversion.ogg",
+0,
+"c",
+"Scheming Weasel (faster version)",
+0.37
+],
+[
+"r08",
+"27_WetRiffs.ogg",
+0,
+"s",
+"Wet Riffs",
+0.02
+],
+[
+"q106",
+"28_RiteofPassage.ogg",
+0,
+"c",
+"Rite of Passage",
+0.01
+],
+[
+"q108",
+"29_Colossus.ogg",
+1.5,
+"g",
+"Colossus",
+28.96
+],
+[
+"q117",
+"30_LordoftheLand.ogg",
+0,
+"s",
+"Lord of the Land",
+0.01
+],
+[
+"q120",
+"31_DreamyFlashback.ogg",
+0,
+"s",
+"Dreamy Flashback",
+0.01
+],
+[
+"q123",
+"32_KumasiGroove.ogg",
+0,
+"c",
+"Kumasi Groove",
+42.45
+],
+[
+"q125",
+"33_EndoftheEra.ogg",
+0,
+"s",
+"End of the Era",
+15.97
+],
+[
+"q127",
+"34_Stormfront.ogg",
+1,
+"s",
+"Stormfront",
+187.53
+],
+[
+"q131",
+"35_TheComplex.ogg",
+1,
+"g",
+"The Complex",
+39.25
+],
+[
+"q134",
+"36_Allada.ogg",
+0.5,
+"c",
+"Allada",
+0.12
+],
+[
+"q135",
+"37_NorthernGlade.ogg",
+0,
+"s",
+"Northern Glade",
+-0.01
+],
+[
+"q138",
+"38_IshikariLore.ogg",
+0,
+"s",
+"Ishikari Lore",
+0.01
+],
+[
+"q141",
+"39_Decline.ogg",
+0,
+"s",
+"Decline",
+54.04
+],
+[
+"q142",
+"40_MelodieVictoria.ogg",
+0,
+"s",
+"Melodie Victoria",
+3.03
+],
+[
+"q145",
+"41_EasternThought.ogg",
+0,
+"s",
+"Eastern Thought",
+120.02
+],
+[
+"r10",
+"42_AmazingPlan.ogg",
+0,
+"c",
+"Amazing Plan",
+0.03
+],
+[
+"q147",
+"43_SilverFlame.ogg",
+0,
+"s",
+"Silver Flame",
+41.69
+],
+[
+"q152",
+"44_TheSnowQueen.ogg",
+0,
+"s",
+"The Snow Queen",
+8.78
+],
+[
+"q155",
+"45_Juniper.ogg",
+1.5,
+"s",
+"Juniper",
+158.02
+],
+[
+"q160",
+"46_TruthintheStones.ogg",
+0,
+"s",
+"Truth in the Stones",
+0.02
+],
+[
+"r12",
+"47_PhantomfromSpace.ogg",
+1,
+"g",
+"Phantom from Space",
+0.02
+],
+[
+"r14",
+"48_TrioforPianoCelloandClarinet.ogg",
+0.5,
+"s",
+"Trio for Piano Cello and Clarinet",
+0.2
+],
+[
+"r15",
+"49_NightoftheOwl.ogg",
+0,
+"s",
+"Night of the Owl",
+0.01
+],
+[
+"r24",
+"50_PlainLoafer.ogg",
+0,
+"c",
+"Plain Loafer",
+5.34
+],
+[
+"q163",
+"51_EarthPrelude.ogg",
+0.5,
+"s",
+"Earth Prelude",
+4.02
+],
+[
+"q164",
+"52_StagesofGrief.ogg",
+1,
+"s",
+"Stages of Grief",
+6.97
+],
+[
+"q167",
+"53_TemptingSecrets.ogg",
+1.5,
+"g",
+"Tempting Secrets",
+0.18
+]
+]
