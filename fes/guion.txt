@@ -1,0 +1,85 @@
+i1|na|energetic, intrigued|¿Cuántos países caben dentro de España? Di un número ahora, porque casi nadie se acerca.
+i2|na|clear, fast|España mide quinientos seis mil kilómetros cuadrados. Cada hexágono son quinientos. O sea, mil doce hexágonos.
+i3|es|playful, proud|¿Solo mil doce? ¡Contad también la siesta!
+i4|na|fast, clear|La regla es fácil: si el país cabe, se queda. Si no cabe, a la calle.
+a0|na|energetic|Ronda uno. Los vecinos.
+a1|na|storytelling|Portugal entra sin despeinarse. Se come el dieciocho por ciento de España.
+a2|pt|teasing|Hombre, vecino. Por fin me dejas entrar.
+a3|na|playful|Andorra ocupa menos de un hexágono. Cabría mil ochenta y una veces.
+a4|na|curious|¿Y Francia? Francia es más grande que España, y ella sola no cabe.
+a5|fr|snobbish, amused|Pfff. Pero mi queso, a lo mejor, sí.
+a6|na|building up|Marruecos sí cabría... si España estuviera vacía. Pero ya está Portugal dentro. ¡Fuera!
+a7|na|quick|Ronda uno: dos países. Vamos fatal.
+b0|na|energetic|Ronda dos. Europa, pero bien elegida.
+b1|na|storytelling|Alemania cabe. ¡Alemania entera! Con ochenta y tres millones de personas.
+b2|es|surprised, laughing|¡Pero si ya vivía media Alemania en Mallorca!
+b3|na|fast|Grecia se cuela en el hueco. Montenegro también. Y Luxemburgo.
+b4|na|tense, fun|Quedan ciento tres kilómetros cuadrados. ¿Malta? No cabe. ¿Liechtenstein? ¡Tampoco! Por cincuenta y siete kilómetros.
+b5|na|triumphant|Pero San Marino sí. Y Mónaco. Y el Vaticano, que es más pequeño que muchos campos de golf.
+b6|na|excited|Siete países, y España llena al noventa y nueve coma noventa y nueve por ciento.
+c0|na|energetic|Ronda tres. La familia de América.
+c1|mx|proud, funny|¡Con permiso, que ahí les voy!
+c2|na|playful|México no cabe. Es casi cuatro veces más grande que España.
+c3|ar|cocky|¿Y yo? Hacéme un lugarcito.
+c4|na|dry|Argentina es cinco veces y media España. Un lugarcito, dice.
+c5|na|fast|Ecuador sí que entra. Y Uruguay, justo al lado.
+c6|na|tense|Costa Rica... ¡no! Le sobran cuatro mil ochocientos kilómetros. Una pena.
+c7|na|warm|El Salvador entra en su sitio, y se acabó. Tres hermanos y noventa y cinco por ciento lleno.
+d0|na|energetic|Ronda cuatro. Asia.
+d1|na|dramatic|Tailandia. Pedazo de playa, pedazo de país... ¡y no cabe por siete mil kilómetros! ¡Por un pelo!
+d2|na|storytelling|Japón entra, con sus casi siete mil islas... mejor dicho, catorce mil, que las volvieron a contar.
+d3|jp|polite, amazed|Qué soleado. ¿Dónde se quita uno los zapatos?
+d4|na|fast|Corea del Sur cabe al lado. Y Timor Oriental. Y Brunéi, Singapur y las Maldivas.
+d5|na|excited|Seis países de Asia. Noventa y ocho coma ocho por ciento.
+e0|na|energetic|Ronda cinco. África.
+e1|na|curious|Kenia no pasa la puerta: es más grande que España.
+e2|na|storytelling|Camerún sí, y ocupa el noventa y cuatro por ciento él solo.
+e3|na|warm, surprised|¿Y quién cabe en el rincón que queda? Guinea Ecuatorial. El único país de África donde el español es idioma oficial.
+e4|es|moved, funny|¡Pasa, prima, que estás en tu casa!
+e5|na|fast|Mauricio y Seychelles rematan. Cuatro países, y quedan cincuenta y ocho kilómetros.
+f0|na|energetic|Ronda seis. Oriente Medio.
+f1|na|storytelling|Irak ocupa el ochenta y siete por ciento. Todavía queda un buen trozo.
+f2|na|tense|Georgia... ¡no! ¡Le sobran mil novecientos sesenta y siete kilómetros! Eso duele.
+f3|na|fast|Armenia sí. Kuwait también. Y Catar entra con estadios y todo.
+f4|na|quick|Y Baréin, que son islas tan pequeñas que casi ni se ven. Cinco países.
+g0|na|energetic|Ronda siete. Oceanía.
+g1|na|storytelling|Papúa Nueva Guinea se lleva el noventa y uno por ciento. Allí se hablan más de ochocientos idiomas.
+g2|es|overwhelmed|¿Ochocientos? ¡Y nosotros discutiendo por cuatro!
+g3|na|fast|Islas Salomón, Vanuatu, Kiribati, Tonga, Palaos, Tuvalu y Nauru. ¡Ocho países!
+h0|na|playful|Ronda ocho. Los que ni lo intenten.
+h1|na|dramatic|Estados Unidos. Dentro de él caben diecinueve Españas.
+h2|us|laughing|¡Too small, amigo! ¡Too small!
+h3|na|dramatic|China: casi diecinueve también. Y Rusia... treinta y tres Españas, y le sobra casi para otra.
+h4|es|small, scared|Vale, vale. Ya me siento yo chiquitín.
+x0|na|energetic|Ronda nueve. Los países más apretados del mundo.
+x1|na|amazed|Bangladés. Ciento setenta y cinco millones de personas... en menos de un tercio de España.
+x2|na|fast|Corea del Sur, que repite: cincuenta y dos millones. Países Bajos y Bélgica: otros treinta.
+x3|na|very fast, energetic|Ruanda, Burundi, Haití, El Salvador, Israel, Líbano y Singapur. ¡Y todavía queda sitio!
+x4|na|amazed|Once países, y trescientos veinticinco millones de personas. En España, hoy, viven menos de cincuenta.
+x5|es|overwhelmed, funny|¿Y dónde van a aparcar todos?
+j0|na|epic|Ronda final. ¿Cuál es el máximo? Metemos los países del más pequeño al más grande, hasta que España reviente.
+j1|na|very fast, energetic|Vaticano, Mónaco, Nauru, Tuvalu, San Marino, Liechtenstein, Islas Marshall, San Cristóbal, Maldivas, Malta.
+j2|na|amazed|Diez países... y España no llega ni al uno por ciento.
+j3|na|very fast, energetic|Granada, San Vicente, Barbados, Antigua, Palaos, Seychelles, Andorra, Santa Lucía, Micronesia, Singapur, Tonga y Dominica.
+j4|na|very fast, energetic|Baréin, Kiribati, Santo Tomé, Comoras, Mauricio, Luxemburgo, Samoa y Cabo Verde. ¡Treinta países!
+j5|es|surprised|¡Treinta! ¡Y yo casi vacío! ¡Que sigan pasando!
+j6|na|energetic|Trinidad y Tobago, la tierra del steelpan. Brunéi. Palestina. Y Chipre.
+j7|na|storytelling|Líbano, el país del cedro en la bandera. Gambia, que es básicamente un río con orillas.
+j8|na|fun|Jamaica entra corriendo, como no podía ser de otra manera.
+j9|na|fast|Catar, Vanuatu, Montenegro y Bahamas. Ya vamos por cuarenta y uno.
+j10|na|curious|Timor Oriental, y Esuatini, uno de los últimos reinos absolutos del mundo.
+j11|na|fast|Kuwait. Fiyi. Eslovenia, que es más de la mitad bosque.
+j12|na|warm|El Salvador, el más pequeño de la América continental. Y cabe veinticuatro veces en España.
+j13|na|fast|Israel. Belice. Yibuti. Llevamos cincuenta países.
+j14|es|squeezed, worried|Oye... empiezo a notar que me aprieta el cinturón.
+j15|na|storytelling|Macedonia del Norte. Ruanda, el país de las mil colinas.
+j16|na|storytelling|Haití. Burundi. Y otra vez nuestra prima: Guinea Ecuatorial.
+j17|na|tense|Albania entra apretando. Quedan treinta mil kilómetros.
+j18|na|very tense|Islas Salomón... ¡dentro! Noventa y nueve coma ocho por ciento.
+j19|na|very tense|Y ahora, Armenia. Necesita veintinueve mil. Quedan mil doscientos.
+j20|na|dramatic|¡No cabe! Se acabó.
+k1|na|triumphant|Dentro de España caben cincuenta y siete países. ¡Cincuenta y siete!
+k2|es|proud, out of breath|Y todavía me queda sitio para el postre.
+k3|na|curious|Y más de la mitad son islas: del Caribe, del Pacífico y del Índico.
+k4|na|clear, fun|Y si solo usamos un país, Portugal cabe cinco veces y media. Suiza, doce. Y Andorra, mil ochenta y una.
+k5|na|warm, energetic|¿Qué país rellenamos ahora? Ponlo en los comentarios.
