@@ -81,13 +81,13 @@ def actors(b,t):
         pr=act([(0,dict(eye='wide',mouth='flat',look=(0,-.8),aL=(-.17,.18),aR=(.17,.18),armsfront=1,legs='sit')),(9.12,dict(eye='sly',mouth='smirk',look=(0,-.2),brow=1)),(9.35,dict(eye='sly',mouth='grin',one=1,bh=1))],t,12);pr['t']=t;mp((-.40,207.35,4.95-.95*(1-u)),pr,1,1.5)
     if b=='C':
         if 10.5<t<12.92:
-            dr=back(10.62,10.9,t);fall=max(0,t-12.18);z=2.42+1.1*(1-dr)-4.6*fall**2;rot=pi+(pi*es(0,.74,fall))+.10*math.sin(t*3.4)*(fall==0)
+            dr=back(10.62,10.9,t);fall=max(0,t-12.18);z=2.27+1.1*(1-dr)-4.6*fall**2;rot=pi+(pi*es(0,.74,fall))+.10*math.sin(t*3.4)*(fall==0)
             pr=act([(0,dict(eye='wide',mouth='flat',legs='stand',look=(0,.3),aL=(-.20,.26),aR=(.20,.26))),(11.1,dict(eye='sly',mouth='smirk',look=(.7,.2),turn=.4,brow=1.2)),(11.5,dict(look=(-.7,.2),turn=-.4)),(11.8,dict(eye='sly',mouth='grin',look=(0,0),turn=0,one=1,bh=1)),(12.05,dict(eye='bulge',mouth='O',blue=.4,bulge=.6,one=0)),(12.2,dict(eye='bulge',mouth='scream',blue=.9,bulge=1,aL=(-.24,.40),aR=(.24,.40),hs=(.95,1.12),legs='fly'))],t,1)
             pr['rot']=rot;pr['t']=t;pr['ph']=t*16;mp((HX,HY,max(z,.95)),pr)
         elif 12.92<=t<14.22:
             k=t-12.92;up=back(13.12,13.4,t)
             pr=act([(12.9,dict(eye='squeeze',mouth='wob',legs='sit',aL=(-.24,.10),aR=(.24,.10),blue=0,tilt=.2)),(13.14,dict(eye='star',mouth='grin',aL=(-.22,.40),aR=(.22,.40),tilt=0,pink=.8,legs='wide',hs=(1.05,1.05),ear=.5)),(13.75,dict(look=(.6,0),turn=.5,mouth='laugh',aL=(-.06,.14),aR=(.06,.14),armsfront=1))],t,2);pr['sq']=1-.45*math.exp(-9*k)*math.cos(k*26);pr['t']=t;mp((HX,HY-.55,.30*up+.10+.10*salta(13.2,t,1,2.4)),pr)
-        elif t<15.55:
+        elif 14.2<t<15.55:
             y=yrun(t);pr=act([(14.2,dict(eye='squeeze',mouth='laugh',legs='run',aL=(-.30,.34),aR=(.22,.40),lean=-.12,red=.3,brow=.6)),(14.75,dict(eye='star',mouth='scream')),(15.2,dict(eye='squeeze',mouth='laugh'))],t,3);pr['ph']=t*17;pr['dy']=.05*abs(math.sin(t*17));pr['t']=t;pr['aL']=(-.30,.34+.08*math.sin(t*20));mp((-2.02+.25*math.sin(t*9),y,0),pr,1)
         elif t>15.55:
             i=int(cl((t-15.68)/.27,0,5));E_=[('squeeze','puff',dict(red=.5)),('bulge','O',dict(green=.75,bulge=.5)),('squeeze','wob',dict(red=1)),('star','grin',dict(blue=.6)),('sick','wob',dict(green=.95)),('spiral','laugh',dict(pink=1,red=.45,lengua=1))]

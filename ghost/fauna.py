@@ -81,7 +81,7 @@ def draw_ani(esp,p,S=560,fl=1):
     W=int(S*1.7);Hh=int(S*1.62);d=D(W,Hh,W/2,Hh-.10*S,S);g=d.g;E=ESP[esp]
     if fl<0: g.scale(-1,1)
     sq=p.get('sq',1);g.scale(1/math.sqrt(sq),sq);hip=.115 if p.get('legs')=='sit' else p.get('hip',.24);lean=p.get('lean',0);legs=p.get('legs','stand');ph=p.get('ph',0);g.translate(0,p.get('dy',0));t=p.get('t',0)
-    if p.get('rot'): g.translate(0,.42);g.rotate(p['rot']);g.translate(0,-.42)
+    if p.get('rot'): g.translate(0,.48);g.rotate(p['rot']);g.translate(0,-.48)
     cola_=lambda:(g.save(),g.translate(0,hip),cola(d,esp,p,hip,t),g.restore())
     cola_();HP=[(-.055,hip),(.055,hip)];lw=.046;pw=hx(E['paw'])
     if legs=='stand': F=[(-.075,.018),(.075,.018)];B_=[.01,-.01]
