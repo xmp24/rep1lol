@@ -15,6 +15,9 @@ LOOK=dict(
  nap=dict(shape='sq',coat='#2f4468',hat='bic',hatc='#1d1c22',hair='#2a1d1a',kind='nap'), ber=dict(shape='pear',coat='#35549a',hat=None,hair='#8d8379',style='messy',kind='off',gala=1),
  of1=dict(shape='long',coat='#35549a',hat='bic2',hatc='#23242e',hair='#6b4326',kind='off',mous='walrus'), of2=dict(shape='egg',coat='#35549a',hat='shako',hatc='#23242e',hair='#2b2422',kind='off',mous='curl'), of3=dict(shape='pear',coat='#3f6b4a',hat='shako',hatc='#2a3a2e',hair='#a5512a',kind='off',freck=1), of4=dict(shape='sq',coat='#35549a',hat='bic2',hatc='#23242e',hair='#c9c6c4',kind='off',glasses=1),
  gen=dict(shape='long',coat='#7a2f33',hat=None,hair='#b9b4ac',style='slick',kind='off',mous='thin',glasses=1,gala=1), coc=dict(shape='egg',coat='#5a4632',hat='top',hatc='#2b2422',hair='#8a5a30',kind='vest',mous='walrus'), gra=dict(shape='pear',coat='#c9b58c',hat='straw',hatc='#d9b45e',hair='#b98a4a',kind='apron',freck=1),
+ agt=dict(shape='egg',coat='#5c7a4e',hat='cap',hatc='#33503a',hair='#7a4326',style='cola',kind='agt'), dep=dict(shape='pear',coat='#8a3b34',hat=None,hair='#3a2a22',style='slick',kind='vest',mous='walrus'),
+ sen=dict(shape='sq',coat='#f4f1ea',hat='band',hatc='#c92f2a',hair='#2a2224',style='slick',kind='kim',mous='thin'), ka1=dict(shape='pear',coat='#f4f1ea',hat=None,hair='#c08a3a',style='messy',kind='kim',freck=1), ka2=dict(shape='egg',coat='#f4f1ea',hat=None,hair='#2b2422',style='messy',kind='kim',glasses=1),
+ fun=dict(shape='long',coat='#7d8fa8',hat=None,hair='#b9b4ac',style='messy',kind='vest',glasses=1), q1=dict(shape='sq',coat='#c9793a',hat=None,hair='#4a3020',style='slick',kind='apron2',mous='walrus'), q2=dict(shape='egg',coat='#7a4f8a',hat='flat',hatc='#5a5f78',hair='#8a5a30',kind='vest'), q3=dict(shape='long',coat='#3f8a86',hat=None,hair='#1f1a1c',style='messy',kind='apron2'),
  doz=dict(shape='sq',coat='#80803f',hat='m1',hair='#2b2422',kind='gi'))
 SK=(1,.965,.915)
 class D:
@@ -97,6 +100,11 @@ def hat(d,L,back,turn):
     elif k=='straw' and not back:
         c=hx(L['hatc']);d.poly([(-.125,.08),(-.11,.20),(0,.235),(.11,.20),(.125,.08)]);d.fs(grad(-.1,.2,.1,.05,(0,mixc(c,(1,1,1),.35)),(1,mixc(c,INK,.25))),.017);d.line([(-.12,.112),(0,.105),(.12,.112)],.020,hx('#a8402c'),True);d.poly([(-.27,.065),(-.13,.105),(0,.092),(.13,.105),(.27,.065),(.13,.050),(0,.044),(-.13,.050)]);d.fs(grad(0,.1,0,.04,(0,mixc(c,(1,1,1),.2)),(1,mixc(c,INK,.25))),.016)
         [d.line([(q,.098-.02*abs(q)/.2),(q*1.15,.058)],.0035,mixc(c,INK,.45)) for q in(-.2,-.15,-.1,-.05,0,.05,.1,.15,.2)];d.line([(.12,.09),(.16,.16),(.15,.20)],.006,mixc(c,INK,.3),True)
+    elif k=='cap' and not back:
+        c=hx(L['hatc']);d.poly([(-.158,.070),(-.165,.125),(-.12,.195),(0,.222),(.12,.195),(.165,.125),(.158,.070),(0,.085)]);d.fs(grad(-.12,.2,.12,.06,(0,mixc(c,(1,1,1),.30)),(1,mixc(c,INK,.3))),.019);d.line([(0,.222),(sh,.16),(sh,.09)],.006,mixc(c,INK,.5),True)
+        d.poly([(sh-.13,.078),(sh,.098),(sh+.13,.078),(sh+.165,.040),(sh,.052),(sh-.165,.040)]);d.fs(grad(0,.1,0,.04,(0,mixc(c,(1,1,1),.12)),(1,mixc(c,INK,.45))),.015);d.ell(sh,.140,.030,.030);d.fs((.97,.95,.88),.007);d.ell(sh,.133,.012,.010);d.fs(c,0);[(d.ell(sh+q,.133+.016-abs(q)*.35,.005,.006),d.fs(c,0)) for q in(-.016,-.006,.006,.016)]
+    elif k=='band' and not back:
+        d.poly([(-.172,.060),(-.176,.105),(0,.118),(.176,.105),(.172,.060),(0,.072)]);d.fs((.97,.96,.93),.012);d.ell(sh,.092,.018,.018);d.fs(hx(L['hatc']),0);d.poly([(.17,.085),(.235,.115),(.245,.080),(.18,.070)]);d.fs((.97,.96,.93),.010);d.poly([(.17,.075),(.240,.055),(.225,.020),(.175,.062)]);d.fs((.97,.96,.93),.010)
     elif k=='flat' and not back:
         c=hx(L['hatc']);d.poly([(-.17,.07),(-.18,.13),(-.1,.2),(.06,.21),(.17,.15),(.18,.085),(.06,.105),(-.07,.105)]);d.fs(grad(-.1,.2,.1,.05,(0,mixc(c,(1,1,1),.25)),(1,mixc(c,INK,.3))),.013)
         d.poly([(-.03+sh,.105),(.06+sh,.118),(.17,.1),(.235,.065),(.2,.055),(.09,.075)]);d.fs(mixc(c,INK,.3),.011);[d.line([(q,.115),(q*.8,.195)],.004,mixc(c,INK,.5)) for q in(-.1,-.04,.03,.1)]
@@ -107,8 +115,10 @@ def hat(d,L,back,turn):
         g.new_sub_path();g.arc(0,.02,.175,.1,pi-.1);g.set_source_rgb(*INK);g.set_line_width(.03);g.stroke();g.arc(0,.02,.175,.25,pi-.25);g.set_source_rgb(.45,.45,.5);g.set_line_width(.01);g.stroke()
         for s in (-1,1): d.ell(s*.172,-.005,.032,.055);d.fs((.2,.2,.24),.012);d.ell(s*.18,.0,.012,.03);d.fs((.5,.5,.56),0)
 def hair(d,L,back,turn):
-    c=hx(L['hair']);st=L.get('style');cap=L['hat'] not in(None,'phones');sd=-1 if turn>=0 else 1
-    if back: return
+    c=hx(L['hair']);st=L.get('style');cap=L['hat'] not in(None,'phones','band');sd=-1 if turn>=0 else 1
+    if back:
+        if st=='cola': s=1 if turn<0 else -1;d.poly([(s*.10,.10),(s*.20,.13),(s*.275,.06),(s*.285,-.06),(s*.245,-.17),(s*.225,-.06),(s*.17,.0)]);d.fs(grad(0,.1,0,-.15,(0,mixc(c,(1,.95,.8),.25)),(1,c)),.018);d.line([(s*.19,.08),(s*.245,.0),(s*.25,-.10)],.005,mixc(c,INK,.4),True);d.ell(s*.165,.085,.022,.030,s*.5);d.fs(hx('#d8372c'),.009)
+        return
     hi=mixc(c,(1,.95,.8),.30)
     if cap:
         for s in (-1,1):
@@ -140,7 +150,7 @@ def face(d,L,p):
         for s in(-1,1):
             for q in((0,0),(.018,.008),(.01,-.012)): d.ell(cx+s*.085*sq+q[0],y-.03+q[1],.0038,.0038);d.fs(hx('#c98a5a'),0)
     bul=p.get('bulge',0)
-    for s in(-1,1):
+    for s in(() if ey=='none' else(-1,1)):
         near=1+.12*(s*t);x=cx+s*.054*sq;yy=y+.014
         if ey in('wide','bulge'):
             R=(.040+.016*bul+(.012 if ey=='bulge' else 0))*near;x=cx+s*(.046+.010*bul)*sq*(1.06 if ey=='bulge' else 1);d.ell(x,yy+.004,R*.94,R*1.05);d.fs((1,1,.99),.0115)
@@ -241,6 +251,13 @@ def torso(d,L,p):
         for i in range(9): d.line([(-.12,.02+i*.032),(0,.012+i*.032),(.12,.02+i*.032)],.013,hx('#2d4a86'),True)
         d.poly([(-.06,.262),(0,.235),(.06,.262),(.05,.292),(-.05,.292)]);d.fs(hx('#d8372c'),.009);d.poly([(.03,.25),(.055,.2),(.075,.215)]);d.fs(hx('#d8372c'),.008)
         g.rectangle(-.12,-.02,.24,.062);d.fs(hx('#3d4766'),.008)
+    elif k=='agt':
+        d.poly([(-.05,.262),(0,.215),(.05,.262),(.045,.30),(-.045,.30)]);d.fs(mixc(c,(1,1,1),.25),.008);d.line([(t,.22),(t,0)],.006,I);[(d.ell(t+.011,y,.006,.006),d.fs((.95,.9,.75),.004)) for y in(.18,.14,.10)]
+        for s in(-1,1): d.poly([(t+s*.022,.185),(t+s*.070,.185),(t+s*.068,.125),(t+s*.024,.125)],False);d.fs(mixc(c,(1,1,1),.10),.006,I)
+        d.poly([(t+.046+.022*(1 if i%2 else .5)*math.cos(i*pi/5+pi/2),.212+.022*(1 if i%2 else .5)*math.sin(i*pi/5+pi/2)) for i in range(10)],False);d.fs(hx('#e8b93a'),.006);g.rectangle(-.14,.055,.28,.034);d.fs(hx('#3a2a20'),.007);g.rectangle(t-.016,.053,.034,.038);d.fs(hx('#d8b04a'),.006);g.rectangle(t+.052,.030,.030,.050);d.fs((.15,.15,.18),.006)
+    elif k=='kim':
+        d.poly([(-.05,.30),(t+.012,.12),(.05,.30)]);d.fs(hx('#e8c9a8'),.0,I);[d.line([(-.055*s,.30),(t+.020*-s,.10),(t-.02*s,-.02)],.020,mixc(c,INK,.16)) for s in(-1,1)];[d.line([(-.055*s,.30),(t+.020*-s,.10),(t-.02*s,-.02)],.005,I) for s in(-1,1)];g.rectangle(-.14,.070,.28,.032);d.fs((.12,.11,.14),.007);d.poly([(t-.01,.085),(t-.05,-.0),(t-.028,-.01),(t+.0,.075)]);d.fs((.12,.11,.14),.006);d.poly([(t+.01,.085),(t+.045,.005),(t+.025,-.01),(t,.075)]);d.fs((.14,.13,.16),.006);d.ell(t,.086,.016,.014);d.fs((.12,.11,.14),.006)
+    elif k=='apron2': d.line([(t,.29),(t,0)],.006,I);d.poly([(-.05,.262),(0,.235),(.05,.262),(.045,.30),(-.045,.30)]);d.fs(mixc(c,(1,1,1),.3),.008);[d.line([(-.12,y),(.12,y)],.012,mixc(c,(1,1,1),.35)) for y in(.06,.13)]
     elif k=='vest':
         d.poly([(-.045,.3),(0,.13),(.045,.3)],False);d.fs(hx('#f4efe2'),.007,I);d.poly([(t-.012,.27),(t+.012,.27),(t+.016,.18),(t,.15),(t-.016,.18)],False);d.fs(hx('#b4472f'),.006)
         d.line([(t,.13),(t,0)],.006,I);[(d.ell(t+.013,y,.006,.006),d.fs(hx('#e2c56a'),.004)) for y in(.105,.065,.03)];[d.line([(s*.035,.07),(s*.072,.075)],.007,I) for s in(-1,1)]
@@ -279,6 +296,16 @@ def prop(d,k,x,y,a=0,t=0):
     elif k=='glass': d.line([(0,-.03),(0,.03)],.008);d.poly([(-.022,.03),(-.030,.10),(.030,.10),(.022,.03)],False);d.fs(hx('#f1d27a'),.007);d.line([(-.02,-.032),(.02,-.032)],.008);d.ell(.0,.075,.005,.005);d.fs((1,1,1),0)
     elif k=='list':
         d.poly([(-.06,.10),(.06,.10),(.055,-.16),(.02,-.19),(-.055,-.17)],False);d.fs((.97,.94,.85),.010);[d.line([(-.042,q),(.04-.02*(i%3),q)],.005,hx('#5a4a40')) for i,q in enumerate((.07,.045,.02,-.005,-.03,-.055,-.08,-.105,-.13))];d.ell(.02,-.155,.014,.014);d.fs(hx('#c23a2c'),.005)
+    elif k=='torch':
+        d.poly([(-.07,-.020),(-.07,.020),(.05,.020),(.085,.036),(.105,.036),(.105,-.036),(.085,-.036),(.05,-.020)],False);d.fs(grad(0,.03,0,-.03,(0,(.42,.42,.48)),(1,(.10,.10,.13))),.010);d.ell(.107,0,.010,.034);d.fs((1,.97,.75),.007);g.rectangle(-.02,.010,.03,.012);d.fs(hx('#d8372c'),.004)
+    elif k=='bot':
+        d.poly([(-.036,-.10),(-.036,.045),(-.014,.085),(-.014,.135),(.014,.135),(.014,.085),(.036,.045),(.036,-.10)],False);d.fs(grad(-.03,0,.03,0,(0,hx('#e0913a')),(.5,hx('#b5601c')),(1,hx('#7a3a10'))),.011);g.rectangle(-.030,-.065,.060,.075);d.fs((.97,.93,.80),.006);d.line([(-.018,-.01),(.018,-.01)],.007,hx('#7a2a1c'));d.line([(-.014,-.035),(.014,-.035)],.004);g.rectangle(-.017,.128,.034,.026);d.fs(hx('#2a2024'),.007);d.line([(-.024,-.08),(-.024,.03)],.006,(1,.9,.7))
+    elif k=='chips':
+        d.poly([(-.06,-.09),(-.066,.0),(-.058,.095),(.058,.095),(.066,0),(.06,-.09)],False);d.fs(grad(-.05,0,.05,0,(0,hx('#f7c93a')),(1,hx('#e08a1c'))),.011);d.line([(-.058,.078),(.058,.078)],.005);d.line([(-.06,-.074),(.06,-.074)],.005);d.ell(0,.0,.036,.026);d.fs(hx('#d8372c'),.006);d.ell(0,.0,.022,.013);d.fs((1,.95,.8),.004)
+    elif k=='phone':
+        g.rectangle(-.045,-.08,.09,.165);d.fs((.12,.12,.15),.010);g.rectangle(-.037,-.066,.074,.135);d.fs(hx('#9fd4ee'),.004);d.ell(.0,-.0,.022,.02);d.fs((.6,.6,.63),.005);d.line([(-.016,.004),(.016,.004)],.010)
+    elif k=='clip':
+        g.rectangle(-.07,-.10,.14,.19);d.fs(hx('#a8703c'),.010);g.rectangle(-.058,-.088,.116,.160);d.fs((.98,.96,.9),.005);[d.line([(-.042,q),(.036,q)],.005,hx('#5a4a40')) for q in(.045,.02,-.005,-.03,-.055)];g.rectangle(-.024,.072,.048,.026);d.fs((.7,.72,.76),.006)
     elif k=='mug': g.rectangle(-.03,-.03,.055,.065);d.fs(hx('#e9e6da'),.009);d.ell(.036,.0,.014,.02);d.fs(None,.009)
     elif k=='paper': g.rectangle(-.045,-.055,.09,.12);d.fs((.97,.95,.88),.008);[d.line([(-.03,q),(.03,q)],.004) for q in(-.03,-.01,.01,.03)]
     elif k=='valve': d.lathe=None;d.ell(0,0,.026,.026);d.fs(hx('#d8321f'),.010);d.ell(-.007,.008,.007,.006);d.fs((1,.8,.75),0)
