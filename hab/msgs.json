@@ -1,0 +1,754 @@
+{
+"msgs": [
+{
+"id": "a1",
+"quien": "es",
+"texto": "Buenas noches, corazones. Gracias por escucharnos una noche más."
+},
+{
+"id": "a1b",
+"quien": "es",
+"texto": "Esta noche, invitados de lujo: ¡Argentina, Uruguay y México! Y una pregunta facilita: ¿cuál es la palabra más bonita del español?"
+},
+{
+"id": "a1c",
+"quien": "mx",
+"texto": "¡Taco!"
+},
+{
+"id": "a1d",
+"quien": "uy",
+"texto": "Mate. Siempre mate."
+},
+{
+"id": "a1e",
+"quien": "es",
+"texto": "Pues la mía es... corazón."
+},
+{
+"id": "a2",
+"quien": "ar",
+"texto": "¡Grathiath, corathoneth!"
+},
+{
+"id": "a3",
+"quien": "uy",
+"texto": "¡Ja, ja, ja! ¡Pará, que me ahogo con el mate!"
+},
+{
+"id": "a4",
+"quien": "es",
+"texto": "¿Qué pasa? Es que... yo hablo así."
+},
+{
+"id": "a5",
+"quien": "ar",
+"texto": "¡Hablás como si te hubieras quemado la lengua, gallego! ¡Zapato! ¡Cereza! ¡Zanahoria!"
+},
+{
+"id": "a6",
+"quien": "mx",
+"texto": "¡Ja, ja, ja! ¡Zanahoria, dice!"
+},
+{
+"id": "a6b",
+"quien": "ar",
+"texto": "¡Pará, pará! Decí «cincuenta cervezas». ¡Por favor te lo pido!"
+},
+{
+"id": "a6c",
+"quien": "es",
+"texto": "Cin... cincuenta cerve..."
+},
+{
+"id": "a6d",
+"quien": "uy",
+"texto": "¡Me muero! ¡Que alguien lo grabe!"
+},
+{
+"id": "a7",
+"quien": "na",
+"texto": "Lo escucharon veintiún países a la vez. Y se rieron los veintiuno."
+},
+{
+"id": "a8",
+"quien": "na",
+"texto": "España se quitó los auriculares, apagó la luz roja... y dejó de hablar."
+},
+{
+"id": "b1",
+"quien": "na",
+"texto": "Al principio nadie se preocupó. Hasta que empezaron a pasar cosas raras."
+},
+{
+"id": "b2",
+"quien": "na",
+"texto": "Porque la voz de España estaba en todas partes. En el ascensor. En el metro. En el coche de Chile."
+},
+{
+"id": "b3",
+"quien": "cl",
+"texto": "Ya, GPS... ¿salgo por la primera o por la segunda?"
+},
+{
+"id": "b4",
+"quien": "na",
+"texto": "El GPS no dijo nada."
+},
+{
+"id": "b5",
+"quien": "cl",
+"texto": "Llevo catorce vueltas a la rotonda, po. Ya saludo a las palomas por su nombre."
+},
+{
+"id": "b5b",
+"quien": "na",
+"texto": "Los del ascensor llevaban dos horas subiendo y bajando, ¡sin saber en qué piso estaban!"
+},
+{
+"id": "b5c",
+"quien": "mx",
+"texto": "¿Será aquí? ¿Será el tres? ¡Yo nomás venía por un café!"
+},
+{
+"id": "b5d",
+"quien": "co",
+"texto": "Tranquilo, hermano. Yo ya cumplí años aquí adentro."
+},
+{
+"id": "b5e",
+"quien": "na",
+"texto": "Y en el metro, nadie se atrevía a bajar."
+},
+{
+"id": "b5f",
+"quien": "bo",
+"texto": "¿Era mi parada? Creo que era mi parada. ¡Era mi parada!"
+},
+{
+"id": "b5g",
+"quien": "ve",
+"texto": "¡Chamo, eso fue hace cuatro estaciones!"
+},
+{
+"id": "b6",
+"quien": "na",
+"texto": "En el cine, el héroe abrió la boca para salvar al mundo... y no salió ni una palabra."
+},
+{
+"id": "b7",
+"quien": "pe",
+"texto": "Causa... ¿pagamos entrada para ver cine mudo?"
+},
+{
+"id": "b8",
+"quien": "co",
+"texto": "Cállese, parce, que esta parte está buenísima."
+},
+{
+"id": "b8b",
+"quien": "pe",
+"texto": "¿Y quién es el malo?"
+},
+{
+"id": "b8c",
+"quien": "co",
+"texto": "El del sombrero. Siempre es el del sombrero."
+},
+{
+"id": "b8d",
+"quien": "pe",
+"texto": "Causa... usted lleva sombrero."
+},
+{
+"id": "c1",
+"quien": "uy",
+"texto": "Che, Argentina. ¿Vos hablaste con España después del programa?"
+},
+{
+"id": "c2",
+"quien": "ar",
+"texto": "¡Pero si fue un chiste! Mirá, mirá: ¡doce millones de visitas! ¡Hasta le pusieron cumbia!"
+},
+{
+"id": "c2b",
+"quien": "uy",
+"texto": "¿Y él se rio?"
+},
+{
+"id": "c2c",
+"quien": "ar",
+"texto": "Eh... supongo. No me fijé."
+},
+{
+"id": "c3",
+"quien": "na",
+"texto": "Argentina le mandó un mensaje: «¿Todo bien, gallego?»"
+},
+{
+"id": "c4",
+"quien": "na",
+"texto": "España contestó con un audio. Argentina lo abrió."
+},
+{
+"id": "c5",
+"quien": "na",
+"texto": "Duraba... cero segundos."
+},
+{
+"id": "c6",
+"quien": "ar",
+"texto": "¿Y esto? ¿Cómo hacés para grabar nada?"
+},
+{
+"id": "c6b",
+"quien": "uy",
+"texto": "Capaz que grabó... y no le salió la voz."
+},
+{
+"id": "c6c",
+"quien": "ar",
+"texto": "¡Bah! Mañana se le pasa."
+},
+{
+"id": "c6d",
+"quien": "na",
+"texto": "Pero al día siguiente no se le pasó. Ni al otro."
+},
+{
+"id": "d1",
+"quien": "na",
+"texto": "Esa noche, España también vio el video. Lo vio una vez. Y otra. Y otra."
+},
+{
+"id": "d2",
+"quien": "na",
+"texto": "Después cerró la puerta, se puso delante del espejo... y ensayó."
+},
+{
+"id": "d3",
+"quien": "es",
+"texto": "Grasias. Sa... sapato. Corasón."
+},
+{
+"id": "d4",
+"quien": "es",
+"texto": "No. Otra vez. Corasón."
+},
+{
+"id": "d5",
+"quien": "na",
+"texto": "Abrió su cuaderno y tachó la zeta. Una por una. Todas."
+},
+{
+"id": "d6",
+"quien": "es",
+"texto": "Che... ¿todo bien, viste? Ay, no. Qué horror."
+},
+{
+"id": "d6b",
+"quien": "na",
+"texto": "Probó también en mexicano. Fue peor."
+},
+{
+"id": "d6c",
+"quien": "es",
+"texto": "Órale... ¿ahorita? Ay... no."
+},
+{
+"id": "d7",
+"quien": "na",
+"texto": "Y decidió que, si no podía hablar como los demás, era mejor no hablar."
+},
+{
+"id": "e1",
+"quien": "uy",
+"texto": "Escuchame, que tenemos un problema. Faltan tres días para Nochevieja."
+},
+{
+"id": "e2",
+"quien": "co",
+"texto": "¿Y las doce uvas? ¿Quién va a dar las campanadas?"
+},
+{
+"id": "e3",
+"quien": "mx",
+"texto": "¡Siempre las da España! ¡Sin él no sabemos cuándo masticar!"
+},
+{
+"id": "e4",
+"quien": "uy",
+"texto": "Las vas a dar vos, Argentina. Vos rompiste, vos arreglás."
+},
+{
+"id": "e5",
+"quien": "ar",
+"texto": "¿Yo? Fácil. Soy la mejor voz del continente. Preguntale a cualquiera. Preguntame a mí."
+},
+{
+"id": "e5b",
+"quien": "uy",
+"texto": "A ver, ensayá. La primera campanada. ¡Dale!"
+},
+{
+"id": "e5c",
+"quien": "ar",
+"texto": "La primera campanada... que me recuerda a mi infancia, a mi barrio, a la pizza de mi tía Marta..."
+},
+{
+"id": "e5d",
+"quien": "co",
+"texto": "Diez minutos llevamos. Y seguimos en la una."
+},
+{
+"id": "e5e",
+"quien": "mx",
+"texto": "¡Ya se me hicieron pasas las uvas!"
+},
+{
+"id": "e5f",
+"quien": "ar",
+"texto": "¡El arte no se apura!"
+},
+{
+"id": "e6",
+"quien": "na",
+"texto": "Argentina subió al altillo a buscar música para la fiesta. Y al fondo, debajo del árbol de Navidad, apareció una caja."
+},
+{
+"id": "e7",
+"quien": "ar",
+"texto": "¿Y esto? «Para el nene. Diciembre del setenta y ocho.»"
+},
+{
+"id": "e8",
+"quien": "na",
+"texto": "Era un casete. Le sopló el polvo y apretó play."
+},
+{
+"id": "f1",
+"quien": "ab",
+"texto": "¿Esto está grabando? ¿Se oye? ¡Pili, que si se oye!"
+},
+{
+"id": "f2",
+"quien": "ar",
+"texto": "¿Abuelo?"
+},
+{
+"id": "f3",
+"quien": "ab",
+"texto": "Hola, chiquillo. Soy tu abuelo Paco. Te grabo esto por si un día se te olvida mi voz."
+},
+{
+"id": "f4",
+"quien": "na",
+"texto": "Y se le había olvidado."
+},
+{
+"id": "f5",
+"quien": "ab",
+"texto": "Cuando bajé del barco, en Buenos Aires, dije: «Buenos días, ¿dónde venden zapatos?» Y se rio todo el puerto."
+},
+{
+"id": "f5b",
+"quien": "ab",
+"texto": "¡Y yo no entendía nada! ¡Si solo quería unos zapatos!"
+},
+{
+"id": "f6",
+"quien": "na",
+"texto": "Como él llegaron unos dos millones de españoles. Traían una maleta, una dirección en un papel... y una forma de hablar."
+},
+{
+"id": "f7",
+"quien": "ab",
+"texto": "Me decían: «¡A ver, gallego, diga cereza!» ¡Y yo soy de León!"
+},
+{
+"id": "f7b",
+"quien": "ab",
+"texto": "Tu abuela Pili, al principio, también se reía. Luego se casó conmigo. Algo bueno tendría la zeta."
+},
+{
+"id": "f8",
+"quien": "ab",
+"texto": "Así que en la calle dejé de decir la zeta. Y luego dejé de hablar. Solo hablaba en casa. Contigo."
+},
+{
+"id": "f8b",
+"quien": "ab",
+"texto": "Tú te dormías diciendo «zapato». Eras el único que lo decía bien."
+},
+{
+"id": "f9",
+"quien": "na",
+"texto": "Argentina se quedó muy quieto. Zapato. Cereza. Era exactamente el mismo chiste."
+},
+{
+"id": "g1",
+"quien": "ab",
+"texto": "Escucha bien lo que te voy a decir, que es lo único que importa. Hables como hables, chiquillo, nunca..."
+},
+{
+"id": "g2",
+"quien": "na",
+"texto": "Y la cinta se rompió."
+},
+{
+"id": "g3",
+"quien": "ar",
+"texto": "¡No! ¡No, no, no! ¿Nunca qué? ¡Abuelo! ¿Nunca qué?"
+},
+{
+"id": "g4",
+"quien": "na",
+"texto": "La pegó con cinta. Con chicle. Con una curita. Nada."
+},
+{
+"id": "g4b",
+"quien": "ar",
+"texto": "Una frase. ¡Me falta una sola frase!"
+},
+{
+"id": "g5",
+"quien": "ar",
+"texto": "Me reí de él. Toda la vida extrañando esa voz... y cuando la tuve al lado, me reí."
+},
+{
+"id": "g5b",
+"quien": "na",
+"texto": "Llamó a su madre. Y su madre se quedó callada un rato largo. «Esa frase... la tengo yo», le dijo."
+},
+{
+"id": "h1",
+"quien": "na",
+"texto": "Esa misma noche, Argentina cruzó el Atlántico."
+},
+{
+"id": "h1b",
+"quien": "na",
+"texto": "Doce horas de avión. México se apuntó porque daban cena."
+},
+{
+"id": "h2",
+"quien": "ar",
+"texto": "¡España! ¡Abrime! ¡Te traje un asado! ¡Te traje facturas! ¡Te traje a México!"
+},
+{
+"id": "h3",
+"quien": "mx",
+"texto": "¡Perdóoon, perdóoon, gallegoooo!"
+},
+{
+"id": "h3b",
+"quien": "mx",
+"texto": "¿Otra? Me sé como cuarenta."
+},
+{
+"id": "h3c",
+"quien": "ar",
+"texto": "¡No, por Dios!"
+},
+{
+"id": "h4",
+"quien": "na",
+"texto": "Una luz se encendió. Por debajo de la puerta salió un papelito."
+},
+{
+"id": "h5",
+"quien": "ar",
+"texto": "«No pasa nada.» ¡Dice que no pasa nada! ¡Listo, vamos!"
+},
+{
+"id": "h6",
+"quien": "mx",
+"texto": "No, güey. Cuando España dice «no pasa nada»... pasa todo."
+},
+{
+"id": "h7",
+"quien": "na",
+"texto": "Entonces salió otro papel."
+},
+{
+"id": "h8",
+"quien": "ar",
+"texto": "«Estoy aprendiendo a hablar como vosotros. Así no molesto.»"
+},
+{
+"id": "h9",
+"quien": "na",
+"texto": "Era lo mismo que había hecho su abuelo."
+},
+{
+"id": "h10",
+"quien": "ar",
+"texto": "No aprendas. Por favor. No aprendas."
+},
+{
+"id": "h10b",
+"quien": "mx",
+"texto": "Déjalo, carnal. Ahorita no te va a creer."
+},
+{
+"id": "h11",
+"quien": "na",
+"texto": "Pero la luz ya se había apagado."
+},
+{
+"id": "i1",
+"quien": "uy",
+"texto": "¿Y? ¿Viene o no viene?"
+},
+{
+"id": "i2",
+"quien": "ar",
+"texto": "No viene. Y yo no sé arreglarlo."
+},
+{
+"id": "i3",
+"quien": "cl",
+"texto": "Yo... una vez pasé un mes entero sin decir «po». En una entrevista de trabajo me miraron raro."
+},
+{
+"id": "i4",
+"quien": "pe",
+"texto": "A mí me decían que cantaba al hablar. Estuve años hablando plano. Como un microondas."
+},
+{
+"id": "i5",
+"quien": "mx",
+"texto": "Yo digo «mande» y me dicen que parezco mayordomo."
+},
+{
+"id": "i5b",
+"quien": "uy",
+"texto": "Yo digo «vo», y una vez me contestó un caballo."
+},
+{
+"id": "i6",
+"quien": "co",
+"texto": "O sea que todos nos hemos callado alguna vez... por culpa de los otros veinte."
+},
+{
+"id": "i7",
+"quien": "na",
+"texto": "Nadie se rio. Y a Argentina se le ocurrió una idea."
+},
+{
+"id": "i7b",
+"quien": "uy",
+"texto": "¿Qué idea?"
+},
+{
+"id": "i7c",
+"quien": "ar",
+"texto": "Una que me da muchísimo miedo."
+},
+{
+"id": "j1",
+"quien": "na",
+"texto": "Treinta y uno de diciembre. Veintiún países en la misma plaza. Faltan cinco minutos para las doce."
+},
+{
+"id": "j2",
+"quien": "mx",
+"texto": "¿Alguien más ya se comió las uvas?"
+},
+{
+"id": "j3",
+"quien": "co",
+"texto": "¡Pero hombre, que son para después!"
+},
+{
+"id": "j3b",
+"quien": "pe",
+"texto": "Causa, yo traje trece. Por si acaso."
+},
+{
+"id": "j3c",
+"quien": "uy",
+"texto": "¡Shh! ¡Que ya sale Argentina!"
+},
+{
+"id": "j4",
+"quien": "na",
+"texto": "Y al fondo, con la bufanda hasta los ojos, estaba España. Había venido solo a mirar."
+},
+{
+"id": "j5",
+"quien": "ar",
+"texto": "Hola. ¿Se oye? Yo... tenía preparado un chiste. Pero no."
+},
+{
+"id": "j6",
+"quien": "ar",
+"texto": "Hace una semana me reí de una voz. Y resulta que era la voz de mi abuelo."
+},
+{
+"id": "j7",
+"quien": "ar",
+"texto": "Él llegó en barco, hablando con la zeta. Y le dio tanta vergüenza... que se la fue tragando."
+},
+{
+"id": "j8",
+"quien": "ar",
+"texto": "Me dejó una cinta. Se rompió en la última frase. Pero mi mamá la tenía escrita en un papel."
+},
+{
+"id": "j9",
+"quien": "ar",
+"texto": "Traté de leerla como él. «Cora... corath...» No me sale."
+},
+{
+"id": "j10",
+"quien": "na",
+"texto": "Nadie en la plaza se rio."
+},
+{
+"id": "k1",
+"quien": "ar",
+"texto": "Hay una sola voz en el mundo que lo dice igual. España... ¿me la leés?"
+},
+{
+"id": "k2",
+"quien": "na",
+"texto": "Veintiún países se dieron la vuelta."
+},
+{
+"id": "k3",
+"quien": "na",
+"texto": "España negó con la cabeza. Dio un paso atrás. Y miró el papel."
+},
+{
+"id": "k4",
+"quien": "na",
+"texto": "Era la letra de un hombre que había tachado todas las zetas... y las había vuelto a escribir."
+},
+{
+"id": "k5",
+"quien": "es",
+"texto": "«Hables como hables, chiquillo..."
+},
+{
+"id": "k6",
+"quien": "es",
+"texto": "...nunca dejes que nadie te quite la voz."
+},
+{
+"id": "k7",
+"quien": "es",
+"texto": "Porque en ella vamos todos los que te quisimos. Con todo mi corazón. Tu abuelo, Paco.»"
+},
+{
+"id": "k8",
+"quien": "ar",
+"texto": "Es él. Es igualito a él."
+},
+{
+"id": "k9",
+"quien": "es",
+"texto": "Anda, ven aquí, tontorrón."
+},
+{
+"id": "k9b",
+"quien": "ar",
+"texto": "¿Me perdonás?"
+},
+{
+"id": "k9c",
+"quien": "es",
+"texto": "Me debes un asado."
+},
+{
+"id": "l1",
+"quien": "uy",
+"texto": "¡Perdón que interrumpa, pero quedan cuatro segundos!"
+},
+{
+"id": "l2",
+"quien": "cl",
+"texto": "¡Las uvas! ¡¿Quién tiene mis uvas?!"
+},
+{
+"id": "l3",
+"quien": "es",
+"texto": "¡Atención, corazones! ¡Que empiezan las doce!"
+},
+{
+"id": "l4",
+"quien": "es",
+"texto": "¡Una! ¡Dos! ¡Tres! ¡Cuatro!"
+},
+{
+"id": "l5",
+"quien": "cl",
+"texto": "¡Más lento, po! ¡Más lento!"
+},
+{
+"id": "l6",
+"quien": "es",
+"texto": "¡Nueve! ¡Diez! ¡Once! ¡Y doce!"
+},
+{
+"id": "l7",
+"quien": "mx",
+"texto": "¡Feliz año, familia!"
+},
+{
+"id": "l7b",
+"quien": "pe",
+"texto": "¡Feliz año, causas!"
+},
+{
+"id": "l7c",
+"quien": "co",
+"texto": "¡Feliz año, parceros!"
+},
+{
+"id": "l7d",
+"quien": "cl",
+"texto": "¡Feliz año, po!"
+},
+{
+"id": "l7e",
+"quien": "na",
+"texto": "Veintiún acentos a la vez. ¡Y sonaba precioso!"
+},
+{
+"id": "m1",
+"quien": "na",
+"texto": "Y España volvió a hablar. El ascensor habló. El héroe salvó al mundo."
+},
+{
+"id": "m2",
+"quien": "cl",
+"texto": "¡La segunda salida! ¡Era la segunda! ¡Adiós, palomas!"
+},
+{
+"id": "m3",
+"quien": "ar",
+"texto": "Grathiath, gallego."
+},
+{
+"id": "m4",
+"quien": "es",
+"texto": "De nada, pibe. Y se dice «gracias»."
+},
+{
+"id": "m4b",
+"quien": "ar",
+"texto": "¿Y «cincuenta cervezas»?"
+},
+{
+"id": "m4c",
+"quien": "es",
+"texto": "¡Cincuenta cervezas! ¡Y las pagas tú!"
+},
+{
+"id": "m5",
+"quien": "na",
+"texto": "¿Y tú? ¿De dónde era tu abuelo? Cuéntamelo en los comentarios."
+}
+]
+}
