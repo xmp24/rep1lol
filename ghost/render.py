@@ -5,8 +5,8 @@ a=argparse.ArgumentParser();a.add_argument('--st',type=int,default=7);a.add_argu
 kit.STAGE=a.st
 bpy.ops.wm.read_factory_settings(use_empty=True)
 import addon_utils;addon_utils.enable("cycles",default_set=True)
-import story
-from ritmo import tau
+import guion as story
+tau=lambda t:t
 sc=bpy.context.scene;cd=bpy.data.cameras.new('c');cam=bpy.data.objects.new('c',cd);sc.collection.objects.link(cam);sc.camera=cam;cd.sensor_fit='VERTICAL';cd.clip_end=2000;cd.clip_start=.05
 S=story.Stage(a.st);W,Hh=map(int,a.res.split('x'));r=sc.render;r.engine='CYCLES';c=sc.cycles;c.samples=a.spp;c.use_denoising=True;c.max_bounces=3;c.diffuse_bounces=1;c.transmission_bounces=1;c.glossy_bounces=2;c.transparent_max_bounces=24;c.min_transparent_bounces=24;c.use_adaptive_sampling=False;c.caustics_reflective=False;c.caustics_refractive=False;c.sample_clamp_indirect=4;c.denoising_prefilter='FAST'
 r.resolution_x=W;r.resolution_y=Hh;r.use_persistent_data=True;sc.view_settings.view_transform='Standard';r.image_settings.file_format='PNG' if a.fmt=='png' else 'JPEG';r.image_settings.quality=97
@@ -21,7 +21,7 @@ for b,t,n,f0 in J:
     if os.path.exists(fn): continue
     t0=time.time();f=(f0 if f0 is not None else int(round(t*30)))+100;mb=0
     if a.mb:
-        a_,z_=(tau(f0/30-1/30),tau(f0/30+1/30)) if f0 is not None else (t-1/26,t+1/26);p0,d0,_=story.cam_at(b,a_);p1,d1,_=story.cam_at(b,z_);mb=(p1-p0).length>.25 or d0.angle(d1)>.035
+        a_,z_=(t-1/30,t+1/30);p0,d0,_=story.cam_at(b,a_);p1,d1,_=story.cam_at(b,z_);mb=(p1-p0).length>.25 or d0.angle(d1)>.035
     cam.animation_data_clear();S.update(b,t,(W,Hh));r.use_motion_blur=bool(mb)
     if mb:
         r.motion_blur_shutter=.26;l=cam.location.copy();e=cam.rotation_euler.copy()
