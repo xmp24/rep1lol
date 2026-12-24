@@ -1,0 +1,33 @@
+name: cur
+on:
+  push:
+    branches: [cur-t, cur-r]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {m: "${{ steps.p.outputs.m }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "m=$(cat lote.json)" >> "$GITHUB_OUTPUT"
+  r:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        x: ${{ fromJson(needs.plan.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - env: {X: "${{ matrix.x.x }}", O: "${{ matrix.x.o }}"}
+        run: |
+          mkdir -p salida; (npm ci --no-audit --no-fund; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg) >/dev/null 2>&1
+          eval "$X" 2>&1 | tee salida/log.txt
+          cd salida && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          for t in 1 2 3 4 5 6; do git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/$O && exit 0; sleep $((t*6)); done; exit 1
