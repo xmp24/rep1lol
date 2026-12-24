@@ -91,7 +91,7 @@ const Recuerdos: React.FC<{t: number}> = ({t}) => { const l = LINES.find((q) => 
 const HOME: Record<string, number[]> = {VA: [1690, 890], DE: [1500, 800], SE: [1380, 990], GR: [1270, 880], FR: [1130, 770], UK: [1130, 1020], IT: [900, 1010], MA: [860, 770], PT: [1000, 890], ES: [600, 850], NL: [430, 940]};
 const bal = (t: number): [number, number, number] => {
   const f4 = T('f4'), f5b = T('f5b'), f6 = T('f6'), f10 = T('f10'), f11 = T('f11'), f14 = T('f14'), g = T('gol', -.45);
-  const K: number[][] = [[0, 1, 960, 880], [f4 + .1, .5, 1380, 990], [f4 + .9, .7, 840, 780], [f4 + 2, .9, 330, 930], [f5b - .25, .25, 60, 800], [f5b + 1, .1, 960, 880], [f6 + .5, .7, 640, 860], [f6 + 2.8, .5, 760, 820], [f6 + 3.5, .8, 400, 900], [f6 + 4.5, .35, 60, 820], [T('f7', -.3), .1, 700, 900], [f10 - .4, .3, 660, 870], [f10 + .5, 1.8, 1560, 880], [f10 + 2.5, .3, 1840, 800], [f11 - .5, .1, 960, 880], [f11 + .3, 1.6, 1540, 900], [f11 + 2.9, .35, 1850, 830], [T('f12', -.3), .1, 960, 900], [T('f16', -.3), .1, 1000, 930], [T('f17', 3.6), .7, 1300, 880], [T('f19', .1), .7, 1190, 990], [T('f20', .3), .6, 1190, 990], [g, .42, 1850, 790]];
+  const K: number[][] = [[0, 1, 960, 880], [f4 + .1, .5, 1380, 990], [f4 + .9, .7, 840, 780], [f4 + 2, .9, 330, 930], [f5b - .25, .25, 60, 800], [f5b + 1, .1, 960, 880], [f6 + .5, .7, 640, 860], [f6 + 2.8, .5, 760, 820], [f6 + 3.5, .8, 400, 900], [f6 + 4.5, .35, 60, 820], [T('f7', -.3), .1, 700, 900], [f10 - .4, .3, 660, 870], [f10 + .3, 2, 1560, 940], [f10 + 2.5, .3, 1840, 800], [f11 - .5, .1, 960, 880], [f11 + .1, 2, 1545, 940], [f11 + 2.9, .35, 1850, 830], [T('f12', -.3), .1, 960, 900], [T('f16', -.3), .1, 1000, 930], [T('f17', 3.6), .7, 1300, 880], [T('f19', .1), .7, 1190, 990], [T('f20', .3), .6, 1190, 990], [g, .42, 1850, 790]];
   const [x, y] = KF(t, K); let h = salto(t, f4 + .9, .7, 220) + salto(t, f4 + 2, .9, 260) + salto(t, T('f17', 3.6), .7, 60) + salto(t, T('f19', .1), .7, 40) + salto(t, g, .42, 60) + salto(t, f10 + 2.5, .3, 40); return [x, y, h];
 };
 export const DUR: Record<string, () => number> = {SE: () => T('duSE', .6), VA: () => T('duSE', 2.6), DE: () => T('duDE', .7), FR: () => T('duDE', 1.8), UK: () => T('duUK', 1), GR: () => T('duUK', 1.8), IT: () => T('duUK', 2.2), MA: () => T('duCH', .1), PT: () => T('duCH', .4), CH: () => T('duCH', -.2)};
@@ -99,7 +99,9 @@ export const final = (t: number): Esc => {
   const ca = T('camp', -.4), f12 = T('f12', -.3), f14 = T('f14', -.2), f15 = T('f15', -.3), g = T('gol', -.45), noche = 1, hora = t < ca ? 21.9 : t < f12 ? 22 : t < f15 ? 22.5 + pr(t, f14, 5) * 1 : 23.5;
   const P = Plaza(t, hora, {n: .72, vespa: true, bulbs: 1}), acts: Act[] = [], props: Prop[] = [P.fuente], [bx, by, bh] = bal(t);
   const f6 = T('f6'), f10 = T('f10'), f11 = T('f11');
-  Object.entries(HOME).forEach(([c, h], i) => {
+  const BK: Record<string, number[]> = {MA: [760, 775], PT: [885, 752], GR: [1005, 772], FR: [1130, 750], IT: [1255, 772], UK: [1375, 750], SE: [1240, 1062], DE: [1530, 762]}, bq = io(pr(t, f10 - 1.1, 1));
+  Object.entries(HOME).forEach(([c, h0], i) => {
+    const h = BK[c] && bq > 0 ? [lerp(h0[0], BK[c][0], bq), lerp(h0[1], BK[c][1], bq)] : h0;
     const am = t < T('f3', .4) ? 0 : t < T('f7', -.4) ? 1 : 0, k = c === 'VA' ? .12 : .3;
     let x = h[0] + am * ((bx - 960) * k + sin(t * (1.5 + i * .11) + i * 2) * 70), y = h[1] + am * ((by - 880) * .3 + sin(t * 1.9 + i) * 30), up = 0, rot = 0, e: any = am ? 'angry' : undefined, sl = false, st = false, op = 1, look: any = Math.sign(bx - x) * .9, z = undefined as any, over: any;
     const a = DUR[c] ? DUR[c]() : 1e9;
@@ -123,9 +125,9 @@ export const final = (t: number): Esc => {
       if (['PT', 'IT', 'GR', 'MA'].includes(c)) { const j = ['PT', 'IT', 'GR', 'MA'].indexOf(c); x = 520 + j * 110; y = 775 + (j % 2) * 40; rot = t < g + .6 ? [80, -70, 95, -85][j] : 0; e = t < g + .6 ? '!dead' : '!shock'; st = t < g + .6; }
       if (t > g + 1.6) sl = false; if (t > g + 1.6 && !['ES', 'NL'].includes(c)) { e = c === 'VA' ? '!shock' : 'happy'; up = c === 'VA' ? 0 : abs(sin(t * 5 + i)) * 40; rot = 0; }
     }
-    if (c === 'ES' && t > f10 - .4 && t < f10 + 3.6) { const u = pr(t, f10 + .3, 2); x = lerp(640, 1500, io(u)); y = 890 + sin(u * 4 * PI) * 90; e = '!happy'; look = 1; if (t > f10 + 2.9) up = abs(sin(t * 7)) * 70; }
-    if (c === 'NL' && t > f10 + 2.6 && t < f12) { const u = pr(t, f11, 2.1); x = lerp(700, 1480, io(u)); y = 920 + sin(u * 3 * PI) * 70; e = t > f11 + 3 ? '!laugh' : 'normal'; look = 1; if (t > f11 + 3.2) up = abs(sin(t * 7)) * 90; if (t < f11) x = 700; }
-    if (c === 'ES' && t > f10 + 3.6 && t < f12) { x = KF(t, [[0, 1, 1500], [f10 + 3.6, .8, 1000]])[0]; y = 830; e = 'happy'; }
+    if (c === 'ES' && t > f10 - .4 && t < f10 + 3.6) { const u = pr(t, f10 + .3, 2); x = lerp(640, 1500, io(u)); y = 925 + sin(u * 4 * PI) * 45; e = '!happy'; look = 1; if (t > f10 + 2.9) up = abs(sin(t * 7)) * 70; }
+    if (c === 'NL' && t > f10 + 2.6 && t < f12) { const u = pr(t, f11, 2.1); x = lerp(700, 1480, io(u)); y = 925 + sin(u * 3 * PI) * 45; e = t > f11 + 3 ? '!laugh' : 'normal'; look = 1; if (t > f11 + 3.2) up = abs(sin(t * 7)) * 90; if (t < f11) x = 700; }
+    if (c === 'ES' && t > f10 + 3.6 && t < f12) { x = KF(t, [[0, 1, 1500], [f10 + 3.6, .8, 640]])[0]; y = 985; e = 'happy'; }
     if (t > f12 - .3 && t < f14) { if (c === 'ES') { x = 700; y = 860; e = 'normal'; look = 1; } if (c === 'NL') { x = 560; y = 940; e = '!scared'; look = 1; } }
     acts.push({c, x, y, up, rot, e, sleep: sl, still: st || sl, look, shirt: c === 'ES' || c === 'NL' ? 'ES' : eq(c), over, acc: c === 'DE' && t > T('diez', 3) && t < g + 1.6 ? ['nightcap'] : [], hat: !(c === 'DE' && t > T('diez', 3) && t < g + 1.6), nosh: c === 'VA' && sl ? false : false, op, z});
   });
