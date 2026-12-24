@@ -1,0 +1,584 @@
+{
+"msgs": [
+{
+"id": "i1",
+"quien": "na",
+"texto": "¿Cuántos países caben dentro de España? ¡Venga, di un número! ¡Rápido! Que casi nadie se acerca."
+},
+{
+"id": "i2",
+"quien": "na",
+"texto": "España mide quinientos seis mil kilómetros cuadrados. Cada hexágono son quinientos. O sea: ¡mil doce hexágonos para rellenar!"
+},
+{
+"id": "i3",
+"quien": "es",
+"texto": "¿Solo mil doce? ¡Contad también la siesta!"
+},
+{
+"id": "i4",
+"quien": "na",
+"texto": "La regla es facilísima: si el país cabe, se queda. Si no cabe... ¡a la calle!"
+},
+{
+"id": "a0",
+"quien": "na",
+"texto": "¡Ronda uno! ¡Los vecinos!"
+},
+{
+"id": "a1",
+"quien": "na",
+"texto": "Portugal entra sin despeinarse. Y se come el dieciocho por ciento de España."
+},
+{
+"id": "a2",
+"quien": "pt",
+"texto": "Hombre, vecino. ¡Por fin me dejas entrar!"
+},
+{
+"id": "a3",
+"quien": "na",
+"texto": "Andorra ocupa menos de un hexágono. ¡Cabría mil ochenta y una veces!"
+},
+{
+"id": "a3b",
+"quien": "na",
+"texto": "¡Y ojo, que Andorra tiene dos jefes de Estado: un obispo español y el presidente de Francia! ¡Hay más jefes que hexágonos!"
+},
+{
+"id": "a4",
+"quien": "na",
+"texto": "¿Y Francia? ¡Uy, Francia! Francia es más grande que España, y ella sola no cabe."
+},
+{
+"id": "a5",
+"quien": "fr",
+"texto": "Pfff. Pero mi queso, a lo mejor, sí."
+},
+{
+"id": "a5b",
+"quien": "es",
+"texto": "¡El queso que pase! ¡Tú no!"
+},
+{
+"id": "a6",
+"quien": "na",
+"texto": "Marruecos sí cabría... si España estuviera vacía. Pero ya está Portugal dentro. ¡Fuera!"
+},
+{
+"id": "a7",
+"quien": "na",
+"texto": "Ronda uno: dos países. ¡Vamos fatal!"
+},
+{
+"id": "b0",
+"quien": "na",
+"texto": "¡Ronda dos! Europa... pero bien elegida."
+},
+{
+"id": "b1",
+"quien": "na",
+"texto": "Alemania cabe. ¡Alemania entera! ¡Con ochenta y tres millones de alemanes!"
+},
+{
+"id": "b2",
+"quien": "es",
+"texto": "¡Pero si ya vivía media Alemania en Mallorca!"
+},
+{
+"id": "b3",
+"quien": "na",
+"texto": "Grecia se cuela en el hueco, con sus seis mil islas y todo."
+},
+{
+"id": "b3b",
+"quien": "na",
+"texto": "Montenegro también, que tiene menos habitantes que la ciudad de Zaragoza. Y Luxemburgo, donde el autobús es gratis."
+},
+{
+"id": "b4",
+"quien": "na",
+"texto": "Quedan ciento tres kilómetros cuadrados. ¿Malta? No cabe. ¿Liechtenstein? ¡Tampoco! ¡Por cincuenta y siete kilómetros!"
+},
+{
+"id": "b5",
+"quien": "na",
+"texto": "Pero San Marino sí. Y Mónaco. Y el Vaticano, ¡que es más pequeño que muchos campos de golf!"
+},
+{
+"id": "b5b",
+"quien": "na",
+"texto": "San Marino presume de ser la república más antigua del mundo. ¡Y le sobra con un rinconcito!"
+},
+{
+"id": "b6",
+"quien": "na",
+"texto": "¡Siete países! ¡Y España llena al noventa y nueve coma noventa y nueve por ciento!"
+},
+{
+"id": "c0",
+"quien": "na",
+"texto": "¡Ronda tres! ¡La familia de América!"
+},
+{
+"id": "c1",
+"quien": "mx",
+"texto": "¡Con permiso, que ahí les voy!"
+},
+{
+"id": "c2",
+"quien": "na",
+"texto": "México no cabe. ¡Es casi cuatro veces más grande que España!"
+},
+{
+"id": "c2b",
+"quien": "mx",
+"texto": "¿Y si meto la panza?"
+},
+{
+"id": "c3",
+"quien": "ar",
+"texto": "¿Y yo? Hacéme un lugarcito."
+},
+{
+"id": "c4",
+"quien": "na",
+"texto": "Argentina es cinco veces y media España. ¡Un lugarcito, dice!"
+},
+{
+"id": "c5",
+"quien": "na",
+"texto": "Ecuador sí que entra, con las tortugas de las Galápagos incluidas."
+},
+{
+"id": "c5b",
+"quien": "na",
+"texto": "Y Uruguay, justo al lado. Un país con tres vacas por habitante. ¡Tres!"
+},
+{
+"id": "c6",
+"quien": "na",
+"texto": "Costa Rica... ¡no! ¡Le sobran cuatro mil ochocientos kilómetros! ¡Qué pena!"
+},
+{
+"id": "c7",
+"quien": "na",
+"texto": "El Salvador entra en su sitio, y se acabó. Tres hermanos, y noventa y cinco por ciento lleno."
+},
+{
+"id": "d0",
+"quien": "na",
+"texto": "¡Ronda cuatro! ¡Asia!"
+},
+{
+"id": "d1",
+"quien": "na",
+"texto": "Tailandia. Pedazo de playa, pedazo de país... ¡y no cabe por siete mil kilómetros! ¡Por un pelo!"
+},
+{
+"id": "d2",
+"quien": "na",
+"texto": "Japón entra, con sus casi siete mil islas... mejor dicho, ¡catorce mil, que las volvieron a contar!"
+},
+{
+"id": "d3",
+"quien": "jp",
+"texto": "Qué soleado. ¿Dónde se quita uno los zapatos?"
+},
+{
+"id": "d3b",
+"quien": "es",
+"texto": "¡En la playa, hombre, en la playa!"
+},
+{
+"id": "d4",
+"quien": "na",
+"texto": "Corea del Sur cabe al lado. Y Timor Oriental. Y Brunéi, Singapur y las Maldivas, el país más plano del mundo."
+},
+{
+"id": "d5",
+"quien": "na",
+"texto": "¡Seis países de Asia! ¡Noventa y ocho coma ocho por ciento!"
+},
+{
+"id": "e0",
+"quien": "na",
+"texto": "¡Ronda cinco! ¡África!"
+},
+{
+"id": "e1",
+"quien": "na",
+"texto": "Kenia no pasa la puerta: ¡es más grande que España!"
+},
+{
+"id": "e2",
+"quien": "na",
+"texto": "Camerún sí, y ocupa el noventa y cuatro por ciento él solito."
+},
+{
+"id": "e3",
+"quien": "na",
+"texto": "¿Y quién cabe en el rincón que queda? ¡Guinea Ecuatorial! El único país de África donde el español es idioma oficial."
+},
+{
+"id": "e4",
+"quien": "es",
+"texto": "¡Pasa, prima, que estás en tu casa!"
+},
+{
+"id": "e5",
+"quien": "na",
+"texto": "Mauricio, la isla donde vivía el dodo, y Seychelles rematan. Cuatro países, ¡y quedan cincuenta y ocho kilómetros!"
+},
+{
+"id": "f0",
+"quien": "na",
+"texto": "¡Ronda seis! ¡Oriente Medio!"
+},
+{
+"id": "f1",
+"quien": "na",
+"texto": "Irak, la cuna de la escritura, ocupa el ochenta y siete por ciento. Y todavía queda un buen trozo."
+},
+{
+"id": "f2",
+"quien": "na",
+"texto": "Georgia... ¡no! ¡Le sobran mil novecientos sesenta y siete kilómetros! ¡Eso duele!"
+},
+{
+"id": "f3",
+"quien": "na",
+"texto": "Armenia sí, donde el ajedrez es asignatura en el colegio. Kuwait también. Y Catar entra con estadios y todo."
+},
+{
+"id": "f4",
+"quien": "na",
+"texto": "Y Baréin, que es tan pequeño que casi ni se ve. ¡Cinco países!"
+},
+{
+"id": "f4b",
+"quien": "na",
+"texto": "Catar, Kuwait y Baréin juntos... ¡son más pequeños que Extremadura!"
+},
+{
+"id": "g0",
+"quien": "na",
+"texto": "¡Ronda siete! ¡Oceanía!"
+},
+{
+"id": "g1",
+"quien": "na",
+"texto": "Papúa Nueva Guinea se lleva el noventa y uno por ciento. ¡Allí se hablan más de ochocientos idiomas!"
+},
+{
+"id": "g2",
+"quien": "es",
+"texto": "¿Ochocientos? ¡Y nosotros discutiendo por cuatro!"
+},
+{
+"id": "g3",
+"quien": "na",
+"texto": "Islas Salomón, Vanuatu, Kiribati, Tonga, Palaos, Tuvalu y Nauru. ¡Ocho países!"
+},
+{
+"id": "g4",
+"quien": "na",
+"texto": "Y ojo con Kiribati, que es de los primeros en celebrar el Año Nuevo. ¡Cuando aquí comemos las uvas, allí ya están con la resaca!"
+},
+{
+"id": "n0",
+"quien": "na",
+"texto": "¡Ronda ocho! ¡Islas a lo grande!"
+},
+{
+"id": "n1",
+"quien": "na",
+"texto": "El Reino Unido cabe. ¡Con su lluvia y todo! Ocupa casi la mitad de España."
+},
+{
+"id": "n2",
+"quien": "gb",
+"texto": "Lovely! ¿Dónde está la piscina?"
+},
+{
+"id": "n3",
+"quien": "na",
+"texto": "¡Normal! Cada año vienen de vacaciones unos dieciocho millones de británicos."
+},
+{
+"id": "n4",
+"quien": "na",
+"texto": "¿Y Nueva Zelanda al lado? ¡No! ¡No cabe por cinco mil kilómetros! ¡Con todas sus ovejas en la puerta!"
+},
+{
+"id": "n5",
+"quien": "na",
+"texto": "Pero Islandia sí. E Irlanda, donde no hay ni una serpiente. Y Sri Lanka, con todo su té."
+},
+{
+"id": "n6",
+"quien": "na",
+"texto": "Y en el hueco, Jamaica. ¡Cinco islas enormes, y todavía sobra sitio para una sombrilla!"
+},
+{
+"id": "q0",
+"quien": "na",
+"texto": "¡Ronda nueve! ¡Solo países que hablan español!"
+},
+{
+"id": "q1",
+"quien": "na",
+"texto": "¡Cuba! La isla más grande del Caribe entra bailando."
+},
+{
+"id": "q2",
+"quien": "na",
+"texto": "Guatemala, tierra de los mayas. Panamá, con canal y todo."
+},
+{
+"id": "q3",
+"quien": "na",
+"texto": "Y Costa Rica, que esta vez... ¡sí! ¡Ahora sí cabe! Un país sin ejército desde mil novecientos cuarenta y ocho."
+},
+{
+"id": "q4",
+"quien": "es",
+"texto": "¡Toma! ¡Que me había quedado yo con la pena!"
+},
+{
+"id": "q5",
+"quien": "na",
+"texto": "República Dominicana, patria del merengue. El Salvador, y otra vez Guinea Ecuatorial."
+},
+{
+"id": "q6",
+"quien": "na",
+"texto": "¿Honduras? ¡Nooo! ¡Honduras se queda en la puerta!"
+},
+{
+"id": "q7",
+"quien": "na",
+"texto": "Siete países con el mismo idioma en la misma casa. ¿Te imaginas la cena de Navidad?"
+},
+{
+"id": "h0",
+"quien": "na",
+"texto": "¡Ronda diez! Los que ni lo intenten."
+},
+{
+"id": "h1",
+"quien": "na",
+"texto": "Estados Unidos. ¡Dentro de él caben diecinueve Españas!"
+},
+{
+"id": "h1b",
+"quien": "na",
+"texto": "¡Solo Texas ya es más grande que España! ¡Un estado!"
+},
+{
+"id": "h2",
+"quien": "us",
+"texto": "¡Too small, amigo! ¡Too small!"
+},
+{
+"id": "h3",
+"quien": "na",
+"texto": "China: casi diecinueve también. Y Rusia... ¡treinta y tres Españas, y le sobra casi para otra!"
+},
+{
+"id": "h3b",
+"quien": "na",
+"texto": "¡Un país con once husos horarios! Cuando unos desayunan, otros ya están cenando."
+},
+{
+"id": "h4",
+"quien": "es",
+"texto": "Vale, vale. Ya me siento yo chiquitín."
+},
+{
+"id": "x0",
+"quien": "na",
+"texto": "¡Ronda once! ¡Los países más apretados del mundo!"
+},
+{
+"id": "x1",
+"quien": "na",
+"texto": "Bangladés. ¡Ciento setenta y cinco millones de personas... en menos de un tercio de España!"
+},
+{
+"id": "x2",
+"quien": "na",
+"texto": "Corea del Sur, que repite: cincuenta y dos millones. Países Bajos y Bélgica: ¡otros treinta!"
+},
+{
+"id": "x2b",
+"quien": "na",
+"texto": "Países Bajos, por cierto, tiene más bicicletas que personas."
+},
+{
+"id": "x3",
+"quien": "na",
+"texto": "Ruanda, Burundi, Haití, El Salvador, Israel, Líbano y Singapur. ¡Y todavía queda sitio!"
+},
+{
+"id": "x4",
+"quien": "na",
+"texto": "¡Once países, y trescientos veinticinco millones de personas! En España, hoy, viven menos de cincuenta."
+},
+{
+"id": "x5",
+"quien": "es",
+"texto": "¿Y dónde van a aparcar todos?"
+},
+{
+"id": "j0",
+"quien": "na",
+"texto": "¡Ronda final! ¿Cuál es el máximo? Metemos los países del más pequeño al más grande... ¡hasta que España reviente!"
+},
+{
+"id": "j1",
+"quien": "na",
+"texto": "Vaticano, Mónaco, Nauru, Tuvalu, San Marino, Liechtenstein, Islas Marshall, San Cristóbal, Maldivas, Malta."
+},
+{
+"id": "j2",
+"quien": "na",
+"texto": "¡Diez países! Y España no llega ni al uno por ciento."
+},
+{
+"id": "j2b",
+"quien": "na",
+"texto": "Y uno de ellos, Nauru, ¡ni siquiera tiene capital oficial!"
+},
+{
+"id": "j3",
+"quien": "na",
+"texto": "Granada, San Vicente, Barbados, Antigua, Palaos, Seychelles, Andorra, Santa Lucía, Micronesia, Singapur, Tonga y Dominica."
+},
+{
+"id": "j4",
+"quien": "na",
+"texto": "Baréin, Kiribati, Santo Tomé, Comoras, Mauricio, Luxemburgo, Samoa y Cabo Verde. ¡Treinta países!"
+},
+{
+"id": "j4b",
+"quien": "na",
+"texto": "¡Y cualquiera de esos treinta es más pequeño que la provincia de Soria!"
+},
+{
+"id": "j5",
+"quien": "es",
+"texto": "¡Treinta! ¡Y yo casi vacío! ¡Que sigan pasando!"
+},
+{
+"id": "j6",
+"quien": "na",
+"texto": "Trinidad y Tobago, la tierra del steelpan. Brunéi. Palestina. Y Chipre, que lleva su propio mapa en la bandera."
+},
+{
+"id": "j7",
+"quien": "na",
+"texto": "Líbano, el del cedro. Y Gambia, que es básicamente un río con orillas."
+},
+{
+"id": "j8",
+"quien": "na",
+"texto": "Jamaica entra corriendo, ¡como no podía ser de otra manera!"
+},
+{
+"id": "j9",
+"quien": "na",
+"texto": "Catar, Vanuatu, Montenegro y Bahamas, ¡donde los cerdos nadan en la playa! Ya vamos por cuarenta y uno."
+},
+{
+"id": "j10",
+"quien": "na",
+"texto": "Timor Oriental, y Esuatini, uno de los últimos reinos absolutos del mundo."
+},
+{
+"id": "j11",
+"quien": "na",
+"texto": "Kuwait. Fiyi, campeona olímpica de rugby. Eslovenia, que es más de la mitad bosque."
+},
+{
+"id": "j12",
+"quien": "na",
+"texto": "El Salvador, el más pequeño de la América continental. ¡Y cabe veinticuatro veces en España!"
+},
+{
+"id": "j13",
+"quien": "na",
+"texto": "Israel. Belice. Yibuti. ¡Llevamos cincuenta países!"
+},
+{
+"id": "j13b",
+"quien": "na",
+"texto": "Y España ya va por el sesenta por ciento. Aquí empieza lo bueno..."
+},
+{
+"id": "j14",
+"quien": "es",
+"texto": "Oye... empiezo a notar que me aprieta el cinturón."
+},
+{
+"id": "j15",
+"quien": "na",
+"texto": "Macedonia del Norte. Ruanda, el país de las mil colinas."
+},
+{
+"id": "j16",
+"quien": "na",
+"texto": "Haití. Burundi, el de los tambores. Y otra vez nuestra prima: ¡Guinea Ecuatorial!"
+},
+{
+"id": "j17",
+"quien": "na",
+"texto": "Albania entra apretando, con sus miles y miles de búnkeres. Quedan treinta mil kilómetros."
+},
+{
+"id": "j18",
+"quien": "na",
+"texto": "Islas Salomón... ¡dentro! ¡Noventa y nueve coma ocho por ciento!"
+},
+{
+"id": "j18b",
+"quien": "es",
+"texto": "¡No respiro! ¡Que no respiro!"
+},
+{
+"id": "j19",
+"quien": "na",
+"texto": "Y ahora, Armenia. Necesita veintinueve mil. Quedan... mil doscientos."
+},
+{
+"id": "j20",
+"quien": "na",
+"texto": "¡No cabe! ¡Se acabó!"
+},
+{
+"id": "k1",
+"quien": "na",
+"texto": "¡Dentro de España caben cincuenta y siete países! ¡Cincuenta y siete!"
+},
+{
+"id": "k2",
+"quien": "es",
+"texto": "Y todavía me queda sitio para el postre."
+},
+{
+"id": "k3",
+"quien": "na",
+"texto": "Y más de la mitad son islas: del Caribe, del Pacífico y del Índico."
+},
+{
+"id": "k4",
+"quien": "na",
+"texto": "Y si solo usamos un país, Portugal cabe cinco veces y media. Suiza, doce. Y Andorra... ¡mil ochenta y una!"
+},
+{
+"id": "k5",
+"quien": "na",
+"texto": "¿Acertaste tu número? ¡Dímelo! ¿Y qué país rellenamos ahora? Ponlo en los comentarios."
+}
+]
+}

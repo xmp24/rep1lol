@@ -1,0 +1,116 @@
+i1|na|very lively energetic youtuber, big smile, lots of intonation, very excited, playful, big smile|¿Cuántos países caben dentro de España? ¡Venga, di un número! ¡Rápido! Que casi nadie se acerca.
+i2|na|very lively energetic youtuber, big smile, lots of intonation, energetic, clear|España mide quinientos seis mil kilómetros cuadrados. Cada hexágono son quinientos. O sea: ¡mil doce hexágonos para rellenar!
+i3|es|very expressive, acting it out, playful, proud, loud|¿Solo mil doce? ¡Contad también la siesta!
+i4|na|very lively energetic youtuber, big smile, lots of intonation, fast, mischievous|La regla es facilísima: si el país cabe, se queda. Si no cabe... ¡a la calle!
+a0|na|very lively energetic youtuber, big smile, lots of intonation, announcer, hyped|¡Ronda uno! ¡Los vecinos!
+a1|na|very lively energetic youtuber, big smile, lots of intonation, cheerful, storytelling|Portugal entra sin despeinarse. Y se come el dieciocho por ciento de España.
+a2|pt|very expressive, acting it out, teasing, amused|Hombre, vecino. ¡Por fin me dejas entrar!
+a3|na|very lively energetic youtuber, big smile, lots of intonation, amused, amazed|Andorra ocupa menos de un hexágono. ¡Cabría mil ochenta y una veces!
+a3b|na|very lively energetic youtuber, big smile, lots of intonation, laughing|¡Y ojo, que Andorra tiene dos jefes de Estado: un obispo español y el presidente de Francia! ¡Hay más jefes que hexágonos!
+a4|na|very lively energetic youtuber, big smile, lots of intonation, curious, then shocked|¿Y Francia? ¡Uy, Francia! Francia es más grande que España, y ella sola no cabe.
+a5|fr|very expressive, acting it out, snobbish, very amused|Pfff. Pero mi queso, a lo mejor, sí.
+a5b|es|very expressive, acting it out, teasing, laughing|¡El queso que pase! ¡Tú no!
+a6|na|very lively energetic youtuber, big smile, lots of intonation, building up, then shouting|Marruecos sí cabría... si España estuviera vacía. Pero ya está Portugal dentro. ¡Fuera!
+a7|na|very lively energetic youtuber, big smile, lots of intonation, laughing at himself|Ronda uno: dos países. ¡Vamos fatal!
+b0|na|very lively energetic youtuber, big smile, lots of intonation, announcer, hyped|¡Ronda dos! Europa... pero bien elegida.
+b1|na|very lively energetic youtuber, big smile, lots of intonation, amazed, shouting with joy|Alemania cabe. ¡Alemania entera! ¡Con ochenta y tres millones de alemanes!
+b2|es|very expressive, acting it out, surprised, laughing hard|¡Pero si ya vivía media Alemania en Mallorca!
+b3|na|very lively energetic youtuber, big smile, lots of intonation, fast, cheerful|Grecia se cuela en el hueco, con sus seis mil islas y todo.
+b3b|na|very lively energetic youtuber, big smile, lots of intonation, fast, amused|Montenegro también, que tiene menos habitantes que la ciudad de Zaragoza. Y Luxemburgo, donde el autobús es gratis.
+b4|na|very lively energetic youtuber, big smile, lots of intonation, suspense, playful|Quedan ciento tres kilómetros cuadrados. ¿Malta? No cabe. ¿Liechtenstein? ¡Tampoco! ¡Por cincuenta y siete kilómetros!
+b5|na|very lively energetic youtuber, big smile, lots of intonation, triumphant, laughing|Pero San Marino sí. Y Mónaco. Y el Vaticano, ¡que es más pequeño que muchos campos de golf!
+b5b|na|very lively energetic youtuber, big smile, lots of intonation, amused|San Marino presume de ser la república más antigua del mundo. ¡Y le sobra con un rinconcito!
+b6|na|very lively energetic youtuber, big smile, lots of intonation, ecstatic|¡Siete países! ¡Y España llena al noventa y nueve coma noventa y nueve por ciento!
+c0|na|very lively energetic youtuber, big smile, lots of intonation, announcer, hyped|¡Ronda tres! ¡La familia de América!
+c1|mx|very expressive, acting it out, proud, funny, loud|¡Con permiso, que ahí les voy!
+c2|na|very lively energetic youtuber, big smile, lots of intonation, laughing|México no cabe. ¡Es casi cuatro veces más grande que España!
+c2b|mx|very expressive, acting it out, innocent, comic|¿Y si meto la panza?
+c3|ar|very expressive, acting it out, cocky, charming|¿Y yo? Hacéme un lugarcito.
+c4|na|very lively energetic youtuber, big smile, lots of intonation, ironic, amused|Argentina es cinco veces y media España. ¡Un lugarcito, dice!
+c5|na|very lively energetic youtuber, big smile, lots of intonation, fast, cheerful|Ecuador sí que entra, con las tortugas de las Galápagos incluidas.
+c5b|na|very lively energetic youtuber, big smile, lots of intonation, amused, amazed|Y Uruguay, justo al lado. Un país con tres vacas por habitante. ¡Tres!
+c6|na|very lively energetic youtuber, big smile, lots of intonation, suspense, then shouting|Costa Rica... ¡no! ¡Le sobran cuatro mil ochocientos kilómetros! ¡Qué pena!
+c7|na|very lively energetic youtuber, big smile, lots of intonation, warm, happy|El Salvador entra en su sitio, y se acabó. Tres hermanos, y noventa y cinco por ciento lleno.
+d0|na|very lively energetic youtuber, big smile, lots of intonation, announcer, hyped|¡Ronda cuatro! ¡Asia!
+d1|na|very lively energetic youtuber, big smile, lots of intonation, dramatic, building, then shouting|Tailandia. Pedazo de playa, pedazo de país... ¡y no cabe por siete mil kilómetros! ¡Por un pelo!
+d2|na|very lively energetic youtuber, big smile, lots of intonation, amused, correcting himself|Japón entra, con sus casi siete mil islas... mejor dicho, ¡catorce mil, que las volvieron a contar!
+d3|jp|very expressive, acting it out, polite, amazed, comic|Qué soleado. ¿Dónde se quita uno los zapatos?
+d3b|es|very expressive, acting it out, cheerful, loud|¡En la playa, hombre, en la playa!
+d4|na|very lively energetic youtuber, big smile, lots of intonation, fast, cheerful|Corea del Sur cabe al lado. Y Timor Oriental. Y Brunéi, Singapur y las Maldivas, el país más plano del mundo.
+d5|na|very lively energetic youtuber, big smile, lots of intonation, excited|¡Seis países de Asia! ¡Noventa y ocho coma ocho por ciento!
+e0|na|very lively energetic youtuber, big smile, lots of intonation, announcer, hyped|¡Ronda cinco! ¡África!
+e1|na|very lively energetic youtuber, big smile, lots of intonation, curious, then surprised|Kenia no pasa la puerta: ¡es más grande que España!
+e2|na|very lively energetic youtuber, big smile, lots of intonation, impressed|Camerún sí, y ocupa el noventa y cuatro por ciento él solito.
+e3|na|very lively energetic youtuber, big smile, lots of intonation, warm, delighted|¿Y quién cabe en el rincón que queda? ¡Guinea Ecuatorial! El único país de África donde el español es idioma oficial.
+e4|es|very expressive, acting it out, moved, funny, loud|¡Pasa, prima, que estás en tu casa!
+e5|na|very lively energetic youtuber, big smile, lots of intonation, fast, cheerful|Mauricio, la isla donde vivía el dodo, y Seychelles rematan. Cuatro países, ¡y quedan cincuenta y ocho kilómetros!
+f0|na|very lively energetic youtuber, big smile, lots of intonation, announcer, hyped|¡Ronda seis! ¡Oriente Medio!
+f1|na|very lively energetic youtuber, big smile, lots of intonation, storytelling, impressed|Irak, la cuna de la escritura, ocupa el ochenta y siete por ciento. Y todavía queda un buen trozo.
+f2|na|very lively energetic youtuber, big smile, lots of intonation, suspense, then pained shouting|Georgia... ¡no! ¡Le sobran mil novecientos sesenta y siete kilómetros! ¡Eso duele!
+f3|na|very lively energetic youtuber, big smile, lots of intonation, fast, cheerful|Armenia sí, donde el ajedrez es asignatura en el colegio. Kuwait también. Y Catar entra con estadios y todo.
+f4|na|very lively energetic youtuber, big smile, lots of intonation, amused|Y Baréin, que es tan pequeño que casi ni se ve. ¡Cinco países!
+f4b|na|very lively energetic youtuber, big smile, lots of intonation, surprised|Catar, Kuwait y Baréin juntos... ¡son más pequeños que Extremadura!
+g0|na|very lively energetic youtuber, big smile, lots of intonation, announcer, hyped|¡Ronda siete! ¡Oceanía!
+g1|na|very lively energetic youtuber, big smile, lots of intonation, amazed|Papúa Nueva Guinea se lleva el noventa y uno por ciento. ¡Allí se hablan más de ochocientos idiomas!
+g2|es|very expressive, acting it out, overwhelmed, comic|¿Ochocientos? ¡Y nosotros discutiendo por cuatro!
+g3|na|very lively energetic youtuber, big smile, lots of intonation, very fast, cheerful|Islas Salomón, Vanuatu, Kiribati, Tonga, Palaos, Tuvalu y Nauru. ¡Ocho países!
+g4|na|very lively energetic youtuber, big smile, lots of intonation, amused, conspiratorial|Y ojo con Kiribati, que es de los primeros en celebrar el Año Nuevo. ¡Cuando aquí comemos las uvas, allí ya están con la resaca!
+n0|na|very lively energetic youtuber, big smile, lots of intonation, announcer, hyped|¡Ronda ocho! ¡Islas a lo grande!
+n1|na|very lively energetic youtuber, big smile, lots of intonation, cheerful, building up|El Reino Unido cabe. ¡Con su lluvia y todo! Ocupa casi la mitad de España.
+n2|gb|very expressive, acting it out, posh, delighted, comic|Lovely! ¿Dónde está la piscina?
+n3|na|very lively energetic youtuber, big smile, lots of intonation, laughing|¡Normal! Cada año vienen de vacaciones unos dieciocho millones de británicos.
+n4|na|very lively energetic youtuber, big smile, lots of intonation, suspense, then shouting|¿Y Nueva Zelanda al lado? ¡No! ¡No cabe por cinco mil kilómetros! ¡Con todas sus ovejas en la puerta!
+n5|na|very lively energetic youtuber, big smile, lots of intonation, fast, cheerful|Pero Islandia sí. E Irlanda, donde no hay ni una serpiente. Y Sri Lanka, con todo su té.
+n6|na|very lively energetic youtuber, big smile, lots of intonation, amused|Y en el hueco, Jamaica. ¡Cinco islas enormes, y todavía sobra sitio para una sombrilla!
+q0|na|very lively energetic youtuber, big smile, lots of intonation, announcer, hyped|¡Ronda nueve! ¡Solo países que hablan español!
+q1|na|very lively energetic youtuber, big smile, lots of intonation, cheerful, musical|¡Cuba! La isla más grande del Caribe entra bailando.
+q2|na|very lively energetic youtuber, big smile, lots of intonation, fast, cheerful|Guatemala, tierra de los mayas. Panamá, con canal y todo.
+q3|na|very lively energetic youtuber, big smile, lots of intonation, happy, vindicated|Y Costa Rica, que esta vez... ¡sí! ¡Ahora sí cabe! Un país sin ejército desde mil novecientos cuarenta y ocho.
+q4|es|very expressive, acting it out, cheering, relieved|¡Toma! ¡Que me había quedado yo con la pena!
+q5|na|very lively energetic youtuber, big smile, lots of intonation, fast, cheerful|República Dominicana, patria del merengue. El Salvador, y otra vez Guinea Ecuatorial.
+q6|na|very lively energetic youtuber, big smile, lots of intonation, suspense, then sorry|¿Honduras? ¡Nooo! ¡Honduras se queda en la puerta!
+q7|na|very lively energetic youtuber, big smile, lots of intonation, warm, smiling|Siete países con el mismo idioma en la misma casa. ¿Te imaginas la cena de Navidad?
+h0|na|very lively energetic youtuber, big smile, lots of intonation, mischievous announcer|¡Ronda diez! Los que ni lo intenten.
+h1|na|very lively energetic youtuber, big smile, lots of intonation, dramatic, amazed|Estados Unidos. ¡Dentro de él caben diecinueve Españas!
+h1b|na|very lively energetic youtuber, big smile, lots of intonation, amazed|¡Solo Texas ya es más grande que España! ¡Un estado!
+h2|us|very expressive, acting it out, laughing loud|¡Too small, amigo! ¡Too small!
+h3|na|very lively energetic youtuber, big smile, lots of intonation, dramatic, building|China: casi diecinueve también. Y Rusia... ¡treinta y tres Españas, y le sobra casi para otra!
+h3b|na|very lively energetic youtuber, big smile, lots of intonation, amazed|¡Un país con once husos horarios! Cuando unos desayunan, otros ya están cenando.
+h4|es|very expressive, acting it out, small, scared, comic|Vale, vale. Ya me siento yo chiquitín.
+x0|na|very lively energetic youtuber, big smile, lots of intonation, announcer, hyped|¡Ronda once! ¡Los países más apretados del mundo!
+x1|na|very lively energetic youtuber, big smile, lots of intonation, amazed|Bangladés. ¡Ciento setenta y cinco millones de personas... en menos de un tercio de España!
+x2|na|very lively energetic youtuber, big smile, lots of intonation, fast, amazed|Corea del Sur, que repite: cincuenta y dos millones. Países Bajos y Bélgica: ¡otros treinta!
+x2b|na|very lively energetic youtuber, big smile, lots of intonation, amused|Países Bajos, por cierto, tiene más bicicletas que personas.
+x3|na|very lively energetic youtuber, big smile, lots of intonation, very fast, hyped|Ruanda, Burundi, Haití, El Salvador, Israel, Líbano y Singapur. ¡Y todavía queda sitio!
+x4|na|very lively energetic youtuber, big smile, lots of intonation, astonished|¡Once países, y trescientos veinticinco millones de personas! En España, hoy, viven menos de cincuenta.
+x5|es|very expressive, acting it out, overwhelmed, funny|¿Y dónde van a aparcar todos?
+j0|na|very lively energetic youtuber, big smile, lots of intonation, epic, hyped|¡Ronda final! ¿Cuál es el máximo? Metemos los países del más pequeño al más grande... ¡hasta que España reviente!
+j1|na|very lively energetic youtuber, big smile, lots of intonation, very fast, hyped|Vaticano, Mónaco, Nauru, Tuvalu, San Marino, Liechtenstein, Islas Marshall, San Cristóbal, Maldivas, Malta.
+j2|na|very lively energetic youtuber, big smile, lots of intonation, amazed, laughing|¡Diez países! Y España no llega ni al uno por ciento.
+j2b|na|very lively energetic youtuber, big smile, lots of intonation, conspiratorial, laughing|Y uno de ellos, Nauru, ¡ni siquiera tiene capital oficial!
+j3|na|very lively energetic youtuber, big smile, lots of intonation, very fast, hyped|Granada, San Vicente, Barbados, Antigua, Palaos, Seychelles, Andorra, Santa Lucía, Micronesia, Singapur, Tonga y Dominica.
+j4|na|very lively energetic youtuber, big smile, lots of intonation, very fast, hyped|Baréin, Kiribati, Santo Tomé, Comoras, Mauricio, Luxemburgo, Samoa y Cabo Verde. ¡Treinta países!
+j4b|na|very lively energetic youtuber, big smile, lots of intonation, amazed|¡Y cualquiera de esos treinta es más pequeño que la provincia de Soria!
+j5|es|very expressive, acting it out, surprised, cocky|¡Treinta! ¡Y yo casi vacío! ¡Que sigan pasando!
+j6|na|very lively energetic youtuber, big smile, lots of intonation, cheerful|Trinidad y Tobago, la tierra del steelpan. Brunéi. Palestina. Y Chipre, que lleva su propio mapa en la bandera.
+j7|na|very lively energetic youtuber, big smile, lots of intonation, amused|Líbano, el del cedro. Y Gambia, que es básicamente un río con orillas.
+j8|na|very lively energetic youtuber, big smile, lots of intonation, laughing|Jamaica entra corriendo, ¡como no podía ser de otra manera!
+j9|na|very lively energetic youtuber, big smile, lots of intonation, fast, hyped|Catar, Vanuatu, Montenegro y Bahamas, ¡donde los cerdos nadan en la playa! Ya vamos por cuarenta y uno.
+j10|na|very lively energetic youtuber, big smile, lots of intonation, curious|Timor Oriental, y Esuatini, uno de los últimos reinos absolutos del mundo.
+j11|na|very lively energetic youtuber, big smile, lots of intonation, fast, cheerful|Kuwait. Fiyi, campeona olímpica de rugby. Eslovenia, que es más de la mitad bosque.
+j12|na|very lively energetic youtuber, big smile, lots of intonation, warm, amazed|El Salvador, el más pequeño de la América continental. ¡Y cabe veinticuatro veces en España!
+j13|na|very lively energetic youtuber, big smile, lots of intonation, fast, hyped|Israel. Belice. Yibuti. ¡Llevamos cincuenta países!
+j13b|na|very lively energetic youtuber, big smile, lots of intonation, building tension|Y España ya va por el sesenta por ciento. Aquí empieza lo bueno...
+j14|es|very expressive, acting it out, squeezed, worried, comic|Oye... empiezo a notar que me aprieta el cinturón.
+j15|na|very lively energetic youtuber, big smile, lots of intonation, storytelling, lively|Macedonia del Norte. Ruanda, el país de las mil colinas.
+j16|na|very lively energetic youtuber, big smile, lots of intonation, lively|Haití. Burundi, el de los tambores. Y otra vez nuestra prima: ¡Guinea Ecuatorial!
+j17|na|very lively energetic youtuber, big smile, lots of intonation, tense, whispering loudly|Albania entra apretando, con sus miles y miles de búnkeres. Quedan treinta mil kilómetros.
+j18|na|very lively energetic youtuber, big smile, lots of intonation, very tense, then exploding|Islas Salomón... ¡dentro! ¡Noventa y nueve coma ocho por ciento!
+j18b|es|very expressive, acting it out, holding his breath, squeezed|¡No respiro! ¡Que no respiro!
+j19|na|very lively energetic youtuber, big smile, lots of intonation, extreme suspense|Y ahora, Armenia. Necesita veintinueve mil. Quedan... mil doscientos.
+j20|na|very lively energetic youtuber, big smile, lots of intonation, shouting, dramatic|¡No cabe! ¡Se acabó!
+k1|na|very lively energetic youtuber, big smile, lots of intonation, triumphant, ecstatic|¡Dentro de España caben cincuenta y siete países! ¡Cincuenta y siete!
+k2|es|very expressive, acting it out, proud, out of breath|Y todavía me queda sitio para el postre.
+k3|na|very lively energetic youtuber, big smile, lots of intonation, curious, lively|Y más de la mitad son islas: del Caribe, del Pacífico y del Índico.
+k4|na|very lively energetic youtuber, big smile, lots of intonation, clear, playful|Y si solo usamos un país, Portugal cabe cinco veces y media. Suiza, doce. Y Andorra... ¡mil ochenta y una!
+k5|na|very lively energetic youtuber, big smile, lots of intonation, warm, inviting, excited|¿Acertaste tu número? ¡Dímelo! ¿Y qué país rellenamos ahora? Ponlo en los comentarios.
