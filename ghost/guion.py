@@ -202,7 +202,7 @@ def rabbits(b,t):
         if t<40.0:
             for i,(x,y,z) in enumerate(((-8.3,8.1,.81),(-6.0,8.2,.81),(-5.75,7.75,.81),(-7.9,7.75,.81),(-8.9,6.5,0),(-6.6,6.6,0),(-5.2,6.9,0),(-7.6,6.3,0),(-9.95,6.9,0))): put(i,x,y,(-1.2,-2.0,-2.6,-.7)[i%4],('up' if int(t*3+i)%5 else 'sit',),z=z+.02*abs(math.sin(t*8+i)),sc=.95)
         x0=carF(t)
-        if t<41.45:
+        if t<=41.401:
             for i in range(20,330): dx=2.6+20*r[i][0]**1.2;runner(i,x0+dx+.4*math.sin(t*2+i),CARY+(r[i][1]*2-1)*(1.2+2.0*r[i][0]),pi,t*3.8+r[i][2],z=(.6 if r[i][3]>.85 else 0)*max(0,math.sin(t*5+i)))
             for k,(dx,dy) in enumerate(((-.5,-.3),(.1,.2),(.6,-.35),(1.9,0),(.85,.4))): i=340+k;j=.05*math.sin(t*19)+.06*abs(math.sin(t*13+k));put(i,x0+dx,CARY+dy,(-pi/2 if k!=2 else pi),('upb',),z=(3.05 if k!=3 else 1.58)+j)
         else:

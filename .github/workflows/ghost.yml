@@ -5,7 +5,7 @@ on:
     paths: ['ghost/job.json']
 permissions:
   contents: write
-concurrency: {group: ghost, cancel-in-progress: true}
+concurrency: {group: ghost2, cancel-in-progress: true}
 jobs:
   render:
     runs-on: ubuntu-latest
