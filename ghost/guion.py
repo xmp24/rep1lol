@@ -127,7 +127,10 @@ def rabbits(b,t):
     """por conejo: (x,y,z,giro z,cabeceo,malla,escala) o None"""
     o=[None]*NR;r=RR
     def put(i,x,y,yaw,key,z=0,pit=0,sc=1,ab=False,roll=0): o[i]=(x,y,(0 if ab else hz(x,y))+z,yaw,pit,key,sc*(.98+.30*r[i][7]),roll)
-    def runner(i,x,y,yaw,ph,br=True,sc=1,z=0): ph%=1;put(i,x,y,yaw,('runb' if br else 'run',runk(ph)),z=.13*(.5+.5*math.cos(2*pi*ph))+z,sc=sc)
+    def runner(i,x,y,yaw,ph,br=True,sc=1,z=0):
+        ph%=1
+        if b=='B' and t>16.12: y=min(y,1.3-.8*r[i][6]);z=min(z,.2)
+        put(i,x,y,yaw,('runb' if br else 'run',runk(ph)),z=.13*(.5+.5*math.cos(2*pi*ph))+z,sc=sc)
     if b=='A':
         x0=xA(t);gap=8.5-5.6*es(3.1,4.0,t)
         for i in range(700):
