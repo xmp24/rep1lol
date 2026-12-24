@@ -1,9 +1,0 @@
-x1|na|whispering, tense|Pero en una curva perdemos a la caravana. Y aparecen otras luces.
-x2|na|tense, building|Una camioneta. Dos. Cuatro. Nos cierran el paso.
-x3|he|whispering, hopeful|¿Son clientes?
-x4|mx|whispering, nervous|No creo que quieran helado, carnal.
-x5|na|tense, low|Están esperando que el camión frene.
-x6|he|panicking|¡Pero si no podemos frenar!
-x7|mx|excited, sudden idea|¡Pues eso! ¡Abre el congelador!
-x8|na|excited, fast|Nieve en los parabrisas. Un hueco. ¡Y por el hueco!
-x9|he|disappointed, funny|Y ni una propina.
