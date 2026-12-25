@@ -1,0 +1,42 @@
+name: doc-brexit
+on:
+  push:
+    branches: ['doc-brexit-*']
+permissions: {contents: write}
+concurrency: {group: "doc-${{ github.ref }}", cancel-in-progress: true}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {m: "${{ steps.p.outputs.m }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: plan.json, sparse-checkout-cone-mode: false}
+      - id: p
+        run: echo "m=$(python3 -c "import json;print(json.dumps([t['i'] for t in json.load(open('plan.json'))['tramos']]))")" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy: {fail-fast: false, max-parallel: 20, matrix: {i: "${{ fromJson(needs.plan.outputs.m) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm ci --no-audit --no-fund && npx remotion browser ensure
+      - run: npx remotion bundle src/index.ts --out-dir=build
+      - name: Render
+        env: {I: "${{ matrix.i }}"}
+        run: |
+          set -e; mkdir -p parts out/seg
+          read S E <<< $(python3 -c "import json,os;t=[x for x in json.load(open('plan.json'))['tramos'] if str(x['i'])==os.environ['I']][0];print(t['a'],t['b'])")
+          for ((p=S; p<=E; p+=240)); do q=$((p+239)); [ $q -gt $E ] && q=$E; f=parts/p$(printf %06d $p).mp4; ok=0
+            for t in 1 2 3; do
+              if npx remotion render build Brexit $f --frames=$p-$q --muted --concurrency=3 --crf=19 --x264-preset=medium --jpeg-quality=94 --gl=swangle --timeout=180000 --log=error; then
+                n=$(npx remotion ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $f | tr -d '\r'); [ "$n" = "$((q-p+1))" ] && { ok=1; break; }; fi; rm -f $f; done
+            [ $ok = 1 ] || { echo "::error::fallo $p-$q"; exit 1; }; echo "file '$(basename $f)'" >> parts/list.txt; echo "ok $p-$q $(date +%T)"; done
+          npx remotion ffmpeg -v error -f concat -safe 0 -i parts/list.txt -c copy seg.mp4
+          openssl rand -hex 32 > k.txt; openssl pkeyutl -encrypt -pubin -inkey pub.pem -in k.txt -out out/seg/k.enc; openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in seg.mp4 -out seg.bin; split -b 90M -d seg.bin out/seg/seg.bin.; echo "$S $E" > out/seg/range.txt; rm k.txt seg.mp4 seg.bin
+      - name: Subir
+        run: |
+          cd out && git init -q -b out && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm seg
+          for t in 1 2 3 4 5 6 7 8; do git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:refs/heads/out-${{ github.ref_name }}-${{ matrix.i }} && exit 0; sleep $((RANDOM % 20 + t*5)); done; exit 1

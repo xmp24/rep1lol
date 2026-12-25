@@ -1,0 +1,5678 @@
+[
+{
+"id": "AFG",
+"iso2": "AF",
+"iso3": "AFG",
+"nombre": "Afganistán",
+"name": "Afghanistan",
+"continente": "Asia",
+"subregion": "Southern Asia",
+"soberano": "AFG",
+"tipo": "Sovereign country",
+"poblacion": 38041754,
+"etiqueta": [
+66.497,
+34.164
+],
+"bbox": [
+60.487,
+29.387,
+74.892,
+38.474
+]
+},
+{
+"id": "WSB",
+"iso2": null,
+"iso3": null,
+"nombre": "Akrotiri",
+"name": "Akrotiri Sovereign Base Area",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 7850,
+"etiqueta": [
+32.979,
+34.601
+],
+"bbox": [
+32.76,
+34.569,
+33.03,
+34.701
+]
+},
+{
+"id": "ALB",
+"iso2": "AL",
+"iso3": "ALB",
+"nombre": "Albania",
+"name": "Albania",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "ALB",
+"tipo": "Sovereign country",
+"poblacion": 2854191,
+"etiqueta": [
+20.114,
+40.655
+],
+"bbox": [
+19.272,
+39.637,
+21.037,
+42.655
+]
+},
+{
+"id": "DEU",
+"iso2": "DE",
+"iso3": "DEU",
+"nombre": "Alemania",
+"name": "Germany",
+"continente": "Europe",
+"subregion": "Western Europe",
+"soberano": "DEU",
+"tipo": "Sovereign country",
+"poblacion": 83132799,
+"etiqueta": [
+9.678,
+50.962
+],
+"bbox": [
+5.852,
+47.271,
+15.022,
+54.906
+]
+},
+{
+"id": "AND",
+"iso2": "AD",
+"iso3": "AND",
+"nombre": "Andorra",
+"name": "Andorra",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "AND",
+"tipo": "Sovereign country",
+"poblacion": 77142,
+"etiqueta": [
+1.539,
+42.548
+],
+"bbox": [
+1.406,
+42.429,
+1.765,
+42.649
+]
+},
+{
+"id": "AGO",
+"iso2": "AO",
+"iso3": "AGO",
+"nombre": "Angola",
+"name": "Angola",
+"continente": "Africa",
+"subregion": "Middle Africa",
+"soberano": "AGO",
+"tipo": "Sovereign country",
+"poblacion": 31825295,
+"etiqueta": [
+17.984,
+-12.183
+],
+"bbox": [
+11.736,
+-18.031,
+24.062,
+-4.391
+]
+},
+{
+"id": "AIA",
+"iso2": "AI",
+"iso3": "AIA",
+"nombre": "Anguila",
+"name": "Anguilla",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 14731,
+"etiqueta": [
+-63.026,
+18.243
+],
+"bbox": [
+-63.429,
+18.169,
+-62.926,
+18.601
+]
+},
+{
+"id": "ATG",
+"iso2": "AG",
+"iso3": "ATG",
+"nombre": "Antigua y Barbuda",
+"name": "Antigua and Barbuda",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "ATG",
+"tipo": "Sovereign country",
+"poblacion": 97118,
+"etiqueta": [
+-61.791,
+17.352
+],
+"bbox": [
+-61.894,
+16.989,
+-61.668,
+17.728
+]
+},
+{
+"id": "ATA",
+"iso2": "AQ",
+"iso3": "ATA",
+"nombre": "Antártida",
+"name": "Antarctica",
+"continente": "Antarctica",
+"subregion": "Antarctica",
+"soberano": "ATA",
+"tipo": "Indeterminate",
+"poblacion": 4490,
+"etiqueta": [
+35.885,
+-79.843
+],
+"bbox": [
+-180.0,
+-90.0,
+180.0,
+-63.215
+]
+},
+{
+"id": "SAU",
+"iso2": "SA",
+"iso3": "SAU",
+"nombre": "Arabia Saudita",
+"name": "Saudi Arabia",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "SAU",
+"tipo": "Sovereign country",
+"poblacion": 34268528,
+"etiqueta": [
+44.7,
+23.807
+],
+"bbox": [
+34.573,
+16.371,
+55.638,
+32.121
+]
+},
+{
+"id": "DZA",
+"iso2": "DZ",
+"iso3": "DZA",
+"nombre": "Argelia",
+"name": "Algeria",
+"continente": "Africa",
+"subregion": "Northern Africa",
+"soberano": "DZA",
+"tipo": "Sovereign country",
+"poblacion": 43053054,
+"etiqueta": [
+2.808,
+27.397
+],
+"bbox": [
+-8.682,
+18.976,
+11.969,
+37.094
+]
+},
+{
+"id": "ARG",
+"iso2": "AR",
+"iso3": "ARG",
+"nombre": "Argentina",
+"name": "Argentina",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "ARG",
+"tipo": "Sovereign country",
+"poblacion": 44938712,
+"etiqueta": [
+-64.173,
+-33.501
+],
+"bbox": [
+-73.573,
+-55.052,
+-53.662,
+-21.787
+]
+},
+{
+"id": "ARM",
+"iso2": "AM",
+"iso3": "ARM",
+"nombre": "Armenia",
+"name": "Armenia",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "ARM",
+"tipo": "Sovereign country",
+"poblacion": 2957731,
+"etiqueta": [
+44.801,
+40.459
+],
+"bbox": [
+43.436,
+38.864,
+46.603,
+41.29
+]
+},
+{
+"id": "ABW",
+"iso2": "AW",
+"iso3": "ABW",
+"nombre": "Aruba",
+"name": "Aruba",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "NL1",
+"tipo": "Country",
+"poblacion": 106314,
+"etiqueta": [
+-69.973,
+12.517
+],
+"bbox": [
+-70.062,
+12.418,
+-69.877,
+12.632
+]
+},
+{
+"id": "AUS",
+"iso2": "AU",
+"iso3": "AUS",
+"nombre": "Australia",
+"name": "Australia",
+"continente": "Oceania",
+"subregion": "Australia and New Zealand",
+"soberano": "AU1",
+"tipo": "Country",
+"poblacion": 25364307,
+"etiqueta": [
+134.05,
+-24.13
+],
+"bbox": [
+113.157,
+-43.641,
+153.631,
+-10.688
+]
+},
+{
+"id": "AUT",
+"iso2": "AT",
+"iso3": "AUT",
+"nombre": "Austria",
+"name": "Austria",
+"continente": "Europe",
+"subregion": "Western Europe",
+"soberano": "AUT",
+"tipo": "Sovereign country",
+"poblacion": 8877067,
+"etiqueta": [
+14.131,
+47.519
+],
+"bbox": [
+9.521,
+46.379,
+17.148,
+49.01
+]
+},
+{
+"id": "AZE",
+"iso2": "AZ",
+"iso3": "AZE",
+"nombre": "Azerbaiyán",
+"name": "Azerbaijan",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "AZE",
+"tipo": "Sovereign country",
+"poblacion": 10023318,
+"etiqueta": [
+47.211,
+40.402
+],
+"bbox": [
+44.775,
+38.393,
+50.391,
+41.89
+]
+},
+{
+"id": "BHS",
+"iso2": "BS",
+"iso3": "BHS",
+"nombre": "Bahamas",
+"name": "The Bahamas",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "BHS",
+"tipo": "Sovereign country",
+"poblacion": 389482,
+"etiqueta": [
+-77.147,
+26.402
+],
+"bbox": [
+-79.304,
+22.175,
+-74.016,
+26.928
+]
+},
+{
+"id": "KAB",
+"iso2": "KZ",
+"iso3": "KAZ",
+"nombre": "Baikonur",
+"name": "Baikonur",
+"continente": "Asia",
+"subregion": "Central Asia",
+"soberano": "KA1",
+"tipo": "Lease",
+"poblacion": 36175,
+"etiqueta": [
+63.384,
+45.978
+],
+"bbox": [
+62.801,
+45.566,
+63.967,
+46.391
+]
+},
+{
+"id": "BJN",
+"iso2": null,
+"iso3": null,
+"nombre": "Bajo Nuevo",
+"name": "Bajo Nuevo Bank",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "BJN",
+"tipo": "Indeterminate",
+"poblacion": 0,
+"etiqueta": [
+-79.846,
+15.792
+],
+"bbox": [
+-79.989,
+15.794,
+-79.986,
+15.796
+]
+},
+{
+"id": "SCR",
+"iso2": null,
+"iso3": null,
+"nombre": "Bajo de Masinloc",
+"name": "Scarborough Shoal",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "SCR",
+"tipo": "Indeterminate",
+"poblacion": 0,
+"etiqueta": [
+117.754,
+15.152
+],
+"bbox": [
+117.752,
+15.15,
+117.756,
+15.154
+]
+},
+{
+"id": "BGD",
+"iso2": "BD",
+"iso3": "BGD",
+"nombre": "Bangladés",
+"name": "Bangladesh",
+"continente": "Asia",
+"subregion": "Southern Asia",
+"soberano": "BGD",
+"tipo": "Sovereign country",
+"poblacion": 163046161,
+"etiqueta": [
+89.685,
+24.215
+],
+"bbox": [
+88.022,
+20.739,
+92.643,
+26.624
+]
+},
+{
+"id": "BRB",
+"iso2": "BB",
+"iso3": "BRB",
+"nombre": "Barbados",
+"name": "Barbados",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "BRB",
+"tipo": "Sovereign country",
+"poblacion": 287025,
+"etiqueta": [
+-59.569,
+13.164
+],
+"bbox": [
+-59.654,
+13.051,
+-59.427,
+13.345
+]
+},
+{
+"id": "BHR",
+"iso2": "BH",
+"iso3": "BHR",
+"nombre": "Baréin",
+"name": "Bahrain",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "BHR",
+"tipo": "Sovereign country",
+"poblacion": 1641172,
+"etiqueta": [
+50.555,
+26.056
+],
+"bbox": [
+50.381,
+25.58,
+50.82,
+26.287
+]
+},
+{
+"id": "USG",
+"iso2": null,
+"iso3": null,
+"nombre": "Base Naval de la Bahía de Guantánamo",
+"name": "Guantanamo Bay Naval Base",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "CU1",
+"tipo": "Lease",
+"poblacion": 6000,
+"etiqueta": [
+-75.117,
+19.918
+],
+"bbox": [
+-75.233,
+19.891,
+-75.095,
+19.972
+]
+},
+{
+"id": "BLZ",
+"iso2": "BZ",
+"iso3": "BLZ",
+"nombre": "Belice",
+"name": "Belize",
+"continente": "North America",
+"subregion": "Central America",
+"soberano": "BLZ",
+"tipo": "Sovereign country",
+"poblacion": 390353,
+"etiqueta": [
+-88.713,
+17.202
+],
+"bbox": [
+-89.237,
+15.88,
+-87.783,
+18.491
+]
+},
+{
+"id": "BEN",
+"iso2": "BJ",
+"iso3": "BEN",
+"nombre": "Benín",
+"name": "Benin",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "BEN",
+"tipo": "Sovereign country",
+"poblacion": 11801151,
+"etiqueta": [
+2.352,
+10.325
+],
+"bbox": [
+0.76,
+6.214,
+3.837,
+12.399
+]
+},
+{
+"id": "BMU",
+"iso2": "BM",
+"iso3": "BMU",
+"nombre": "Bermudas",
+"name": "Bermuda",
+"continente": "North America",
+"subregion": "Northern America",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 63918,
+"etiqueta": [
+-64.764,
+32.297
+],
+"bbox": [
+-64.886,
+32.248,
+-64.648,
+32.389
+]
+},
+{
+"id": "BLR",
+"iso2": "BY",
+"iso3": "BLR",
+"nombre": "Bielorrusia",
+"name": "Belarus",
+"continente": "Europe",
+"subregion": "Eastern Europe",
+"soberano": "BLR",
+"tipo": "Sovereign country",
+"poblacion": 9466856,
+"etiqueta": [
+28.418,
+53.822
+],
+"bbox": [
+23.166,
+51.235,
+32.72,
+56.157
+]
+},
+{
+"id": "BRT",
+"iso2": null,
+"iso3": null,
+"nombre": "Bir Tawil",
+"name": "Bir Tawil",
+"continente": "Africa",
+"subregion": "Northern Africa",
+"soberano": "BRT",
+"tipo": "Indeterminate",
+"poblacion": 0,
+"etiqueta": [
+33.673,
+21.86
+],
+"bbox": [
+33.181,
+21.711,
+34.084,
+21.995
+]
+},
+{
+"id": "MMR",
+"iso2": "MM",
+"iso3": "MMR",
+"nombre": "Birmania",
+"name": "Myanmar",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "MMR",
+"tipo": "Sovereign country",
+"poblacion": 54045420,
+"etiqueta": [
+95.804,
+21.574
+],
+"bbox": [
+92.175,
+9.987,
+101.174,
+28.538
+]
+},
+{
+"id": "BOL",
+"iso2": "BO",
+"iso3": "BOL",
+"nombre": "Bolivia",
+"name": "Bolivia",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "BOL",
+"tipo": "Sovereign country",
+"poblacion": 11513100,
+"etiqueta": [
+-64.593,
+-16.666
+],
+"bbox": [
+-69.666,
+-22.897,
+-57.466,
+-9.68
+]
+},
+{
+"id": "BIH",
+"iso2": "BA",
+"iso3": "BIH",
+"nombre": "Bosnia y Herzegovina",
+"name": "Bosnia and Herzegovina",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "BIH",
+"tipo": "Sovereign country",
+"poblacion": 3301000,
+"etiqueta": [
+18.068,
+44.091
+],
+"bbox": [
+15.716,
+42.559,
+19.619,
+45.285
+]
+},
+{
+"id": "BWA",
+"iso2": "BW",
+"iso3": "BWA",
+"nombre": "Botsuana",
+"name": "Botswana",
+"continente": "Africa",
+"subregion": "Southern Africa",
+"soberano": "BWA",
+"tipo": "Sovereign country",
+"poblacion": 2303697,
+"etiqueta": [
+24.179,
+-22.103
+],
+"bbox": [
+19.978,
+-26.892,
+29.35,
+-17.782
+]
+},
+{
+"id": "BRA",
+"iso2": "BR",
+"iso3": "BRA",
+"nombre": "Brasil",
+"name": "Brazil",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "BRA",
+"tipo": "Sovereign country",
+"poblacion": 211049527,
+"etiqueta": [
+-49.559,
+-12.099
+],
+"bbox": [
+-74.018,
+-33.742,
+-34.794,
+5.267
+]
+},
+{
+"id": "BRN",
+"iso2": "BN",
+"iso3": "BRN",
+"nombre": "Brunéi",
+"name": "Brunei",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "BRN",
+"tipo": "Sovereign country",
+"poblacion": 433285,
+"etiqueta": [
+114.552,
+4.448
+],
+"bbox": [
+113.999,
+4.017,
+115.361,
+5.057
+]
+},
+{
+"id": "BGR",
+"iso2": "BG",
+"iso3": "BGR",
+"nombre": "Bulgaria",
+"name": "Bulgaria",
+"continente": "Europe",
+"subregion": "Eastern Europe",
+"soberano": "BGR",
+"tipo": "Sovereign country",
+"poblacion": 6975761,
+"etiqueta": [
+25.157,
+42.509
+],
+"bbox": [
+22.345,
+41.238,
+28.604,
+44.228
+]
+},
+{
+"id": "BFA",
+"iso2": "BF",
+"iso3": "BFA",
+"nombre": "Burkina Faso",
+"name": "Burkina Faso",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "BFA",
+"tipo": "Sovereign country",
+"poblacion": 20321378,
+"etiqueta": [
+-1.364,
+12.673
+],
+"bbox": [
+-5.523,
+9.392,
+2.39,
+15.08
+]
+},
+{
+"id": "BDI",
+"iso2": "BI",
+"iso3": "BDI",
+"nombre": "Burundi",
+"name": "Burundi",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "BDI",
+"tipo": "Sovereign country",
+"poblacion": 11530580,
+"etiqueta": [
+29.917,
+-3.333
+],
+"bbox": [
+28.987,
+-4.463,
+30.834,
+-2.303
+]
+},
+{
+"id": "BTN",
+"iso2": "BT",
+"iso3": "BTN",
+"nombre": "Bután",
+"name": "Bhutan",
+"continente": "Asia",
+"subregion": "Southern Asia",
+"soberano": "BTN",
+"tipo": "Sovereign country",
+"poblacion": 763092,
+"etiqueta": [
+90.04,
+27.537
+],
+"bbox": [
+88.73,
+26.696,
+92.089,
+28.358
+]
+},
+{
+"id": "BEL",
+"iso2": "BE",
+"iso3": "BEL",
+"nombre": "Bélgica",
+"name": "Belgium",
+"continente": "Europe",
+"subregion": "Western Europe",
+"soberano": "BEL",
+"tipo": "Sovereign country",
+"poblacion": 11484055,
+"etiqueta": [
+4.8,
+50.785
+],
+"bbox": [
+2.522,
+49.495,
+6.375,
+51.496
+]
+},
+{
+"id": "CPV",
+"iso2": "CV",
+"iso3": "CPV",
+"nombre": "Cabo Verde",
+"name": "Cape Verde",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "CPV",
+"tipo": "Sovereign country",
+"poblacion": 549935,
+"etiqueta": [
+-23.639,
+15.075
+],
+"bbox": [
+-25.36,
+14.804,
+-22.667,
+17.197
+]
+},
+{
+"id": "KHM",
+"iso2": "KH",
+"iso3": "KHM",
+"nombre": "Camboya",
+"name": "Cambodia",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "KHM",
+"tipo": "Sovereign country",
+"poblacion": 16486542,
+"etiqueta": [
+104.505,
+12.648
+],
+"bbox": [
+102.313,
+10.416,
+107.611,
+14.705
+]
+},
+{
+"id": "CMR",
+"iso2": "CM",
+"iso3": "CMR",
+"nombre": "Camerún",
+"name": "Cameroon",
+"continente": "Africa",
+"subregion": "Middle Africa",
+"soberano": "CMR",
+"tipo": "Sovereign country",
+"poblacion": 25876380,
+"etiqueta": [
+12.473,
+4.585
+],
+"bbox": [
+8.505,
+1.655,
+16.208,
+13.081
+]
+},
+{
+"id": "SPI",
+"iso2": null,
+"iso3": null,
+"nombre": "Campo de hielo Patagónico Sur",
+"name": "Southern Patagonian Ice Field",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "SPI",
+"tipo": "Indeterminate",
+"poblacion": 0,
+"etiqueta": [
+-73.314,
+-49.511
+],
+"bbox": [
+-73.588,
+-49.76,
+-73.057,
+-49.273
+]
+},
+{
+"id": "CAN",
+"iso2": "CA",
+"iso3": "CAN",
+"nombre": "Canadá",
+"name": "Canada",
+"continente": "North America",
+"subregion": "Northern America",
+"soberano": "CAN",
+"tipo": "Sovereign country",
+"poblacion": 37589262,
+"etiqueta": [
+-101.911,
+60.324
+],
+"bbox": [
+-141.006,
+41.669,
+-52.617,
+77.077
+]
+},
+{
+"id": "QAT",
+"iso2": "QA",
+"iso3": "QAT",
+"nombre": "Catar",
+"name": "Qatar",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "QAT",
+"tipo": "Sovereign country",
+"poblacion": 2832067,
+"etiqueta": [
+51.144,
+25.237
+],
+"bbox": [
+50.751,
+24.56,
+51.617,
+26.16
+]
+},
+{
+"id": "TCD",
+"iso2": "TD",
+"iso3": "TCD",
+"nombre": "Chad",
+"name": "Chad",
+"continente": "Africa",
+"subregion": "Middle Africa",
+"soberano": "TCD",
+"tipo": "Sovereign country",
+"poblacion": 15946876,
+"etiqueta": [
+18.645,
+15.143
+],
+"bbox": [
+13.449,
+7.456,
+23.984,
+23.445
+]
+},
+{
+"id": "CZE",
+"iso2": "CZ",
+"iso3": "CZE",
+"nombre": "Chequia",
+"name": "Czech Republic",
+"continente": "Europe",
+"subregion": "Eastern Europe",
+"soberano": "CZE",
+"tipo": "Sovereign country",
+"poblacion": 10669709,
+"etiqueta": [
+15.378,
+49.882
+],
+"bbox": [
+12.076,
+48.558,
+18.837,
+51.04
+]
+},
+{
+"id": "CHL",
+"iso2": "CL",
+"iso3": "CHL",
+"nombre": "Chile",
+"name": "Chile",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "CHL",
+"tipo": "Sovereign country",
+"poblacion": 18952038,
+"etiqueta": [
+-72.319,
+-38.152
+],
+"bbox": [
+-75.711,
+-55.716,
+-67.014,
+-17.507
+]
+},
+{
+"id": "CHN",
+"iso2": "CN",
+"iso3": "CHN",
+"nombre": "China",
+"name": "People's Republic of China",
+"continente": "Asia",
+"subregion": "Eastern Asia",
+"soberano": "CH1",
+"tipo": "Country",
+"poblacion": 1397715000,
+"etiqueta": [
+106.337,
+32.498
+],
+"bbox": [
+73.602,
+18.169,
+134.773,
+53.569
+]
+},
+{
+"id": "CYP",
+"iso2": "CY",
+"iso3": "CYP",
+"nombre": "Chipre",
+"name": "Cyprus",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "CYP",
+"tipo": "Sovereign country",
+"poblacion": 1198575,
+"etiqueta": [
+33.084,
+34.913
+],
+"bbox": [
+32.272,
+34.625,
+34.099,
+35.187
+]
+},
+{
+"id": "VAT",
+"iso2": "VA",
+"iso3": "VAT",
+"nombre": "Ciudad del Vaticano",
+"name": "Vatican City",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "VAT",
+"tipo": "Sovereign country",
+"poblacion": 825,
+"etiqueta": [
+12.453,
+41.903
+],
+"bbox": [
+12.453,
+41.903,
+12.454,
+41.904
+]
+},
+{
+"id": "COL",
+"iso2": "CO",
+"iso3": "COL",
+"nombre": "Colombia",
+"name": "Colombia",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "COL",
+"tipo": "Sovereign country",
+"poblacion": 50339443,
+"etiqueta": [
+-73.174,
+3.373
+],
+"bbox": [
+-79.022,
+-4.236,
+-66.875,
+12.468
+]
+},
+{
+"id": "COM",
+"iso2": "KM",
+"iso3": "COM",
+"nombre": "Comoras",
+"name": "Comoros",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "COM",
+"tipo": "Sovereign country",
+"poblacion": 850886,
+"etiqueta": [
+43.318,
+-11.728
+],
+"bbox": [
+43.213,
+-12.38,
+44.529,
+-11.361
+]
+},
+{
+"id": "PRK",
+"iso2": "KP",
+"iso3": "PRK",
+"nombre": "Corea del Norte",
+"name": "North Korea",
+"continente": "Asia",
+"subregion": "Eastern Asia",
+"soberano": "PRK",
+"tipo": "Sovereign country",
+"poblacion": 25666161,
+"etiqueta": [
+126.445,
+39.885
+],
+"bbox": [
+124.322,
+37.676,
+130.7,
+43.01
+]
+},
+{
+"id": "KOR",
+"iso2": "KR",
+"iso3": "KOR",
+"nombre": "Corea del Sur",
+"name": "South Korea",
+"continente": "Asia",
+"subregion": "Eastern Asia",
+"soberano": "KOR",
+"tipo": "Sovereign country",
+"poblacion": 51709098,
+"etiqueta": [
+128.13,
+36.385
+],
+"bbox": [
+126.103,
+33.198,
+129.587,
+38.624
+]
+},
+{
+"id": "CRI",
+"iso2": "CR",
+"iso3": "CRI",
+"nombre": "Costa Rica",
+"name": "Costa Rica",
+"continente": "North America",
+"subregion": "Central America",
+"soberano": "CRI",
+"tipo": "Sovereign country",
+"poblacion": 5047561,
+"etiqueta": [
+-84.078,
+10.065
+],
+"bbox": [
+-85.946,
+8.035,
+-82.563,
+11.21
+]
+},
+{
+"id": "CIV",
+"iso2": "CI",
+"iso3": "CIV",
+"nombre": "Costa de Marfil",
+"name": "Ivory Coast",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "CIV",
+"tipo": "Sovereign country",
+"poblacion": 25716544,
+"etiqueta": [
+-5.569,
+7.491
+],
+"bbox": [
+-8.619,
+4.344,
+-2.506,
+10.726
+]
+},
+{
+"id": "HRV",
+"iso2": "HR",
+"iso3": "HRV",
+"nombre": "Croacia",
+"name": "Croatia",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "HRV",
+"tipo": "Sovereign country",
+"poblacion": 4067500,
+"etiqueta": [
+16.372,
+45.806
+],
+"bbox": [
+13.501,
+42.416,
+19.408,
+46.547
+]
+},
+{
+"id": "CUB",
+"iso2": "CU",
+"iso3": "CUB",
+"nombre": "Cuba",
+"name": "Cuba",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "CU1",
+"tipo": "Sovereignty",
+"poblacion": 11333483,
+"etiqueta": [
+-77.976,
+21.334
+],
+"bbox": [
+-84.95,
+19.828,
+-74.133,
+23.212
+]
+},
+{
+"id": "CUW",
+"iso2": "CW",
+"iso3": "CUW",
+"nombre": "Curazao",
+"name": "Curaçao",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "NL1",
+"tipo": "Country",
+"poblacion": 157538,
+"etiqueta": [
+-68.921,
+12.145
+],
+"bbox": [
+-69.172,
+12.041,
+-68.74,
+12.392
+]
+},
+{
+"id": "ESB",
+"iso2": null,
+"iso3": null,
+"nombre": "Dekelia",
+"name": "Dhekelia Cantonment",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 7850,
+"etiqueta": [
+33.791,
+35.011
+],
+"bbox": [
+33.674,
+34.938,
+33.921,
+35.119
+]
+},
+{
+"id": "DNK",
+"iso2": "DK",
+"iso3": "DNK",
+"nombre": "Dinamarca",
+"name": "Denmark",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "DN1",
+"tipo": "Country",
+"poblacion": 5818553,
+"etiqueta": [
+9.018,
+55.967
+],
+"bbox": [
+8.094,
+54.569,
+15.151,
+57.751
+]
+},
+{
+"id": "DMA",
+"iso2": "DM",
+"iso3": "DMA",
+"nombre": "Dominica",
+"name": "Dominica",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "DMA",
+"tipo": "Sovereign country",
+"poblacion": 71808,
+"etiqueta": [
+-61.345,
+15.459
+],
+"bbox": [
+-61.489,
+15.202,
+-61.249,
+15.634
+]
+},
+{
+"id": "ECU",
+"iso2": "EC",
+"iso3": "ECU",
+"nombre": "Ecuador",
+"name": "Ecuador",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "ECU",
+"tipo": "Sovereign country",
+"poblacion": 17373662,
+"etiqueta": [
+-78.188,
+-1.259
+],
+"bbox": [
+-81.013,
+-5.011,
+-75.227,
+1.434
+]
+},
+{
+"id": "EGY",
+"iso2": "EG",
+"iso3": "EGY",
+"nombre": "Egipto",
+"name": "Egypt",
+"continente": "Africa",
+"subregion": "Northern Africa",
+"soberano": "EGY",
+"tipo": "Sovereign country",
+"poblacion": 100388073,
+"etiqueta": [
+29.446,
+26.186
+],
+"bbox": [
+24.688,
+21.994,
+36.899,
+31.656
+]
+},
+{
+"id": "SLV",
+"iso2": "SV",
+"iso3": "SLV",
+"nombre": "El Salvador",
+"name": "El Salvador",
+"continente": "North America",
+"subregion": "Central America",
+"soberano": "SLV",
+"tipo": "Sovereign country",
+"poblacion": 6453553,
+"etiqueta": [
+-88.89,
+13.685
+],
+"bbox": [
+-90.115,
+13.159,
+-87.704,
+14.445
+]
+},
+{
+"id": "ARE",
+"iso2": "AE",
+"iso3": "ARE",
+"nombre": "Emiratos Árabes Unidos",
+"name": "United Arab Emirates",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "ARE",
+"tipo": "Sovereign country",
+"poblacion": 9770529,
+"etiqueta": [
+54.547,
+23.466
+],
+"bbox": [
+51.569,
+22.621,
+56.384,
+26.075
+]
+},
+{
+"id": "ERI",
+"iso2": "ER",
+"iso3": "ERI",
+"nombre": "Eritrea",
+"name": "Eritrea",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "ERI",
+"tipo": "Sovereign country",
+"poblacion": 6081196,
+"etiqueta": [
+38.286,
+15.787
+],
+"bbox": [
+36.424,
+12.36,
+43.124,
+18.005
+]
+},
+{
+"id": "SVK",
+"iso2": "SK",
+"iso3": "SVK",
+"nombre": "Eslovaquia",
+"name": "Slovakia",
+"continente": "Europe",
+"subregion": "Eastern Europe",
+"soberano": "SVK",
+"tipo": "Sovereign country",
+"poblacion": 5454073,
+"etiqueta": [
+19.05,
+48.734
+],
+"bbox": [
+16.844,
+47.75,
+22.54,
+49.602
+]
+},
+{
+"id": "SVN",
+"iso2": "SI",
+"iso3": "SVN",
+"nombre": "Eslovenia",
+"name": "Slovenia",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "SVN",
+"tipo": "Sovereign country",
+"poblacion": 2087946,
+"etiqueta": [
+14.915,
+46.061
+],
+"bbox": [
+13.365,
+45.424,
+16.515,
+46.864
+]
+},
+{
+"id": "ESP",
+"iso2": "ES",
+"iso3": "ESP",
+"nombre": "España",
+"name": "Spain",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "ESP",
+"tipo": "Sovereign country",
+"poblacion": 47076781,
+"etiqueta": [
+-3.465,
+40.091
+],
+"bbox": [
+-9.292,
+36.006,
+3.474,
+43.793
+]
+},
+{
+"id": "FSM",
+"iso2": "FM",
+"iso3": "FSM",
+"nombre": "Estados Federados de Micronesia",
+"name": "Federated States of Micronesia",
+"continente": "Oceania",
+"subregion": "Micronesia",
+"soberano": "FSM",
+"tipo": "Sovereign country",
+"poblacion": 113815,
+"etiqueta": [
+158.234,
+6.888
+],
+"bbox": [
+157.936,
+6.717,
+158.339,
+6.979
+]
+},
+{
+"id": "USA",
+"iso2": "US",
+"iso3": "USA",
+"nombre": "Estados Unidos",
+"name": "United States of America",
+"continente": "North America",
+"subregion": "Northern America",
+"soberano": "US1",
+"tipo": "Country",
+"poblacion": 328239523,
+"etiqueta": [
+-97.483,
+39.538
+],
+"bbox": [
+-124.735,
+25.121,
+-66.977,
+49.369
+]
+},
+{
+"id": "EST",
+"iso2": "EE",
+"iso3": "EST",
+"nombre": "Estonia",
+"name": "Estonia",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "EST",
+"tipo": "Sovereign country",
+"poblacion": 1326590,
+"etiqueta": [
+25.867,
+58.725
+],
+"bbox": [
+21.832,
+57.516,
+28.186,
+59.671
+]
+},
+{
+"id": "ETH",
+"iso2": "ET",
+"iso3": "ETH",
+"nombre": "Etiopía",
+"name": "Ethiopia",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "ETH",
+"tipo": "Sovereign country",
+"poblacion": 112078730,
+"etiqueta": [
+39.089,
+8.033
+],
+"bbox": [
+32.99,
+3.403,
+47.979,
+14.88
+]
+},
+{
+"id": "PHL",
+"iso2": "PH",
+"iso3": "PHL",
+"nombre": "Filipinas",
+"name": "Philippines",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "PHL",
+"tipo": "Sovereign country",
+"poblacion": 108116615,
+"etiqueta": [
+122.465,
+11.198
+],
+"bbox": [
+117.188,
+5.573,
+126.618,
+18.646
+]
+},
+{
+"id": "FIN",
+"iso2": "FI",
+"iso3": "FIN",
+"nombre": "Finlandia",
+"name": "Finland",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "FI1",
+"tipo": "Country",
+"poblacion": 5520314,
+"etiqueta": [
+27.276,
+63.252
+],
+"bbox": [
+20.623,
+59.811,
+31.57,
+70.075
+]
+},
+{
+"id": "FJI",
+"iso2": "FJ",
+"iso3": "FJI",
+"nombre": "Fiyi",
+"name": "Fiji",
+"continente": "Oceania",
+"subregion": "Melanesia",
+"soberano": "FJI",
+"tipo": "Sovereign country",
+"poblacion": 889953,
+"etiqueta": [
+177.975,
+-17.826
+],
+"bbox": [
+177.094,
+-19.192,
+180.0,
+-16.149
+]
+},
+{
+"id": "FRA",
+"iso2": "FR",
+"iso3": "FRA",
+"nombre": "Francia",
+"name": "France",
+"continente": "Europe",
+"subregion": "Western Europe",
+"soberano": "FR1",
+"tipo": "Country",
+"poblacion": 67059887,
+"etiqueta": [
+2.552,
+46.696
+],
+"bbox": [
+-4.785,
+41.366,
+9.56,
+51.088
+]
+},
+{
+"id": "GAB",
+"iso2": "GA",
+"iso3": "GAB",
+"nombre": "Gabón",
+"name": "Gabon",
+"continente": "Africa",
+"subregion": "Middle Africa",
+"soberano": "GAB",
+"tipo": "Sovereign country",
+"poblacion": 2172579,
+"etiqueta": [
+11.836,
+-0.438
+],
+"bbox": [
+8.696,
+-3.937,
+14.499,
+2.322
+]
+},
+{
+"id": "GMB",
+"iso2": "GM",
+"iso3": "GMB",
+"nombre": "Gambia",
+"name": "The Gambia",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "GMB",
+"tipo": "Sovereign country",
+"poblacion": 2347706,
+"etiqueta": [
+-14.998,
+13.642
+],
+"bbox": [
+-16.83,
+13.065,
+-13.819,
+13.82
+]
+},
+{
+"id": "GEO",
+"iso2": "GE",
+"iso3": "GEO",
+"nombre": "Georgia",
+"name": "Georgia",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "GEO",
+"tipo": "Sovereign country",
+"poblacion": 3720382,
+"etiqueta": [
+43.736,
+41.87
+],
+"bbox": [
+39.986,
+41.044,
+46.695,
+43.576
+]
+},
+{
+"id": "GHA",
+"iso2": "GH",
+"iso3": "GHA",
+"nombre": "Ghana",
+"name": "Ghana",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "GHA",
+"tipo": "Sovereign country",
+"poblacion": 30417856,
+"etiqueta": [
+-1.037,
+7.718
+],
+"bbox": [
+-3.263,
+4.737,
+1.188,
+11.163
+]
+},
+{
+"id": "GIB",
+"iso2": "GI",
+"iso3": "GIB",
+"nombre": "Gibraltar",
+"name": "Gibraltar",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "GB1",
+"tipo": "Disputed",
+"poblacion": 33701,
+"etiqueta": [
+-5.347,
+36.129
+],
+"bbox": [
+-5.358,
+36.111,
+-5.339,
+36.141
+]
+},
+{
+"id": "KAS",
+"iso2": null,
+"iso3": null,
+"nombre": "Glaciar de Siachen",
+"name": "Siachen Glacier",
+"continente": "Asia",
+"subregion": "Southern Asia",
+"soberano": "KAS",
+"tipo": "Indeterminate",
+"poblacion": 6000,
+"etiqueta": [
+77.13,
+35.341
+],
+"bbox": [
+76.777,
+35.11,
+77.8,
+35.648
+]
+},
+{
+"id": "GRD",
+"iso2": "GD",
+"iso3": "GRD",
+"nombre": "Granada",
+"name": "Grenada",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "GRD",
+"tipo": "Sovereign country",
+"poblacion": 112003,
+"etiqueta": [
+-61.68,
+12.113
+],
+"bbox": [
+-61.791,
+12.003,
+-61.422,
+12.53
+]
+},
+{
+"id": "GRC",
+"iso2": "GR",
+"iso3": "GRC",
+"nombre": "Grecia",
+"name": "Greece",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "GRC",
+"tipo": "Sovereign country",
+"poblacion": 10716322,
+"etiqueta": [
+21.726,
+39.493
+],
+"bbox": [
+19.626,
+34.932,
+28.24,
+41.75
+]
+},
+{
+"id": "GRL",
+"iso2": "GL",
+"iso3": "GRL",
+"nombre": "Groenlandia",
+"name": "Greenland",
+"continente": "North America",
+"subregion": "Northern America",
+"soberano": "DN1",
+"tipo": "Country",
+"poblacion": 56225,
+"etiqueta": [
+-39.335,
+74.319
+],
+"bbox": [
+-73.057,
+59.988,
+-11.377,
+83.634
+]
+},
+{
+"id": "GUM",
+"iso2": "GU",
+"iso3": "GUM",
+"nombre": "Guam",
+"name": "Guam",
+"continente": "Oceania",
+"subregion": "Micronesia",
+"soberano": "US1",
+"tipo": "Dependency",
+"poblacion": 167294,
+"etiqueta": [
+144.704,
+13.354
+],
+"bbox": [
+144.624,
+13.241,
+144.952,
+13.654
+]
+},
+{
+"id": "GTM",
+"iso2": "GT",
+"iso3": "GTM",
+"nombre": "Guatemala",
+"name": "Guatemala",
+"continente": "North America",
+"subregion": "Central America",
+"soberano": "GTM",
+"tipo": "Sovereign country",
+"poblacion": 16604026,
+"etiqueta": [
+-90.497,
+14.982
+],
+"bbox": [
+-92.246,
+13.731,
+-88.221,
+17.816
+]
+},
+{
+"id": "GGY",
+"iso2": "GG",
+"iso3": "GGY",
+"nombre": "Guernsey",
+"name": "Guernsey",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "GB1",
+"tipo": "Country",
+"poblacion": 62792,
+"etiqueta": [
+-2.562,
+49.464
+],
+"bbox": [
+-2.673,
+49.412,
+-2.17,
+49.731
+]
+},
+{
+"id": "GIN",
+"iso2": "GN",
+"iso3": "GIN",
+"nombre": "Guinea",
+"name": "Guinea",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "GIN",
+"tipo": "Sovereign country",
+"poblacion": 12771246,
+"etiqueta": [
+-10.016,
+10.619
+],
+"bbox": [
+-15.081,
+7.19,
+-7.662,
+12.673
+]
+},
+{
+"id": "GNQ",
+"iso2": "GQ",
+"iso3": "GNQ",
+"nombre": "Guinea Ecuatorial",
+"name": "Equatorial Guinea",
+"continente": "Africa",
+"subregion": "Middle Africa",
+"soberano": "GNQ",
+"tipo": "Sovereign country",
+"poblacion": 1355986,
+"etiqueta": [
+8.99,
+2.333
+],
+"bbox": [
+8.422,
+0.925,
+11.336,
+3.772
+]
+},
+{
+"id": "GNB",
+"iso2": "GW",
+"iso3": "GNB",
+"nombre": "Guinea-Bisáu",
+"name": "Guinea-Bissau",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "GNB",
+"tipo": "Sovereign country",
+"poblacion": 1920922,
+"etiqueta": [
+-14.524,
+12.164
+],
+"bbox": [
+-16.728,
+10.928,
+-13.661,
+12.679
+]
+},
+{
+"id": "GUY",
+"iso2": "GY",
+"iso3": "GUY",
+"nombre": "Guyana",
+"name": "Guyana",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "GUY",
+"tipo": "Sovereign country",
+"poblacion": 782766,
+"etiqueta": [
+-58.943,
+5.124
+],
+"bbox": [
+-61.397,
+1.186,
+-56.482,
+8.558
+]
+},
+{
+"id": "HTI",
+"iso2": "HT",
+"iso3": "HTI",
+"nombre": "Haití",
+"name": "Haiti",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "HTI",
+"tipo": "Sovereign country",
+"poblacion": 11263077,
+"etiqueta": [
+-72.224,
+19.264
+],
+"bbox": [
+-74.489,
+18.026,
+-71.639,
+20.09
+]
+},
+{
+"id": "HND",
+"iso2": "HN",
+"iso3": "HND",
+"nombre": "Honduras",
+"name": "Honduras",
+"continente": "North America",
+"subregion": "Central America",
+"soberano": "HND",
+"tipo": "Sovereign country",
+"poblacion": 9746117,
+"etiqueta": [
+-86.888,
+14.795
+],
+"bbox": [
+-89.364,
+12.98,
+-83.13,
+16.033
+]
+},
+{
+"id": "HKG",
+"iso2": "HK",
+"iso3": "HKG",
+"nombre": "Hong Kong",
+"name": "Hong Kong",
+"continente": "Asia",
+"subregion": "Eastern Asia",
+"soberano": "CH1",
+"tipo": "Country",
+"poblacion": 7507400,
+"etiqueta": [
+114.098,
+22.449
+],
+"bbox": [
+113.837,
+22.177,
+114.401,
+22.564
+]
+},
+{
+"id": "HUN",
+"iso2": "HU",
+"iso3": "HUN",
+"nombre": "Hungría",
+"name": "Hungary",
+"continente": "Europe",
+"subregion": "Eastern Europe",
+"soberano": "HUN",
+"tipo": "Sovereign country",
+"poblacion": 9769949,
+"etiqueta": [
+19.448,
+47.087
+],
+"bbox": [
+16.094,
+45.741,
+22.878,
+48.569
+]
+},
+{
+"id": "IND",
+"iso2": "IN",
+"iso3": "IND",
+"nombre": "India",
+"name": "India",
+"continente": "Asia",
+"subregion": "Southern Asia",
+"soberano": "IND",
+"tipo": "Sovereign country",
+"poblacion": 1366417754,
+"etiqueta": [
+79.358,
+22.687
+],
+"bbox": [
+68.143,
+8.076,
+97.362,
+35.495
+]
+},
+{
+"id": "IDN",
+"iso2": "ID",
+"iso3": "IDN",
+"nombre": "Indonesia",
+"name": "Indonesia",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "IDN",
+"tipo": "Sovereign country",
+"poblacion": 270625568,
+"etiqueta": [
+101.893,
+-0.954
+],
+"bbox": [
+95.197,
+-8.852,
+125.249,
+5.655
+]
+},
+{
+"id": "IRQ",
+"iso2": "IQ",
+"iso3": "IRQ",
+"nombre": "Irak",
+"name": "Iraq",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "IRQ",
+"tipo": "Sovereign country",
+"poblacion": 39309783,
+"etiqueta": [
+43.262,
+33.094
+],
+"bbox": [
+38.775,
+29.063,
+48.559,
+37.375
+]
+},
+{
+"id": "IRL",
+"iso2": "IE",
+"iso3": "IRL",
+"nombre": "Irlanda",
+"name": "Ireland",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "IRL",
+"tipo": "Sovereign country",
+"poblacion": 4941444,
+"etiqueta": [
+-7.799,
+53.079
+],
+"bbox": [
+-10.478,
+51.446,
+-5.994,
+55.386
+]
+},
+{
+"id": "IRN",
+"iso2": "IR",
+"iso3": "IRN",
+"nombre": "Irán",
+"name": "Iran",
+"continente": "Asia",
+"subregion": "Southern Asia",
+"soberano": "IRN",
+"tipo": "Sovereign country",
+"poblacion": 82913906,
+"etiqueta": [
+54.931,
+32.166
+],
+"bbox": [
+44.015,
+25.059,
+63.32,
+39.772
+]
+},
+{
+"id": "BRI",
+"iso2": "BR",
+"iso3": "BRA",
+"nombre": "Isla Brasilera",
+"name": "Brazilian Island",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "BRI",
+"tipo": "Indeterminate",
+"poblacion": 0,
+"etiqueta": [
+-57.623,
+-30.188
+],
+"bbox": [
+-57.642,
+-30.193,
+-57.603,
+-30.183
+]
+},
+{
+"id": "CLP",
+"iso2": "FR",
+"iso3": "FRA",
+"nombre": "Isla Clipperton",
+"name": "Clipperton Island",
+"continente": "Seven seas (open ocean)",
+"subregion": "Central America",
+"soberano": "FR1",
+"tipo": "Dependency",
+"poblacion": 0,
+"etiqueta": [
+-109.22,
+10.297
+],
+"bbox": [
+-109.234,
+10.282,
+-109.21,
+10.311
+]
+},
+{
+"id": "NFK",
+"iso2": "NF",
+"iso3": "NFK",
+"nombre": "Isla Norfolk",
+"name": "Norfolk Island",
+"continente": "Oceania",
+"subregion": "Australia and New Zealand",
+"soberano": "AU1",
+"tipo": "Dependency",
+"poblacion": 2169,
+"etiqueta": [
+167.955,
+-29.033
+],
+"bbox": [
+167.912,
+-29.08,
+167.996,
+-28.997
+]
+},
+{
+"id": "SHN",
+"iso2": "SH",
+"iso3": "SHN",
+"nombre": "Isla Santa Elena",
+"name": "Saint Helena",
+"continente": "Seven seas (open ocean)",
+"subregion": "Western Africa",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 4534,
+"etiqueta": [
+-5.713,
+-15.95
+],
+"bbox": [
+-5.79,
+-16.016,
+-5.65,
+-15.902
+]
+},
+{
+"id": "SER",
+"iso2": null,
+"iso3": null,
+"nombre": "Isla Serranilla",
+"name": "Serranilla Bank",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "SER",
+"tipo": "Indeterminate",
+"poblacion": 0,
+"etiqueta": [
+-78.638,
+15.864
+],
+"bbox": [
+-78.64,
+15.862,
+-78.637,
+15.867
+]
+},
+{
+"id": "PGA",
+"iso2": null,
+"iso3": null,
+"nombre": "Isla Wake",
+"name": "Wake Island",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "PGA",
+"tipo": "Indeterminate",
+"poblacion": 100,
+"etiqueta": [
+115.82,
+10.73
+],
+"bbox": [
+114.028,
+9.68,
+115.849,
+11.118
+]
+},
+{
+"id": "IMN",
+"iso2": "IM",
+"iso3": "IMN",
+"nombre": "Isla de Man",
+"name": "Isle of Man",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "GB1",
+"tipo": "Country",
+"poblacion": 84584,
+"etiqueta": [
+-4.53,
+54.221
+],
+"bbox": [
+-4.79,
+54.057,
+-4.312,
+54.419
+]
+},
+{
+"id": "ISL",
+"iso2": "IS",
+"iso3": "ISL",
+"nombre": "Islandia",
+"name": "Iceland",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "ISL",
+"tipo": "Sovereign country",
+"poblacion": 361313,
+"etiqueta": [
+-18.674,
+64.779
+],
+"bbox": [
+-24.54,
+63.397,
+-13.503,
+66.537
+]
+},
+{
+"id": "ATC",
+"iso2": "AU",
+"iso3": "AUS",
+"nombre": "Islas Ashmore y Cartier",
+"name": "Ashmore and Cartier Islands",
+"continente": "Oceania",
+"subregion": "Australia and New Zealand",
+"soberano": "AU1",
+"tipo": "Dependency",
+"poblacion": 0,
+"etiqueta": [
+123.586,
+-12.433
+],
+"bbox": [
+123.575,
+-12.439,
+123.598,
+-12.427
+]
+},
+{
+"id": "CYM",
+"iso2": "KY",
+"iso3": "CYM",
+"nombre": "Islas Caimán",
+"name": "Cayman Islands",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 64948,
+"etiqueta": [
+-81.241,
+19.32
+],
+"bbox": [
+-81.417,
+19.264,
+-79.727,
+19.758
+]
+},
+{
+"id": "COK",
+"iso2": "CK",
+"iso3": "COK",
+"nombre": "Islas Cook",
+"name": "Cook Islands",
+"continente": "Oceania",
+"subregion": "Polynesia",
+"soberano": "NZ1",
+"tipo": "Dependency",
+"poblacion": 17459,
+"etiqueta": [
+-159.786,
+-21.216
+],
+"bbox": [
+-159.846,
+-21.939,
+-157.313,
+-18.829
+]
+},
+{
+"id": "FRO",
+"iso2": "FO",
+"iso3": "FRO",
+"nombre": "Islas Feroe",
+"name": "Faroe Islands",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "DN1",
+"tipo": "Dependency",
+"poblacion": 48678,
+"etiqueta": [
+-7.058,
+62.186
+],
+"bbox": [
+-7.644,
+61.394,
+-6.276,
+62.399
+]
+},
+{
+"id": "SGS",
+"iso2": "GS",
+"iso3": "SGS",
+"nombre": "Islas Georgias del Sur y Sandwich del Sur",
+"name": "South Georgia and the South Sandwich Islands",
+"continente": "Seven seas (open ocean)",
+"subregion": "Seven seas (open ocean)",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 30,
+"etiqueta": [
+-31.063,
+-55.683
+],
+"bbox": [
+-38.032,
+-54.887,
+-35.784,
+-53.972
+]
+},
+{
+"id": "HMD",
+"iso2": "HM",
+"iso3": "HMD",
+"nombre": "Islas Heard y McDonald",
+"name": "Heard Island and McDonald Islands",
+"continente": "Seven seas (open ocean)",
+"subregion": "Seven seas (open ocean)",
+"soberano": "AU1",
+"tipo": "Dependency",
+"poblacion": 0,
+"etiqueta": [
+73.505,
+-53.103
+],
+"bbox": [
+73.236,
+-53.193,
+73.812,
+-52.962
+]
+},
+{
+"id": "FLK",
+"iso2": "FK",
+"iso3": "FLK",
+"nombre": "Islas Malvinas",
+"name": "Falkland Islands",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "GB1",
+"tipo": "Disputed",
+"poblacion": 3398,
+"etiqueta": [
+-58.739,
+-51.609
+],
+"bbox": [
+-61.318,
+-52.407,
+-57.734,
+-51.028
+]
+},
+{
+"id": "MNP",
+"iso2": "MP",
+"iso3": "MNP",
+"nombre": "Islas Marianas del Norte",
+"name": "Northern Mariana Islands",
+"continente": "Oceania",
+"subregion": "Micronesia",
+"soberano": "US1",
+"tipo": "Dependency",
+"poblacion": 57216,
+"etiqueta": [
+145.734,
+15.188
+],
+"bbox": [
+145.119,
+14.111,
+145.869,
+18.809
+]
+},
+{
+"id": "MHL",
+"iso2": "MH",
+"iso3": "MHL",
+"nombre": "Islas Marshall",
+"name": "Marshall Islands",
+"continente": "Oceania",
+"subregion": "Micronesia",
+"soberano": "MHL",
+"tipo": "Sovereign country",
+"poblacion": 58791,
+"etiqueta": [
+171.194,
+7.083
+],
+"bbox": [
+167.4,
+4.574,
+172.03,
+10.287
+]
+},
+{
+"id": "PCN",
+"iso2": "PN",
+"iso3": "PCN",
+"nombre": "Islas Pitcairn",
+"name": "Pitcairn Islands",
+"continente": "Oceania",
+"subregion": "Polynesia",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 54,
+"etiqueta": [
+-128.318,
+-24.365
+],
+"bbox": [
+-130.753,
+-25.077,
+-124.778,
+-23.924
+]
+},
+{
+"id": "SLB",
+"iso2": "SB",
+"iso3": "SLB",
+"nombre": "Islas Salomón",
+"name": "Solomon Islands",
+"continente": "Oceania",
+"subregion": "Melanesia",
+"soberano": "SLB",
+"tipo": "Sovereign country",
+"poblacion": 669823,
+"etiqueta": [
+159.17,
+-8.03
+],
+"bbox": [
+156.447,
+-11.846,
+162.393,
+-6.6
+]
+},
+{
+"id": "TCA",
+"iso2": "TC",
+"iso3": "TCA",
+"nombre": "Islas Turcas y Caicos",
+"name": "Turks and Caicos Islands",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 38191,
+"etiqueta": [
+-71.753,
+21.817
+],
+"bbox": [
+-72.481,
+21.29,
+-71.129,
+21.959
+]
+},
+{
+"id": "VGB",
+"iso2": "VG",
+"iso3": "VGB",
+"nombre": "Islas Vírgenes Británicas",
+"name": "British Virgin Islands",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 30030,
+"etiqueta": [
+-64.637,
+18.427
+],
+"bbox": [
+-64.774,
+18.335,
+-64.271,
+18.746
+]
+},
+{
+"id": "VIR",
+"iso2": "VI",
+"iso3": "VIR",
+"nombre": "Islas Vírgenes de los Estados Unidos",
+"name": "United States Virgin Islands",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "US1",
+"tipo": "Dependency",
+"poblacion": 106631,
+"etiqueta": [
+-64.779,
+17.747
+],
+"bbox": [
+-65.041,
+17.683,
+-64.559,
+18.387
+]
+},
+{
+"id": "UMI",
+"iso2": "UM",
+"iso3": "UMI",
+"nombre": "Islas ultramarinas de Estados Unidos",
+"name": "United States Minor Outlying Islands",
+"continente": "North America",
+"subregion": "Seven seas (open ocean)",
+"soberano": "US1",
+"tipo": "Dependency",
+"poblacion": 300,
+"etiqueta": [
+166.645,
+19.286
+],
+"bbox": [
+-162.4,
+5.869,
+-162.058,
+6.445
+]
+},
+{
+"id": "ISR",
+"iso2": "IL",
+"iso3": "ISR",
+"nombre": "Israel",
+"name": "Israel",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "IS1",
+"tipo": "Disputed",
+"poblacion": 9053300,
+"etiqueta": [
+34.848,
+30.911
+],
+"bbox": [
+34.248,
+29.49,
+35.888,
+33.407
+]
+},
+{
+"id": "ITA",
+"iso2": "IT",
+"iso3": "ITA",
+"nombre": "Italia",
+"name": "Italy",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "ITA",
+"tipo": "Sovereign country",
+"poblacion": 60297396,
+"etiqueta": [
+11.077,
+44.732
+],
+"bbox": [
+6.603,
+36.655,
+18.517,
+47.085
+]
+},
+{
+"id": "JAM",
+"iso2": "JM",
+"iso3": "JAM",
+"nombre": "Jamaica",
+"name": "Jamaica",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "JAM",
+"tipo": "Sovereign country",
+"poblacion": 2948279,
+"etiqueta": [
+-77.319,
+18.137
+],
+"bbox": [
+-78.375,
+17.703,
+-76.188,
+18.525
+]
+},
+{
+"id": "JPN",
+"iso2": "JP",
+"iso3": "JPN",
+"nombre": "Japón",
+"name": "Japan",
+"continente": "Asia",
+"subregion": "Eastern Asia",
+"soberano": "JPN",
+"tipo": "Sovereign country",
+"poblacion": 126264931,
+"etiqueta": [
+138.442,
+36.143
+],
+"bbox": [
+129.552,
+30.226,
+145.825,
+45.52
+]
+},
+{
+"id": "JEY",
+"iso2": "JE",
+"iso3": "JEY",
+"nombre": "Jersey",
+"name": "Jersey",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "GB1",
+"tipo": "Country",
+"poblacion": 107800,
+"etiqueta": [
+-2.09,
+49.221
+],
+"bbox": [
+-2.242,
+49.171,
+-2.008,
+49.267
+]
+},
+{
+"id": "JOR",
+"iso2": "JO",
+"iso3": "JOR",
+"nombre": "Jordania",
+"name": "Jordan",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "JOR",
+"tipo": "Sovereign country",
+"poblacion": 10101694,
+"etiqueta": [
+36.376,
+30.805
+],
+"bbox": [
+34.949,
+29.19,
+39.292,
+33.372
+]
+},
+{
+"id": "KAZ",
+"iso2": "KZ",
+"iso3": "KAZ",
+"nombre": "Kazajistán",
+"name": "Kazakhstan",
+"continente": "Asia",
+"subregion": "Central Asia",
+"soberano": "KA1",
+"tipo": "Sovereignty",
+"poblacion": 18513930,
+"etiqueta": [
+68.686,
+49.054
+],
+"bbox": [
+46.478,
+40.585,
+87.324,
+55.435
+]
+},
+{
+"id": "KEN",
+"iso2": "KE",
+"iso3": "KEN",
+"nombre": "Kenia",
+"name": "Kenya",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "KEN",
+"tipo": "Sovereign country",
+"poblacion": 52573973,
+"etiqueta": [
+37.908,
+0.549
+],
+"bbox": [
+33.89,
+-4.678,
+41.885,
+5.03
+]
+},
+{
+"id": "KGZ",
+"iso2": "KG",
+"iso3": "KGZ",
+"nombre": "Kirguistán",
+"name": "Kyrgyzstan",
+"continente": "Asia",
+"subregion": "Central Asia",
+"soberano": "KGZ",
+"tipo": "Sovereign country",
+"poblacion": 6456900,
+"etiqueta": [
+74.533,
+41.669
+],
+"bbox": [
+69.226,
+39.189,
+80.258,
+43.262
+]
+},
+{
+"id": "KIR",
+"iso2": "KI",
+"iso3": "KIR",
+"nombre": "Kiribati",
+"name": "Kiribati",
+"continente": "Oceania",
+"subregion": "Micronesia",
+"soberano": "KIR",
+"tipo": "Sovereign country",
+"poblacion": 117606,
+"etiqueta": [
+-157.385,
+1.82
+],
+"bbox": [
+-160.417,
+1.709,
+-157.175,
+4.723
+]
+},
+{
+"id": "KOS",
+"iso2": "XK",
+"iso3": null,
+"nombre": "Kosovo",
+"name": "Kosovo",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "KOS",
+"tipo": "Disputed",
+"poblacion": 1794248,
+"etiqueta": [
+20.861,
+42.594
+],
+"bbox": [
+20.025,
+41.844,
+21.773,
+43.263
+]
+},
+{
+"id": "KWT",
+"iso2": "KW",
+"iso3": "KWT",
+"nombre": "Kuwait",
+"name": "Kuwait",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "KWT",
+"tipo": "Sovereign country",
+"poblacion": 4207083,
+"etiqueta": [
+47.314,
+29.414
+],
+"bbox": [
+46.532,
+28.534,
+48.433,
+30.098
+]
+},
+{
+"id": "LAO",
+"iso2": "LA",
+"iso3": "LAO",
+"nombre": "Laos",
+"name": "Laos",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "LAO",
+"tipo": "Sovereign country",
+"poblacion": 7169455,
+"etiqueta": [
+102.534,
+19.432
+],
+"bbox": [
+100.097,
+13.915,
+107.664,
+22.496
+]
+},
+{
+"id": "LSO",
+"iso2": "LS",
+"iso3": "LSO",
+"nombre": "Lesoto",
+"name": "Lesotho",
+"continente": "Africa",
+"subregion": "Southern Africa",
+"soberano": "LSO",
+"tipo": "Sovereign country",
+"poblacion": 2125268,
+"etiqueta": [
+28.247,
+-29.48
+],
+"bbox": [
+27.002,
+-30.659,
+29.436,
+-28.571
+]
+},
+{
+"id": "LVA",
+"iso2": "LV",
+"iso3": "LVA",
+"nombre": "Letonia",
+"name": "Latvia",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "LVA",
+"tipo": "Sovereign country",
+"poblacion": 1912789,
+"etiqueta": [
+25.459,
+57.067
+],
+"bbox": [
+20.969,
+55.667,
+28.217,
+58.075
+]
+},
+{
+"id": "LBR",
+"iso2": "LR",
+"iso3": "LBR",
+"nombre": "Liberia",
+"name": "Liberia",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "LBR",
+"tipo": "Sovereign country",
+"poblacion": 4937374,
+"etiqueta": [
+-9.46,
+6.447
+],
+"bbox": [
+-11.476,
+4.347,
+-7.384,
+8.565
+]
+},
+{
+"id": "LBY",
+"iso2": "LY",
+"iso3": "LBY",
+"nombre": "Libia",
+"name": "Libya",
+"continente": "Africa",
+"subregion": "Northern Africa",
+"soberano": "LBY",
+"tipo": "Sovereign country",
+"poblacion": 6777452,
+"etiqueta": [
+18.011,
+26.639
+],
+"bbox": [
+9.287,
+19.496,
+25.156,
+33.181
+]
+},
+{
+"id": "LIE",
+"iso2": "LI",
+"iso3": "LIE",
+"nombre": "Liechtenstein",
+"name": "Liechtenstein",
+"continente": "Europe",
+"subregion": "Western Europe",
+"soberano": "LIE",
+"tipo": "Sovereign country",
+"poblacion": 38019,
+"etiqueta": [
+9.559,
+47.111
+],
+"bbox": [
+9.476,
+47.052,
+9.616,
+47.263
+]
+},
+{
+"id": "LTU",
+"iso2": "LT",
+"iso3": "LTU",
+"nombre": "Lituania",
+"name": "Lithuania",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "LTU",
+"tipo": "Sovereign country",
+"poblacion": 2786844,
+"etiqueta": [
+24.09,
+55.104
+],
+"bbox": [
+20.925,
+53.887,
+26.801,
+56.443
+]
+},
+{
+"id": "LUX",
+"iso2": "LU",
+"iso3": "LUX",
+"nombre": "Luxemburgo",
+"name": "Luxembourg",
+"continente": "Europe",
+"subregion": "Western Europe",
+"soberano": "LUX",
+"tipo": "Sovereign country",
+"poblacion": 619896,
+"etiqueta": [
+6.078,
+49.734
+],
+"bbox": [
+5.715,
+49.441,
+6.503,
+50.175
+]
+},
+{
+"id": "LBN",
+"iso2": "LB",
+"iso3": "LBN",
+"nombre": "Líbano",
+"name": "Lebanon",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "LBN",
+"tipo": "Sovereign country",
+"poblacion": 6855713,
+"etiqueta": [
+35.993,
+34.133
+],
+"bbox": [
+35.1,
+33.056,
+36.604,
+34.688
+]
+},
+{
+"id": "CNM",
+"iso2": null,
+"iso3": null,
+"nombre": "Línea Verde",
+"name": "United Nations Buffer Zone in Cyprus",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "CNM",
+"tipo": "Indeterminate",
+"poblacion": 10000,
+"etiqueta": [
+33.288,
+35.141
+],
+"bbox": [
+32.585,
+34.978,
+34.022,
+35.199
+]
+},
+{
+"id": "MAC",
+"iso2": "MO",
+"iso3": "MAC",
+"nombre": "Macao",
+"name": "Macau",
+"continente": "Asia",
+"subregion": "Eastern Asia",
+"soberano": "CH1",
+"tipo": "Country",
+"poblacion": 640445,
+"etiqueta": [
+113.556,
+22.13
+],
+"bbox": [
+113.52,
+22.105,
+113.587,
+22.221
+]
+},
+{
+"id": "MKD",
+"iso2": "MK",
+"iso3": "MKD",
+"nombre": "Macedonia del Norte",
+"name": "North Macedonia",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "MKD",
+"tipo": "Sovereign country",
+"poblacion": 2083459,
+"etiqueta": [
+21.556,
+41.558
+],
+"bbox": [
+20.444,
+40.849,
+23.01,
+42.37
+]
+},
+{
+"id": "MDG",
+"iso2": "MG",
+"iso3": "MDG",
+"nombre": "Madagascar",
+"name": "Madagascar",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "MDG",
+"tipo": "Sovereign country",
+"poblacion": 26969307,
+"etiqueta": [
+46.704,
+-18.628
+],
+"bbox": [
+43.223,
+-25.599,
+50.504,
+-11.944
+]
+},
+{
+"id": "MYS",
+"iso2": "MY",
+"iso3": "MYS",
+"nombre": "Malasia",
+"name": "Malaysia",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "MYS",
+"tipo": "Sovereign country",
+"poblacion": 31949777,
+"etiqueta": [
+113.837,
+2.529
+],
+"bbox": [
+109.528,
+0.851,
+119.278,
+7.356
+]
+},
+{
+"id": "MWI",
+"iso2": "MW",
+"iso3": "MWI",
+"nombre": "Malaui",
+"name": "Malawi",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "MWI",
+"tipo": "Sovereign country",
+"poblacion": 18628747,
+"etiqueta": [
+33.608,
+-13.387
+],
+"bbox": [
+32.663,
+-17.135,
+35.904,
+-9.381
+]
+},
+{
+"id": "MDV",
+"iso2": "MV",
+"iso3": "MDV",
+"nombre": "Maldivas",
+"name": "Maldives",
+"continente": "Seven seas (open ocean)",
+"subregion": "Southern Asia",
+"soberano": "MDV",
+"tipo": "Sovereign country",
+"poblacion": 530953,
+"etiqueta": [
+73.508,
+4.174
+],
+"bbox": [
+72.685,
+0.213,
+73.753,
+7.093
+]
+},
+{
+"id": "MLT",
+"iso2": "MT",
+"iso3": "MLT",
+"nombre": "Malta",
+"name": "Malta",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "MLT",
+"tipo": "Sovereign country",
+"poblacion": 502653,
+"etiqueta": [
+14.433,
+35.893
+],
+"bbox": [
+14.184,
+35.801,
+14.567,
+36.076
+]
+},
+{
+"id": "MLI",
+"iso2": "ML",
+"iso3": "MLI",
+"nombre": "Malí",
+"name": "Mali",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "MLI",
+"tipo": "Sovereign country",
+"poblacion": 19658031,
+"etiqueta": [
+-2.038,
+18.693
+],
+"bbox": [
+-12.264,
+10.14,
+4.236,
+24.995
+]
+},
+{
+"id": "MAR",
+"iso2": "MA",
+"iso3": "MAR",
+"nombre": "Marruecos",
+"name": "Morocco",
+"continente": "Africa",
+"subregion": "Northern Africa",
+"soberano": "MAR",
+"tipo": "Sovereign country",
+"poblacion": 36471769,
+"etiqueta": [
+-7.187,
+31.651
+],
+"bbox": [
+-17.014,
+21.42,
+-1.032,
+35.927
+]
+},
+{
+"id": "MUS",
+"iso2": "MU",
+"iso3": "MUS",
+"nombre": "Mauricio",
+"name": "Mauritius",
+"continente": "Seven seas (open ocean)",
+"subregion": "Eastern Africa",
+"soberano": "MUS",
+"tipo": "Sovereign country",
+"poblacion": 1265711,
+"etiqueta": [
+57.566,
+-20.3
+],
+"bbox": [
+57.303,
+-20.517,
+57.796,
+-19.979
+]
+},
+{
+"id": "MRT",
+"iso2": "MR",
+"iso3": "MRT",
+"nombre": "Mauritania",
+"name": "Mauritania",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "MRT",
+"tipo": "Sovereign country",
+"poblacion": 4525696,
+"etiqueta": [
+-9.74,
+19.587
+],
+"bbox": [
+-17.081,
+14.734,
+-4.822,
+27.285
+]
+},
+{
+"id": "MDA",
+"iso2": "MD",
+"iso3": "MDA",
+"nombre": "Moldavia",
+"name": "Moldova",
+"continente": "Europe",
+"subregion": "Eastern Europe",
+"soberano": "MDA",
+"tipo": "Sovereign country",
+"poblacion": 2657637,
+"etiqueta": [
+28.488,
+47.435
+],
+"bbox": [
+26.618,
+45.462,
+30.132,
+48.486
+]
+},
+{
+"id": "MNG",
+"iso2": "MN",
+"iso3": "MNG",
+"nombre": "Mongolia",
+"name": "Mongolia",
+"continente": "Asia",
+"subregion": "Eastern Asia",
+"soberano": "MNG",
+"tipo": "Sovereign country",
+"poblacion": 3225167,
+"etiqueta": [
+104.15,
+45.997
+],
+"bbox": [
+87.736,
+41.586,
+119.907,
+52.13
+]
+},
+{
+"id": "MNE",
+"iso2": "ME",
+"iso3": "MNE",
+"nombre": "Montenegro",
+"name": "Montenegro",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "MNE",
+"tipo": "Sovereign country",
+"poblacion": 622137,
+"etiqueta": [
+19.144,
+42.803
+],
+"bbox": [
+18.434,
+41.852,
+20.355,
+43.548
+]
+},
+{
+"id": "MSR",
+"iso2": "MS",
+"iso3": "MSR",
+"nombre": "Montserrat",
+"name": "Montserrat",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "GB1",
+"tipo": "Dependency",
+"poblacion": 4649,
+"etiqueta": [
+-62.188,
+16.737
+],
+"bbox": [
+-62.23,
+16.675,
+-62.141,
+16.819
+]
+},
+{
+"id": "MOZ",
+"iso2": "MZ",
+"iso3": "MOZ",
+"nombre": "Mozambique",
+"name": "Mozambique",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "MOZ",
+"tipo": "Sovereign country",
+"poblacion": 30366036,
+"etiqueta": [
+37.838,
+-13.943
+],
+"bbox": [
+30.214,
+-26.86,
+40.848,
+-10.469
+]
+},
+{
+"id": "MEX",
+"iso2": "MX",
+"iso3": "MEX",
+"nombre": "México",
+"name": "Mexico",
+"continente": "North America",
+"subregion": "Central America",
+"soberano": "MEX",
+"tipo": "Sovereign country",
+"poblacion": 127575529,
+"etiqueta": [
+-102.289,
+23.92
+],
+"bbox": [
+-117.125,
+14.546,
+-86.742,
+32.713
+]
+},
+{
+"id": "MCO",
+"iso2": "MC",
+"iso3": "MCO",
+"nombre": "Mónaco",
+"name": "Monaco",
+"continente": "Europe",
+"subregion": "Western Europe",
+"soberano": "MCO",
+"tipo": "Sovereign country",
+"poblacion": 38964,
+"etiqueta": [
+7.398,
+43.74
+],
+"bbox": [
+7.366,
+43.718,
+7.437,
+43.764
+]
+},
+{
+"id": "NAM",
+"iso2": "NA",
+"iso3": "NAM",
+"nombre": "Namibia",
+"name": "Namibia",
+"continente": "Africa",
+"subregion": "Southern Africa",
+"soberano": "NAM",
+"tipo": "Sovereign country",
+"poblacion": 2494530,
+"etiqueta": [
+17.108,
+-20.575
+],
+"bbox": [
+11.718,
+-28.959,
+25.26,
+-16.951
+]
+},
+{
+"id": "NRU",
+"iso2": "NR",
+"iso3": "NRU",
+"nombre": "Nauru",
+"name": "Nauru",
+"continente": "Oceania",
+"subregion": "Micronesia",
+"soberano": "NRU",
+"tipo": "Sovereign country",
+"poblacion": 12581,
+"etiqueta": [
+166.933,
+-0.52
+],
+"bbox": [
+166.907,
+-0.552,
+166.958,
+-0.49
+]
+},
+{
+"id": "NPL",
+"iso2": "NP",
+"iso3": "NPL",
+"nombre": "Nepal",
+"name": "Nepal",
+"continente": "Asia",
+"subregion": "Southern Asia",
+"soberano": "NPL",
+"tipo": "Sovereign country",
+"poblacion": 28608710,
+"etiqueta": [
+83.64,
+28.298
+],
+"bbox": [
+80.03,
+26.344,
+88.169,
+30.417
+]
+},
+{
+"id": "NIC",
+"iso2": "NI",
+"iso3": "NIC",
+"nombre": "Nicaragua",
+"name": "Nicaragua",
+"continente": "North America",
+"subregion": "Central America",
+"soberano": "NIC",
+"tipo": "Sovereign country",
+"poblacion": 6545502,
+"etiqueta": [
+-85.069,
+12.671
+],
+"bbox": [
+-87.686,
+10.713,
+-83.13,
+15.031
+]
+},
+{
+"id": "NGA",
+"iso2": "NG",
+"iso3": "NGA",
+"nombre": "Nigeria",
+"name": "Nigeria",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "NGA",
+"tipo": "Sovereign country",
+"poblacion": 200963599,
+"etiqueta": [
+7.503,
+9.44
+],
+"bbox": [
+2.671,
+4.272,
+14.67,
+13.88
+]
+},
+{
+"id": "NIU",
+"iso2": "NU",
+"iso3": "NIU",
+"nombre": "Niue",
+"name": "Niue",
+"continente": "Oceania",
+"subregion": "Polynesia",
+"soberano": "NZ1",
+"tipo": "Dependency",
+"poblacion": 1620,
+"etiqueta": [
+-169.863,
+-19.046
+],
+"bbox": [
+-169.95,
+-19.143,
+-169.783,
+-18.964
+]
+},
+{
+"id": "NOR",
+"iso2": "NO",
+"iso3": "NOR",
+"nombre": "Noruega",
+"name": "Norway",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "NOR",
+"tipo": "Sovereign country",
+"poblacion": 5347896,
+"etiqueta": [
+9.68,
+61.357
+],
+"bbox": [
+4.927,
+57.993,
+31.077,
+71.127
+]
+},
+{
+"id": "NCL",
+"iso2": "NC",
+"iso3": "NCL",
+"nombre": "Nueva Caledonia",
+"name": "New Caledonia",
+"continente": "Oceania",
+"subregion": "Melanesia",
+"soberano": "FR1",
+"tipo": "Dependency",
+"poblacion": 287800,
+"etiqueta": [
+165.084,
+-21.065
+],
+"bbox": [
+163.616,
+-22.671,
+168.144,
+-19.624
+]
+},
+{
+"id": "NZL",
+"iso2": "NZ",
+"iso3": "NZL",
+"nombre": "Nueva Zelanda",
+"name": "New Zealand",
+"continente": "Oceania",
+"subregion": "Australia and New Zealand",
+"soberano": "NZ1",
+"tipo": "Country",
+"poblacion": 4917000,
+"etiqueta": [
+172.787,
+-39.759
+],
+"bbox": [
+166.466,
+-47.278,
+178.566,
+-34.398
+]
+},
+{
+"id": "NER",
+"iso2": "NE",
+"iso3": "NER",
+"nombre": "Níger",
+"name": "Niger",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "NER",
+"tipo": "Sovereign country",
+"poblacion": 23310715,
+"etiqueta": [
+9.504,
+17.446
+],
+"bbox": [
+0.153,
+11.696,
+15.97,
+23.517
+]
+},
+{
+"id": "OMN",
+"iso2": "OM",
+"iso3": "OMN",
+"nombre": "Omán",
+"name": "Oman",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "OMN",
+"tipo": "Sovereign country",
+"poblacion": 4974986,
+"etiqueta": [
+57.337,
+22.12
+],
+"bbox": [
+51.979,
+16.642,
+59.845,
+26.386
+]
+},
+{
+"id": "PAK",
+"iso2": "PK",
+"iso3": "PAK",
+"nombre": "Pakistán",
+"name": "Pakistan",
+"continente": "Asia",
+"subregion": "Southern Asia",
+"soberano": "PAK",
+"tipo": "Sovereign country",
+"poblacion": 216565318,
+"etiqueta": [
+68.546,
+29.328
+],
+"bbox": [
+60.844,
+23.695,
+77.049,
+37.054
+]
+},
+{
+"id": "PLW",
+"iso2": "PW",
+"iso3": "PLW",
+"nombre": "Palaos",
+"name": "Palau",
+"continente": "Oceania",
+"subregion": "Micronesia",
+"soberano": "PLW",
+"tipo": "Sovereign country",
+"poblacion": 18008,
+"etiqueta": [
+134.58,
+7.518
+],
+"bbox": [
+132.214,
+5.292,
+134.727,
+8.097
+]
+},
+{
+"id": "PSX",
+"iso2": "PS",
+"iso3": "PSE",
+"nombre": "Palestina",
+"name": "Palestine",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "IS1",
+"tipo": "Indeterminate",
+"poblacion": 4685306,
+"etiqueta": [
+35.291,
+32.047
+],
+"bbox": [
+34.2,
+31.211,
+35.573,
+32.543
+]
+},
+{
+"id": "PAN",
+"iso2": "PA",
+"iso3": "PAN",
+"nombre": "Panamá",
+"name": "Panama",
+"continente": "North America",
+"subregion": "Central America",
+"soberano": "PAN",
+"tipo": "Sovereign country",
+"poblacion": 4246439,
+"etiqueta": [
+-80.352,
+8.722
+],
+"bbox": [
+-83.053,
+7.206,
+-77.163,
+9.629
+]
+},
+{
+"id": "PNG",
+"iso2": "PG",
+"iso3": "PNG",
+"nombre": "Papúa Nueva Guinea",
+"name": "Papua New Guinea",
+"continente": "Oceania",
+"subregion": "Melanesia",
+"soberano": "PNG",
+"tipo": "Sovereign country",
+"poblacion": 8776109,
+"etiqueta": [
+143.91,
+-5.695
+],
+"bbox": [
+140.849,
+-10.701,
+153.012,
+-1.947
+]
+},
+{
+"id": "PRY",
+"iso2": "PY",
+"iso3": "PRY",
+"nombre": "Paraguay",
+"name": "Paraguay",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "PRY",
+"tipo": "Sovereign country",
+"poblacion": 7044636,
+"etiqueta": [
+-60.146,
+-21.675
+],
+"bbox": [
+-62.65,
+-27.587,
+-54.245,
+-19.287
+]
+},
+{
+"id": "NLD",
+"iso2": "NL",
+"iso3": "NLD",
+"nombre": "Países Bajos",
+"name": "Netherlands",
+"continente": "Europe",
+"subregion": "Western Europe",
+"soberano": "NL1",
+"tipo": "Country",
+"poblacion": 17332850,
+"etiqueta": [
+5.611,
+52.422
+],
+"bbox": [
+3.349,
+50.748,
+7.199,
+53.461
+]
+},
+{
+"id": "PER",
+"iso2": "PE",
+"iso3": "PER",
+"nombre": "Perú",
+"name": "Peru",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "PER",
+"tipo": "Sovereign country",
+"poblacion": 32510453,
+"etiqueta": [
+-72.9,
+-12.977
+],
+"bbox": [
+-81.338,
+-18.338,
+-68.684,
+-0.029
+]
+},
+{
+"id": "PYF",
+"iso2": "PF",
+"iso3": "PYF",
+"nombre": "Polinesia Francesa",
+"name": "French Polynesia",
+"continente": "Oceania",
+"subregion": "Polynesia",
+"soberano": "FR1",
+"tipo": "Dependency",
+"poblacion": 279287,
+"etiqueta": [
+-149.462,
+-17.628
+],
+"bbox": [
+-151.784,
+-17.869,
+-145.38,
+-14.854
+]
+},
+{
+"id": "POL",
+"iso2": "PL",
+"iso3": "POL",
+"nombre": "Polonia",
+"name": "Poland",
+"continente": "Europe",
+"subregion": "Eastern Europe",
+"soberano": "POL",
+"tipo": "Sovereign country",
+"poblacion": 37970874,
+"etiqueta": [
+19.49,
+51.99
+],
+"bbox": [
+14.124,
+48.994,
+24.143,
+54.838
+]
+},
+{
+"id": "PRT",
+"iso2": "PT",
+"iso3": "PRT",
+"nombre": "Portugal",
+"name": "Portugal",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "PRT",
+"tipo": "Sovereign country",
+"poblacion": 10269417,
+"etiqueta": [
+-8.272,
+39.607
+],
+"bbox": [
+-9.497,
+36.987,
+-6.206,
+42.154
+]
+},
+{
+"id": "PRI",
+"iso2": "PR",
+"iso3": "PRI",
+"nombre": "Puerto Rico",
+"name": "Puerto Rico",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "US1",
+"tipo": "Dependency",
+"poblacion": 3193694,
+"etiqueta": [
+-66.481,
+18.235
+],
+"bbox": [
+-67.938,
+17.923,
+-65.245,
+18.523
+]
+},
+{
+"id": "GBR",
+"iso2": "GB",
+"iso3": "GBR",
+"nombre": "Reino Unido",
+"name": "United Kingdom",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "GB1",
+"tipo": "Country",
+"poblacion": 66834405,
+"etiqueta": [
+-2.116,
+54.403
+],
+"bbox": [
+-8.174,
+49.959,
+1.771,
+60.643
+]
+},
+{
+"id": "CAF",
+"iso2": "CF",
+"iso3": "CAF",
+"nombre": "República Centroafricana",
+"name": "Central African Republic",
+"continente": "Africa",
+"subregion": "Middle Africa",
+"soberano": "CAF",
+"tipo": "Sovereign country",
+"poblacion": 4745185,
+"etiqueta": [
+20.907,
+6.99
+],
+"bbox": [
+14.387,
+2.236,
+27.441,
+11.001
+]
+},
+{
+"id": "COD",
+"iso2": "CD",
+"iso3": "COD",
+"nombre": "República Democrática del Congo",
+"name": "Democratic Republic of the Congo",
+"continente": "Africa",
+"subregion": "Middle Africa",
+"soberano": "COD",
+"tipo": "Sovereign country",
+"poblacion": 86790567,
+"etiqueta": [
+23.459,
+-1.858
+],
+"bbox": [
+12.211,
+-13.458,
+31.28,
+5.375
+]
+},
+{
+"id": "DOM",
+"iso2": "DO",
+"iso3": "DOM",
+"nombre": "República Dominicana",
+"name": "Dominican Republic",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "DOM",
+"tipo": "Sovereign country",
+"poblacion": 10738958,
+"etiqueta": [
+-70.654,
+19.104
+],
+"bbox": [
+-72.01,
+17.605,
+-68.329,
+19.938
+]
+},
+{
+"id": "CYN",
+"iso2": null,
+"iso3": null,
+"nombre": "República Turca del Norte de Chipre",
+"name": "Turkish Republic of Northern Cyprus",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "CYN",
+"tipo": "Sovereign country",
+"poblacion": 326000,
+"etiqueta": [
+33.692,
+35.216
+],
+"bbox": [
+32.711,
+35.003,
+34.593,
+35.692
+]
+},
+{
+"id": "TWN",
+"iso2": "TW",
+"iso3": "TWN",
+"nombre": "República de China",
+"name": "Taiwan",
+"continente": "Asia",
+"subregion": "Eastern Asia",
+"soberano": "TWN",
+"tipo": "Sovereign country",
+"poblacion": 23568378,
+"etiqueta": [
+120.868,
+23.652
+],
+"bbox": [
+118.28,
+21.905,
+122.005,
+25.287
+]
+},
+{
+"id": "COG",
+"iso2": "CG",
+"iso3": "COG",
+"nombre": "República del Congo",
+"name": "Republic of the Congo",
+"continente": "Africa",
+"subregion": "Middle Africa",
+"soberano": "COG",
+"tipo": "Sovereign country",
+"poblacion": 5380508,
+"etiqueta": [
+15.9,
+0.142
+],
+"bbox": [
+11.114,
+-5.02,
+18.642,
+3.708
+]
+},
+{
+"id": "RWA",
+"iso2": "RW",
+"iso3": "RWA",
+"nombre": "Ruanda",
+"name": "Rwanda",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "RWA",
+"tipo": "Sovereign country",
+"poblacion": 12626950,
+"etiqueta": [
+30.104,
+-1.897
+],
+"bbox": [
+28.857,
+-2.827,
+30.888,
+-1.059
+]
+},
+{
+"id": "ROU",
+"iso2": "RO",
+"iso3": "ROU",
+"nombre": "Rumania",
+"name": "Romania",
+"continente": "Europe",
+"subregion": "Eastern Europe",
+"soberano": "ROU",
+"tipo": "Sovereign country",
+"poblacion": 19356544,
+"etiqueta": [
+24.973,
+45.733
+],
+"bbox": [
+20.243,
+43.65,
+29.7,
+48.275
+]
+},
+{
+"id": "RUS",
+"iso2": "RU",
+"iso3": "RUS",
+"nombre": "Rusia",
+"name": "Russia",
+"continente": "Europe",
+"subregion": "Eastern Europe",
+"soberano": "RUS",
+"tipo": "Sovereign country",
+"poblacion": 144373535,
+"etiqueta": [
+44.686,
+58.249
+],
+"bbox": [
+27.328,
+41.193,
+180.0,
+80.175
+]
+},
+{
+"id": "SAH",
+"iso2": "EH",
+"iso3": "ESH",
+"nombre": "Sahara Occidental",
+"name": "Western Sahara",
+"continente": "Africa",
+"subregion": "Northern Africa",
+"soberano": "SAH",
+"tipo": "Indeterminate",
+"poblacion": 603253,
+"etiqueta": [
+-12.63,
+23.968
+],
+"bbox": [
+-17.105,
+20.767,
+-8.681,
+27.661
+]
+},
+{
+"id": "WSM",
+"iso2": "WS",
+"iso3": "WSM",
+"nombre": "Samoa",
+"name": "Samoa",
+"continente": "Oceania",
+"subregion": "Polynesia",
+"soberano": "WSM",
+"tipo": "Sovereign country",
+"poblacion": 197097,
+"etiqueta": [
+-172.438,
+-13.639
+],
+"bbox": [
+-172.783,
+-14.053,
+-171.438,
+-13.463
+]
+},
+{
+"id": "ASM",
+"iso2": "AS",
+"iso3": "ASM",
+"nombre": "Samoa Estadounidense",
+"name": "American Samoa",
+"continente": "Oceania",
+"subregion": "Polynesia",
+"soberano": "US1",
+"tipo": "Dependency",
+"poblacion": 55312,
+"etiqueta": [
+-170.747,
+-14.327
+],
+"bbox": [
+-171.087,
+-14.533,
+-168.16,
+-11.051
+]
+},
+{
+"id": "BLM",
+"iso2": "BL",
+"iso3": "BLM",
+"nombre": "San Bartolomé",
+"name": "Saint Barthélemy",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "FR1",
+"tipo": "Dependency",
+"poblacion": 9961,
+"etiqueta": [
+-62.833,
+17.902
+],
+"bbox": [
+-62.867,
+17.882,
+-62.792,
+17.929
+]
+},
+{
+"id": "KNA",
+"iso2": "KN",
+"iso3": "KNA",
+"nombre": "San Cristóbal y Nieves",
+"name": "Saint Kitts and Nevis",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "KNA",
+"tipo": "Sovereign country",
+"poblacion": 52834,
+"etiqueta": [
+-62.758,
+17.337
+],
+"bbox": [
+-62.861,
+17.101,
+-62.537,
+17.416
+]
+},
+{
+"id": "SMR",
+"iso2": "SM",
+"iso3": "SMR",
+"nombre": "San Marino",
+"name": "San Marino",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "SMR",
+"tipo": "Sovereign country",
+"poblacion": 33860,
+"etiqueta": [
+12.441,
+43.934
+],
+"bbox": [
+12.386,
+43.892,
+12.492,
+43.983
+]
+},
+{
+"id": "MAF",
+"iso2": "MF",
+"iso3": "MAF",
+"nombre": "San Martín",
+"name": "Saint Martin",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "FR1",
+"tipo": "Dependency",
+"poblacion": 38002,
+"etiqueta": [
+-63.049,
+18.081
+],
+"bbox": [
+-63.147,
+18.033,
+-63.011,
+18.122
+]
+},
+{
+"id": "SXM",
+"iso2": "SX",
+"iso3": "SXM",
+"nombre": "San Martín",
+"name": "Sint Maarten",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "NL1",
+"tipo": "Country",
+"poblacion": 40733,
+"etiqueta": [
+-63.07,
+18.041
+],
+"bbox": [
+-63.119,
+18.019,
+-63.018,
+18.062
+]
+},
+{
+"id": "SPM",
+"iso2": "PM",
+"iso3": "SPM",
+"nombre": "San Pedro y Miquelón",
+"name": "Saint Pierre and Miquelon",
+"continente": "North America",
+"subregion": "Northern America",
+"soberano": "FR1",
+"tipo": "Dependency",
+"poblacion": 5997,
+"etiqueta": [
+-56.332,
+47.04
+],
+"bbox": [
+-56.397,
+46.753,
+-56.145,
+47.141
+]
+},
+{
+"id": "VCT",
+"iso2": "VC",
+"iso3": "VCT",
+"nombre": "San Vicente y las Granadinas",
+"name": "Saint Vincent and the Grenadines",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "VCT",
+"tipo": "Sovereign country",
+"poblacion": 110589,
+"etiqueta": [
+-61.336,
+13.088
+],
+"bbox": [
+-61.46,
+12.585,
+-61.124,
+13.381
+]
+},
+{
+"id": "LCA",
+"iso2": "LC",
+"iso3": "LCA",
+"nombre": "Santa Lucía",
+"name": "Saint Lucia",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "LCA",
+"tipo": "Sovereign country",
+"poblacion": 182790,
+"etiqueta": [
+-60.98,
+13.892
+],
+"bbox": [
+-61.079,
+13.715,
+-60.883,
+14.112
+]
+},
+{
+"id": "STP",
+"iso2": "ST",
+"iso3": "STP",
+"nombre": "Santo Tomé y Príncipe",
+"name": "São Tomé and Príncipe",
+"continente": "Africa",
+"subregion": "Middle Africa",
+"soberano": "STP",
+"tipo": "Sovereign country",
+"poblacion": 215056,
+"etiqueta": [
+7.021,
+0.971
+],
+"bbox": [
+6.462,
+0.024,
+7.463,
+1.7
+]
+},
+{
+"id": "SEN",
+"iso2": "SN",
+"iso3": "SEN",
+"nombre": "Senegal",
+"name": "Senegal",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "SEN",
+"tipo": "Sovereign country",
+"poblacion": 16296364,
+"etiqueta": [
+-14.779,
+15.138
+],
+"bbox": [
+-17.536,
+12.306,
+-11.378,
+16.691
+]
+},
+{
+"id": "SRB",
+"iso2": "RS",
+"iso3": "SRB",
+"nombre": "Serbia",
+"name": "Serbia",
+"continente": "Europe",
+"subregion": "Southern Europe",
+"soberano": "SRB",
+"tipo": "Sovereign country",
+"poblacion": 6944975,
+"etiqueta": [
+20.788,
+44.19
+],
+"bbox": [
+18.845,
+42.235,
+22.985,
+46.174
+]
+},
+{
+"id": "SYC",
+"iso2": "SC",
+"iso3": "SYC",
+"nombre": "Seychelles",
+"name": "Seychelles",
+"continente": "Seven seas (open ocean)",
+"subregion": "Eastern Africa",
+"soberano": "SYC",
+"tipo": "Sovereign country",
+"poblacion": 97625,
+"etiqueta": [
+55.48,
+-4.677
+],
+"bbox": [
+53.334,
+-7.193,
+56.287,
+-3.791
+]
+},
+{
+"id": "SLE",
+"iso2": "SL",
+"iso3": "SLE",
+"nombre": "Sierra Leona",
+"name": "Sierra Leone",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "SLE",
+"tipo": "Sovereign country",
+"poblacion": 7813215,
+"etiqueta": [
+-11.764,
+8.617
+],
+"bbox": [
+-13.301,
+6.919,
+-10.282,
+9.996
+]
+},
+{
+"id": "SGP",
+"iso2": "SG",
+"iso3": "SGP",
+"nombre": "Singapur",
+"name": "Singapore",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "SGP",
+"tipo": "Sovereign country",
+"poblacion": 5703569,
+"etiqueta": [
+103.817,
+1.367
+],
+"bbox": [
+103.64,
+1.264,
+104.003,
+1.449
+]
+},
+{
+"id": "SYR",
+"iso2": "SY",
+"iso3": "SYR",
+"nombre": "Siria",
+"name": "Syria",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "SYR",
+"tipo": "Sovereign country",
+"poblacion": 17070135,
+"etiqueta": [
+38.278,
+35.007
+],
+"bbox": [
+35.723,
+32.313,
+42.377,
+37.325
+]
+},
+{
+"id": "SOM",
+"iso2": "SO",
+"iso3": "SOM",
+"nombre": "Somalia",
+"name": "Somalia",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "SOM",
+"tipo": "Sovereign country",
+"poblacion": 10192317,
+"etiqueta": [
+45.192,
+3.569
+],
+"bbox": [
+40.965,
+-1.696,
+51.417,
+11.989
+]
+},
+{
+"id": "SOL",
+"iso2": null,
+"iso3": null,
+"nombre": "Somalilandia",
+"name": "Somaliland",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "SOL",
+"tipo": "Sovereign country",
+"poblacion": 5096159,
+"etiqueta": [
+46.732,
+9.444
+],
+"bbox": [
+42.647,
+7.997,
+48.939,
+11.499
+]
+},
+{
+"id": "LKA",
+"iso2": "LK",
+"iso3": "LKA",
+"nombre": "Sri Lanka",
+"name": "Sri Lanka",
+"continente": "Asia",
+"subregion": "Southern Asia",
+"soberano": "LKA",
+"tipo": "Sovereign country",
+"poblacion": 21803000,
+"etiqueta": [
+80.705,
+7.581
+],
+"bbox": [
+79.697,
+5.924,
+81.89,
+9.83
+]
+},
+{
+"id": "SWZ",
+"iso2": "SZ",
+"iso3": "SWZ",
+"nombre": "Suazilandia",
+"name": "Eswatini",
+"continente": "Africa",
+"subregion": "Southern Africa",
+"soberano": "SWZ",
+"tipo": "Sovereign country",
+"poblacion": 1148130,
+"etiqueta": [
+31.467,
+-26.534
+],
+"bbox": [
+30.783,
+-27.316,
+32.117,
+-25.736
+]
+},
+{
+"id": "ZAF",
+"iso2": "ZA",
+"iso3": "ZAF",
+"nombre": "Sudáfrica",
+"name": "South Africa",
+"continente": "Africa",
+"subregion": "Southern Africa",
+"soberano": "ZAF",
+"tipo": "Sovereign country",
+"poblacion": 58558270,
+"etiqueta": [
+23.666,
+-29.709
+],
+"bbox": [
+16.47,
+-34.822,
+32.893,
+-22.126
+]
+},
+{
+"id": "SDN",
+"iso2": "SD",
+"iso3": "SDN",
+"nombre": "Sudán",
+"name": "Sudan",
+"continente": "Africa",
+"subregion": "Northern Africa",
+"soberano": "SDN",
+"tipo": "Sovereign country",
+"poblacion": 42813238,
+"etiqueta": [
+29.261,
+16.331
+],
+"bbox": [
+21.809,
+8.682,
+38.604,
+22.227
+]
+},
+{
+"id": "SDS",
+"iso2": "SS",
+"iso3": "SSD",
+"nombre": "Sudán del Sur",
+"name": "South Sudan",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "SDS",
+"tipo": "Sovereign country",
+"poblacion": 11062113,
+"etiqueta": [
+30.39,
+7.23
+],
+"bbox": [
+24.122,
+3.49,
+35.921,
+12.216
+]
+},
+{
+"id": "SWE",
+"iso2": "SE",
+"iso3": "SWE",
+"nombre": "Suecia",
+"name": "Sweden",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "SWE",
+"tipo": "Sovereign country",
+"poblacion": 10285453,
+"etiqueta": [
+19.017,
+65.859
+],
+"bbox": [
+11.108,
+55.343,
+24.163,
+69.036
+]
+},
+{
+"id": "CHE",
+"iso2": "CH",
+"iso3": "CHE",
+"nombre": "Suiza",
+"name": "Switzerland",
+"continente": "Europe",
+"subregion": "Western Europe",
+"soberano": "CHE",
+"tipo": "Sovereign country",
+"poblacion": 8574832,
+"etiqueta": [
+7.464,
+46.719
+],
+"bbox": [
+5.955,
+45.821,
+10.467,
+47.801
+]
+},
+{
+"id": "SUR",
+"iso2": "SR",
+"iso3": "SUR",
+"nombre": "Surinam",
+"name": "Suriname",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "SUR",
+"tipo": "Sovereign country",
+"poblacion": 581363,
+"etiqueta": [
+-55.911,
+4.144
+],
+"bbox": [
+-58.068,
+1.834,
+-53.986,
+6.012
+]
+},
+{
+"id": "THA",
+"iso2": "TH",
+"iso3": "THA",
+"nombre": "Tailandia",
+"name": "Thailand",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "THA",
+"tipo": "Sovereign country",
+"poblacion": 69625582,
+"etiqueta": [
+101.073,
+15.46
+],
+"bbox": [
+97.351,
+5.63,
+105.651,
+20.445
+]
+},
+{
+"id": "TZA",
+"iso2": "TZ",
+"iso3": "TZA",
+"nombre": "Tanzania",
+"name": "Tanzania",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "TZA",
+"tipo": "Sovereign country",
+"poblacion": 58005463,
+"etiqueta": [
+34.959,
+-6.052
+],
+"bbox": [
+29.321,
+-11.731,
+40.449,
+-0.986
+]
+},
+{
+"id": "TJK",
+"iso2": "TJ",
+"iso3": "TJK",
+"nombre": "Tayikistán",
+"name": "Tajikistan",
+"continente": "Asia",
+"subregion": "Central Asia",
+"soberano": "TJK",
+"tipo": "Sovereign country",
+"poblacion": 9321018,
+"etiqueta": [
+72.587,
+38.2
+],
+"bbox": [
+67.343,
+36.679,
+75.164,
+41.04
+]
+},
+{
+"id": "IOT",
+"iso2": "IO",
+"iso3": "IOT",
+"nombre": "Territorio Británico del Océano Índico",
+"name": "British Indian Ocean Territory",
+"continente": "Seven seas (open ocean)",
+"subregion": "Seven seas (open ocean)",
+"soberano": "GB1",
+"tipo": "Disputed",
+"poblacion": 3000,
+"etiqueta": [
+71.348,
+-6.191
+],
+"bbox": [
+71.261,
+-7.432,
+72.495,
+-5.227
+]
+},
+{
+"id": "IOA",
+"iso2": "AU",
+"iso3": "AUS",
+"nombre": "Territorios Australianos del Océano Índico",
+"name": "Australian Indian Ocean Territories",
+"continente": "Asia",
+"subregion": "Seven seas (open ocean)",
+"soberano": "AU1",
+"tipo": "Dependency",
+"poblacion": 2387,
+"etiqueta": [
+105.673,
+-10.491
+],
+"bbox": [
+105.582,
+-10.566,
+105.715,
+-10.431
+]
+},
+{
+"id": "ATF",
+"iso2": "TF",
+"iso3": "ATF",
+"nombre": "Tierras Australes y Antárticas Francesas",
+"name": "French Southern and Antarctic Lands",
+"continente": "Seven seas (open ocean)",
+"subregion": "Seven seas (open ocean)",
+"soberano": "FR1",
+"tipo": "Dependency",
+"poblacion": 140,
+"etiqueta": [
+69.122,
+-49.304
+],
+"bbox": [
+68.643,
+-49.722,
+70.569,
+-48.567
+]
+},
+{
+"id": "TLS",
+"iso2": "TL",
+"iso3": "TLS",
+"nombre": "Timor Oriental",
+"name": "East Timor",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "TLS",
+"tipo": "Sovereign country",
+"poblacion": 1293119,
+"etiqueta": [
+125.855,
+-8.804
+],
+"bbox": [
+124.03,
+-9.501,
+127.313,
+-8.135
+]
+},
+{
+"id": "TGO",
+"iso2": "TG",
+"iso3": "TGO",
+"nombre": "Togo",
+"name": "Togo",
+"continente": "Africa",
+"subregion": "Western Africa",
+"soberano": "TGO",
+"tipo": "Sovereign country",
+"poblacion": 8082366,
+"etiqueta": [
+1.058,
+8.807
+],
+"bbox": [
+-0.166,
+6.1,
+1.782,
+11.135
+]
+},
+{
+"id": "TON",
+"iso2": "TO",
+"iso3": "TON",
+"nombre": "Tonga",
+"name": "Tonga",
+"continente": "Oceania",
+"subregion": "Polynesia",
+"soberano": "TON",
+"tipo": "Sovereign country",
+"poblacion": 104494,
+"etiqueta": [
+-175.163,
+-21.21
+],
+"bbox": [
+-176.219,
+-22.339,
+-173.914,
+-18.566
+]
+},
+{
+"id": "TTO",
+"iso2": "TT",
+"iso3": "TTO",
+"nombre": "Trinidad y Tobago",
+"name": "Trinidad and Tobago",
+"continente": "North America",
+"subregion": "Caribbean",
+"soberano": "TTO",
+"tipo": "Sovereign country",
+"poblacion": 1394973,
+"etiqueta": [
+-60.918,
+10.999
+],
+"bbox": [
+-61.929,
+10.042,
+-60.522,
+11.351
+]
+},
+{
+"id": "TKM",
+"iso2": "TM",
+"iso3": "TKM",
+"nombre": "Turkmenistán",
+"name": "Turkmenistan",
+"continente": "Asia",
+"subregion": "Central Asia",
+"soberano": "TKM",
+"tipo": "Sovereign country",
+"poblacion": 5942089,
+"etiqueta": [
+58.677,
+39.855
+],
+"bbox": [
+52.438,
+35.141,
+66.646,
+42.791
+]
+},
+{
+"id": "TUR",
+"iso2": "TR",
+"iso3": "TUR",
+"nombre": "Turquía",
+"name": "Turkey",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "TUR",
+"tipo": "Sovereign country",
+"poblacion": 83429615,
+"etiqueta": [
+34.508,
+39.345
+],
+"bbox": [
+26.033,
+35.82,
+44.807,
+42.099
+]
+},
+{
+"id": "TUV",
+"iso2": "TV",
+"iso3": "TUV",
+"nombre": "Tuvalu",
+"name": "Tuvalu",
+"continente": "Oceania",
+"subregion": "Polynesia",
+"soberano": "TUV",
+"tipo": "Sovereign country",
+"poblacion": 11646,
+"etiqueta": [
+179.21,
+-8.514
+],
+"bbox": [
+176.314,
+-9.421,
+179.907,
+-6.108
+]
+},
+{
+"id": "TUN",
+"iso2": "TN",
+"iso3": "TUN",
+"nombre": "Túnez",
+"name": "Tunisia",
+"continente": "Africa",
+"subregion": "Northern Africa",
+"soberano": "TUN",
+"tipo": "Sovereign country",
+"poblacion": 11694719,
+"etiqueta": [
+9.008,
+33.687
+],
+"bbox": [
+7.48,
+30.229,
+11.564,
+37.345
+]
+},
+{
+"id": "UKR",
+"iso2": "UA",
+"iso3": "UKR",
+"nombre": "Ucrania",
+"name": "Ukraine",
+"continente": "Europe",
+"subregion": "Eastern Europe",
+"soberano": "UKR",
+"tipo": "Sovereign country",
+"poblacion": 44385155,
+"etiqueta": [
+32.141,
+49.725
+],
+"bbox": [
+22.133,
+45.214,
+40.16,
+52.369
+]
+},
+{
+"id": "UGA",
+"iso2": "UG",
+"iso3": "UGA",
+"nombre": "Uganda",
+"name": "Uganda",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "UGA",
+"tipo": "Sovereign country",
+"poblacion": 44269594,
+"etiqueta": [
+32.949,
+1.973
+],
+"bbox": [
+29.548,
+-1.475,
+35.006,
+4.22
+]
+},
+{
+"id": "URY",
+"iso2": "UY",
+"iso3": "URY",
+"nombre": "Uruguay",
+"name": "Uruguay",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "URY",
+"tipo": "Sovereign country",
+"poblacion": 3461734,
+"etiqueta": [
+-55.967,
+-32.961
+],
+"bbox": [
+-58.439,
+-34.973,
+-53.111,
+-30.097
+]
+},
+{
+"id": "UZB",
+"iso2": "UZ",
+"iso3": "UZB",
+"nombre": "Uzbekistán",
+"name": "Uzbekistan",
+"continente": "Asia",
+"subregion": "Central Asia",
+"soberano": "UZB",
+"tipo": "Sovereign country",
+"poblacion": 33580650,
+"etiqueta": [
+64.005,
+41.694
+],
+"bbox": [
+55.976,
+37.185,
+73.149,
+45.559
+]
+},
+{
+"id": "VUT",
+"iso2": "VU",
+"iso3": "VUT",
+"nombre": "Vanuatu",
+"name": "Vanuatu",
+"continente": "Oceania",
+"subregion": "Melanesia",
+"soberano": "VUT",
+"tipo": "Sovereign country",
+"poblacion": 299882,
+"etiqueta": [
+166.909,
+-15.372
+],
+"bbox": [
+166.521,
+-18.999,
+169.337,
+-13.065
+]
+},
+{
+"id": "VEN",
+"iso2": "VE",
+"iso3": "VEN",
+"nombre": "Venezuela",
+"name": "Venezuela",
+"continente": "South America",
+"subregion": "South America",
+"soberano": "VEN",
+"tipo": "Sovereign country",
+"poblacion": 28515829,
+"etiqueta": [
+-64.599,
+7.182
+],
+"bbox": [
+-73.391,
+0.649,
+-59.816,
+12.199
+]
+},
+{
+"id": "VNM",
+"iso2": "VN",
+"iso3": "VNM",
+"nombre": "Vietnam",
+"name": "Vietnam",
+"continente": "Asia",
+"subregion": "South-Eastern Asia",
+"soberano": "VNM",
+"tipo": "Sovereign country",
+"poblacion": 96462106,
+"etiqueta": [
+105.387,
+21.715
+],
+"bbox": [
+102.119,
+8.566,
+109.472,
+23.366
+]
+},
+{
+"id": "WLF",
+"iso2": "WF",
+"iso3": "WLF",
+"nombre": "Wallis y Futuna",
+"name": "Wallis and Futuna",
+"continente": "Oceania",
+"subregion": "Polynesia",
+"soberano": "FR1",
+"tipo": "Dependency",
+"poblacion": 11558,
+"etiqueta": [
+-178.137,
+-14.286
+],
+"bbox": [
+-178.186,
+-14.319,
+-176.126,
+-13.209
+]
+},
+{
+"id": "YEM",
+"iso2": "YE",
+"iso3": "YEM",
+"nombre": "Yemen",
+"name": "Yemen",
+"continente": "Asia",
+"subregion": "Western Asia",
+"soberano": "YEM",
+"tipo": "Sovereign country",
+"poblacion": 29161922,
+"etiqueta": [
+45.874,
+15.328
+],
+"bbox": [
+42.61,
+12.3,
+54.54,
+18.996
+]
+},
+{
+"id": "DJI",
+"iso2": "DJ",
+"iso3": "DJI",
+"nombre": "Yibuti",
+"name": "Djibouti",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "DJI",
+"tipo": "Sovereign country",
+"poblacion": 973560,
+"etiqueta": [
+42.499,
+11.976
+],
+"bbox": [
+41.749,
+10.93,
+43.419,
+12.708
+]
+},
+{
+"id": "ZMB",
+"iso2": "ZM",
+"iso3": "ZMB",
+"nombre": "Zambia",
+"name": "Zambia",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "ZMB",
+"tipo": "Sovereign country",
+"poblacion": 17861030,
+"etiqueta": [
+26.395,
+-14.661
+],
+"bbox": [
+21.98,
+-18.069,
+33.674,
+-8.194
+]
+},
+{
+"id": "ZWE",
+"iso2": "ZW",
+"iso3": "ZWE",
+"nombre": "Zimbabue",
+"name": "Zimbabwe",
+"continente": "Africa",
+"subregion": "Eastern Africa",
+"soberano": "ZWE",
+"tipo": "Sovereign country",
+"poblacion": 14645468,
+"etiqueta": [
+29.925,
+-18.912
+],
+"bbox": [
+25.219,
+-22.397,
+33.043,
+-15.615
+]
+},
+{
+"id": "CSI",
+"iso2": "AU",
+"iso3": "AUS",
+"nombre": "islas del mar del Coral",
+"name": "Coral Sea Islands",
+"continente": "Oceania",
+"subregion": "Australia and New Zealand",
+"soberano": "AU1",
+"tipo": "Dependency",
+"poblacion": 4,
+"etiqueta": [
+154.391,
+-21.029
+],
+"bbox": [
+154.389,
+-21.03,
+154.391,
+-21.029
+]
+},
+{
+"id": "ALD",
+"iso2": "AX",
+"iso3": "ALA",
+"nombre": "Åland",
+"name": "Åland",
+"continente": "Europe",
+"subregion": "Northern Europe",
+"soberano": "FI1",
+"tipo": "Country",
+"poblacion": 29884,
+"etiqueta": [
+19.87,
+60.156
+],
+"bbox": [
+19.513,
+59.904,
+21.097,
+60.481
+]
+}
+]
