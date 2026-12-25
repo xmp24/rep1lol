@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Drop Russia on the Equator. What happens?"
+  },
+  {
+   "id": "a2",
+   "quien": "ru",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Everybody moves!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Eight thousand kilometers, in one single country!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Two! Africa disappears!"
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Three! The Amazon gets snow!"
+  },
+  {
+   "id": "a6",
+   "quien": "br",
+   "cara": "miedo",
+   "antes": 0.1,
+   "texto": "It is freezing in here!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Four... and the Pacific is half gone!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "One hole left. Will Russia fit?"
+  },
+  {
+   "id": "a9",
+   "quien": "ru",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "Breathe in... push!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Four point nine! Not even five Russias!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "China needs eight. Luxembourg... seven hundred!"
+  },
+  {
+   "id": "a12",
+   "quien": "ru",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Cute."
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Can anyone beat Russia?"
+  }
+ ]
+}

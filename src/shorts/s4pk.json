@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Can anyone surround Pakistan?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Australia opens: seventy-five percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "pk",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Easy ball!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Indonesia! Ninety-six!"
+  },
+  {
+   "id": "a5",
+   "quien": "pk",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "That was close!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Afghanistan! Iran! Turkey! Ninety-nine!"
+  },
+  {
+   "id": "a7",
+   "quien": "pk",
+   "cara": "miedo",
+   "antes": 0.1,
+   "texto": "Seventy-seven kilometers left!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Singapore runs in!"
+  },
+  {
+   "id": "a9",
+   "quien": "pk",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Thirty-nine more? No way!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Last ball... Sri Lanka!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Howzat! Closed! Five countries!"
+  },
+  {
+   "id": "a12",
+   "quien": "pk",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Good match! Who brings the biryani?"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who do we surround next?"
+  }
+ ]
+}

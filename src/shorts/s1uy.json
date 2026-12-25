@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Uruguay quiere abrazar la Tierra. ¿Le dan los brazos?"
+  },
+  {
+   "id": "a2",
+   "quien": "uy",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Con garra, sí, bo! ¡Vamos arriba!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Casi quinientos kilómetros cada uno."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Veinte... ¡treinta y ocho, y recién pasó el Pacífico!"
+  },
+  {
+   "id": "a5",
+   "quien": "uy",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "¡Esperen, que caliento el agua del mate!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡África! ¡Ochenta Uruguayes!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Y todavía falta un cachito!"
+  },
+  {
+   "id": "a8",
+   "quien": "uy",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Dale, que entro de costado!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Ochenta punto seis Uruguayes!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Paraguay: cuarenta y seis punto seis."
+  },
+  {
+   "id": "a11",
+   "quien": "uy",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Bueno, pero tengo dos mundiales!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Cuántos serían de tu país?"
+  }
+ ]
+}

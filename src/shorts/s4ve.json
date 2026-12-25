@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Se puede rodear Venezuela?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Argentina lo intenta: ¡setenta y ocho por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "ve",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Te faltó arepa, che!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡China! ¡Noventa y ocho!"
+  },
+  {
+   "id": "a5",
+   "quien": "ve",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Chamo, qué susto!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Colombia, Guyana, Trinidad, Cuba y Dominicana: ¡ochenta y siete!"
+  },
+  {
+   "id": "a7",
+   "quien": "ve",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Por ahí todavía me escapo!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Jamaica no se lo pierde!"
+  },
+  {
+   "id": "a9",
+   "quien": "ve",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Quién viene pisando tan fuerte?"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El vecino del sur! ¡Brasil!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Siete países!"
+  },
+  {
+   "id": "a12",
+   "quien": "ve",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Arepas para siete, marchando!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién le toca ahora?"
+  }
+ ]
+}

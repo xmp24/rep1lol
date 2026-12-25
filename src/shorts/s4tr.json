@@ -1,0 +1,102 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "How do you surround Turkey?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "India tries: seventy-two percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "tr",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "I'm still drinking my tea."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Brazil! Ninety-five!"
+  },
+  {
+   "id": "a5",
+   "quien": "tr",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Careful! Hot tea!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The neighbors! Greece, Bulgaria, Georgia, Armenia, Azerbaijan, Iraq!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Eighty-six!"
+  },
+  {
+   "id": "a8",
+   "quien": "tr",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Still open, like my bazaar!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Luxembourg got lost, but helps!"
+  },
+  {
+   "id": "a10",
+   "quien": "tr",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Welcome! Want a carpet?"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And from the south... Syria!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Closed! Eight countries!"
+  },
+  {
+   "id": "a13",
+   "quien": "tr",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Okay, tea for everyone!"
+  },
+  {
+   "id": "a14",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who gets surrounded next?"
+  }
+ ]
+}

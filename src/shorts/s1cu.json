@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Cuba se estira... ¿llega a rodear la Tierra?"
+  },
+  {
+   "id": "a2",
+   "quien": "cu",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Asere, esto es un paseo! ¡Dos! ¡Tres!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Más de mil cien kilómetros de isla."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Quince caimanes cruzan el Pacífico!"
+  },
+  {
+   "id": "a5",
+   "quien": "cu",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Y sin mojarse los zapatos!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Muerden Indonesia! ¡Se comen África!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Treinta y cinco. ¡Falta la cola!"
+  },
+  {
+   "id": "a8",
+   "quien": "cu",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Un pasito más, con sabor!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Treinta y cinco punto siete Cubas!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "República Dominicana: ciento tres."
+  },
+  {
+   "id": "a11",
+   "quien": "cu",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Soy la isla más larga del baile!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Cuántas veces cabe tu país?"
+  }
+ ]
+}

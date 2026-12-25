@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "cl",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "¿Yo? ¿Rodear la Tierra? ¡Si soy un fideo!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Pues ponemos muchos fideos! Dos, tres, cuatro..."
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Setecientos sesenta y seis kilómetros, de este a oeste."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El Pacífico parece un peine!"
+  },
+  {
+   "id": "a5",
+   "quien": "cl",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Al tiro termino!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Indonesia, África, ¡cincuenta y dos Chiles!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Queda una rendija..."
+  },
+  {
+   "id": "a8",
+   "quien": "cl",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Para rendijas, yo!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Cincuenta y dos punto tres, de pie!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Y acostado? ¡Solo nueve punto cuatro!"
+  },
+  {
+   "id": "a11",
+   "quien": "cl",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Acostado le gano a casi todos!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Cómo pondrías a tu país?"
+  }
+ ]
+}

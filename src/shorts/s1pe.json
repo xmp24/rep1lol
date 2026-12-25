@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Perú sale a caminar. ¿Cuántos hasta volver a casa?"
+  },
+  {
+   "id": "a2",
+   "quien": "pe",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Con buen ceviche, los que quieras! ¡Dos! ¡Tres!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Casi mil cuatrocientos kilómetros de ancho."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Trece Perús, solo de Pacífico!"
+  },
+  {
+   "id": "a5",
+   "quien": "pe",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Cuánto pescado!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Indonesia... África... ¡veintiocho!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Falta un buen bocado!"
+  },
+  {
+   "id": "a8",
+   "quien": "pe",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Yo me lo como!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Veintiocho punto ocho Perús!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Bolivia? Treinta punto ocho."
+  },
+  {
+   "id": "a11",
+   "quien": "pe",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Gané por dos llamas!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país sale a caminar ahora?"
+  }
+ ]
+}

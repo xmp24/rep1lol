@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Cuántas Colombias para darle la vuelta al mundo?"
+  },
+  {
+   "id": "a2",
+   "quien": "co",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Pocas, parce! Dos... tres..."
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Mil trescientos cincuenta kilómetros cada una."
+  },
+  {
+   "id": "a4",
+   "quien": "co",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Y todas con café!"
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Trece Colombias cruzan el Pacífico! ¡Indonesia, despierta!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡África huele a café! ¡Veintinueve!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Quedan casi novecientos kilómetros!"
+  },
+  {
+   "id": "a8",
+   "quien": "co",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Hágale, que sí quepo!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Veintinueve punto siete Colombias!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Venezuela: veintiséis punto ocho."
+  },
+  {
+   "id": "a11",
+   "quien": "co",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Me ganó el vecino? ¡Revisen eso!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Y tu país le gana?"
+  }
+ ]
+}

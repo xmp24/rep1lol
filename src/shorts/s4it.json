@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Who can surround the Italian boot?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "India tries: eighty-nine percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "it",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "My toe is still free!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The neighbors! France, Switzerland, Austria, Slovenia... sixty-one!"
+  },
+  {
+   "id": "a5",
+   "quien": "it",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Not even with cheese."
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Mexico, alone! Ninety-seven!"
+  },
+  {
+   "id": "a7",
+   "quien": "it",
+   "cara": "miedo",
+   "antes": 0.1,
+   "texto": "A hundred and twelve kilometers left!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "San Marino! He lives inside Italy!"
+  },
+  {
+   "id": "a9",
+   "quien": "it",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "Traitor! In my own house!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And sliding down the Alps... Switzerland!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Closed! Three countries!"
+  },
+  {
+   "id": "a12",
+   "quien": "it",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Fine, lock the door. Pizza's ready!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country is next?"
+  }
+ ]
+}

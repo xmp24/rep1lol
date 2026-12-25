@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "it",
+   "cara": "chulo",
+   "antes": 0,
+   "texto": "The boot can walk around the world!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Really? Step... step... step!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Each boot covers nine hundred and seventy-four kilometers."
+  },
+  {
+   "id": "a4",
+   "quien": "it",
+   "cara": "triste",
+   "antes": 0.1,
+   "texto": "My heel hurts already!"
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Across the Atlantic, over Brazil, through the Pacific!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Past Indonesia... and back to Africa!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Only a hundred and twenty-five kilometers left!"
+  },
+  {
+   "id": "a8",
+   "quien": "it",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "Just the toe! Just the toe!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Forty-one point one Italys!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "France? Forty-one point eight!"
+  },
+  {
+   "id": "a11",
+   "quien": "it",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Ha! I win by one baguette!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should walk next?"
+  }
+ ]
+}

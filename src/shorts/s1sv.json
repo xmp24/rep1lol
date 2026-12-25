@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "El Salvador contra la vuelta al mundo. ¿Cuántos harán falta?"
+  },
+  {
+   "id": "a2",
+   "quien": "sv",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Soy chiquito, ¡pero somos un montón!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Doscientos sesenta y dos kilómetros cada uno."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Veinticinco... cincuenta... ¡y seguimos en el Pacífico!"
+  },
+  {
+   "id": "a5",
+   "quien": "sv",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "¡Alguien traiga pupusas!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Cien! ¡Ciento cincuenta y dos!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Y ese huequito?"
+  },
+  {
+   "id": "a8",
+   "quien": "sv",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Apretaditos cabemos todos!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Ciento cincuenta y tres, casi exactos!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Rusia? Solo cinco."
+  },
+  {
+   "id": "a11",
+   "quien": "sv",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Pero él no tiene mis olas!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Cuántos hacen falta de tu país?"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Who can surround seventeen thousand islands?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Malaysia, Papua, Timor, Singapore, Philippines, Australia!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Sixty-five percent!"
+  },
+  {
+   "id": "a4",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Too many islands for you!"
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The USA and China? Sixty-nine!"
+  },
+  {
+   "id": "a6",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Next, please!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Russia and the USA! Ninety-seven!"
+  },
+  {
+   "id": "a8",
+   "quien": "id",
+   "cara": "miedo",
+   "antes": 0.1,
+   "texto": "Wait... that's close!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Singapore squeezes in!"
+  },
+  {
+   "id": "a10",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Little brother! That's only thirty-seven kilometers!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Then, from next door... Malaysia!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Ring closed! Four countries!"
+  },
+  {
+   "id": "a13",
+   "quien": "id",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Fine! But who brings the satay?"
+  },
+  {
+   "id": "a14",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should we surround next?"
+  }
+ ]
+}

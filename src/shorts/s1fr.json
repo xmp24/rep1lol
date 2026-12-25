@@ -1,0 +1,81 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "How many Frances go around the Equator?"
+  },
+  {
+   "id": "a2",
+   "quien": "fr",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "One is enough. Fine... three."
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Nine hundred and fifty-nine kilometers each, no islands!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Over Brazil, over the Pacific, over Indonesia!"
+  },
+  {
+   "id": "a5",
+   "quien": "id",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Why does it smell like cheese?"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Forty-one! But the circle is still open!"
+  },
+  {
+   "id": "a7",
+   "quien": "fr",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "Flatten me like a crêpe!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Forty-one point eight Frances!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And Italy? Forty-one point one."
+  },
+  {
+   "id": "a10",
+   "quien": "fr",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "Beaten by a boot? Impossible!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who would you put next?"
+  }
+ ]
+}

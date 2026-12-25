@@ -1,0 +1,81 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Pakistan against the entire Equator. Go!"
+  },
+  {
+   "id": "a2",
+   "quien": "pk",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "Good length, good bounce! Two! Three!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Fifteen hundred kilometers each!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Africa is out! Brazil is out! The Pacific is out!"
+  },
+  {
+   "id": "a5",
+   "quien": "pk",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "What an over!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Twenty-six! Just six hundred kilometers to win!"
+  },
+  {
+   "id": "a7",
+   "quien": "pk",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "One big swing!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Twenty-six point four Pakistans!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "India? Thirteen and two thirds."
+  },
+  {
+   "id": "a10",
+   "quien": "pk",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Okay... but I bowl faster!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country bats next?"
+  }
+ ]
+}

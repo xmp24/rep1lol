@@ -1,0 +1,102 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Who can surround the UK?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "India tries: ninety percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "gb",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Close, but no biscuit."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Mexico! Ninety-eight!"
+  },
+  {
+   "id": "a5",
+   "quien": "gb",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Goodness, that was close!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The neighbors! Ireland, France, Netherlands, Belgium, Germany, Denmark!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Ninety-two!"
+  },
+  {
+   "id": "a8",
+   "quien": "gb",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Is this a meeting?"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Luxembourg arrives, fashionably late!"
+  },
+  {
+   "id": "a10",
+   "quien": "gb",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Of course he does."
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And from the north... Iceland!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Closed! Eight countries!"
+  },
+  {
+   "id": "a13",
+   "quien": "gb",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Splendid! Now form a queue!"
+  },
+  {
+   "id": "a14",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who gets surrounded next?"
+  }
+ ]
+}

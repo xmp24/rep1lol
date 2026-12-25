@@ -1,0 +1,102 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Is it possible to surround Germany?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Japan tries: seventy-six percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "de",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Not efficient enough."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "France plus Turkey! Ninety-eight!"
+  },
+  {
+   "id": "a5",
+   "quien": "de",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Sixty-five kilometers short!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The neighbors! Denmark, Poland, Czechia, Austria, Switzerland!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Ninety-two!"
+  },
+  {
+   "id": "a8",
+   "quien": "de",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "See? Not enough!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Luxembourg brings eighty-one kilometers!"
+  },
+  {
+   "id": "a10",
+   "quien": "de",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "That is... actually precise."
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And rolling in by bike... Netherlands!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Closed! Seven neighbors!"
+  },
+  {
+   "id": "a13",
+   "quien": "de",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "Who approved this construction?"
+  },
+  {
+   "id": "a14",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who do we surround next?"
+  }
+ ]
+}

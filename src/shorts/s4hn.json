@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién logra rodear a Honduras?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "España lo intenta: ¡sesenta y tres por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "hn",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Ni con paella, hermano!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Tailandia! ¡Noventa y ocho!"
+  },
+  {
+   "id": "a5",
+   "quien": "hn",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¡Faltaron treinta y cuatro kilómetros!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Los tres vecinos! Guatemala, El Salvador, ¡Nicaragua! ¡Setenta y cuatro!"
+  },
+  {
+   "id": "a7",
+   "quien": "hn",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Me queda media playa libre."
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Belice tapa otro pedazo!"
+  },
+  {
+   "id": "a9",
+   "quien": "hn",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Ey, esa es mi playa!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y llega corriendo... ¡Costa Rica!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Cinco centroamericanos!"
+  },
+  {
+   "id": "a12",
+   "quien": "hn",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Reunión familiar! ¿Quién trae las baleadas?"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién rodeamos ahora?"
+  }
+ ]
+}

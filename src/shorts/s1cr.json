@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Cuántas Costa Ricas rodean el planeta?"
+  },
+  {
+   "id": "a2",
+   "quien": "cr",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Pura vida! Empecemos: una más, otra más..."
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Trescientos setenta y un kilómetros cada una."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "El Pacífico se llena de perezosos..."
+  },
+  {
+   "id": "a5",
+   "quien": "cr",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Vamos despacito, mae."
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Más rápido! ¡África! ¡Ciento ocho!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y faltan... ¡treinta y nueve kilómetros!"
+  },
+  {
+   "id": "a8",
+   "quien": "cr",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "¿En serio, mae? ¡Por una playa!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Ciento ocho punto uno!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Panamá necesita sesenta y dos."
+  },
+  {
+   "id": "a11",
+   "quien": "cr",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Sí, pero yo llegué relajado."
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Tu país lo hace en menos?"
+  }
+ ]
+}

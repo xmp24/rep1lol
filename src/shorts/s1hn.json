@@ -1,0 +1,81 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "hn",
+   "cara": "feliz",
+   "antes": 0,
+   "texto": "¡Voy a abrazar el planeta entero!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Tú solito, Honduras? Necesitas ayuda, mucha ayuda."
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Seiscientos setenta y un kilómetros de ancho."
+  },
+  {
+   "id": "a4",
+   "quien": "hn",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Con baleadas llego a donde sea!"
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Pacífico listo! ¡África lista! ¡Cincuenta y nueve!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y queda un hueco, junto a Ecuador."
+  },
+  {
+   "id": "a7",
+   "quien": "hn",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Meto panza y entro!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Cincuenta y nueve punto siete Honduras!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "El Salvador necesita ciento cincuenta y tres."
+  },
+  {
+   "id": "a10",
+   "quien": "hn",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Entonces soy un gigante!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Tu país le gana a Honduras?"
+  }
+ ]
+}

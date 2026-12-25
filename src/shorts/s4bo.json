@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién logra rodear a Bolivia?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Brasil, él solo: ¡ochenta y dos por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "bo",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Aquí arriba te falta el aire!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Estados Unidos! ¡Noventa y dos!"
+  },
+  {
+   "id": "a5",
+   "quien": "bo",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡También se cansó!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Perú, Paraguay, Ecuador y Uruguay: ¡ochenta y seis!"
+  },
+  {
+   "id": "a7",
+   "quien": "bo",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Vienen subiendo!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Costa Rica llega sin aliento!"
+  },
+  {
+   "id": "a9",
+   "quien": "bo",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Quién sube por el sur?"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Con el mate en la mano! ¡Argentina!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Seis países!"
+  },
+  {
+   "id": "a12",
+   "quien": "bo",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Salteñas para todos!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país sigue?"
+  }
+ ]
+}

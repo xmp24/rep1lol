@@ -1,0 +1,102 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Can the world surround Russia?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "China tries alone: nineteen percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "ru",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Wake me up later."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The USA and Canada! Forty!"
+  },
+  {
+   "id": "a5",
+   "quien": "ru",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Is this a joke?"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Five giants! USA! Canada! China! Brazil! Australia!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Ninety-four!"
+  },
+  {
+   "id": "a8",
+   "quien": "ru",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Okay... now I'm awake."
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Luxembourg wants to help!"
+  },
+  {
+   "id": "a10",
+   "quien": "ru",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Adorable."
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And the neighbor arrives... Kazakhstan!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Closed! Seven countries!"
+  },
+  {
+   "id": "a13",
+   "quien": "ru",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "So... who wants tea?"
+  },
+  {
+   "id": "a14",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who should we surround next?"
+  }
+ ]
+}

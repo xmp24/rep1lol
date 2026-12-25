@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "ni",
+   "cara": "duda",
+   "antes": 0,
+   "texto": "Si me pongo en fila, ¿llego al otro lado del mundo?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Y vuelves! Mira: dos, tres, cuatro..."
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Casi quinientos kilómetros cada Nicaragua."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Treinta Nicaraguas cruzan el Pacífico!"
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Diez más pisan Indonesia!"
+  },
+  {
+   "id": "a6",
+   "quien": "ni",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Dale pues, que no paro!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "África... ¡ochenta y una!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Faltan doscientos quince kilómetros."
+  },
+  {
+   "id": "a9",
+   "quien": "ni",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Media Nicaragua y listo!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Ochenta y una punto cuatro!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Costa Rica? ¡Ciento ocho!"
+  },
+  {
+   "id": "a12",
+   "quien": "ni",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Vecino, te gané!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién sigue en la fila?"
+  }
+ ]
+}
