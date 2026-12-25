@@ -1,1 +1,245 @@
-{}
+{
+ "00": {
+  "archivo": "p_mess.mp4",
+  "tipo": "video",
+  "desde": 0,
+  "credito": "ChiralJon / CC BY 2.0",
+  "seg": 3,
+  "en": 0.0,
+  "dura": 156
+ },
+ "01": {
+  "archivo": "gaulle.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "De Gaulle with Lyndon Johnson. Public domain, November 1963",
+  "seg": 6,
+  "en": 0.37142857142857144,
+  "dura": 144
+ },
+ "02": {
+  "archivo": "heath.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Lambiotte, European Communities / CC BY 4.0, 1973",
+  "seg": 7,
+  "en": 0.0,
+  "dura": 216
+ },
+ "03": {
+  "archivo": "thatcher.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Thatcher with Reagan. White House / Public domain, 1984",
+  "seg": 8,
+  "en": 0.1318181818181818,
+  "dura": 192
+ },
+ "04": {
+  "archivo": "urna.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Russss / CC0",
+  "seg": 14,
+  "en": 0.0,
+  "dura": 276
+ },
+ "05": {
+  "archivo": "redcar.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Redcar. Reading Tom / CC BY 2.0",
+  "seg": 16,
+  "en": 0.4128113879003559,
+  "dura": 276
+ },
+ "06": {
+  "archivo": "d_megafono.mp4",
+  "tipo": "video",
+  "desde": 0.6,
+  "credito": "ChiralJon / CC BY 2.0",
+  "seg": 17,
+  "en": 0.0,
+  "dura": 180
+ },
+ "07": {
+  "archivo": "gibraltar.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Acediscovery / CC BY 4.0",
+  "seg": 22,
+  "en": 0.8148148148148148,
+  "dura": 90
+ },
+ "08": {
+  "archivo": "h_banderas.mp4",
+  "tipo": "video",
+  "desde": 0,
+  "credito": "ChiralJon / CC BY 2.0",
+  "seg": 23,
+  "en": 0.0,
+  "dura": 120
+ },
+ "09": {
+  "archivo": "dimision.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Tom Evans / OGL 3, 24 June 2016",
+  "seg": 24,
+  "en": 0.41125541125541126,
+  "dura": 180
+ },
+ "10": {
+  "archivo": "p_marcha.mp4",
+  "tipo": "video",
+  "desde": 0,
+  "credito": "ChiralJon / CC BY 2.0",
+  "seg": 26,
+  "en": 0.0,
+  "dura": 180
+ },
+ "11": {
+  "archivo": "h_leave.mp4",
+  "tipo": "video",
+  "desde": 1,
+  "credito": "ChiralJon / CC BY 2.0",
+  "seg": 29,
+  "en": 0.0,
+  "dura": 156
+ },
+ "12": {
+  "archivo": "firma.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "UK Prime Minister / OGL 3, January 2020",
+  "seg": 30,
+  "en": 0.0,
+  "dura": 144
+ },
+ "13": {
+  "archivo": "cork.mp4",
+  "tipo": "video",
+  "desde": 0,
+  "credito": "Port of Cork. Filming Cork / CC BY 3.0",
+  "seg": 34,
+  "en": 0.0,
+  "dura": 288
+ },
+ "14": {
+  "archivo": "banco.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Bank of England. Michael / Public domain",
+  "seg": 40,
+  "en": 0.0,
+  "dura": 264
+ },
+ "15": {
+  "archivo": "p_calle.mp4",
+  "tipo": "video",
+  "desde": 0,
+  "credito": "ChiralJon / CC BY 2.0",
+  "seg": 41,
+  "en": 0.0,
+  "dura": 276
+ },
+ "16": {
+  "archivo": "dover.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Dover. Mertbiol / CC0",
+  "seg": 53,
+  "en": 0.0,
+  "dura": 144
+ },
+ "17": {
+  "archivo": "policia.mp4",
+  "tipo": "video",
+  "desde": 0.4,
+  "credito": "112 South-West NL / CC BY 3.0",
+  "seg": 60,
+  "en": 0.0,
+  "dura": 264
+ },
+ "18": {
+  "archivo": "windsor.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Number 10 / CC BY 2.0, February 2023",
+  "seg": 67,
+  "en": 0.0,
+  "dura": 156
+ },
+ "19": {
+  "archivo": "holyrood.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Darren J. Prior / CC BY 4.0",
+  "seg": 70,
+  "en": 0.0,
+  "dura": 216
+ },
+ "20": {
+  "archivo": "parlamento.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Chris Rycroft / CC BY 2.0",
+  "seg": 72,
+  "en": 0.0,
+  "dura": 204
+ },
+ "21": {
+  "archivo": "pesca.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "Cornwall. benjgibbs / CC BY 2.0",
+  "seg": 76,
+  "en": 0.0,
+  "dura": 276
+ },
+ "22": {
+  "archivo": "h_banderas.mp4",
+  "tipo": "video",
+  "desde": 2.2,
+  "credito": "ChiralJon / CC BY 2.0",
+  "seg": 83,
+  "en": 0.0,
+  "dura": 168
+ },
+ "23": {
+  "archivo": "p_mess.mp4",
+  "tipo": "video",
+  "desde": 0.2,
+  "credito": "ChiralJon / CC BY 2.0",
+  "seg": 84,
+  "en": 0.0,
+  "dura": 204
+ },
+ "24": {
+  "archivo": "bruselas.mp4",
+  "tipo": "video",
+  "desde": 0,
+  "credito": "European Commission / CC BY 4.0",
+  "seg": 85,
+  "en": 0.0,
+  "dura": 264
+ },
+ "25": {
+  "archivo": "berlaymont.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "KenSwe72 / CC BY 4.0",
+  "seg": 86,
+  "en": 0.0,
+  "dura": 156
+ },
+ "26": {
+  "archivo": "burnham.jpg",
+  "tipo": "foto",
+  "desde": 0,
+  "credito": "UK Prime Minister / CC BY 4.0, July 2026",
+  "seg": 89,
+  "en": 0.0,
+  "dura": 228
+ }
+}

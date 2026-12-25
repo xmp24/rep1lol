@@ -30,14 +30,14 @@ jobs:
         env: {I: "${{ matrix.i }}"}
         run: |
           set -e; mkdir -p parts out/seg
-          read S E <<< $(python3 -c "import json,os;t=[x for x in json.load(open('plan.json'))['tramos'] if str(x['i'])==os.environ['I']][0];print(t['a'],t['b'])")
-          for ((p=S; p<=E; p+=240)); do q=$((p+239)); [ $q -gt $E ] && q=$E; f=parts/p$(printf %06d $p).mp4; ok=0
+          L=$(python3 -c "import json,os;d=json.load(open('plan.json'));t=[x for x in d['tramos'] if str(x['i'])==os.environ['I']][0];print(' '.join(map(str,t['l'])))"); T=$(python3 -c "import json;print(json.load(open('plan.json'))['total'])")
+          for p in $L; do q=$((p+239)); [ $q -ge $T ] && q=$((T-1)); f=parts/p$(printf %06d $p).mp4; ok=0
             for t in 1 2 3; do
               if npx remotion render build Brexit $f --frames=$p-$q --muted --concurrency=3 --crf=19 --x264-preset=medium --jpeg-quality=94 --gl=swangle --timeout=180000 --log=error; then
                 n=$(npx remotion ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $f | tr -d '\r'); [ "$n" = "$((q-p+1))" ] && { ok=1; break; }; fi; rm -f $f; done
             [ $ok = 1 ] || { echo "::error::fallo $p-$q"; exit 1; }; echo "file '$(basename $f)'" >> parts/list.txt; echo "ok $p-$q $(date +%T)"; done
-          npx remotion ffmpeg -v error -f concat -safe 0 -i parts/list.txt -c copy seg.mp4
-          openssl rand -hex 32 > k.txt; openssl pkeyutl -encrypt -pubin -inkey pub.pem -in k.txt -out out/seg/k.enc; openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in seg.mp4 -out seg.bin; split -b 90M -d seg.bin out/seg/seg.bin.; echo "$S $E" > out/seg/range.txt; rm k.txt seg.mp4 seg.bin
+          tar -cf seg.mp4 -C parts .
+          openssl rand -hex 32 > k.txt; openssl pkeyutl -encrypt -pubin -inkey pub.pem -in k.txt -out out/seg/k.enc; openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in seg.mp4 -out seg.bin; split -b 90M -d seg.bin out/seg/seg.bin.; echo "$L" > out/seg/range.txt; rm k.txt seg.mp4 seg.bin
       - name: Subir
         env: {GH_TOKEN: "${{ github.token }}", R: "${{ github.repository }}", T: "${{ github.ref_name }}"}
         run: |
