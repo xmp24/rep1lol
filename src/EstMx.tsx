@@ -39,7 +39,7 @@ const tMu = (c: string, t: number) => (c === 'GB' && t < GBH[1] ? GBH[0] : MU[c]
 // ---------------- cámara
 const CM = TL.CAM as any[]; const VG = 17800;
 type Est = {c: V3; v: number};
-const objetivo = (k: number, t: number, ini: V3): Est => {const m = CM[k]; if (m[2] === 'G') {const [lo, la] = ll(ini); return {c: xyz(lo - (t - m[0]) * 7, mz(la, 14, 1)), v: VG};} const q = t - m[0]; return {c: xyz(m[2][0], m[2][1]), v: m[3] * (1 - 0.05 * eo(q / 6))};};
+const objetivo = (k: number, t: number, ini: V3): Est => {const m = CM[k]; if (m[2] === 'G') {const [lo, la] = ll(ini); return {c: xyz((m[3] ?? lo) - (t - m[0]) * 7, m[3] !== undefined ? 24 : 14), v: VG};} const q = t - m[0]; return {c: xyz(m[2][0], m[2][1]), v: m[3] * (1 - 0.05 * eo(q / 6))};};
 // punto de partida de cada plano (encadenado, sin saltos)
 const INI: Est[] = []; const en = (k: number, t: number): Est => {const a = INI[k], b = objetivo(k, t, a.c), u = s5((t - CM[k][0]) / CM[k][1]); const w = ang(a.c, b.c) * RT, hu = cl(w / (Math.max(a.v, b.v) * 1.4) * 0.62, 0, 1.6) * Math.sin(Math.PI * u); return {c: slerp(a.c, b.c, u), v: Math.min(VG * 1.05, Math.exp(mz(Math.log(a.v), Math.log(b.v), u)) * (1 + hu))};};
 INI[0] = {c: xyz(-4, 53), v: 2600}; for (let k = 1; k < CM.length; k++) INI[k] = en(k - 1, CM[k][0]);
@@ -59,7 +59,7 @@ const Comp: React.FC = () => {
   let sx = 0, sy = 0; const ks = [...KI.map((q) => q[1]), GBH[0]]; for (const q of ks) {const u = (t - q) / 0.42; if (u >= 0 && u < 1) {sx += golpe(u) * 11; sy += golpe(u + 0.03) * 14;}}
   const [rt, est] = ronda(t), giro = E.v > 9000, gl = sv((E.v - 7000) / 5000);
   // ---------- posición del estado
-  const D = ST[est], duelo = DU.find((q) => t >= q[0] && t < q[1]), prox = t < GBH[0] + 0.6 ? (['GB', GBH[0], 'chh'] as any) : KI.find((q) => q[1] > t - 0.24 && q[2] === est), enCasa = () => {const l = LS.find((q) => t < q.t + q.d + 0.05); return l;};
+  const D = ST[est], duelo = DU.find((q) => t >= q[0] && t < q[1]), prox = t < GBH[0] + 0.6 ? (t > GBH[0] - 0.46 ? (['GB', GBH[0], 'chh'] as any) : undefined) : KI.find((q) => q[1] > t - 0.24 && q[1] < t + 0.46 && q[2] === est), enCasa = () => {const l = LS.find((q) => t < q.t + q.d + 0.05); return l;};
   const kE = Math.max(1, 116 / (Math.max(D.w, D.h) * km)), anc = D.w * km * kE, alt = D.h * km * kE; let pos: Pos | null = null;
   if (!(t > f1.t - 0.35 || (t > GBH[0] + 0.7 && t < INI_J))) {
     // hueco de reposo: a la derecha del centro
@@ -123,7 +123,7 @@ const Comp: React.FC = () => {
     hb = <div style={{opacity: o}}>{R > 0 && <div style={{position: 'absolute', left: x - R, top: y - R, width: 2 * R, height: 2 * R, transform: `scale(${u}) rotate(${Math.sin(t * 5) * 5}deg)`}}><div style={{position: 'absolute', inset: 0, borderRadius: '50%', overflow: 'hidden', border: `9px solid ${O}`, boxShadow: '0 0 0 6px #fff, 0 22px 40px rgba(0,0,0,.45)', background: `url(${staticFile(`flags/${c.toLowerCase()}.png`)}) center/cover`}} /><div style={{position: 'absolute', left: 0, top: 0, width: 2 * R, height: 2 * R, borderRadius: '50%', background: 'radial-gradient(circle at 34% 26%, rgba(255,255,255,.5), rgba(255,255,255,0) 40%, rgba(20,5,40,.32) 92%)'}} /><Cara x={R} y={R} R={R * 0.86} cara={emo[sp.e] || 'grito'} hab sem={c.charCodeAt(0)} mirar={0.2} /></div>}
       <div style={{position: 'absolute', left: bx, top: by, width: bw, minHeight: bh, boxSizing: 'border-box', background: '#fff', border: `8px solid ${O}`, borderRadius: 34, padding: '24px 30px', fontFamily: 'Rubik', fontWeight: 900, fontSize: 46, lineHeight: 1.22, color: O, textAlign: 'center', transform: `scale(${u})`, transformOrigin: `${cl(x - bx, 40, bw - 40)}px 100%`, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 14px 0 rgba(10,10,40,.25)'}}>{sp.x}<svg width={10} height={10} style={{position: 'absolute', left: cl(x - bx, 60, bw - 80) - 8, top: '100%', overflow: 'visible'}}><path d="M-26,-6 L2,40 L30,-6" fill="#fff" stroke={O} strokeWidth={8} strokeLinejoin="round" /><path d="M-22,-9 H26" stroke="#fff" strokeWidth={9} /></svg></div></div>;}
   // ---------- marcadores
-  const vivosN = 195 - KI.filter((q) => t >= q[1]).length - OL.filter((q) => t >= q[1]).length, ult = Math.max(-9, ...KI.filter((q) => t >= q[1]).map((q) => q[1]), ...OL.filter((q) => t >= q[1]).map((q) => q[1])), pop = 1 + 0.22 * Math.max(0, 1 - (t - ult) / 0.25), hud = sv((t - INI_J) / 0.4), nR = RO.filter((q) => q[0] > 1).findIndex((q) => q[1] === est) + 1, fin = t > f1.t - 0.3, tr = (t - rt) / 0.35;
+  const vivosN = 195 - KI.filter((q) => t >= q[1]).length - OL.filter((q) => t >= q[1]).length, ult = Math.max(-9, ...KI.filter((q) => t >= q[1]).map((q) => q[1]), ...OL.filter((q) => t >= q[1]).map((q) => q[1])), pop = 1 + 0.22 * Math.max(0, 1 - (t - ult) / 0.25), hud = sv((t - INI_J) / 0.4) * (1 - sv((t - T5.t + 0.3) / 0.25)), nR = RO.filter((q) => q[0] > 1).findIndex((q) => q[1] === est) + 1, fin = t > f1.t - 0.3, tr = (t - rt) / 0.35;
   const caja: React.CSSProperties = {position: 'absolute', background: 'rgba(255,248,230,.97)', border: `7px solid ${O}`, borderRadius: 28, boxShadow: '0 9px 0 rgba(10,10,40,.35)', color: O, fontFamily: 'Luckiest Guy'};
   const caidos = KI.filter((q) => t >= q[1]).slice(-6).reverse(), sub = subt(t);
   const dt = duelo ? cl((t - duelo[0] - 0.45) / 0.9) : 0, da = duelo ? ST[duelo[3]].a : 0, db = duelo ? P[duelo[2]].a : 0;
