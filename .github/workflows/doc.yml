@@ -11,6 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {sparse-checkout: plan.json, sparse-checkout-cone-mode: false}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh release view ${{ github.ref_name }} -R ${{ github.repository }} >/dev/null 2>&1 || gh release create ${{ github.ref_name }} -R ${{ github.repository }} --target ${{ github.sha }} --prerelease --title "render ${{ github.ref_name }}" --notes "Trozos cifrados del render"
       - id: p
         run: echo "m=$(python3 -c "import json;print(json.dumps([t['i'] for t in json.load(open('plan.json'))['tramos']]))")" >> $GITHUB_OUTPUT
   render:
@@ -37,6 +39,7 @@ jobs:
           npx remotion ffmpeg -v error -f concat -safe 0 -i parts/list.txt -c copy seg.mp4
           openssl rand -hex 32 > k.txt; openssl pkeyutl -encrypt -pubin -inkey pub.pem -in k.txt -out out/seg/k.enc; openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in seg.mp4 -out seg.bin; split -b 90M -d seg.bin out/seg/seg.bin.; echo "$S $E" > out/seg/range.txt; rm k.txt seg.mp4 seg.bin
       - name: Subir
+        env: {GH_TOKEN: "${{ github.token }}", R: "${{ github.repository }}", T: "${{ github.ref_name }}"}
         run: |
-          cd out && git init -q -b out && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm seg
-          for t in 1 2 3 4 5 6 7 8; do git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:refs/heads/out-${{ github.ref_name }}-${{ matrix.i }} && exit 0; sleep $((RANDOM % 20 + t*5)); done; exit 1
+          cd out/seg; for f in k.enc range.txt seg.bin.*; do mv $f s${{ matrix.i }}_$f; done
+          for t in 1 2 3 4 5 6; do gh release upload $T * -R $R --clobber && exit 0; sleep $((RANDOM % 20 + t*8)); done; exit 1
