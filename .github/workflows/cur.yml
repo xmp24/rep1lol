@@ -1,0 +1,31 @@
+name: dob
+on:
+  push:
+    branches: [dob-up]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {m: "${{ steps.p.outputs.m }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "m=$(cat lote.json)" >> "$GITHUB_OUTPUT"
+  r:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        x: ${{ fromJson(needs.plan.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu; pip install -q torchvision --index-url https://download.pytorch.org/whl/cpu; pip install -q spandrel opencv-python-headless numpy
+          curl -sfL -o x4.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth
+          mkdir s; python up.py in/${{ matrix.x.k }}.jpg s/${{ matrix.x.k }}.jpg
+          cd s && git init -q -b o && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          for t in 1 2 3 4 5 6; do git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/up3-${{ matrix.x.k }} && exit 0; sleep $((t*6)); done; exit 1
