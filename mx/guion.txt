@@ -1,0 +1,199 @@
+= i
+i1|nar|¡Estados Unidos acaba de meterse en México... y no cabe!|US@Estados!i1.no~i2
+i2|mx|¡Ay, ay, ay! ¡Que me aplastas!
+i3|nar|Pero Canadá entera sí cabe... ¡una, dos, y hasta tres veces!|CA@una;CA@dos;CA@tres
+i4|nar|Porque hoy no llenamos México por tamaño. ¡Lo llenamos de gente! Ciento treinta y tres millones de personas.
+i5|nar|¿Cuántos países crees que caben? Escribe tu número ya en los comentarios, porque al final uno se queda fuera... ¡por un pelo!
+= u
+i6|nar|La regla es fácil. Cada hexágono son cien mil personas. México tiene mil trescientos treinta.
+i7|nar|Y ojo con esto: aquí cada país mide según su gente. Canadá, tan enorme en el mapa, ¡se queda así! Y Bangladés, tan chiquito... ¡se hincha!
+i8|mx|¡Pásenle, pásenle, que hay lugar!
+= a|LOS VECINOS
+a0|nar|Ronda uno: los vecinos.
+a1|nar|Guatemala, diecinueve millones de personas. ¡Adentro!|GT@Guatemala
+a2|gt|¡Con permiso, vos!
+a3|nar|Belice, apenas cuatrocientos treinta mil. ¡Adentro, y ni se nota!|BZ@Belice;$BELICE CABE ENTERO EN PUEBLA@ni
+a4|nar|Y ahora, atención: Estados Unidos. Trescientos cuarenta y nueve millones de personas.|US@Estados!a6.No~a6
+a5|us|Hey, amigo! Open the door!
+a6|nar|¡No cabe! Sobran doscientos treinta y cinco millones. Harían falta más de dos Méxicos y medio.
+a7|nar|Cuba, el vecino del mar, casi once millones. Esa sí. ¡Adentro!|CU@Cuba;#musical-notes=¡Y CON SON!@Esa
+a8|nar|Tres vecinos dentro, y México solo va al veintitrés por ciento. Hay que traer más gente.|$3 PAÍSES · 23 % LLENO@Tres
+= b|CENTROAMÉRICA Y CARIBE
+b0|nar|Ronda dos: Centroamérica y el Caribe. ¡Enteros!
+b1|nar|Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panamá y Belice. ¡Los siete, adentro!|GT@Guatemala;HN@Honduras;SV@Salvador;NI@Nicaragua;CR@Costa;PA@Panamá;BZ@Belice
+b2|cr|¡Pura vida, mae!
+b3|nar|Siete países, cincuenta y cuatro millones de personas... y no llegan ni a la mitad de México.|$7 PAÍSES · 40 %@Siete
+b4|nar|Pues que venga el Caribe. Haití, República Dominicana, Cuba, Jamaica, y Trinidad y Tobago.|HT@Haití;DO@República;CU@Cuba;JM@Jamaica;TT@Trinidad;#drum=¡LLEGA LA FIESTA!@venga
+b5|do|¡Dímelo, México! ¿Y la música?
+b6|nar|Y las islas chiquitas: Bahamas, Barbados, Santa Lucía, Granada, San Vicente, Antigua, Dominica y San Cristóbal.|BS@Bahamas;BB@Barbados;LC@Santa;GD@Granada;VC@Vicente;AG@Antigua;DM@Dominica;KN@Cristóbal
+b7|nar|Veinte países dentro... ¡y todavía quedan treinta y nueve millones de lugares!|$¡20 PAÍSES! · 71 %@Veinte
+b8|nar|¿Cabe Perú? Son treinta y cinco millones. ¡Cabe!|PE@Perú
+b9|pe|¡Habla, causa! ¿Dónde pongo el ceviche?
+b10|nar|Y para cerrar, Uruguay. ¡Veintidós países, y México casi al cien por ciento!|UY@Uruguay;$22 PAÍSES · 99,5 %@Veintidós
+= c|SUDAMÉRICA
+c0|nar|Ronda tres: Sudamérica. Aquí se pone difícil.
+c1|nar|Brasil quiere entrar primero. Doscientos catorce millones de personas.|BR@Brasil!c3.Imposible~c3
+c2|br|Deixa eu entrar!
+c3|nar|¡Imposible! Brasil es más de un México y medio.
+c4|nar|Colombia, cincuenta y cuatro millones. ¡Adentro!|CO@Colombia
+c5|co|¡Quiubo, parce! ¿Hay cafecito?
+c6|nar|Argentina, cuarenta y seis. ¡Adentro también!|AR@Argentina
+c7|ar|¡Che, pero yo quiero ventana!
+c8|nar|Y Venezuela, casi veintinueve. ¡México ya va al noventa y siete por ciento!|VE@Venezuela;$3 PAÍSES · 97 %@México
+c9|ve|¡Épale! ¡Aprieten ahí!
+c10|nar|Quedan los rincones. Uruguay... cabe. Surinam... ¡cabe! ¿Y Guyana?|UY@Uruguay;SR@Surinam;GY@Guyana!c11.No~c11
+c11|nar|¡No! Por cuatrocientas cuarenta y cinco mil personas.
+c12|nar|Cinco países. Con toda Sudamérica llenarías México más de tres veces.|$5 PAÍSES · 99,7 %@Cinco
+= d|EUROPA
+d0|nar|Ronda cuatro: Europa.
+d1|nar|Alemania, casi ochenta y cuatro millones. El país con más gente de toda la Unión Europea... ¡cabe entero!|DE@Alemania;#pretzel=84 MILLONES@más
+d2|de|¡Muy puntual, muchas gracias!
+d3|nar|España, cuarenta y ocho. ¡Alemania y España juntas, y casi lo llenan!|ES@España
+d4|es|¡Hombre, qué bien se está aquí!
+d5|nar|¿Y Rusia? El país más grande del mundo, con once husos horarios.|RU@Rusia!d6.No~d6;#mantelpiece-clock=11 HUSOS HORARIOS@once
+d6|nar|¡No cabe! Tiene más gente que México entero, así que ni empezando de cero.
+d7|nar|Ya solo quedan huequitos. Malta, dentro. Islandia, dentro. ¿Montenegro?|MT@Malta;IS@Islandia;ME@Montenegro!d8.Fuera~d8
+d8|nar|¡Fuera, por setenta y cinco mil personas! En el Estadio Azteca caben más.|#stadium=¡MENOS QUE EL AZTECA!@Estadio
+d9|nar|Pero Andorra, Mónaco, San Marino, Liechtenstein y el Vaticano se cuelan por la rendija.|AD@Andorra;MC@Mónaco;SM@Marino;LI@Liechtenstein;VA@Vaticano
+d10|nar|El Vaticano tiene unas quinientas personas. ¡Hay bodas en México con más invitados!|#wedding=¡QUÉ BODA!@bodas
+= e|GRANDES PERO VACÍOS
+e0|nar|Ronda cinco: gigantes en el mapa... pero casi vacíos.
+e1|nar|Canadá, el segundo país más grande del mundo. Cuarenta millones y medio.|CA@Canadá;#maple-leaf=EL 2.º MÁS GRANDE@segundo
+e2|ca|¡Perdón, perdón! ¿Se puede?
+e3|nar|Australia, un continente entero para solo veintisiete millones de personas... y muchos más canguros.|AU@Australia;#kangaroo=MÁS CANGUROS QUE GENTE@canguros
+e4|nar|Kazajistán, el país más grande sin salida al mar. Bolivia, con su salar de Uyuni.|KZ@Kazajistán;BO@Bolivia;#mountain=EL MAYOR SALAR DEL MUNDO@salar
+e5|nar|Libia y Mauritania, puro Sahara. Y la República Centroafricana.|LY@Libia;MR@Mauritania;CF@República;#camel=ARENA Y MÁS ARENA@puro
+e6|nar|Mongolia, la tierra de Gengis Kan, donde hay muchísimos más animales que personas.|MN@Mongolia;#horse=MÁS GANADO QUE GENTE@animales
+e7|nar|Namibia, Botsuana, Guyana, Surinam e Islandia. ¡Todos adentro!|NA@Namibia;BW@Botsuana;GY@Guyana;SR@Surinam;IS@Islandia
+e8|nar|Trece países. Juntos ocupan más que catorce Méxicos... ¡y toda su gente cabe en uno solo!|$13 PAÍSES = 14 MÉXICOS DE TIERRA@Juntos
+e9|mx|¡Aquí sí hay calor humano!
+= f|ASIA
+f0|nar|Ronda seis: Asia. Cuidado, que aquí vive más de la mitad del planeta.
+f1|nar|Japón, ciento veintidós millones de personas. ¿Cabe?|JP@Japón
+f2|jp|¿Un lugarcito, por favor?
+f3|nar|¡Cabe! ¿Sabías que en México vive más gente que en Japón? ¡Diez millones más!|#sushi=MÉXICO +10 MILLONES@Diez
+f4|nar|Corea del Sur, casi cincuenta y dos millones. ¿Cabe?|KR@Corea!f5.Ni~f5
+f5|nar|¡Ni de broma! Japón ya se comió todo el espacio.
+f6|nar|Singapur sí entra. Mongolia, también. Y Bután, allá arriba en el Himalaya... ¡por los pelos!|SG@Singapur;MN@Mongolia;BT@Bután;#snow-capped-mountain=EL PAÍS DEL DRAGÓN@Himalaya
+f7|nar|Maldivas, el paraíso... ¡No! Faltan lugares para doscientas mil personas.|MV@Maldivas!f7.No~f7
+f8|nar|Solo cuatro países. Asia no perdona.|$4 PAÍSES · 99,8 %@Solo
+= g|CHIQUITOS PERO LLENOS
+g0|nar|Ronda siete: chiquitos en el mapa, pero llenos hasta el tope.
+g1|nar|Bangladés. Su territorio cabría trece veces dentro de México.|BD@Bangladés!g3.No~g3;#world-map=13 VECES MÁS PEQUEÑO@trece
+g2|bd|¡Pero somos ciento setenta y ocho millones!
+g3|nar|¡No cabe! Tiene cuarenta y cinco millones de personas más que México. Una locura.
+g4|nar|Corea del Sur, ahora sí. Y los Países Bajos, con más bicicletas que gente.|KR@Corea;NL@Países;#bicycle=MÁS BICIS QUE GENTE@bicicletas
+g5|nl|¿Y dónde dejo la bici?
+g6|nar|Ruanda y Burundi, vecinos y apretadísimos. Haití. Bélgica, con todos sus waffles.|RW@Ruanda;BI@Burundi;HT@Haití;BE@Bélgica;#waffle=WAFFLES INCLUIDOS@waffles
+g7|nar|Líbano. Baréin. Mauricio, la isla del dodo. ¡Y Maldivas, ahora sí!|LB@Líbano;BH@Baréin;MU@Mauricio;MV@Maldivas;#dodo=LA ISLA DEL DODO@dodo
+g8|nar|Diez países, y México al noventa y nueve coma nueve por ciento. ¡No cabe ni un suspiro!|$10 PAÍSES · 99,9 %@Diez
+= h|ÁFRICA
+h0|nar|Ronda ocho: África.
+h1|nar|Etiopía, ciento treinta y nueve millones. ¿Cabe?|ET@Etiopía!h2.Nooo~h2
+h2|nar|¡Nooo! ¡Por seis millones! Qué cerca se quedó.
+h3|nar|Nigeria, doscientos cuarenta y dos millones. El país con más gente de África.|NG@Nigeria!h4b.Ni~h4b
+h4|ng|¿Y si meto la panza?
+h4b|nar|¡Ni metiendo la panza!
+h5|nar|Egipto, ciento veinte millones, casi todos pegaditos al río Nilo. ¡Adentro!|EG@Egipto;#crocodile=TODOS JUNTO AL NILO@pegaditos
+h6|eg|¡Y traigo mis pirámides!
+h7|mx|¡Yo también tengo pirámides, compadre!
+h8|nar|Libia, Botsuana y Gabón caben justo, justito. ¿Y Seychelles, que es diminuta?|LY@Libia;BW@Botsuana;GA@Gabón;SC@Seychelles!h9.No~h9
+h9|nar|¡No! ¡Por veintinueve mil personas! Eso cabe en un estadio pequeño.|#soccer-ball=¡SOLO 29.000!@veintinueve
+h10|nar|Cuatro países, y ni un lugar libre.|$4 PAÍSES · 99,9 %@Cuatro
+= p|ARENA Y RASCACIELOS
+p0|nar|Ronda nueve: la península arábiga. Arena, petróleo y rascacielos.
+p1|nar|Arabia Saudita, treinta y cinco millones, en un país que no tiene ni un solo río permanente.|SA@Arabia;#desert=0 RÍOS PERMANENTES@río
+p2|nar|Emiratos Árabes, con el edificio más alto del mundo. ¿Cabrá por la puerta? ¡Adentro!|AE@Emiratos;#cityscape=EL EDIFICIO MÁS ALTO@edificio
+p3|ae|¡Agáchense un poquito!
+p4|nar|Catar, Kuwait, Baréin y Omán. ¡Uno, dos, tres y cuatro!|QA@Catar;KW@Kuwait;BH@Baréin;OM@Omán
+p5|nar|Yemen, que aunque casi nadie lo sabe, tiene más gente que Canadá. ¡Cuarenta y tres millones!|YE@Yemen;#busts-in-silhouette=MÁS QUE CANADÁ@Canadá
+p6|nar|Jordania, con su ciudad tallada en la roca. Y Líbano. ¡Nueve países!|JO@Jordania;LB@Líbano;$9 PAÍSES · 92 %@Nueve
+p7|nar|¿Y Turquía? ¡Ni soñarlo! Ella sola tiene ochenta y ocho millones.|TR@Turquía!p7.Ni~p7
+= q|DE SAFARI
+q0|nar|Ronda diez: nos vamos de safari.
+q1|nar|Kenia, la casa de los leones. Cincuenta y nueve millones.|KE@Kenia;#lion=¡GRRR!@leones
+q2|nar|Tanzania, con el Kilimanjaro, la montaña más alta de África. Setenta y tres millones.|TZ@Tanzania;#mountain=5.895 METROS@montaña
+q3|ke|¡Hakuna matata, amigo!
+q4|nar|Dos países, y México ya está al noventa y ocho por ciento. ¡Solo dos!|$2 PAÍSES · 98 %@Dos
+q5|nar|¿Cabe Botsuana, con sus elefantes? ¡No! Por ochocientas mil personas.|BW@Botsuana!q5.No~q5;#elephant=LOS ELEFANTES, FUERA@elefantes
+q6|nar|Pero Mauricio sí. ¡Playa después del safari!|MU@Mauricio
+= k|CAMPEONES DEL MUNDO
+k0|nar|Ronda once: los campeones del mundo de fútbol.
+k1|nar|Argentina, tres copas. ¡Pasen, pasen!|AR@Argentina;#trophy=3 COPAS@tres
+k2|ar|¡Muchachos, ya llegamos!
+k3|nar|Francia, dos copas y sesenta y siete millones. ¡Cabe!|FR@Francia;#trophy=2 COPAS@dos
+k4|nar|¿Brasil, con sus cinco copas? No, no y no.|BR@Brasil!k4.No~k4;
+k5|nar|Alemania ya no cabe. Italia, tampoco. Y España, tampoco.|DE@Alemania!k5.no~;IT@Italia!k5.tampoco~;ES@España!k5.Y+2~k5
+k6|nar|Pero Uruguay, con sus dos mundiales, ¡entra caminando!|UY@Uruguay;#trophy=2 COPAS@dos
+k7|uy|¡Chiquitos, pero campeones, bo!
+k8|nar|Solo tres campeones. Y ojo, que a México todavía le quedan casi diecisiete millones de lugares.|$3 CAMPEONES · 87 %@Solo
+= w|LOS DE LA BUENA COMIDA
+w0|nar|Ronda doce: los países de la buena comida. ¡Esta da hambre!
+w1|nar|Italia, con la pizza y la pasta. Cincuenta y nueve millones.|IT@Italia;#pizza=PIZZA@pizza
+w2|it|Mamma mia, ¡aquí huele a tacos!
+w3|nar|Perú, con el ceviche. Grecia, con sus aceitunas.|PE@Perú;GR@Grecia;#olive=ACEITUNAS@aceitunas
+w4|nar|Líbano, con el hummus. Portugal, con sus pastelitos de nata. Y Bélgica, con las papas fritas... que no son francesas.|LB@Líbano;PT@Portugal;BE@Bélgica;#french-fries=¡SON DE BÉLGICA!@papas
+w5|nar|Seis países, y casi no queda sitio en la mesa. ¿Tailandia, con su comida picante?|$6 PAÍSES · 99 %@Seis;TH@Tailandia!w6.No~w6;#hot-pepper=PICA, PICA@picante
+w6|nar|¡No cabe! Setenta y dos millones de platos más, no.
+w7|mx|¿Picante? ¡Eso es un caramelo!
+= m|HABLAN ESPAÑOL
+m0|nar|Ronda trece: los que hablan español. Del más chiquito al más grande.
+m1|nar|Guinea Ecuatorial, el único de África. Uruguay. Panamá, con todo y canal. Costa Rica.|GQ@Guinea;UY@Uruguay;PA@Panamá;CR@Costa;#ship=CON TODO Y CANAL@canal
+m2|nar|El Salvador. Paraguay. Nicaragua. Cuba.|SV@Salvador;PY@Paraguay;NI@Nicaragua;CU@Cuba
+m3|nar|Honduras. República Dominicana. Bolivia.|HN@Honduras;DO@República;BO@Bolivia
+m4|nar|Ecuador, con sus tortugas gigantes. ¡Y Guatemala!|EC@Ecuador;GT@Guatemala;#turtle=GALÁPAGOS@tortugas
+m5|nar|¡Trece países! ¿Cabe también Chile?|CL@Chile!m7.No~m7
+m6|cl|¡Ya po, háganme un huequito!
+m7|nar|¡No! Por seis millones y medio.
+m8|nar|O sea, que en México vive más gente que en trece países que hablan español... ¡juntos!|$13 PAÍSES · 90 %@trece
+m9|mx|¡Somos un chorro!
+= n|SOL Y NIEVE
+n0|nar|Ronda catorce: del sol... a la nieve.
+n1|nar|Primero, Oceanía completa. Australia, Papúa Nueva Guinea, Nueva Zelanda, y once países más, todos islas.|AU@Australia;PG@Papúa;NZ@Nueva+1;FJ,SB,VU,WS,KI,FM,TO,MH,PW,NR,TV@once
+n2|nar|¡Un continente entero, y México solo va al treinta y cinco por ciento!|$14 PAÍSES · 35 %@Un
+n3|nar|Ahora, la nieve. Suecia, Dinamarca, Noruega, Finlandia e Islandia. Los vikingos, completos.|SE@Suecia;DK@Dinamarca;NO@Noruega;FI@Finlandia;IS@Islandia;#snowflake=¡BRRR!@nieve
+n4|no|¡Uy, qué calor hace aquí!
+n5|nar|Lituania, Letonia, Estonia. Suiza, con sus chocolates. Y Austria.|LT@Lituania;LV@Letonia;EE@Estonia;CH@Suiza;AT@Austria;#chocolate-bar=CON CHOCOLATE@chocolates
+n6|nar|Y Nepal, con el Everest incluido. ¡Cabe!|NP@Nepal;#mountain=EL TECHO DEL MUNDO@Everest
+n7|nar|Luxemburgo y Malta, de propina. ¡Veintisiete países! Es el récord... hasta ahora.|LU@Luxemburgo;MT@Malta;$¡27 PAÍSES! · 97 %@Veintisiete
+= l|LOS IMPOSIBLES
+l0|nar|Ronda quince: los imposibles.
+l1|nar|Pakistán. Harían falta casi dos Méxicos.|PK@Pakistán!l1.Harían~l1;$PAKISTÁN = 1,9 MÉXICOS@casi
+l2|nar|Indonesia. Más de dos.|ID@Indonesia!l2.Más~l2;$INDONESIA = 2,2 MÉXICOS@dos
+l3|nar|China. ¡Más de diez Méxicos!|CN@China!l3.Más~l3;$CHINA = 10,6 MÉXICOS@diez
+l4|nar|¿Y la India? ¡Once Méxicos, uno encima de otro!|IN@India!l4.Once~l5;$INDIA = 11 MÉXICOS@Once
+l5|in|¡Somos muchos, amigo!
+l6|mx|¡Ay, mi espalda!
+= z|DEL MÁS CHICO AL MÁS GRANDE
+z0|nar|Y ahora sí, la ronda final. Todos los países del mundo, del más chiquito al más grande... ¡hasta que México reviente!
+z0b|nar|¿Te acuerdas de tu número? Pues empezamos.
+z1|nar|Vaticano. Tuvalu. Nauru. Palaos. San Marino.|VA@Vaticano;TV@Tuvalu;NR@Nauru;PW@Palaos;SM@Marino
+z2|nar|Islas Marshall, Mónaco, Liechtenstein, San Cristóbal y Dominica.|MH@Marshall;MC@Mónaco;LI@Liechtenstein;KN@Cristóbal;DM@Dominica
+z3|nar|Diez países... ¡y no llenan ni tres hexágonos!|$10 PAÍSES · 0,2 %@Diez
+z4|nar|Andorra, Antigua, San Vicente, Tonga, Micronesia y Granada.|AD@Andorra;AG@Antigua;VC@Vicente;TO@Tonga;FM@Micronesia;GD@Granada
+z5|nar|Seychelles, ¡ahora sí! Kiribati, Santa Lucía, Samoa y Santo Tomé.|SC@Seychelles;KI@Kiribati;LC@Lucía;WS@Samoa;ST@Tomé
+z6|nar|Barbados, Vanuatu, Islandia, Bahamas, Belice y Brunéi.|BB@Barbados;VU@Vanuatu;IS@Islandia;BS@Bahamas;BZ@Belice;BN@Brunéi
+z7|nar|Cabo Verde, Maldivas y Malta. ¡Treinta países!|CV@Cabo;MV@Maldivas;MT@Malta;$¡30 PAÍSES!@Treinta
+z8|mx|¿Ya empezaron? ¡Ni lo sentí!
+z9|nar|Montenegro, Surinam, Luxemburgo, Bután y Guyana.|ME@Montenegro;SR@Surinam;LU@Luxemburgo;BT@Bután;GY@Guyana
+z10|nar|Islas Salomón, Comoras y Fiyi. A partir de aquí, todos pasan del millón.|SB@Islas;KM@Comoras;FJ@Fiyi
+z11|nar|Yibuti, Mauricio, Esuatini, Estonia y Chipre.|DJ@Yibuti;MU@Mauricio;SZ@Esuatini;EE@Estonia;CY@Chipre
+z12|nar|Timor Oriental, Trinidad y Tobago, Baréin y Macedonia del Norte.|TL@Timor;TT@Trinidad;BH@Baréin;MK@Macedonia
+z13|nar|Letonia, Guinea Ecuatorial... ¡y Eslovenia! ¡Cincuenta países!|LV@Letonia;GQ@Guinea;SI@Eslovenia;$¡50 PAÍSES!@Cincuenta
+z14|nar|¿Y México? ¡Todavía tiene tres cuartas partes vacías!
+z15|nar|Guinea-Bisáu, Lesoto, Botsuana y Gabón.|GW@Guinea;LS@Lesoto;BW@Botsuana;GA@Gabón
+z16|nar|Albania, Lituania, Jamaica, Gambia y Armenia.|AL@Albania;LT@Lituania;JM@Jamaica;GM@Gambia;AM@Armenia
+z17|nar|Moldavia, Bosnia, Namibia, y Catar, la del Mundial.|MD@Moldavia;BA@Bosnia;NA@Namibia;QA@Catar;#trophy=MUNDIAL 2022@Mundial
+z18|nar|Uruguay, Mongolia, Eritrea, Georgia y Croacia.|UY@Uruguay;MN@Mongolia;ER@Eritrea;GE@Georgia;HR@Croacia
+z19|mx|¡Uf! Ya me aprieta el cinturón.
+z20|nar|Sesenta y ocho países. Panamá. Kuwait. Costa Rica. Nueva Zelanda.|$68 PAÍSES@Sesenta;PA@Panamá;KW@Kuwait;CR@Costa;NZ@Nueva
+z21|nar|Irlanda... cabe. Eslovaquia... cabe.|IE@Irlanda;SK@Eslovaquia
+z22|nar|Mauritania... cabe. ¿Finlandia? ¡Cabe!|MR@Mauritania;FI@Finlandia
+z23|mx|¡Ya no puedo más!
+z24|nar|Queda un huequito de cinco millones doscientas mil personas. Y el siguiente es... Noruega.|NO@Noruega!z25.No~z26
+z25|nar|¡No cabe! ¡Por cuatrocientas mil personas!
+z26|no|¿Por qué yo?
+= r
+r1|nar|¡Setenta y seis países caben dentro de México! ¿Lo adivinaste?
+r2|nar|¿Y cuántas veces cabe cada uno? Canadá, tres. Australia, casi cinco. Guatemala, siete. Uruguay, treinta y nueve. ¡E Islandia, trescientas treinta!
+r3|nar|¿Qué país llenamos ahora?
