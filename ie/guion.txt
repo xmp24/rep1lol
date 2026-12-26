@@ -1,0 +1,170 @@
+= i
+i1|nar|¡Estados Unidos entero se acaba de mudar a la India... y la India ni se ha enterado!|US@Estados
+i2|in|¡Hola, hola! ¿Quién sigue?
+i3|nar|Así que lo hicimos otra vez. Y otra. Y otra más. ¡Cuatro veces!|US@otra;US@otra+3;US@otra+5
+i4|nar|Porque hoy no llenamos la India por tamaño. ¡La llenamos de gente! Mil cuatrocientos setenta y siete millones de personas.
+i5|nar|¿Cuántos países crees que caben? Escribe tu número ya en los comentarios, porque al final uno se queda fuera.
+= u
+i6|nar|La regla es fácil. Cada hexágono es un millón de personas. La India tiene mil cuatrocientos setenta y siete.
+i7|nar|Y ojo con esto: aquí cada país mide según su gente. Canadá, tan enorme en el mapa, ¡se queda así! Y Bangladés, tan chiquito... ¡se hincha como un globo!
+i8|in|¡Pasen, pasen! ¡Aquí hay lugar para todos!
+= a|LOS GIGANTES
+a0|nar|Ronda uno: los gigantes.
+a1|nar|Estados Unidos, trescientos cuarenta y nueve millones de personas. ¡Adentro!|US@Estados
+a2|us|Whoa! It's crowded in here!
+a3|nar|Indonesia, doscientos ochenta y ocho millones, repartidos en más de diecisiete mil islas. ¡Adentro!|ID@Indonesia;#desert-island=+17.000 ISLAS@islas
+a4|nar|Nigeria, el país con más gente de África. ¡Adentro!|NG@Nigeria
+a5|nar|Solo tres países, y la India ya está al sesenta por ciento.|$3 PAÍSES · 60 %@Solo
+a6|nar|Brasil también quiere entrar. Doscientos catorce millones.|BR@Brasil
+a7|br|Eu trouxe a bola!
+a8|nar|Rusia, el país más grande del mapa. Aquí es solo un invitado más.|RU@Rusia;#world-map=EL MÁS GRANDE DEL MAPA@grande
+a9|nar|México, ciento treinta y tres millones. ¡Aprieten!|MX@México;$6 PAÍSES · 93 %@Aprieten
+a10|mx|¡Con permisito, con permisito!
+a11|nar|Japón, ciento veintidós millones. ¿Cabrá?|JP@Japón!a12.No~a12
+a12|nar|¡No! ¡Sobran quince millones de personas!
+a13|nar|El Reino Unido sí cabe. ¿Y Canadá?|GB@Reino;CA@Canadá!a14.No~a14
+a14|nar|¡No! ¡Por solo tres millones!
+a15|ca|¡Uy! ¡Perdón!
+a16|nar|Australia y Nueva Zelanda se cuelan en el último rincón. ¡Nueve países, y la India hasta el tope!|AU@Australia;NZ@Nueva;$9 PAÍSES · 99,7 %@Nueve
+= b|LOS VECINOS
+b0|nar|Ronda dos: los vecinos.
+b1|nar|Pakistán, doscientos cincuenta y nueve millones.|PK@Pakistán
+b2|nar|Bangladés, ciento setenta y ocho millones, en un país más pequeño que Uruguay.|BD@Bangladés;#world-map=MÁS PEQUEÑO QUE URUGUAY@pequeño
+b3|bd|¡Estamos acostumbrados a ir apretados!
+b4|nar|Nepal, con el Everest. Sri Lanka, con su té.|NP@Nepal;LK@Sri;#mountain=EL TECHO DEL MUNDO@Everest
+b5|np|¡Espero que el techo sea alto!
+b6|nar|Bután. Las Maldivas. Y Myanmar.|BT@Bután;MV@Maldivas;MM@Myanmar;#beach-with-umbrella=PARAÍSO@Maldivas
+b7|nar|Siete vecinos, y la India solo va al treinta y siete por ciento. ¡Y ahora, el más grande!|$7 PAÍSES · 37 %@Siete
+b8|nar|China. Mil cuatrocientos trece millones de personas.|CN@China!b9.Ni~b9b
+b9|nar|¡Ni hablar! Ya no queda espacio para tanta gente.
+b9b|nar|Pero... ¿y si la India estuviera vacía?
+= c|SOLO CHINA
+c0|nar|Ronda tres: solo China.
+c1|nar|Durante siglos, China fue el país con más gente del mundo.|CN@China;#dragon=1.413 MILLONES@gente
+c2|cn|¡Déjame intentarlo otra vez!
+c3|nar|¡Y cabe! La India le quitó el número uno en dos mil veintitrés, y cada año le saca más ventaja.|#trophy=NÚMERO 1 DESDE 2023@número
+c4|nar|Todavía hay sitio para Corea del Sur. Y Laos. Y Fiyi. ¡Y Timor Oriental!|KR@Corea;LA@Laos;FJ@Fiyi;TL@Timor
+c5|nar|Cinco países, y uno de ellos es China. Increíble.|$5 PAÍSES · 99,9 %@Cinco
+= d|EUROPA + SUDAMÉRICA
+d0|nar|Ronda cuatro: continentes enteros. ¡Empezamos por Europa!
+d1|nar|Rusia, Alemania, el Reino Unido, Francia, Italia, España...|RU@Rusia;DE@Alemania;GB@Reino;FR@Francia;IT@Italia;ES@España
+d2|it|¡Mamma mia, qué fiesta!
+d3|nar|Ucrania, Polonia, Rumanía, los Países Bajos, Bélgica, Suecia, República Checa, Portugal, Grecia...|UA@Ucrania;PL@Polonia;RO@Rumanía;NL@Países;BE@Bélgica;SE@Suecia;CZ@República;PT@Portugal;GR@Grecia
+d4|nar|Y todos los demás, desde Hungría hasta el diminuto Vaticano.|HU,AT,CH,BY,BG,RS,DK,NO,FI,SK,IE,HR,BA,MD,LT,AL,SI,LV,MK,EE,LU,ME,MT,IS,AD,LI,MC,SM,VA@demás
+d5|nar|Toda Europa está dentro. ¡Cuarenta y cuatro países! ¿Y la India? ¡Solo va por la mitad!|$44 PAÍSES · 50 %@Cuarenta
+d6|in|¿Eso es todo? ¡Yo sigo con hambre!
+d7|nar|Pues que venga Sudamérica. Brasil, Colombia, Argentina, Perú, Venezuela, Chile...|BR@Brasil;CO@Colombia;AR@Argentina;PE@Perú;VE@Venezuela;CL@Chile
+d8|ar|Che, ¿Messi también viene, no?
+d9|nar|Ecuador, Bolivia, Paraguay, Uruguay, Guyana y Surinam.|EC@Ecuador;BO@Bolivia;PY@Paraguay;UY@Uruguay;GY@Guyana;SR@Surinam
+d10|nar|Dos continentes completos. Ochenta por ciento. ¿Metemos otro?|$2 CONTINENTES · 80 %@Dos
+d11|nar|¡Oceanía! Australia, Papúa Nueva Guinea, Nueva Zelanda, y once países más.|AU@Australia;PG@Papúa;NZ@Nueva+2;FJ,SB,VU,WS,KI,FM,TO,MH,PW,NR,TV@once
+d12|nar|Tres continentes. Setenta países. ¡Y todavía quedan doscientos cuarenta y ocho millones de lugares!|$3 CONTINENTES · 83 %@Tres
+d13|nar|Así que Japón tiene otra oportunidad. ¿Cabe ahora?|JP@Japón
+d14|jp|¡Sí! ¡Por fin!
+= p|CAMPEONES DEL MUNDO
+p0|nar|Ronda cinco: todos los campeones del mundo de fútbol.
+p1|nar|Brasil, cinco copas. Alemania, cuatro. Italia, cuatro.|BR@Brasil;DE@Alemania;IT@Italia;#trophy=5 COPAS@cinco
+p2|de|Llegamos muy puntuales, como siempre.
+p3|nar|Argentina, tres. Francia, dos. Uruguay, dos. España, una. E Inglaterra, que se trae a todo el Reino Unido.|AR@Argentina;FR@Francia;UY@Uruguay;ES@España;GB@Inglaterra;#soccer-ball=1966@Inglaterra
+p4|es|¿Hay tiempo para una siesta?
+p5|nar|Esos son todos. Ocho campeones, casi seiscientos millones de personas... y la India solo va al cuarenta por ciento.|$8 CAMPEONES · 40 %@Ocho
+p6|in|¿Y alguno juega al críquet?
+= e|ÁFRICA
+e0|nar|Ronda seis: África. Cincuenta y cuatro países, del más chiquito al más grande.
+e1|nar|Seychelles, Santo Tomé, Cabo Verde, Comoras, Yibuti, Mauricio, Esuatini.|SC@Seychelles;ST@Santo;CV@Cabo;KM@Comoras;DJ@Yibuti;MU@Mauricio;SZ@Esuatini
+e2|nar|Luego los medianos: Botsuana, Gabón, Namibia, Libia, Togo, Túnez, y muchos más.|GQ,GW,LS,BW,GA,GM,NA,ER,MR,CF,LR,CG,LY,SL,TG,TN,SS,BI,RW@medianos
+e3|nar|Veintiséis países... ¡y la India apenas va al nueve por ciento!|$26 PAÍSES · 9 %@Veintiséis
+e4|nar|Benín, Guinea, Zimbabue, Senegal, Somalia, Chad, Zambia, Malaui.|BJ@Benín;GN@Guinea;ZW@Zimbabue;SN@Senegal;SO@Somalia;TD@Chad;ZM@Zambia;MW@Malaui
+e5|nar|Burkina Faso, Mali, Níger, Camerún, Costa de Marfil, Madagascar, Ghana.|BF@Burkina;ML@Mali;NE@Níger;CM@Camerún;CI@Costa;MG@Madagascar;GH@Ghana;#chocolate-bar=LA TIERRA DEL CACAO@Costa
+e6|nar|Mozambique, Marruecos, Angola, Argelia, Uganda, Sudán. ¡Más de la mitad!|MZ@Mozambique;MA@Marruecos;AO@Angola;DZ@Argelia;UG@Uganda;SD@Sudán
+e7|nar|Kenia, Sudáfrica, Tanzania, y la República Democrática del Congo.|KE@Kenia;ZA@Sudáfrica;TZ@Tanzania;CD@República;#lion=¡DE SAFARI!@Kenia
+e8|nar|Egipto, con sus pirámides. Y Etiopía, la cuna del café.|EG@Egipto;ET@Etiopía;#hot-beverage=LA CUNA DEL CAFÉ@café
+e9|eg|¡Cuidado con las pirámides!
+e10|nar|Cincuenta y tres países dentro. Solo falta uno... Nigeria.|$53 PAÍSES · 91 %@Cincuenta;NG@Nigeria!e11.No~e12
+e11|nar|¡No! ¡Sobran ciento seis millones de personas!
+e12|ng|¡Yo llegué primero!
+= f|EL MUNDO DEL CRÍQUET
+f0|nar|Ronda siete: los países del críquet, el deporte que vuelve loca a la India.
+f1|nar|Pakistán, campeón en mil novecientos noventa y dos. Bangladés, los Tigres.|PK@Pakistán;BD@Bangladés;#tiger=LOS TIGRES@Tigres
+f2|nar|Sudáfrica. E Inglaterra, con todo el Reino Unido.|ZA@Sudáfrica;GB@Inglaterra;#cricket-game=LOS INVENTORES@Inglaterra
+f3|gb|¡Nosotros inventamos este juego!
+f4|nar|Australia. Sri Lanka. Afganistán. Zimbabue. Irlanda. Y Nueva Zelanda.|AU@Australia;LK@Sri;AF@Afganistán;ZW@Zimbabue;IE@Irlanda;NZ@Nueva;#kangaroo=6 MUNDIALES@Australia
+f5|nar|Diez países juntos... y no llenan ni la mitad de la India.|$10 PAÍSES · 47 %@Diez
+f6|in|¿Quién se anima a un partido?
+= g|GRANDES PERO VACÍOS
+g0|nar|Ronda ocho: enormes en el mapa, pero casi vacíos.
+g1|nar|Rusia. Argelia, casi toda Sahara. Argentina.|RU@Rusia;DZ@Argelia;AR@Argentina;#camel=ARENA Y MÁS ARENA@Sahara
+g2|nar|Canadá, el segundo país más grande del mundo. Arabia Saudita. Australia.|CA@Canadá;SA@Arabia;AU@Australia;#maple-leaf=EL 2.º MÁS GRANDE@segundo
+g3|nar|Kazajistán. Libia. Y Mongolia, donde hay muchísimos más animales que personas.|KZ@Kazajistán;LY@Libia;MN@Mongolia;#horse=MÁS ANIMALES QUE GENTE@animales
+g4|nar|Nueve gigantes. Juntos ocupan más que catorce Indias... ¡y toda su gente llena solo un cuarto de una!|$9 GIGANTES · 25 %@Nueve
+g5|in|¡Con razón está todo tan tranquilo por allí!
+= q|LOS DE LA BUENA COMIDA
+q0|nar|Ronda nueve: los países de la buena comida. ¡Esta da hambre!
+q1|nar|Italia, con la pizza y la pasta. México, con los tacos. Japón, con el sushi.|IT@Italia;MX@México;JP@Japón;#pizza=PIZZA@pizza;#taco=TACOS@tacos;#sushi=SUSHI@sushi
+q2|nar|Tailandia, con su curry verde. Vietnam, con la sopa de fideos. Francia, con mil tipos de queso.|TH@Tailandia;VN@Vietnam;FR@Francia;#steaming-bowl=FIDEOS@fideos;#cheese-wedge=QUESO, QUESO Y QUESO@queso
+q3|fr|¿Solo mil? ¡Qué falta de respeto!
+q4|nar|Turquía, con el kebab. España, con la paella. Perú, Grecia y Líbano.|TR@Turquía;ES@España;PE@Perú;GR@Grecia;LB@Líbano;#shallow-pan-of-food=PAELLA@paella
+q5|nar|Once países, setecientos cuarenta millones de personas con hambre... ¡y es justo la mitad de la India!|$11 PAÍSES · 50 %@Once
+q6|in|¿Medio lleno? Perfecto. ¡Yo pongo el arroz biryani!
+= w|HABLAN ESPAÑOL
+w0|nar|Ronda diez: ¡todos los países que hablan español!
+w1|nar|México, Colombia, España, Argentina, Perú, Venezuela.|MX@México;CO@Colombia;ES@España;AR@Argentina;PE@Perú;VE@Venezuela
+w2|mx|¡Ya volvimos! ¿Nos extrañaron?
+w3|nar|Chile, Ecuador, Guatemala, Bolivia, República Dominicana, Honduras, Cuba.|CL@Chile;EC@Ecuador;GT@Guatemala;BO@Bolivia;DO@República;HN@Honduras;CU@Cuba;#turtle=TORTUGAS GIGANTES@Ecuador
+w4|nar|Paraguay, Nicaragua, El Salvador, Costa Rica, Panamá, Uruguay, y Guinea Ecuatorial, el único de África.|PY@Paraguay;NI@Nicaragua;SV@Salvador;CR@Costa;PA@Panamá;UY@Uruguay;GQ@Guinea
+w5|nar|Veinte países en tres continentes. Un solo idioma. ¡Y a la India todavía le sobran dos tercios!|$20 PAÍSES · 33 %@Veinte
+= y|ORIENTE MEDIO
+y0|nar|Ronda once: Oriente Medio. Desiertos, petróleo y rascacielos.
+y1|nar|Egipto, Irán y Turquía, los tres pesos pesados.|EG@Egipto;IR@Irán;TR@Turquía
+y2|nar|Irak, donde se inventó la escritura. Arabia Saudita, un gigante sin un solo río permanente. ¡Yemen, con más gente que Canadá!|IQ@Irak;SA@Arabia;YE@Yemen;#scroll=AQUÍ NACIÓ LA ESCRITURA@escritura;#desert=0 RÍOS PERMANENTES@río
+y3|nar|Siria, Jordania, y los Emiratos Árabes, con el edificio más alto del mundo.|SY@Siria;JO@Jordania;AE@Emiratos;#cityscape=828 METROS@edificio
+y4|ae|¡Cuidado con el techo, por favor!
+y5|nar|Líbano, Omán, Kuwait, Catar y Baréin.|LB@Líbano;OM@Omán;KW@Kuwait;QA@Catar;BH@Baréin
+y6|nar|Catorce países. Apenas un tercio de la India.|$14 PAÍSES · 34 %@Catorce
+= h|SUDESTE ASIÁTICO
+h0|nar|Ronda doce: el sudeste asiático, los once países.
+h1|nar|Indonesia. Filipinas. Vietnam. Tailandia. Myanmar.|ID@Indonesia;PH@Filipinas;VN@Vietnam;TH@Tailandia;MM@Myanmar;#motor-scooter=MOTOS POR TODAS PARTES@Vietnam
+h2|id|¡Trajimos arroz frito!
+h3|nar|Malasia, Camboya, Singapur, Laos, Timor Oriental y Brunéi.|MY@Malasia;KH@Camboya;SG@Singapur;LA@Laos;TL@Timor;BN@Brunéi
+h4|nar|¡Setecientos millones de personas! Y aun así, no llegan ni a la mitad de la India.|$11 PAÍSES · 48 %@Setecientos
+= k|EL CLUB DE LOS RICOS
+k0|nar|Ronda trece: el ge siete, el club de los países ricos.
+k1|nar|Estados Unidos, Japón, Alemania, el Reino Unido, Francia, Italia y Canadá.|US@Estados;JP@Japón;DE@Alemania;GB@Reino;FR@Francia;IT@Italia;CA@Canadá
+k2|fr|¿Tienen queso?
+k3|nar|Los siete juntos llenan poco más de la mitad. ¡En la India vive casi el doble de gente que en los siete países ricos juntos!|$7 PAÍSES · 54 %@mitad
+= z|DEL MÁS CHICO AL MÁS GRANDE
+z0|nar|Y ahora sí, la ronda final. Todos los países del mundo, del más chiquito al más grande... ¡hasta que uno no quepa!
+z0b|nar|¿Te acuerdas de tu número? Pues empezamos.
+z1|nar|Vaticano. Tuvalu. Nauru. Palaos. San Marino.|VA@Vaticano;TV@Tuvalu;NR@Nauru;PW@Palaos;SM@Marino
+z2|nar|Islas Marshall, Mónaco, Liechtenstein, San Cristóbal y Dominica.|MH@Marshall;MC@Mónaco;LI@Liechtenstein;KN@Cristóbal;DM@Dominica
+z3|nar|Diez países... ¡y no llenan ni un solo hexágono!|$10 PAÍSES · 0,02 %@Diez
+z4|nar|Andorra, Antigua, San Vicente, Tonga, Micronesia y Granada.|AD@Andorra;AG@Antigua;VC@Vicente;TO@Tonga;FM@Micronesia;GD@Granada
+z5|nar|Veintidós países más, y todavía ninguno llega al millón de personas.|SC,KI,LC,WS,ST,BB,VU,IS,BS,BZ,BN,CV,MV,MT,ME,SR,LU,BT,GY,SB,KM,FJ@Veintidós;#magnifying-glass-tilted-left=NINGUNO LLEGA AL MILLÓN@ninguno
+z6|in|¿Ya empezaron?
+z7|nar|Yibuti, Mauricio, Esuatini, Estonia, Chipre, Timor Oriental, Trinidad, Baréin.|DJ@Yibuti;MU@Mauricio;SZ@Esuatini;EE@Estonia;CY@Chipre;TL@Timor;TT@Trinidad;BH@Baréin
+z8|nar|Macedonia del Norte, Letonia, Guinea Ecuatorial... y Eslovenia. ¡Cincuenta países!|MK@Macedonia;LV@Letonia;GQ@Guinea;SI@Eslovenia;$50 PAÍSES · 2 %@Cincuenta
+z9|nar|Jamaica, Catar, Uruguay, Croacia, Panamá, Costa Rica y compañía.|GW,LS,BW,GA,AL,LT,JM,GM,AM,MD,BA,NA,QA,UY,MN,ER,GE,HR,PA,KW,CR@Jamaica
+z10|nar|Nueva Zelanda, Irlanda, Eslovaquia, Mauritania, Finlandia, Noruega.|NZ@Nueva;IE@Irlanda;SK@Eslovaquia;MR@Mauritania;FI@Finlandia;NO@Noruega
+z11|nar|Singapur, Dinamarca, El Salvador, Paraguay, Nicaragua, Suiza, y más.|OM,PS,CF,LR,LB,SG,DK,SV,CG,RS,BG,PY,NI,KG,LY,TM,LA,BY,SL,CH@Singapur
+z12|nar|Noventa y siete países, y la India no va ni al veinte por ciento.|$97 PAÍSES · 18 %@Noventa
+z13|nar|Austria, Hungría, Israel. ¡Cien países!|AT@Austria;HU@Hungría;IL@Israel;$¡100 PAÍSES!@Cien
+z14|nar|Grecia, Togo, Portugal, Azerbaiyán, República Checa, Suecia, Cuba.|GR@Grecia;TG@Togo;PT@Portugal;AZ@Azerbaiyán;CZ@República;SE@Suecia;CU@Cuba
+z15|nar|Papúa Nueva Guinea, Tayikistán, Honduras, los Emiratos, Jordania, República Dominicana.|PG@Papúa;TJ@Tayikistán;HN@Honduras;AE@Emiratos;JO@Jordania;DO@República
+z16|nar|Bélgica, Haití, Túnez, Sudán del Sur, Bolivia.|BE@Bélgica;HT@Haití;TN@Túnez;SS@Sudán;BO@Bolivia
+z17|nar|Burundi, Ruanda, Benín, Guinea, Zimbabue, Camboya.|BI@Burundi;RW@Ruanda;BJ@Benín;GN@Guinea;ZW@Zimbabue;KH@Camboya
+z18|nar|Ecuador, los Países Bajos, Rumanía, Guatemala, Senegal, Chile.|EC@Ecuador;NL@Países;RO@Rumanía;GT@Guatemala;SN@Senegal;CL@Chile
+z19|nar|Somalia, Kazajistán, Chad. ¡Ciento treinta y tres países, y la India va por la mitad!|SO@Somalia;KZ@Kazajistán;TD@Chad;$¡133 PAÍSES! · 52 %@Ciento
+z20|in|Bueno... ahora sí noto algo.
+z21|nar|Zambia, Malaui, Sri Lanka, Burkina Faso, Mali.|ZM@Zambia;MW@Malaui;LK@Sri;BF@Burkina;ML@Mali
+z22|nar|Siria, Corea del Norte, Australia, Venezuela, Níger.|SY@Siria;KP@Corea;AU@Australia;VE@Venezuela;NE@Níger
+z23|nar|Nepal. Camerún. Costa de Marfil. Madagascar.|NP@Nepal;CM@Camerún;CI@Costa;MG@Madagascar
+z24|in|¡Ay, ay, ay! ¡Mi cinturón!
+z25|nar|Perú... cabe. Arabia Saudita... cabe. Ghana... cabe.|PE@Perú;SA@Arabia;GH@Ghana
+z26|nar|Malasia... cabe. Mozambique... cabe. Uzbekistán... cabe.|MY@Malasia;MZ@Mozambique;UZ@Uzbekistán
+z27|nar|Polonia... cabe. ¿Marruecos? ¡Cabe!|PL@Polonia;MA@Marruecos
+z28|nar|Quedan veinticuatro millones de lugares. ¡Y el siguiente es Ucrania!|UA@Ucrania!z29.No~z29
+z29|nar|¡No cabe! ¡Sobran quince millones de personas!
+= r
+r1|nar|¡Ciento cincuenta y cinco países caben dentro de la India! ¿Lo adivinaste?
+r2|nar|¿Y cuántas veces cabe cada uno? Estados Unidos, cuatro. México, once. España, treinta. Colombia, veintisiete. Argentina, treinta y dos. ¡Y Uruguay, cuatrocientas treinta y seis!
+r3|nar|¿Qué país llenamos ahora?

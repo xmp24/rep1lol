@@ -1,0 +1,7 @@
+export default{nm:[6,7],mos:['US','BR','JP','DE','NG','FR','MX','ID','RU','GB','CA','KR','IT','AU'],mini:[
+{x:1370,y:548,s:.96,f:'mos',m:'miedo',L:[['US',470,780,640,'feliz']],t:[[[['¿CUÁNTOS',0]],475,150,160],[[['CABEN?',1]],475,355,190]]},
+{x:1370,y:548,s:.96,f:'US',m:'sorpresa',L:[['US',470,760,720,'feliz']],t:[[[['¿EE. UU.',0]],470,160,190],[[['×4?!',1]],470,380,230]]},
+{x:1370,y:548,s:.96,f:'todo',m:'miedo',L:[['CN',450,790,520,'enojo']],t:[[[['¡ESTÁ',0]],460,160,200],[[['LLENA!',2]],460,375,200]]}],es:true,ronda:'RONDA',final:'RONDA FINAL',lupa:'LUPA',dentro:'DENTRO',van:'YA VAN',siguen:'SIGUEN',no:'¡NO CABE!',sobran:x=>'SOBRAN '+x.toUpperCase(),por:x=>'¡POR '+x+' PERSONAS!',per:' personas',libres:x=>x+' libres',
+t0:['¡TODO EE. UU.','EN LA INDIA!'],t1:['¿CUÁNTOS PAÍSES CABEN','EN LA INDIA?'],pobw:['Mil',0],vivos:'PERSONAS VIVEN EN LA INDIA',numw:'número',max:190,
+rw:['hexágono','India'],personas:'PERSONAS',hexs:'HEXÁGONOS TIENE LA INDIA',dw:['aquí','queda','Bangladés','hincha'],mapa:'EN EL MAPA',gente:'POR SU GENTE',demo:['CA','BD','US','MX','ES','CO','AR','UY'],ronda0:['BR','US','ES','JP','AR','CO','EG','MX'],
+fin:'PAÍSES CABEN EN LA INDIA',cuantas:'¿CUÁNTAS VECES CABE?',veces:[['US','Estados','×4'],['MX','México','×11'],['ES','España','×30'],['CO','Colombia','×27'],['AR','Argentina','×32'],['UY','Uruguay','×436']],q:['¿QUÉ PAÍS','LLENAMOS AHORA?'],com:'¡PONLO EN LOS COMENTARIOS!'};
