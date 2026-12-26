@@ -1,0 +1,23 @@
+plan success
+r (bash trozo.sh mx 6111 9167 2, pob-mx- success
+r (bash trozo.sh mx 27502 30558 9, pob-m success
+r (bash trozo.sh mx 15279 18335 5, pob-m success
+r (bash trozo.sh mx 33614 36670 11, pob- success
+r (bash trozo.sh mx 12223 15279 4, pob-m success
+r (bash trozo.sh mx 0 3055 0, pob-mx-0) success
+r (bash trozo.sh mx 39726 42782 13, pob- success
+r (bash trozo.sh mx 24446 27502 8, pob-m success
+r (bash trozo.sh mx 18335 21391 6, pob-m success
+r (bash trozo.sh mx 21391 24446 7, pob-m success
+r (bash trozo.sh mx 30558 33614 10, pob- success
+r (bash trozo.sh mx 36670 39726 12, pob- success
+r (bash trozo.sh mx 9167 12223 3, pob-mx success
+r (bash trozo.sh mx 3055 6111 1, pob-mx- success
+cp: error writing '/mnt/user-data/outputs/150_mexico_gente/mexico_gente.mp4': File too large
+cp: failed to close '/mnt/user-data/outputs/150_mexico_gente/mexico_gente.mp4': File too large
+[NULL @ 0x563a820986c0] Invalid NAL unit size (25980 > 6271).
+[NULL @ 0x563a820986c0] missing picture in access unit with size 6275
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x563a820977c0] stream 0, offset 0x1f3e4fbd: partial file
+fotogramas 36960 de 42782
+-rw-r--r-- 1 claude ubuntu 524156928 Dec 26 15:33 /mnt/user-data/outputs/150_mexico_gente/mexico_gente.mp4
+pob_mx.mp4 | fotogramas 1200 con tiempo fuera de orden 0 | paquetes pts==dts 62 / 300
