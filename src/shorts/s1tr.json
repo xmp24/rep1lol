@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "tr",
+   "cara": "chulo",
+   "antes": 0,
+   "texto": "Two continents? Too easy. I want the whole planet!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Okay! Two! Three! Goodbye, Africa!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Sixteen hundred and sixty kilometers each!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The Atlantic, the Amazon, the giant Pacific..."
+  },
+  {
+   "id": "a5",
+   "quien": "tr",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "This is thirsty work. Tea break!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Indonesia, and back to Africa!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Only two hundred and forty-seven kilometers missing!"
+  },
+  {
+   "id": "a8",
+   "quien": "tr",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "I just need my elbow!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Twenty-four point one Turkeys!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Argentina? Twenty-three point nine!"
+  },
+  {
+   "id": "a11",
+   "quien": "tr",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "So close! I want a rematch!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country should Turkey face?"
+  }
+ ]
+}

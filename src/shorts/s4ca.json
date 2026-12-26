@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Can the USA surround Canada?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "It tries... twenty-eight percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "ca",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Nice try, buddy!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Russia and the USA! Seventy-seven!"
+  },
+  {
+   "id": "a5",
+   "quien": "ca",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Sorry, I'm still too big!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Russia, the USA, and Mexico! Ninety-seven!"
+  },
+  {
+   "id": "a7",
+   "quien": "ca",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Oh. That's cold."
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Jamaica sends the bobsled!"
+  },
+  {
+   "id": "a9",
+   "quien": "ca",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Cool! But still open!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Then, the secret neighbor... Denmark!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Closed! Five countries!"
+  },
+  {
+   "id": "a12",
+   "quien": "ca",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Group hug! Sorry, too tight!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Did you know they share a border?"
+  }
+ ]
+}

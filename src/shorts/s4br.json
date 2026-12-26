@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "How do you surround a giant like Brazil?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Russia gives it a try... fifty-seven percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "br",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Only half! Olé!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The USA and China! Sixty-four!"
+  },
+  {
+   "id": "a5",
+   "quien": "br",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "My carnival is longer than that!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Uruguay, Argentina, Paraguay, Bolivia, Peru, Colombia, Venezuela, Guyana, Suriname!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Ninety percent!"
+  },
+  {
+   "id": "a8",
+   "quien": "br",
+   "cara": "miedo",
+   "antes": 0.1,
+   "texto": "All my neighbors together?"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Ecuador joins the party!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "One South American left... Chile!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Closed! Eleven countries!"
+  },
+  {
+   "id": "a12",
+   "quien": "br",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "The whole continent came! Barbecue!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who gets surrounded next?"
+  }
+ ]
+}

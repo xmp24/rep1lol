@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Cuántos países rodean a Panamá?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Turquía lo intenta: ¡ochenta y seis por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "pa",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Por mi canal no pasas!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Noruega! ¡Noventa y uno!"
+  },
+  {
+   "id": "a5",
+   "quien": "pa",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Vuelve con tus fiordos."
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Sus dos vecinos! Costa Rica... ¡y Colombia!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Noventa y nueve coma nueve!"
+  },
+  {
+   "id": "a8",
+   "quien": "pa",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Faltan dos kilómetros! ¡Dos!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país es tan pequeño?"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Mónaco!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡El tapón perfecto!"
+  },
+  {
+   "id": "a12",
+   "quien": "pa",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Le cobro peaje igual!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién rodeamos ahora?"
+  }
+ ]
+}
