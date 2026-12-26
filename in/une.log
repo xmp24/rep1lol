@@ -1,0 +1,23 @@
+plan success
+r (bash trozo.sh in 2921 5842 1, pob-in- success
+r (bash trozo.sh in 5842 8763 2, pob-in- success
+r (bash trozo.sh in 14605 17526 5, pob-i success
+r (bash trozo.sh in 17526 20447 6, pob-i success
+r (bash trozo.sh in 8763 11684 3, pob-in success
+r (bash trozo.sh in 35052 37973 12, pob- success
+r (bash trozo.sh in 26289 29210 9, pob-i success
+r (bash trozo.sh in 37973 40894 13, pob- success
+r (bash trozo.sh in 0 2921 0, pob-in-0) success
+r (bash trozo.sh in 32131 35052 11, pob- success
+r (bash trozo.sh in 11684 14605 4, pob-i success
+r (bash trozo.sh in 20447 23368 7, pob-i success
+r (bash trozo.sh in 23368 26289 8, pob-i success
+r (bash trozo.sh in 29210 32131 10, pob- success
+cp: error writing '/mnt/user-data/outputs/151_india_people/india_people.mp4': File too large
+cp: failed to close '/mnt/user-data/outputs/151_india_people/india_people.mp4': File too large
+[NULL @ 0x555d377f86c0] Invalid NAL unit size (16950 > 12728).
+[NULL @ 0x555d377f86c0] missing picture in access unit with size 12732
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x555d377f77c0] stream 0, offset 0x1f3e133b: partial file
+fotogramas 31071 de 40894
+-rw-r--r-- 1 claude ubuntu 524156928 Dec 26 15:35 /mnt/user-data/outputs/151_india_people/india_people.mp4
+pob_in.mp4 | fotogramas 1200 con tiempo fuera de orden 0 | paquetes pts==dts 32 / 300
