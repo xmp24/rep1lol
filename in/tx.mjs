@@ -1,0 +1,4 @@
+export default{es:false,ronda:'ROUND',final:'FINAL ROUND',lupa:'ZOOM',dentro:'INSIDE',van:'SO FAR:',siguen:'NEXT',no:"DOESN'T FIT!",sobran:x=>x.toUpperCase()+' TOO MANY',por:x=>'BY ONLY '+x+' PEOPLE!',per:' people',libres:x=>x+' left',
+t0:['THE WHOLE USA','INSIDE INDIA?!'],t1:['HOW MANY COUNTRIES','FIT INSIDE INDIA?'],pobw:['One',0],vivos:'PEOPLE LIVE IN INDIA',numw:'number',max:190,
+rw:['hexagon','India'],personas:'PEOPLE',hexs:'HEXAGONS FOR INDIA',dw:['here','Tiny','Bangladesh','blows'],mapa:'ON THE MAP',gente:'BY PEOPLE',demo:['CA','BD','US','DE','GB','AU','NZ','IS'],ronda0:['BR','US','FR','JP','AU','DE','EG','MX'],
+fin:'COUNTRIES FIT INSIDE INDIA',cuantas:'HOW MANY TIMES DOES IT FIT?',veces:[['US','United','×4'],['DE','Germany','×17'],['GB','Kingdom','×21'],['AU','Australia','×54'],['NZ','Zealand','×279'],['IS','Iceland','×3,670']],q:['WHICH COUNTRY','DO WE FILL NEXT?'],com:'WRITE IT IN THE COMMENTS!'};
