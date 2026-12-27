@@ -1,0 +1,28 @@
+[0;93m2026-12-27 13:32:10.674169626 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.37s/it]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.37s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+16 1.0 23.8 2 ¿Y por qué yo primero? ¡Si soy el más chiquito! |  ¿Y por qué yo primero, si soy el más chiquito? 127
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+20 1.0 18.8 2 Pues hoy se desayunan pupusas. |  Pues hoy se desayunan pupusas. 194
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+22 1.0 16.3 2 ¡Pupusas! |  ¡Pupusas! 238
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+34 1.0 21.2 2 ¿Y entonces quién nos defiende? |  ¿Y entonces quién nos defiende? 302
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+136 1.0 16.3 2 ¡Pupusas! |  ¡Pupusas! 345
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+141 1.0 14.1 2 De maíz. |  De maíz. 388
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+146 1.0 16.1 2 ¡Traidor! |  Traidor. 432
