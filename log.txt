@@ -1,0 +1,20 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  8.06it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.30it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.30it/s]
+carga 29.16337490081787
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+VE 1 24000 6.24 s en 32
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+VE 2 24000 5.28 s en 28
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+VE 3 24000 6.08 s en 31
+VE_1.wav
+VE_2.wav
+VE_3.wav
+log.txt
+VE_1 {'t': ' ¡Épale, chamo! La arepa es venezolana, ¿vale? Eso no se discute, pana.', 'ok': 1.0, 'd': 6.24, 'f0': 222, 'f0r': 5.2, 'pico': 0.74}
+VE_2 {'t': ' Epale, chamo. La arepa es venezolana, vale. Eso no se discute, pana.', 'ok': 1.0, 'd': 5.28, 'f0': 97, 'f0r': 2.9, 'pico': 0.48}
+VE_3 {'t': ' Épale, chamo. La arepa es venezolana, ¿vale? Eso no se discute, pana.', 'ok': 1.0, 'd': 6.08, 'f0': 133, 'f0r': 3.0, 'pico': 0.61}
