@@ -1,0 +1,21 @@
+[0;93m2026-12-27 13:13:19.664124324 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:02<00:00,  1.44it/s]Fetching 4 files: 100%|██████████| 4/4 [00:02<00:00,  1.44it/s]
+carga 17.68421983718872
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+CU 1 24000 6.8 s en 56
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+CU 2 24000 5.04 s en 43
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+CU 3 24000 4.4 s en 36
+CU_1.wav
+CU_2.wav
+CU_3.wav
+log.txt
+CU_1 {'t': ' Hacere, que volá. Si hay fiesta, yo pongo la música, mi hermano.', 'ok': 0.83, 'd': 6.8, 'f0': 90, 'f0r': 2.3, 'pico': 0.21}
+CU_2 {'t': ' La sede que volá. Si hay fiesta, yo pongo la música a mi hermano.', 'ok': 0.77, 'd': 5.04, 'f0': 102, 'f0r': 5.4, 'pico': 0.55}
+CU_3 {'t': ' Hacere, que volá. Si hay fiesta, yo pongo la música, mi hermano.', 'ok': 0.83, 'd': 4.4, 'f0': 96, 'f0r': 4.1, 'pico': 0.61}
