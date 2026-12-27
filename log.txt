@@ -1,0 +1,21 @@
+[0;93m2026-12-27 13:13:17.416454915 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.50it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.21it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.21it/s]
+carga 19.166614770889282
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+BR 1 24000 7.28 s en 56
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+BR 2 24000 5.84 s en 44
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+BR 3 24000 7.84 s en 60
+BR_1.wav
+BR_2.wav
+BR_3.wav
+log.txt
+BR_1 {'t': ' ¡Oye, gente! Yo hablo por tuñol perfecto, cara. Cinco copas del mundo. ¡Cinco!', 'ok': 0.8, 'd': 7.28, 'f0': 170, 'f0r': 6.2, 'pico': 0.74}
+BR_2 {'t': ' Oye, gente. Yo hablo por tuñol perfecto, cara. Cinco copas del mundo, cinco.', 'ok': 0.8, 'd': 5.84, 'f0': 127, 'f0r': 3.6, 'pico': 0.58}
+BR_3 {'t': ' ¡Oy, gente! Yo hablo por tu Ñol perfecto, cara. ¡Cinco copas del mundo, cinco!', 'ok': 0.77, 'd': 7.84, 'f0': 240, 'f0r': 2.5, 'pico': 0.64}
