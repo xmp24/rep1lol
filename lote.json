@@ -1,0 +1,1 @@
+[{"x":"tar xf hv.tar; pip install -q faster-whisper librosa; python asr4.py ment_n,ment_a,ment_b,ment_c,ment_d,ment_x,ment_y es","o":"glob-dbash4-1"}]
