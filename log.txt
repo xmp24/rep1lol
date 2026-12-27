@@ -1,0 +1,9 @@
+salida/rio_a.png (1540, 1760) -5112.7656 5592.569 1.967892
+(3186, 3641, 3) 72.50703164461336 2.522044
+total 4404
+drwxr-xr-x 2 runner runner    4096 Dec 27 13:01 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 13:01 ..
+-rw-r--r-- 1 runner runner     102 Dec 27 13:01 log.txt
+-rw-r--r-- 1 runner runner 2522044 Dec 27 13:01 rio.jpg
+-rw-r--r-- 1 runner runner      20 Dec 27 13:01 rio.json
+-rw-r--r-- 1 runner runner 1967892 Dec 27 13:01 rio_a.png
