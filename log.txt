@@ -1,0 +1,40 @@
+[0;93m2026-12-27 13:18:34.959847328 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.32it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.17s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.17s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+4 1.0 22.9 2 ¡Cotufas! |  Cotufas. 92
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+69 1.0 25.7 2 ¡Nuestra! |  Nuestra. 133
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+70 1.0 23.8 2 ¡La mía va rellena, chamo! ¡Eso es ingeniería! |  La mía va rellena, chamo. ¡Eso es ingeniería! 214
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+74 1.0 23.5 2 ¡Ay, dame un abrazo, hermano! |  Ay, dame un abrazo, hermano. 273
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+80 0.96 24.3 2 ¿Cien años? ¡Esas tortugas votan! |  Cien años, esas tortugas botan. 343
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+89 1.0 22.0 2 Épale… aquí hay un patrón. |  Épale, aquí hay un patrón. 410
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+171 0.6 27.3 7 ¡Con eso cargo el celular hasta el año tres mil! |  Con eso cargo el celular hasta el año 3000. 662
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+241 1.0 22.9 2 ¡Cotufas! |  Cotufas. 705
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+906 1.0 21.2 3 ¡Queremos! |  ¡Queremos! 769
