@@ -1,0 +1,9 @@
+salida/nze_a.png (1650, 1650) -5358.2295 3411.8894 2.285408
+(3413, 3413, 3) 97.35516826144053 1.259721
+total 3480
+drwxr-xr-x 2 runner runner    4096 Dec 27 06:30 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 06:30 ..
+-rw-r--r-- 1 runner runner     103 Dec 27 06:30 log.txt
+-rw-r--r-- 1 runner runner 1259721 Dec 27 06:30 nze.jpg
+-rw-r--r-- 1 runner runner      20 Dec 27 06:30 nze.json
+-rw-r--r-- 1 runner runner 2285408 Dec 27 06:30 nze_a.png
