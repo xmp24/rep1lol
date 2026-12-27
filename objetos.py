@@ -252,10 +252,15 @@ def eventos(F,cx,c2,cam,t,al,D_,j,ru):
     g=ev('costa',t,.3)
     if g and g[0]>3.0: 
         a=[p for p in _COS]; u=g[0]-3.0; p,v=cam.pr(v3(np.array([z[0] for z in a]),np.array([z[1] for z in a]))*1.0045); dorada(c2,p[:max(3,int(len(p)*eo(u/1.3)))],sale(g[0],g[1]),t,1.1); numero(F,u,4000,380,640,110,'oro',suf='',dur=1.0,d=g[1]-3.0) if 0 else None
-    g=ev('hist',t,1.4)
+    g=ev('hist',t,.12)
     if g: tarjeta(c2,g[0]-.35,g[1]-.35,g[2][0],g[2][1],262,'ES REAL')
     g=ev('cartel',t,1.3)
     if g: tarjeta(c2,g[0]-.2,g[1]-.2,g[2][0],g[2][1],262,'APROBADO')
+    if cam.al<.45 and abs(cam.lo+69.5)<6 and abs(cam.la+16)<5 and t<EV['olas'][0][0]:
+        q_=[(-70.02,-15.28),(-69.75,-15.25),(-69.45,-15.5),(-69.2,-15.8),(-68.85,-16.05),(-68.62,-16.35),(-68.75,-16.58),(-69.05,-16.45),(-69.2,-16.2),(-69.5,-16.22),(-69.75,-15.95),(-70.05,-15.85),(-70.0,-15.6)]; X_=np.array([P1(cam,*z)[0] for z in q_]); n_=len(X_); al_=ss((.45-cam.al)/.2); cx.new_path(); cx.move_to(*((X_[-1]+X_[0])/2))
+        for i in range(n_): A_,B_=X_[i],(X_[i]+X_[(i+1)%n_])/2; C_=(X_[i-1]+X_[i])/2; cx.curve_to(*(C_+(A_-C_)*2/3),*(B_+(A_-B_)*2/3),*B_)
+        cx.close_path(); cx.set_source_rgba(.25,.56,.82,al_); cx.fill_preserve(); cx.set_source_rgba(.75,.94,1,.8*al_); cx.set_line_width(9*Z); cx.stroke_preserve(); cx.set_source_rgba(*O,al_); cx.set_line_width(3.4*Z); cx.stroke()
+        for i,(lo,la) in enumerate(((-69.75,-15.6),(-69.4,-15.85),(-69.0,-16.2),(-69.6,-15.95))): p_,_=P1(cam,lo,la); w_=(16+5*math.sin(t*1.6+i*2))*Z; cx.move_to(p_[0]-w_,p_[1]); cx.curve_to(p_[0]-w_*.6,p_[1]-7*Z,p_[0]-w_*.3,p_[1]-7*Z,*p_); cx.curve_to(p_[0]+w_*.3,p_[1]-7*Z,p_[0]+w_*.6,p_[1]-7*Z,p_[0]+w_,p_[1]); cx.set_source_rgba(1,1,1,.6*al_); cx.set_line_width(3.4*Z); cx.stroke()
     if CK[bisect.bisect_right(CT,t)-1]['s']==ESP['titicaca']: X,v=P1(cam,-69.4,-15.8); u=t-CK[bisect.bisect_right(CT,t)-1]['t']-1.2; cartel(c2,*X,X[0]+390*Z,X[1]-190*Z,u,'LAGO TITICACA','3.812 m de altitud','PE') if u>0 else None
     g=ev('pr',t,1.2)
     if g and g[0]>.9: X,v=P1(cam,-66.45,18.22); chincheta(c2,*X,g[0]-.9,'PR',1.15,(.93,.24,.26),g[1]-.9); onda(cx,*X,g[0]-1.1,120); texto(F,g[0]-1.3,'SILLA DE HONOR',X[0]/Z,X[1]/Z+58,48,'oro',g[1]-1.3)

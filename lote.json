@@ -1,1 +1,1 @@
-[{"x": ". ./prep.sh; bash trozo.sh lat.py 0 675", "o": "glob-lt-0"}, {"x": ". ./prep.sh; bash trozo.sh lat.py 675 1351", "o": "glob-lt-1"}]
+[{"x": ". ./prep.sh; bash trozo.sh lat.py 6083 6759", "o": "glob-lt-9"}, {"x": ". ./prep.sh; bash trozo.sh lat.py 13519 14195", "o": "glob-lt-20"}, {"x": ". ./prep.sh; bash trozo.sh lat.py 14195 14871", "o": "glob-lt-21"}, {"x": ". ./prep.sh; bash trozo.sh lat.py 14871 15547", "o": "glob-lt-22"}, {"x": ". ./prep.sh; bash trozo.sh lat.py 15547 16223", "o": "glob-lt-23"}]
