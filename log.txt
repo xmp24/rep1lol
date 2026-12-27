@@ -1,0 +1,6 @@
+(5120, 10240, 3) 18.875579319000245
+total 2008
+drwxr-xr-x 2 runner runner    4096 Dec 27 02:48 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 02:48 ..
+-rw-r--r-- 1 runner runner      36 Dec 27 02:48 log.txt
+-rw-r--r-- 1 runner runner 2040908 Dec 27 02:48 noche.jpg
