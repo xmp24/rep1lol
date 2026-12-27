@@ -1,0 +1,8 @@
+salida/altW.png (6144, 6144) -10762.001 6495.037 39.600414
+salida/altE.png (6144, 6144) -10784.8 8179.026 38.335806
+total 76128
+drwxr-xr-x 2 runner runner     4096 Dec 27 06:31 .
+drwxr-xr-x 5 runner runner     4096 Dec 27 06:30 ..
+-rw-r--r-- 1 runner runner 38335806 Dec 27 06:31 altE.png
+-rw-r--r-- 1 runner runner 39600414 Dec 27 06:31 altW.png
+-rw-r--r-- 1 runner runner      116 Dec 27 06:31 log.txt
