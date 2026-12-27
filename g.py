@@ -109,7 +109,7 @@ def pais(F,cam,c,st):
             if e!=1: X=cen+(X-cen)*e; X=X/np.linalg.norm(X,axis=1,keepdims=True)
             if Rm is not None: X=X@Rm.T
             z=1+h+(ex*altX(X) if ex>0 and cam.al<.9 else 0); Y=X*(z[:,None] if np.ndim(z) else z); s,v=cam.pr(Y); vi|=bool(v.any()); o.append((X,z,s,v))
-        if not vi: continue
+        if not vi or (r<.06 and h>.03 and float(np.asarray(cc)@cen)<.80): continue
         s=o[0][2]
         if (np.ptp(s,0)<1.2).all() or s[:,0].max()<-60 or s[:,0].min()>W+60 or s[:,1].max()<-60 or s[:,1].min()>H+60: continue
         pol.append(o)

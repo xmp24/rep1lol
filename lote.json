@@ -1,1 +1,1 @@
-[{"x": ". ./prep_r.sh; bash trozo.sh doble.py 29103 29477", "o": "glob-dc2-76"}, {"x": ". ./prep_r.sh; bash trozo.sh doble.py 29851 30225", "o": "glob-dc2-78"}]
+[{"x": ". ./prep_r.sh; bash trozo.sh doble.py 26483 26857", "o": "glob-dc2-69"}, {"x": ". ./prep_r.sh; bash trozo.sh doble.py 26857 27231", "o": "glob-dc2-70"}]
