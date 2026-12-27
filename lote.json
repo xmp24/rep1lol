@@ -1,0 +1,1 @@
+[{"x":"tar xf hv.tar; pip install -q faster-whisper librosa; python asr4.py trato_n,trato_a,trato_b en","o":"glob-dbash2-1"},{"x":"tar xf hv.tar; pip install -q faster-whisper librosa; python asr4.py trato_c,trato_d,trato_e,tintro_a en","o":"glob-dbash2-2"},{"x":"tar xf hv.tar; pip install -q faster-whisper librosa; python asr4.py esco_n,esco_a,esco_b es","o":"glob-dbash2-3"}]
