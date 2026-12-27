@@ -1,0 +1,10 @@
+s2 64.61175746119035
+salida/alB_a.png (1539, 2239) 150.44695 4516.595 3.223393
+(5060, 7360, 3) 65.16448470706594 13.744492
+total 16588
+drwxr-xr-x 2 runner runner     4096 Dec 27 06:30 .
+drwxr-xr-x 5 runner runner     4096 Dec 27 06:30 ..
+-rw-r--r-- 1 runner runner 13744492 Dec 27 06:30 alB.jpg
+-rw-r--r-- 1 runner runner       24 Dec 27 06:30 alB.json
+-rw-r--r-- 1 runner runner  3223393 Dec 27 06:30 alB_a.png
+-rw-r--r-- 1 runner runner      123 Dec 27 06:30 log.txt
