@@ -1,0 +1,25 @@
+[0;93m2026-12-27 13:51:23.546434151 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.26s/it]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.26s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+19 0.99 29.6 2 ¡Pum! Primer país nuevo: Hondusalva. Diecisiete mi |  ¡Pum! Primer país nuevo. Ondusalva. 17 millones de personas 197
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+67 1.0 30.3 2 Y ahora, zona de peligro: Colombia y Venezuela. Un |  Y ahora, zona de peligro, Colombia y Venezuela. Una sola pr 350
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+114 0.96 27.2 2 Chile y Perú solos ya sacan más de un tercio del c |  Chile y Perú, solos, ya sacan más de un tercio del cobre de 515
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+159 0.96 34.8 2 Los Andes y el Río de la Plata. Chile y Argentina  |  Los Andes y el Río de la Plata. Chile y Argentina comparten 657
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+200 0.97 31.7 2 En portugués, esquisita significa rara. |  En portugués, exquisita significa rara. 741
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+236 1.0 29.3 2 Todo resuelto. Una bandera, una capital, un idioma |  Todo resuelto. Una bandera, una capital, un idioma. Y ahora 933
