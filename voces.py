@@ -22,3 +22,6 @@ NI=(B+"Hombre nicaragüense, acento nica, 46 años, poético, soñador y lento."
 CR=(B+"Hombre costarricense, acento tico con erre suave, 30 años, muy relajado, positivo y zen.","¡Pura vida, mae! Yo no tengo ejército, así que por favor no se peleen."),
 PA=(B+"Hombre panameño, acento caribeño panameño, 41 años, negociante astuto, seguro de sí mismo.","¡Qué xopá! Por aquí pasa el que paga. El canal no es gratis, mi gente."))
 V['SV']=(V['SV'][0],"¡Vaya pues, maje! La pupusa es salvadoreña y al que diga que no, lo saco de mi volcán.")
+V['BR']=("Voz grave de hombre adulto brasileño, 38 años, barítono, registro bajo y masculino, habla español con acento portugués de Río de Janeiro muy marcado, simpático, fiestero, sonriente. Calidad de estudio, sin gritar, sin ruido.","Oi, gente. Yo hablo portuñol perfecto, cara. Cinco Copas del Mundo, cinco.")
+V['VE']=("Voz grave de hombre adulto venezolano de Caracas, 40 años, barítono, registro bajo y masculino, acento caribeño, bromista y apasionado. Calidad de estudio, sin gritar, sin ruido.","Épale, chamo. La arepa es venezolana, vale. Eso no se discute, pana.")
+V['CU']=("Voz grave de hombre adulto cubano de La Habana, 50 años, barítono, acento cubano muy marcado, cantarín y fiestero. Calidad de estudio, sin gritar, sin ruido.","Asere, qué bolá. Si hay fiesta, yo pongo la música, mi hermano.")
