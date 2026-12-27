@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "ec",
+   "cara": "grito",
+   "antes": 0,
+   "texto": "¡Me llamo Ecuador! ¡Esta línea es mía!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Entonces demuéstralo: ¡cúbrela entera!"
+  },
+  {
+   "id": "a3",
+   "quien": "ec",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Fácil! ¡Otro! ¡Y otro!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Seiscientos cuarenta y cuatro kilómetros cada uno."
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Adiós, Pacífico! ¡Adiós, Indonesia! ¡Adiós, África!"
+  },
+  {
+   "id": "a6",
+   "quien": "ec",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Todo es mitad del mundo!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Sesenta y dos! Faltan ciento sesenta y seis kilómetros."
+  },
+  {
+   "id": "a8",
+   "quien": "ec",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Ni un centímetro sin mí!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Sesenta y dos punto tres Ecuadores!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Brasil lo hace con nueve punto tres."
+  },
+  {
+   "id": "a11",
+   "quien": "ec",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Sí, pero el nombre es mío!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país lo hará mejor?"
+  }
+ ]
+}

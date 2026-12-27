@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "do",
+   "cara": "feliz",
+   "antes": 0,
+   "texto": "¡Prende la música, que damos la vuelta al mundo!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Bailando! Dos, tres, ¡cuatro!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Casi trescientos noventa kilómetros cada una."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El Pacífico entero, a ritmo de merengue!"
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Indonesia se une a la fiesta!"
+  },
+  {
+   "id": "a6",
+   "quien": "do",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Qué chévere está esto!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Ciento tres! Y faltan sesenta kilómetros."
+  },
+  {
+   "id": "a8",
+   "quien": "do",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Un último pasito, mi gente!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Ciento tres, casi clavadas!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Cuba? Treinta y cinco punto siete."
+  },
+  {
+   "id": "a11",
+   "quien": "do",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Pero baila menos que yo!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país se une al baile?"
+  }
+ ]
+}

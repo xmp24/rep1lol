@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Cuántos Brasiles le dan la vuelta a la Tierra?"
+  },
+  {
+   "id": "a2",
+   "quien": "br",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Muy pocos! ¡Soy enorme! ¡Dos! ¡Tres!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Cuatro mil trescientos kilómetros cada uno."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Cinco ya cruzaron el Pacífico!"
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El sexto aterriza en Indonesia!"
+  },
+  {
+   "id": "a6",
+   "quien": "br",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Perdón, vecina nueva!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El octavo tapa África! ¡Y nueve!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Un hueco, en mitad del Atlántico..."
+  },
+  {
+   "id": "a9",
+   "quien": "br",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Ahí va mi samba!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Nueve punto tres Brasiles!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Argentina? ¡Veintitrés punto nueve!"
+  },
+  {
+   "id": "a12",
+   "quien": "br",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Goleada!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Alguien lo hace con menos?"
+  }
+ ]
+}

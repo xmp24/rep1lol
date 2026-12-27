@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "au",
+   "cara": "feliz",
+   "antes": 0,
+   "texto": "G'day! Reckon I can circle the Earth?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Country and continent at once! Two! Three!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Four thousand kilometers of desert and kangaroos!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Four jumps onto Africa! Six lands on Brazil!"
+  },
+  {
+   "id": "a5",
+   "quien": "br",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "Get that kangaroo off me!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Seven, eight, nine hop across the Pacific!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Could it be exactly ten?"
+  },
+  {
+   "id": "a8",
+   "quien": "au",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "Squeeze in, mate!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "So close! Nine point nine Australias!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Indonesia needs only seven point nine!"
+  },
+  {
+   "id": "a11",
+   "quien": "au",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "My neighbor is wider than me?"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who's next, mate?"
+  }
+ ]
+}

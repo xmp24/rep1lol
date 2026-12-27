@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Cuántas Españas hacen falta para dar la vuelta al mundo?"
+  },
+  {
+   "id": "a2",
+   "quien": "es",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Eso lo hago yo antes de la siesta!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Mil ciento treinta y ocho kilómetros, contando Baleares."
+  },
+  {
+   "id": "a4",
+   "quien": "es",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Canarias viene luego, con una hora menos."
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Veintidós cruzan el Pacífico!"
+  },
+  {
+   "id": "a6",
+   "quien": "es",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Elcano tardó tres años, y yo tres segundos!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Indonesia! ¡La India! ¡Treinta y cinco!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y queda un hueco casi como Portugal."
+  },
+  {
+   "id": "a9",
+   "quien": "es",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Quita, vecino, que aparco!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Treinta y cinco coma dos Españas!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Y Portugales? ¡Ciento cuarenta y tres!"
+  },
+  {
+   "id": "a12",
+   "quien": "es",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Pues trae bacalao para todos!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Cuántos harían falta de tu país?"
+  }
+ ]
+}

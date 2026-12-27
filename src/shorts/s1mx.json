@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "mx",
+   "cara": "chulo",
+   "antes": 0,
+   "texto": "¡Órale! ¿A que le doy la vuelta al mundo?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "A ver, güey. ¡Dos! ¡Tres!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Más de tres mil kilómetros cada México."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Adiós, Pacífico! ¡Indonesia, aplastada!"
+  },
+  {
+   "id": "a5",
+   "quien": "mx",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Con permisito, con permisito!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡África bajo el sombrero! ¡Y van doce!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Queda un hueco... ¡justo en Ecuador!"
+  },
+  {
+   "id": "a8",
+   "quien": "mx",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Me enrollo como taco y entro!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Doce punto seis Méxicos!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Argentina? ¡Veintitrés punto nueve!"
+  },
+  {
+   "id": "a11",
+   "quien": "mx",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Casi el doble! ¡Ajúa!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Y tu país, cuántas veces?"
+  }
+ ]
+}

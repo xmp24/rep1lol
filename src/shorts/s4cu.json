@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién puede rodear a Cuba?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Japón, de isla a isla: ¡setenta y ocho por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "cu",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Le falta ritmo, asere!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "España y Colombia: ¡noventa y siete!"
+  },
+  {
+   "id": "a5",
+   "quien": "cu",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Por sesenta y nueve kilómetros!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Haití, Dominicana, Jamaica, Bahamas, Costa Rica, ¡Belice!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Noventa y cuatro!"
+  },
+  {
+   "id": "a8",
+   "quien": "cu",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Esto parece una fiesta!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Barbados trae la música!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y cierra la puerta... ¡México!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Ocho países!"
+  },
+  {
+   "id": "a12",
+   "quien": "cu",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡De aquí no sale nadie sin bailar!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país sigue?"
+  }
+ ]
+}
