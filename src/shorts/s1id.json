@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0,
+   "texto": "Think I'm small? Put me around the world!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Each Indonesia: five thousand kilometers!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Three already covers Africa!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Four bridges the Atlantic! Five flattens Brazil!"
+  },
+  {
+   "id": "a5",
+   "quien": "id",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Excuse me, Brazil!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Six... seven... and the Pacific is over!"
+  },
+  {
+   "id": "a7",
+   "quien": "id",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Is that all? Let me finish!"
+  },
+  {
+   "id": "a8",
+   "quien": "id",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "One more, coming through!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Seven point nine! Not even eight!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The mainland USA? Eight point seven!"
+  },
+  {
+   "id": "a11",
+   "quien": "id",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "I'm wider than the USA!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Guess your country's number!"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Cómo se rodea a un gigante como Brasil?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Rusia lo intenta: ¡cincuenta y siete por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "br",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Solo la mitad! ¡Olé!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Estados Unidos y China: ¡sesenta y cuatro!"
+  },
+  {
+   "id": "a5",
+   "quien": "br",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Mi carnaval es más largo!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Uruguay, Argentina, Paraguay, Bolivia, Perú, Colombia, Venezuela, Guyana, ¡Surinam!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Noventa por ciento!"
+  },
+  {
+   "id": "a8",
+   "quien": "br",
+   "cara": "miedo",
+   "antes": 0.1,
+   "texto": "¿Todos mis vecinos juntos?"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Ecuador se apunta!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Solo queda un sudamericano... ¡Chile!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Once países!"
+  },
+  {
+   "id": "a12",
+   "quien": "br",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Vino todo el continente! ¡Asado!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién rodeamos ahora?"
+  }
+ ]
+}

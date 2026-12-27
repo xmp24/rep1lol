@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Se puede rodear Guatemala?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Italia lo intenta: ¡ochenta por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "gt",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Le faltó bota!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Colombia! ¡Noventa y siete!"
+  },
+  {
+   "id": "a5",
+   "quien": "gt",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Por poquito!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Los vecinos! Belice, Honduras, ¡El Salvador! ¡Setenta y siete!"
+  },
+  {
+   "id": "a7",
+   "quien": "gt",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Todavía veo la salida!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Jamaica entra bailando!"
+  },
+  {
+   "id": "a9",
+   "quien": "gt",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Ciento doce kilómetros... ¿quién falta?"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Falta el vecino grande... ¡México!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Cinco países!"
+  },
+  {
+   "id": "a12",
+   "quien": "gt",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Y a México le sobra país por todos lados!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país sigue?"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién es capaz de rodear a Colombia?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Indonesia, isla por isla: ¡noventa por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "co",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Casi, parce, casi!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "España y China: ¡noventa y ocho!"
+  },
+  {
+   "id": "a5",
+   "quien": "co",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Uf, por noventa kilómetros!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Panamá, Ecuador, Venezuela, ¡Perú! ¡Ochenta y cuatro!"
+  },
+  {
+   "id": "a7",
+   "quien": "co",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Todavía sale el café."
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Costa Rica se suma!"
+  },
+  {
+   "id": "a9",
+   "quien": "co",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Y el vecino que falta?"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El más grande! ¡Brasil!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Seis países!"
+  },
+  {
+   "id": "a12",
+   "quien": "co",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Listo, tinto para todos!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país sigue?"
+  }
+ ]
+}

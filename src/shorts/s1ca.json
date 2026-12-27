@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "What if Canada moved to the Equator?"
+  },
+  {
+   "id": "a2",
+   "quien": "ca",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Finally, summer! Two, please! Three, please!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Fifty-four hundred kilometers each. Massive!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Four sits on Indonesia!"
+  },
+  {
+   "id": "a5",
+   "quien": "id",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "Take your snow with you!"
+  },
+  {
+   "id": "a6",
+   "quien": "ca",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Sorry!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Five, six covers Africa, seven crosses the Atlantic!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Only Brazil is left!"
+  },
+  {
+   "id": "a9",
+   "quien": "ca",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Sorry in advance!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Seven and a half Canadas!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The mainland USA needs eight point seven!"
+  },
+  {
+   "id": "a12",
+   "quien": "ca",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Not sorry about that one!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Would your country beat Canada?"
+  }
+ ]
+}

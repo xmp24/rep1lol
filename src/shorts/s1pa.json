@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "pa",
+   "cara": "chulo",
+   "antes": 0,
+   "texto": "Yo uno dos océanos. ¿Y si uno todo el planeta?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Una fila gigante! Dos... tres... cuatro..."
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Seiscientos cuarenta y nueve kilómetros, de este a oeste."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Unos veinticinco Panamás para el Pacífico!"
+  },
+  {
+   "id": "a5",
+   "quien": "pa",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Pongo un canal en cada uno!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Indonesia, África, ¡sesenta y uno!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El círculo sigue abierto!"
+  },
+  {
+   "id": "a8",
+   "quien": "pa",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Que pase el último barco!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Casi sesenta y dos Panamás!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Colombia? ¡Veintinueve punto siete!"
+  },
+  {
+   "id": "a11",
+   "quien": "pa",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "¡Pero yo tengo el canal!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Con qué país seguimos?"
+  }
+ ]
+}

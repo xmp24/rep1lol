@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Es fácil rodear a Uruguay?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "España lo intenta: ¡sesenta por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "uy",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Con garra, pero no, bo!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Turquía! ¡Noventa y seis!"
+  },
+  {
+   "id": "a5",
+   "quien": "uy",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Casi me tapan la rambla!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Paraguay y Costa Rica: ¡ochenta y seis!"
+  },
+  {
+   "id": "a7",
+   "quien": "uy",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Y ahora quién viene?"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Jamaica! ¡Noventa y nueve coma nueve!"
+  },
+  {
+   "id": "a9",
+   "quien": "uy",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Faltan dos kilómetros, no puede ser!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y llega el de enfrente... ¡Argentina!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Cuatro países!"
+  },
+  {
+   "id": "a12",
+   "quien": "uy",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Tanto lío por dos kilómetros!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Cuál país sigue?"
+  }
+ ]
+}

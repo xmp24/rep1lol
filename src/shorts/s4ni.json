@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién puede rodear a Nicaragua?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Italia lo intenta: ¡setenta y tres por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "ni",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Esa bota no me queda!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Vietnam! ¡Noventa y siete!"
+  },
+  {
+   "id": "a5",
+   "quien": "ni",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Uy, casi, casi!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Los vecinos! Honduras y Costa Rica: ¡sesenta y cuatro!"
+  },
+  {
+   "id": "a7",
+   "quien": "ni",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Tengo lagos de sobra para escapar!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El Salvador se mete!"
+  },
+  {
+   "id": "a9",
+   "quien": "ni",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Falta poco... ¿quién viene?"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Desde el canal! ¡Panamá!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Cuatro países!"
+  },
+  {
+   "id": "a12",
+   "quien": "ni",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Quédense, hay gallo pinto!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién le toca?"
+  }
+ ]
+}
