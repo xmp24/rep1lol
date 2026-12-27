@@ -1,0 +1,19 @@
+[0;93m2026-12-27 13:18:35.953582246 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.17it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.15s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.15s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+77 1.0 25.9 4 Disculpen… yo estoy en la mitad del mundo. Literal |  Disculpen, yo estoy en la mitad del mundo, literalmente. 185
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+79 1.0 23.0 3 Las Galápagos. Tortugas que pasan de los cien años |  Las Galápagos, tortugas que pasan de los cien años. 280
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+226 1.0 22.8 2 ¿Y el cóndor? |  ¿Y el cóndor? 311
