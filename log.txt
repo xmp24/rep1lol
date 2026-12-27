@@ -1,0 +1,9 @@
+salida/mex_a.png (2145, 2915) -6645.2803 5379.1396 6.359963
+(4437, 6030, 3) 81.66538899173528 4.622895
+total 10744
+drwxr-xr-x 2 runner runner    4096 Dec 27 13:01 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 13:01 ..
+-rw-r--r-- 1 runner runner     103 Dec 27 13:01 log.txt
+-rw-r--r-- 1 runner runner 4622895 Dec 27 13:01 mex.jpg
+-rw-r--r-- 1 runner runner      23 Dec 27 13:01 mex.json
+-rw-r--r-- 1 runner runner 6359963 Dec 27 13:01 mex_a.png
