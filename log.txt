@@ -1,0 +1,22 @@
+[0;93m2026-12-27 13:51:27.541180051 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  50%|█████     | 2/4 [00:00<00:00, 19.89it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.04it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.04it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+32 1.0 35.7 2 Y falta el tranquilo del grupo. |  Y falta el tranquilo del grupo. 107
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+78 1.0 30.1 2 Pasa, Ecuador. ¿Qué traes? |  ¿Pasa, Ecuador? ¿Qué traes? 195
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+121 1.0 31.5 2 República Dominicana y Haití ya comparten isla. So |  República Dominicana y Haití ya comparten isla. Solo falta  320
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+172 1.0 35.8 2 Pues entra tú también, Gran Colombia. Primera vota |  Pues entra tú también, Gran Colombia. Primera votación del  462
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+209 1.0 33.9 2 Diez. De los veintitrés Mundiales que se han jugad |  10. De los 23 mundiales que se han jugado. 10. 573
