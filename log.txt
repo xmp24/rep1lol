@@ -1,0 +1,25 @@
+[0;93m2026-12-27 13:51:26.107907338 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.16it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.17s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.17s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+12 1.0 32.0 2 La regla es esta. Cada vez que paso la goma por un |  La regla es esta. Cada vez que paso la goma por una fronter 153
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+46 1.0 26.6 2 Todavía no he dicho nada. |  Todavía no he dicho nada. 207
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+99 1.0 31.2 2 Y sí, también existió. La Confederación Perú-Boliv |  Y sí, también existió. La Confederación Perú-Boliviana. Tre 329
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+147 1.0 31.4 2 El maíz se empezó a cultivar en México hace unos n |  El maíz se empezó a cultivar en México hace unos 9000 años. 464
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+191 1.0 32.1 2 Hispanoamérica. Diecinueve cabezas en el mismo cue |  Hispanoamérica. 19 cabezas en el mismo cuerpo. 442 millones 596
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+223 1.0 34.6 2 Y una economía de unos ocho billones de dólares. L |  Y una economía de unos 8 billones de dólares. La tercera de 730
