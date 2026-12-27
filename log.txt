@@ -1,0 +1,9 @@
+salida/and__a.png (2860, 2310) -8097.532 6427.0967 6.536047
+(5916, 4779, 3) 54.66594998835856 5.301309
+total 11580
+drwxr-xr-x 2 runner runner    4096 Dec 27 13:01 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 13:01 ..
+-rw-r--r-- 1 runner runner 5301309 Dec 27 13:01 and_.jpg
+-rw-r--r-- 1 runner runner      18 Dec 27 13:01 and_.json
+-rw-r--r-- 1 runner runner 6536047 Dec 27 13:01 and__a.png
+-rw-r--r-- 1 runner runner     103 Dec 27 13:01 log.txt
