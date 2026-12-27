@@ -1,0 +1,6 @@
+(3641, 5006, 3) 50.788502318686035
+total 4096
+drwxr-xr-x 2 runner runner    4096 Dec 27 02:48 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 02:48 ..
+-rw-r--r-- 1 runner runner 4181879 Dec 27 02:48 alpes.jpg
+-rw-r--r-- 1 runner runner      35 Dec 27 02:48 log.txt
