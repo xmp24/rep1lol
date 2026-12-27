@@ -81,12 +81,14 @@ def hud(cx,t):
     cx.restore()
 # ---- objetos de cada escena
 def palomita(cx,x,y,r,a,sd,al=1.):
+    if r<.3: return
     q=np.random.RandomState(sd); cx.save(); cx.translate(x,y); cx.rotate(a); cx.scale(r,r)
     P=[(math.cos(k*1.257+q.random()*.5)*.55,math.sin(k*1.257+q.random()*.5)*.5,.42+.18*q.random()) for k in range(5)]+[(0,0,.6)]
     for o in(1,0):
         for (a_,b_,c_) in P: cx.arc(a_,b_,c_+(.10 if o else 0),0,7); (cx.set_source_rgba(.42,.24,.06,al) if o else cx.set_source(rg(a_-.12,b_-.16,0,c_*1.25,(0,1,1,.97,al),(.65,1,.95,.78,al),(1,.96,.80,.48,al)))); cx.fill()
     cx.arc(.1,.12,.13,0,7); cx.set_source_rgba(.85,.52,.12,.8*al); cx.fill(); cx.restore()
 def cubo(cx,x,y,s,u,t):
+    if s<.02: return
     z=entra(u)
     if z<=.03: return
     cx.save(); cx.translate(x,y); cx.scale(s*Z*z,s*Z*z); cx.rotate(.05*math.sin(t*2.2)); cx.set_line_join(ca.LINE_JOIN_ROUND)
