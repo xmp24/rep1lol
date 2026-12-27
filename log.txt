@@ -1,0 +1,30 @@
+[0;93m2026-12-27 12:58:26.694424659 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  75%|███████▌  | 3/4 [00:00<00:00, 28.21it/s]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.43s/it]
+carga 31.538673639297485
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+N 1 24000 10.64 s en 85
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+N 2 24000 12.64 s en 100
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+N 3 24000 10.24 s en 80
+N_1.wav
+N_2.wav
+N_3.wav
+log.txt
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/asr.py", line 7, in <module>
+    k=f.split('/')[-1][:-4]; s,_=m.transcribe(f,language='es',beam_size=5); t=' '.join(x.text for x in s); x,sr=librosa.load(f,sr=None); p,_,_=librosa.pyin(x,fmin=60,fmax=400,sr=sr); O[k]=dict(t=t,ok=round(difflib.SequenceMatcher(None,n(V[k.split('_')[0]][1]),n(t)).ratio(),2),d=round(len(x)/sr,2),f0=round(float(np.nanmedian(p))),f0r=round(float(np.nanstd(12*np.log2(p/np.nanmedian(p)))),1),pico=round(float(abs(x).max()),2)); print(k,O[k],flush=True)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ve/lib/python3.12/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ve/lib/python3.12/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "generated/av/container/core.py", line 482, in av.container.core.open
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
