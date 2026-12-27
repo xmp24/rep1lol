@@ -1,0 +1,6 @@
+(10240, 20480, 3) 63.550663924217226
+total 26424
+drwxr-xr-x 2 runner runner     4096 Dec 27 02:48 .
+drwxr-xr-x 5 runner runner     4096 Dec 27 02:48 ..
+-rw-r--r-- 1 runner runner 27043219 Dec 27 02:48 dia.jpg
+-rw-r--r-- 1 runner runner       37 Dec 27 02:48 log.txt
