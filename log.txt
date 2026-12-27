@@ -1,0 +1,10 @@
+s2 53.09653642156863
+salida/alA_a.png (2000, 3400) -2624.0212 4727.772 7.086549
+(4000, 6800, 3) 60.67808839460784 10.826446
+total 17516
+drwxr-xr-x 2 runner runner     4096 Dec 27 06:30 .
+drwxr-xr-x 5 runner runner     4096 Dec 27 06:30 ..
+-rw-r--r-- 1 runner runner 10826446 Dec 27 06:30 alA.jpg
+-rw-r--r-- 1 runner runner       21 Dec 27 06:30 alA.json
+-rw-r--r-- 1 runner runner  7086549 Dec 27 06:30 alA_a.png
+-rw-r--r-- 1 runner runner      124 Dec 27 06:30 log.txt
