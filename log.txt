@@ -1,0 +1,48 @@
+
+real	0m12.687s
+user	0m8.145s
+sys	0m1.484s
+39
+Mem:              15           1          11           0           3          14
+4
+4020
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/v.py", line 286, in <module>
+    for i in range(a,b): p.stdin.write(cuadro(i/60).tobytes()); (i%30==0) and print(i,flush=True)
+                                       ~~~~~~^^^^^^
+  File "/home/runner/work/rep1lol/rep1lol/v.py", line 241, in cuadro
+    if k>.02 and t>67.3: p,a,v,g=ruta(cx,cam,v3(-17.8,21),v3(-58,16),s5((t-67.3)/4.2)*.9+.05,t,(1,1,1),0,4); barco(c2,*g,a,.95*k*entra(t-67.4),t)
+                                                                                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/rep1lol/rep1lol/arte.py", line 173, in barco
+    cx.save(); cx.translate(x,y); cx.rotate(ang); cx.scale(s*Z,s*Z); ink=(.07,.09,.19); cx.set_line_cap(ca.LINE_CAP_ROUND)
+                                                  ~~~~~~~~^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/context.py", line 706, in scale
+    self._check_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/context.py", line 107, in _check_status
+    _check_status(cairo.cairo_status(self._pointer))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/__init__.py", line 100, in _check_status
+    raise exception(message, status)
+cairocffi.CairoError: cairo returned CAIRO_STATUS_INVALID_MATRIX: b'invalid matrix (not invertible)'
+4020
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/v.py", line 286, in <module>
+    for i in range(a,b): p.stdin.write(cuadro(i/60).tobytes()); (i%30==0) and print(i,flush=True)
+                                       ~~~~~~^^^^^^
+  File "/home/runner/work/rep1lol/rep1lol/v.py", line 241, in cuadro
+    if k>.02 and t>67.3: p,a,v,g=ruta(cx,cam,v3(-17.8,21),v3(-58,16),s5((t-67.3)/4.2)*.9+.05,t,(1,1,1),0,4); barco(c2,*g,a,.95*k*entra(t-67.4),t)
+                                                                                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/rep1lol/rep1lol/arte.py", line 173, in barco
+    cx.save(); cx.translate(x,y); cx.rotate(ang); cx.scale(s*Z,s*Z); ink=(.07,.09,.19); cx.set_line_cap(ca.LINE_CAP_ROUND)
+                                                  ~~~~~~~~^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/context.py", line 706, in scale
+    self._check_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/context.py", line 107, in _check_status
+    _check_status(cairo.cairo_status(self._pointer))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/__init__.py", line 100, in _check_status
+    raise exception(message, status)
+cairocffi.CairoError: cairo returned CAIRO_STATUS_INVALID_MATRIX: b'invalid matrix (not invertible)'
+-rw-r--r-- 1 runner runner 48 Dec 27 07:04 s.mp4
