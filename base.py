@@ -37,7 +37,10 @@ def merc(url,z,lo0,lo1,la0,la1,W,H,alt=False):
 ALT='https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'; S2='https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg'
 NE='https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/'
 def polis(f):
-    G=S.get(NE+f,timeout=120).json(); o=[]
+    for t in range(12):
+        try: G=S.get(NE+f,timeout=120).json(); break
+        except Exception as e: print('reintento',f,str(e)[:60]); time.sleep(4+t*3)
+    o=[]
     for q in G['features']:
         g=q['geometry']
         if g is None: continue
