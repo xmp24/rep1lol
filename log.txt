@@ -1,0 +1,9 @@
+salida/eur_a.png (2750, 4620) -5245.996 4598.654 11.785358
+(5689, 9557, 3) 85.73489990476878 12.3087
+total 23552
+drwxr-xr-x 2 runner runner     4096 Dec 27 06:30 .
+drwxr-xr-x 5 runner runner     4096 Dec 27 06:30 ..
+-rw-r--r-- 1 runner runner 12308700 Dec 27 06:30 eur.jpg
+-rw-r--r-- 1 runner runner       17 Dec 27 06:30 eur.json
+-rw-r--r-- 1 runner runner 11785358 Dec 27 06:30 eur_a.png
+-rw-r--r-- 1 runner runner      101 Dec 27 06:30 log.txt
