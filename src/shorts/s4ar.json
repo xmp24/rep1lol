@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién puede rodear a Argentina?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Rusia, ella sola: ¡noventa por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "ar",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Te falta campeonato, pibe!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Estados Unidos y Chile: ¡noventa y ocho!"
+  },
+  {
+   "id": "a5",
+   "quien": "ar",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Me salvé en el último minuto!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Chile, Bolivia, Paraguay y Uruguay: ¡ochenta!"
+  },
+  {
+   "id": "a7",
+   "quien": "ar",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Falta uno... no, él no."
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Ecuador patea al arco!"
+  },
+  {
+   "id": "a9",
+   "quien": "ar",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Al palo!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y entra el diez... ¡Brasil!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Seis países!"
+  },
+  {
+   "id": "a12",
+   "quien": "ar",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "¡Cualquiera menos él!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién rodeamos ahora?"
+  }
+ ]
+}

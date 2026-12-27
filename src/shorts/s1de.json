@@ -1,0 +1,81 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "de",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "Attention! We circle the Earth. In order!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Two, three, four. Perfectly aligned!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Six hundred and forty-one kilometers each."
+  },
+  {
+   "id": "a4",
+   "quien": "de",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Exactly. I measured twice."
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Brazil, done. Pacific, done. Indonesia, done!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Sixty-two! And still a hole!"
+  },
+  {
+   "id": "a7",
+   "quien": "de",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "A hole? In my circle?"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Sixty-two and a half Germanys!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The United Kingdom? Sixty point eight."
+  },
+  {
+   "id": "a10",
+   "quien": "de",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Fewer than me? Check it again!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "How many for your country?"
+  }
+ ]
+}

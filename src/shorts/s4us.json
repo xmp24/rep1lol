@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Can anyone surround the USA?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Canada and Mexico: fifty-eight percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "us",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Is that all, neighbors?"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Russia alone? Also fifty-eight!"
+  },
+  {
+   "id": "a5",
+   "quien": "us",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Rookie numbers!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Russia plus Canada! Ninety-two!"
+  },
+  {
+   "id": "a7",
+   "quien": "us",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Uh... this is getting cozy."
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Jamaica jumps in!"
+  },
+  {
+   "id": "a9",
+   "quien": "us",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Love the music, but it's still open!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And from the south... Mexico!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Closed! Four countries!"
+  },
+  {
+   "id": "a12",
+   "quien": "us",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "Does anybody deliver pizza in here?"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Which country is next?"
+  }
+ ]
+}

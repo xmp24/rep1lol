@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Cabe Guatemala alrededor del mundo?"
+  },
+  {
+   "id": "a2",
+   "quien": "gt",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Una no, pero muchas sí! ¡Vengan todas!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Cada una mide cuatrocientos treinta y tres kilómetros."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Más de treinta, solo para el Pacífico..."
+  },
+  {
+   "id": "a5",
+   "quien": "gt",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "¡Traigan café, que esto va largo!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Indonesia... África... ¡y Brasil!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Noventa y dos. ¡Y falta un pedacito!"
+  },
+  {
+   "id": "a8",
+   "quien": "gt",
+   "cara": "decidido",
+   "antes": 0.1,
+   "texto": "¡Ese pedacito es mío!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Noventa y dos punto seis!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿México? Doce punto seis."
+  },
+  {
+   "id": "a11",
+   "quien": "gt",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Pero mis volcanes son más guapos!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país ponemos ahora?"
+  }
+ ]
+}

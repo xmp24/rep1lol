@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "br",
+   "cara": "feliz",
+   "antes": 0,
+   "texto": "I'm so big, I could hug the planet!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Let's test that hug! Two! Three! Four Brazils!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Forty-three hundred kilometers, beach to border!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Five stomps on New Guinea! Six squashes Indonesia!"
+  },
+  {
+   "id": "a5",
+   "quien": "id",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "My beaches were better!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Seven surfs past India, eight dances on Africa!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Nine! And only twelve hundred kilometers left!"
+  },
+  {
+   "id": "a8",
+   "quien": "br",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "Slice me! Slice me!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Nine point three Brazils!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Argentina? Twenty-three point nine!"
+  },
+  {
+   "id": "a11",
+   "quien": "br",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Twenty-three? Ha! Goal!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Is your country bigger than Brazil?"
+  }
+ ]
+}

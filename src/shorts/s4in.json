@@ -1,0 +1,102 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Can one country surround India?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Russia tries... Eighty percent!"
+  },
+  {
+   "id": "a3",
+   "quien": "in",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Ha! Still open!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "USA and Canada, together! Ninety-four!"
+  },
+  {
+   "id": "a5",
+   "quien": "in",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Nope! Next!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Okay, neighbors! Pakistan! China! Nepal! Bhutan! Bangladesh! Myanmar!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "Ninety-nine percent!"
+  },
+  {
+   "id": "a8",
+   "quien": "in",
+   "cara": "miedo",
+   "antes": 0.1,
+   "texto": "Only a hundred and seventeen kilometers left!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Luxembourg jumps in!"
+  },
+  {
+   "id": "a10",
+   "quien": "in",
+   "cara": "enfado",
+   "antes": 0.35,
+   "texto": "Thirty-six short? Are you kidding me?"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And from the south... Sri Lanka!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Ring closed! Seven neighbors!"
+  },
+  {
+   "id": "a13",
+   "quien": "in",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Great! Now... how do I get out?"
+  },
+  {
+   "id": "a14",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.15,
+   "texto": "Who should we surround next?"
+  }
+ ]
+}

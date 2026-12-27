@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "ar",
+   "cara": "chulo",
+   "antes": 0,
+   "texto": "Che, ¿el mundo entero? ¡Dejámelo a mí!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Qué modesta... ¡Dos! ¡Tres Argentinas!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Casi mil setecientos kilómetros de ancho."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El Pacífico, vencido! ¡Indonesia, gambeteada!"
+  },
+  {
+   "id": "a5",
+   "quien": "ar",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "¡Pará, que falta el mate!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡África, superada! ¡Veintitrés!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Y casi entra la última!"
+  },
+  {
+   "id": "a8",
+   "quien": "ar",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Metele, que entra!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Veintitrés punto nueve Argentinas!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Pero acostada... ¡menos de once!"
+  },
+  {
+   "id": "a11",
+   "quien": "ar",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Acostada también soy campeona!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Quién se anima a ganarle?"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Can anyone surround a whole continent?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "New Zealand, Papua, Indonesia, Timor, Fiji, Solomons, Vanuatu!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Seventy-four percent!"
+  },
+  {
+   "id": "a4",
+   "quien": "au",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Too big for you, mates!"
+  },
+  {
+   "id": "a5",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Russia and the USA: ninety-four!"
+  },
+  {
+   "id": "a6",
+   "quien": "au",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Crikey!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The USA, China, Brazil! Ninety-eight!"
+  },
+  {
+   "id": "a8",
+   "quien": "au",
+   "cara": "miedo",
+   "antes": 0.1,
+   "texto": "It's getting crowded!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Singapore hops in!"
+  },
+  {
+   "id": "a10",
+   "quien": "au",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "Cheers, little fella!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "And from across the sea... New Zealand!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "Closed! Five countries!"
+  },
+  {
+   "id": "a13",
+   "quien": "au",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "Of course it's you, Kiwi!"
+  },
+  {
+   "id": "a14",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who's next, mate?"
+  }
+ ]
+}

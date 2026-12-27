@@ -1,0 +1,102 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién puede rodear a México?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Rusia se estira... ¡noventa por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "mx",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Le faltó chile!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Brasil y Canadá! ¡Noventa y nueve!"
+  },
+  {
+   "id": "a5",
+   "quien": "mx",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Ay, güey, casi!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Vecinos y amigos! Estados Unidos, Guatemala, Belice, Colombia, ¡Perú!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Noventa y ocho!"
+  },
+  {
+   "id": "a8",
+   "quien": "mx",
+   "cara": "miedo",
+   "antes": 0.1,
+   "texto": "¡Ya me están apretando!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Granada se cuela!"
+  },
+  {
+   "id": "a10",
+   "quien": "mx",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¿Y esa islita tan chula?"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y desde el sur... ¡Honduras!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Siete países!"
+  },
+  {
+   "id": "a13",
+   "quien": "mx",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Pues ya que están todos, tacos!"
+  },
+  {
+   "id": "a14",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién rodeamos ahora?"
+  }
+ ]
+}
