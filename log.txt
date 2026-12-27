@@ -1,0 +1,72 @@
+  DEPRECATION: Building 'sox' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'sox'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/dis.py", line 1, in <module>
+    import sys,torch,soundfile as sf,time,numpy as np
+  File "/home/runner/.local/lib/python3.14/site-packages/torch/__init__.py", line 16, in <module>
+    import inspect
+  File "/usr/lib/python3.14/inspect.py", line 149, in <module>
+    import dis
+  File "/home/runner/work/rep1lol/rep1lol/dis.py", line 1, in <module>
+    import sys,torch,soundfile as sf,time,numpy as np
+  File "/home/runner/.local/lib/python3.14/site-packages/soundfile.py", line 21, in <module>
+    import numpy
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/__init__.py", line 109, in <module>
+    from numpy.__config__ import show_config
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/_core/__init__.py", line 24, in <module>
+    from . import multiarray
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/_core/multiarray.py", line 115, in <module>
+    @array_function_from_c_func_and_dispatcher(_multiarray_umath.empty_like)
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/_core/overrides.py", line 185, in decorator
+    return array_function_dispatch(
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/_core/overrides.py", line 161, in decorator
+    doc = inspect.cleandoc(dispatcher.__doc__)
+AttributeError: partially initialized module 'inspect' from '/usr/lib/python3.14/inspect.py' has no attribute 'cleandoc' (most likely due to a circular import)
+Error in sys.excepthook:
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 238, in partial_apport_excepthook
+    return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 70, in apport_excepthook
+    import traceback
+  File "/usr/lib/python3.14/traceback.py", line 12, in <module>
+    import _colorize
+  File "/usr/lib/python3.14/_colorize.py", line 5, in <module>
+    from dataclasses import dataclass, field, Field
+  File "/usr/lib/python3.14/dataclasses.py", line 5, in <module>
+    import inspect
+  File "/usr/lib/python3.14/inspect.py", line 149, in <module>
+    import dis
+  File "/home/runner/work/rep1lol/rep1lol/dis.py", line 1, in <module>
+    import sys,torch,soundfile as sf,time,numpy as np
+  File "/home/runner/.local/lib/python3.14/site-packages/torch/__init__.py", line 24, in <module>
+    import typing_extensions
+  File "/home/runner/.local/lib/python3.14/site-packages/typing_extensions.py", line 1154, in <module>
+    _TAKES_MODULE = "module" in inspect.signature(typing._type_check).parameters
+AttributeError: partially initialized module 'inspect' from '/usr/lib/python3.14/inspect.py' has no attribute 'signature' (most likely due to a circular import)
+
+Original exception was:
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/dis.py", line 1, in <module>
+    import sys,torch,soundfile as sf,time,numpy as np
+  File "/home/runner/.local/lib/python3.14/site-packages/torch/__init__.py", line 16, in <module>
+    import inspect
+  File "/usr/lib/python3.14/inspect.py", line 149, in <module>
+    import dis
+  File "/home/runner/work/rep1lol/rep1lol/dis.py", line 1, in <module>
+    import sys,torch,soundfile as sf,time,numpy as np
+  File "/home/runner/.local/lib/python3.14/site-packages/soundfile.py", line 21, in <module>
+    import numpy
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/__init__.py", line 109, in <module>
+    from numpy.__config__ import show_config
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/_core/__init__.py", line 24, in <module>
+    from . import multiarray
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/_core/multiarray.py", line 115, in <module>
+    @array_function_from_c_func_and_dispatcher(_multiarray_umath.empty_like)
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/_core/overrides.py", line 185, in decorator
+    return array_function_dispatch(
+  File "/home/runner/.local/lib/python3.14/site-packages/numpy/_core/overrides.py", line 161, in decorator
+    doc = inspect.cleandoc(dispatcher.__doc__)
+AttributeError: partially initialized module 'inspect' from '/usr/lib/python3.14/inspect.py' has no attribute 'cleandoc' (most likely due to a circular import)
