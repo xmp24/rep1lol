@@ -1,0 +1,25 @@
+[0;93m2026-12-27 13:51:29.065114680 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.66it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.23s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.23s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+28 1.0 35.4 2 Nicaragua llega con un lago tan grande que ha teni |  Nicaragua llega con un lago tan grande que ha tenido hasta  129
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+76 1.0 32.0 2 Colomzuela. Ochenta y dos millones de personas. Y  |  Colomzuela, 82 millones de personas y la cascada más alta d 267
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+117 1.0 28.7 2 Vamos al Caribe. Se oye antes de verlo. |  Vamos al Caribe. Se oye antes de verlo. 346
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+170 1.0 31.2 2 Ciento veintitrés millones. Y debajo, cerca de la  |  123 millones. Y debajo, cerca de la mitad del litio conocid 474
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+205 1.0 26.8 2 Segundo problema: el fútbol. |  Segundo problema, el fútbol. 541
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+246 1.0 34.2 2 ¿Y en tu país… cómo se dice? |  ¿Y en tu país, cómo se dice? 608
