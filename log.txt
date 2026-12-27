@@ -1,0 +1,8 @@
+bm 58.076792831420896
+alt ok
+43.056107
+total 42060
+drwxr-xr-x 2 runner runner     4096 Dec 27 06:31 .
+drwxr-xr-x 5 runner runner     4096 Dec 27 06:30 ..
+-rw-r--r-- 1 runner runner 43056107 Dec 27 06:31 baseW.jpg
+-rw-r--r-- 1 runner runner       39 Dec 27 06:31 log.txt
