@@ -1,0 +1,22 @@
+[0;93m2026-12-27 13:51:21.544174302 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  50%|█████     | 2/4 [00:00<00:00, 18.35it/s]Fetching 4 files: 100%|██████████| 4/4 [00:08<00:00,  2.10s/it]Fetching 4 files: 100%|██████████| 4/4 [00:08<00:00,  2.10s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+38 0.93 30.2 2 Y ojo, porque esto ya pasó de verdad. En el siglo  |  Y ojo, porque esto ya pasó de verdad. En el siglo XIX, esto 166
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+86 1.0 32.6 2 ¿Les suena? Esto también existió: la Gran Colombia |  ¿Les suena? Esto también existió. La Gran Colombia. Duró po 268
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+128 1.0 32.1 2 No, a ver… era una forma de hablar. |  No, a ver, era una forma de hablar. 327
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+179 1.0 26.5 2 Quedan tres: el Gran Norte, el Gran Sur… y Brasil. |  Quedan tres, el Gran Norte, el Gran Sur y Brasil. 408
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+218 1.0 28.0 2 Pues la goma, por última vez. Tres… dos… uno… |  Pues la goma por última vez. Tres, dos, uno… 498
