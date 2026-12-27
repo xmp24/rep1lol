@@ -1,0 +1,22 @@
+[0;93m2026-12-27 13:51:32.233951200 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  9.83it/s]Fetching 4 files: 100%|██████████| 4/4 [00:06<00:00,  1.50s/it]Fetching 4 files: 100%|██████████| 4/4 [00:06<00:00,  1.50s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+40 1.0 27.2 2 Se pelearon. |  Se pelearon. 95
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+88 1.0 27.2 2 Se pelearon. |  Se pelearon. 144
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+131 1.0 31.0 2 Las Antillas. Y Puerto Rico no es un país independ |  Las Antillas. Y Puerto Rico no es un país independiente, pe 270
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+180 1.0 33.4 2 Pero entre el norte y el sur hay un tapón. Literal |  Pero entre el norte y el sur hay un tapón. Literal, el tapó 399
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+220 1.0 24.0 2 Y ya está. Un solo país. |  Y ya está. Un solo país. 480
