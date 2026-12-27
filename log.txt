@@ -1,0 +1,25 @@
+[0;93m2026-12-27 13:51:28.937870886 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:02<00:00,  1.74it/s]Fetching 4 files: 100%|██████████| 4/4 [00:02<00:00,  1.74it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+8 1.0 30.6 2 Veinte países, una sola bolsa… y cada uno la pide  |  20 países, una sola bolsa y cada uno la pide con un nombre  166
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+43 1.0 38.2 2 Tú vas con los de abajo, Panamá. Ya verás por qué. |  Tú vas con los de abajo, Panamá. Ya verás por qué. 275
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+90 1.0 33.2 2 Quedan once países. Y todavía no hemos tocado a lo |  Quedan 11 países. Y todavía no hemos tocado a los difíciles 394
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+133 1.0 37.1 2 De veinte países quedan siete. Y aquí se acaba la  |  De 20 países quedan 7. Y aquí se acaba la parte fácil. 509
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+181 1.0 29.8 2 Cien kilómetros de selva donde la carretera Paname |  100 kilómetros de selva donde la carretera Panamericana sim 649
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+221 1.0 27.1 2 Veinte millones de kilómetros cuadrados. Lo ponemo |  20 millones de kilómetros cuadrados. Lo ponemos encima de R 819
