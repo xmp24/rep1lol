@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "py",
+   "cara": "decidido",
+   "antes": 0,
+   "texto": "¡No tengo mar, pero voy a cruzarlos todos!"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Allá va Paraguay! Dos, tres, cuatro..."
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Ochocientos sesenta kilómetros cada uno."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El Pacífico, cruzado!"
+  },
+  {
+   "id": "a5",
+   "quien": "py",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¿Ya? ¡Paso otra ronda de tereré!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El Índico! ¡El Atlántico! ¡Cuarenta y seis!"
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Falta medio Paraguay."
+  },
+  {
+   "id": "a8",
+   "quien": "py",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡El medio que toma tereré!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "¡Cuarenta y seis punto seis!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Uruguay? ¡Ochenta punto seis!"
+  },
+  {
+   "id": "a11",
+   "quien": "py",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "¡Lo dejé lejos al vecino!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Cuál es el próximo?"
+  }
+ ]
+}

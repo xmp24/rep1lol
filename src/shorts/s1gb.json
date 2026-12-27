@@ -1,0 +1,88 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "Can the UK queue all the way around the Earth?"
+  },
+  {
+   "id": "a2",
+   "quien": "gb",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "Queue? Finally, my sport! Next! Next!"
+  },
+  {
+   "id": "a3",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Six hundred and fifty-nine kilometers at its widest."
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "The line crosses Brazil, swims the Pacific, and cuts through Indonesia!"
+  },
+  {
+   "id": "a5",
+   "quien": "id",
+   "cara": "enfado",
+   "antes": 0.1,
+   "texto": "No cutting in line!"
+  },
+  {
+   "id": "a6",
+   "quien": "gb",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "Terribly sorry, old chap."
+  },
+  {
+   "id": "a7",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Sixty! One last gap!"
+  },
+  {
+   "id": "a8",
+   "quien": "gb",
+   "cara": "grito",
+   "antes": 0.1,
+   "texto": "Mind the gap!"
+  },
+  {
+   "id": "a9",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.3,
+   "texto": "Sixty point eight UKs!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Germany needs sixty-two and a half."
+  },
+  {
+   "id": "a11",
+   "quien": "gb",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "Lovely. Time for tea!"
+  },
+  {
+   "id": "a12",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Who joins the queue next?"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién puede rodear a Paraguay?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Japón lo intenta: ¡sesenta y siete por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "py",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡Ni cerca, amigo!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Francia y Japón: ¡noventa y ocho!"
+  },
+  {
+   "id": "a5",
+   "quien": "py",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Casi me quedo sin tereré!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Bolivia, Uruguay y Ecuador: ¡ochenta y seis!"
+  },
+  {
+   "id": "a7",
+   "quien": "py",
+   "cara": "risa",
+   "antes": 0.1,
+   "texto": "¡Por ahí entra la brisa!"
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Jamaica trae una playa!"
+  },
+  {
+   "id": "a9",
+   "quien": "py",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Por fin, una playa!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Y cierra la ronda... ¡Argentina!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Cinco países!"
+  },
+  {
+   "id": "a12",
+   "quien": "py",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Perfecto para una ronda de tereré!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿A quién rodeamos ahora?"
+  }
+ ]
+}

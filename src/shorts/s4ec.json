@@ -1,0 +1,95 @@
+{
+ "msgs": [
+  {
+   "id": "a1",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0,
+   "texto": "¿Quién puede rodear a Ecuador?"
+  },
+  {
+   "id": "a2",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "Japón lo intenta: ¡noventa por ciento!"
+  },
+  {
+   "id": "a3",
+   "quien": "ec",
+   "cara": "chulo",
+   "antes": 0.1,
+   "texto": "¡El casi no cuenta!"
+  },
+  {
+   "id": "a4",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "España y Cuba: ¡noventa y siete!"
+  },
+  {
+   "id": "a5",
+   "quien": "ec",
+   "cara": "nervioso",
+   "antes": 0.1,
+   "texto": "¡Eso estuvo cerquita!"
+  },
+  {
+   "id": "a6",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Colombia, el vecino del norte! ¡Sesenta y seis!"
+  },
+  {
+   "id": "a7",
+   "quien": "ec",
+   "cara": "pasota",
+   "antes": 0.1,
+   "texto": "Me sobra aire por el sur."
+  },
+  {
+   "id": "a8",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡Costa Rica ayuda!"
+  },
+  {
+   "id": "a9",
+   "quien": "ec",
+   "cara": "duda",
+   "antes": 0.1,
+   "texto": "¿Quién falta? ¡Ay, ya sé!"
+  },
+  {
+   "id": "a10",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¡El vecino del sur! ¡Perú!"
+  },
+  {
+   "id": "a11",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.4,
+   "texto": "¡Cerrado! ¡Tres países!"
+  },
+  {
+   "id": "a12",
+   "quien": "ec",
+   "cara": "feliz",
+   "antes": 0.1,
+   "texto": "¡Con ceviche de los dos, acepto!"
+  },
+  {
+   "id": "a13",
+   "quien": "nar",
+   "cara": "neutral",
+   "antes": 0.1,
+   "texto": "¿Qué país rodeamos ahora?"
+  }
+ ]
+}
