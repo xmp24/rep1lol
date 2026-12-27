@@ -1,0 +1,9 @@
+salida/isl_a.png (550, 1540) -2110.3677 2005.089 0.573499
+(1138, 3186, 3) 111.5439509813548 0.513433
+total 1084
+drwxr-xr-x 2 runner runner   4096 Dec 27 06:30 .
+drwxr-xr-x 5 runner runner   4096 Dec 27 06:30 ..
+-rw-r--r-- 1 runner runner 513433 Dec 27 06:30 isl.jpg
+-rw-r--r-- 1 runner runner     22 Dec 27 06:30 isl.json
+-rw-r--r-- 1 runner runner 573499 Dec 27 06:30 isl_a.png
+-rw-r--r-- 1 runner runner    101 Dec 27 06:30 log.txt
