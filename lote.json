@@ -1,0 +1,1 @@
+[{"x":"tar xf vo2.tar; pip install -q faster-whisper; python asr2.py","o":"glob-dbasr-0"}]
