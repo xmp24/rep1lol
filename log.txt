@@ -1,0 +1,9 @@
+salida/cea_a.png (1925, 3740) -8498.78 5395.948 6.653448
+(3982, 7737, 3) 76.85288456405468 4.224791
+total 10644
+drwxr-xr-x 2 runner runner    4096 Dec 27 12:54 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 12:53 ..
+-rw-r--r-- 1 runner runner 4224791 Dec 27 12:53 cea.jpg
+-rw-r--r-- 1 runner runner      19 Dec 27 12:54 cea.json
+-rw-r--r-- 1 runner runner 6653448 Dec 27 12:54 cea_a.png
+-rw-r--r-- 1 runner runner     100 Dec 27 12:54 log.txt
