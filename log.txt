@@ -1,0 +1,24 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.90it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.24it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.24it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+15 1.0 29.9 2 Primero los pequeños: El Salvador y Honduras. |  Primero los pequeños, El Salvador y Honduras. 103
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+59 1.0 32.5 2 Primera pelea por la capital. Solución: la ponemos |  Primera pelea por la capital. Solución. La ponemos en medio 186
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+110 1.0 30.9 2 De esta. |  De esta. 216
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+157 1.0 28.6 2 Y todavía falta el otro lado. |  Y todavía falta el otro lado. 259
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+195 1.0 28.2 2 Ocho millones y medio de kilómetros cuadrados. En  |  8 millones y medio de kilómetros cuadrados. En toda Sudamér 375
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+234 1.0 30.3 2 Capital: Ciudad de Panamá. |  Capital. Ciudad de Panamá. 424
