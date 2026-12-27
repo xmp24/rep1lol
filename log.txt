@@ -1,0 +1,9 @@
+salida/col_a.png (1155, 2475) -5171.458 5577.57 2.900556
+(2389, 5120, 3) 47.952653056107856 2.869261
+total 5656
+drwxr-xr-x 2 runner runner    4096 Dec 27 13:01 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 13:01 ..
+-rw-r--r-- 1 runner runner 2869261 Dec 27 13:01 col.jpg
+-rw-r--r-- 1 runner runner      21 Dec 27 13:01 col.json
+-rw-r--r-- 1 runner runner 2900556 Dec 27 13:01 col_a.png
+-rw-r--r-- 1 runner runner     101 Dec 27 13:01 log.txt
