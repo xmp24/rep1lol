@@ -1,0 +1,9 @@
+salida/jap_a.png (1925, 2200) -9786.253 5537.272 4.275384
+(3982, 4551, 3) 75.04422817790288 2.478466
+total 6616
+drwxr-xr-x 2 runner runner    4096 Dec 27 06:30 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 06:30 ..
+-rw-r--r-- 1 runner runner 2478466 Dec 27 06:30 jap.jpg
+-rw-r--r-- 1 runner runner      20 Dec 27 06:30 jap.json
+-rw-r--r-- 1 runner runner 4275384 Dec 27 06:30 jap_a.png
+-rw-r--r-- 1 runner runner     101 Dec 27 06:30 log.txt
