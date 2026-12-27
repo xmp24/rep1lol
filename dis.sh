@@ -1,0 +1,1 @@
+sudo apt-get install -y -qq sox libsox-fmt-all >/dev/null 2>&1; pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -1; pip install -q qwen-tts soundfile 2>&1 | tail -2; python3 dis.py $1
