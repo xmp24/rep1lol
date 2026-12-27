@@ -313,7 +313,7 @@ def cuadro_s(t):
         for i in range(7): u_=((t*.9+i/7)%1); a0=i*.9+t; X=540+math.cos(a0)*430; Y=1050+math.sin(a0)*330-u_*160; c2.save(); c2.translate(X,Y); c2.rotate(.3*math.sin(t*6+i)); c2.set_source_rgba(1,.9,.35,.95*math.sin(math.pi*u_)); c2.arc(-14,26,17,0,7); c2.fill(); c2.rectangle(-2,-44,8,72); c2.fill(); c2.move_to(6,-44); c2.curve_to(16,-20,40,-24,34,8); c2.curve_to(30,-10,16,-10,6,-14); c2.close_path(); c2.fill(); c2.restore()
     mezcla(F,S2_); brillo_(F); titulo(F,[('MUSICAL CHAIRS','oro'),('5 COUNTRIES, 5 CHAIRS','blanco')],330,t,0,S1-.1,112)
     for a in(S1,S2): texto(F,t-a+.05,'STOP!',540,420,190,'rojo',.95,-.05)
-    if t>T['s4'] and t<T['s13']-.2: n=4 if t<T['s8']+.2 else 2; texto(F,t-T['s4']-.1 if n==4 else t-T['s8']-.2,f'{n} LEFT',540,250,104,'blanco',(T['s5']-T['s4']-.2) if n==4 else 9)
+    if t>T['s4'] and t<T['s10f']: n=4 if t<T['s8']+.2 else 2; texto(F,t-T['s4']-.1 if n==4 else t-T['s8']-.2,f'{n} LEFT',540,250,104,'blanco',(T['s5']-T['s4']-.2) if n==4 else 9)
     texto(F,t-T['s13'],'THE WINNER',540,400,130,'oro',T['s14']-T['s13']-.02); return F
 def cuadro(t): F={'w':cuadro_w,'z':cuadro_z,'s':cuadro_s}[SCN](t); F=cv2.multiply(F,VIG,scale=1/255); sub(F,t); return F
 if __name__=='__main__':
