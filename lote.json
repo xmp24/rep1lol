@@ -1,0 +1,1 @@
+[{"x":". ./prep.sh; bash prueba_c.sh 0.2 1.0 2.4 3.05","o":"glob-incp-0"},{"x":". ./prep.sh; bash prueba_c.sh 3.95 4.6 5.6 6.2","o":"glob-incp-1"},{"x":". ./prep.sh; bash prueba_c.sh 6.8 7.2 7.6 8.0 8.8 10","o":"glob-incp-2"}]
