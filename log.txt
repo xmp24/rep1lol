@@ -1,0 +1,25 @@
+[0;93m2026-12-27 13:54:15.802724357 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  6.83it/s]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.45s/it]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.45s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+24 1.0 30.4 2 Lleva cinco segundos existiendo y ya discute consi |  Lleva cinco segundos existiendo y ya discute consigo mismo. 146
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+72 1.0 40.0 2 La arepa es más vieja que los dos países. La hacía |  La arepa es más vieja que los dos países. La hacían los pue 282
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+116 1.0 29.1 2 Se nos ha desmayado Bolivia. |  Se nos ha desmayado Bolivia. 346
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+160 1.0 26.4 2 Voy a necesitar una goma más grande. |  Voy a necesitar una goma más grande. 419
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+202 1.0 25.6 2 Primer problema: el idioma. Propuesta oficial… por |  Primer problema. El idioma. Propuesta oficial. Portuñol. 541
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+245 1.0 35.7 2 Ha durado cuatro segundos. |  Ha durado 4 segundos. 606
