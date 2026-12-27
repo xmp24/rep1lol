@@ -1,0 +1,1 @@
+[{"x": "pip install -q faster-whisper librosa; tar xf dv.tar; python asr5.py es", "o": "glob-dbdv1-es"}, {"x": "pip install -q faster-whisper librosa; tar xf dv.tar; python asr5.py fr", "o": "glob-dbdv1-fr"}, {"x": "pip install -q faster-whisper librosa; tar xf dv.tar; python asr5.py de", "o": "glob-dbdv1-de"}]
