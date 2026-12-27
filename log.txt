@@ -1,0 +1,25 @@
+[0;93m2026-12-27 13:51:32.580231545 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:02<00:00,  1.67it/s]Fetching 4 files: 100%|██████████| 4/4 [00:02<00:00,  1.67it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+13 1.0 30.6 2 Una bandera, una capital… y dos cabezas en el mism |  Una bandera, una capital y dos cabezas en el mismo cuerpo. 145
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+54 0.96 33.2 2 Argenguay. Cuarenta y nueve millones de personas…  |  Argenwai. 49 millones de personas y 5 copas del mundo. 278
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+102 1.0 31.2 2 Chile, justo contigo quería hablar. |  Chile. Justo contigo quería hablar. 371
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+150 0.98 31.8 2 Mexicentro. Ciento ochenta millones de personas. Y |  Meji Centro. 180 millones de personas. Y las Antillas quier 512
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+193 1.0 33.3 2 Perdón, Haití. Casi Hispanoamérica. |  Perdón, Haití. Casi Hispanoamérica. 621
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+224 1.0 32.4 2 Falta la bandera. Veinte estrellas, una por cabeza |  Falta la bandera. Veinte estrellas, una por cabeza. 734
