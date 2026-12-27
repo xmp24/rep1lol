@@ -1,0 +1,29 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  8.22it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.27it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.27it/s]
+carga 29.091597080230713
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+DO 1 24000 5.6 s en 30
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+DO 2 24000 5.12 s en 27
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+DO 3 24000 4.8 s en 25
+DO_1.wav
+DO_2.wav
+DO_3.wav
+log.txt
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/asr.py", line 7, in <module>
+    k=f.split('/')[-1][:-4]; s,_=m.transcribe(f,language='es',beam_size=5); t=' '.join(x.text for x in s); x,sr=librosa.load(f,sr=None); p,_,_=librosa.pyin(x,fmin=60,fmax=400,sr=sr); O[k]=dict(t=t,ok=round(difflib.SequenceMatcher(None,n(V[k.split('_')[0]][1]),n(t)).ratio(),2),d=round(len(x)/sr,2),f0=round(float(np.nanmedian(p))),f0r=round(float(np.nanstd(12*np.log2(p/np.nanmedian(p)))),1),pico=round(float(abs(x).max()),2)); print(k,O[k],flush=True)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ve/lib/python3.12/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ve/lib/python3.12/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "generated/av/container/core.py", line 482, in av.container.core.open
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
