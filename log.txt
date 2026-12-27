@@ -1,0 +1,12 @@
+total 46320
+drwxr-xr-x 2 runner runner     4096 Dec 27 03:07 .
+drwxr-xr-x 7 runner runner     4096 Dec 27 03:07 ..
+-rw-r--r-- 1 runner runner  4181879 Dec 27 02:48 alpes.jpg
+-rw-r--r-- 1 runner runner  1967477 Dec 27 02:49 alt.jpg
+-rw-r--r-- 1 runner runner 27043219 Dec 27 02:48 dia.jpg
+-rw-r--r-- 1 runner runner      262 Dec 27 02:48 log.txt
+-rw-r--r-- 1 runner runner  2040908 Dec 27 02:48 noche.jpg
+-rw-r--r-- 1 runner runner  2515852 Dec 27 03:07 nubes.jpg
+-rw-r--r-- 1 runner runner  9655665 Dec 27 02:48 rocosas.jpg
+4
+-rw-r--r-- 1 runner runner 10180300 Dec 27 03:09 s.mp4
