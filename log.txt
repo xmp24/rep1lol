@@ -1,0 +1,10 @@
+s2 121.47675568012917
+salida/alC_a.png (879, 1280) 1305.3047 4381.008 0.645404
+(2552, 3712, 3) 130.52430001936727 2.134807
+total 2736
+drwxr-xr-x 2 runner runner    4096 Dec 27 06:30 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 06:30 ..
+-rw-r--r-- 1 runner runner 2134807 Dec 27 06:30 alC.jpg
+-rw-r--r-- 1 runner runner      25 Dec 27 06:30 alC.json
+-rw-r--r-- 1 runner runner  645404 Dec 27 06:30 alC_a.png
+-rw-r--r-- 1 runner runner     123 Dec 27 06:30 log.txt
