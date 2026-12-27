@@ -1,0 +1,9 @@
+salida/roc_a.png (2200, 2860) -5036.4634 4276.116 7.134806
+(4551, 5916, 3) 81.38758405414765 7.130885
+total 13948
+drwxr-xr-x 2 runner runner    4096 Dec 27 06:30 .
+drwxr-xr-x 5 runner runner    4096 Dec 27 06:30 ..
+-rw-r--r-- 1 runner runner     102 Dec 27 06:30 log.txt
+-rw-r--r-- 1 runner runner 7130885 Dec 27 06:30 roc.jpg
+-rw-r--r-- 1 runner runner      20 Dec 27 06:30 roc.json
+-rw-r--r-- 1 runner runner 7134806 Dec 27 06:30 roc_a.png
