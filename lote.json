@@ -1,0 +1,1 @@
+[{"x": "export RES=1440 SS=1; . ./prep_r.sh; OMP_NUM_THREADS=1 python3 fot.py roba.py 2.0 15.7 7.7 89.5 164.3 222.2 318.8 354.9 398.7 118.5 552.7 441.3 562.3 584.7 624.1 && bash cifra.sh", "o": "glob-roF-0"}, {"x": "export RES=1440 SS=1 DB=-DBORR; . ./prep_r.sh; OMP_NUM_THREADS=1 python3 fot.py roba.py 15.7 164.3 && bash cifra.sh", "o": "glob-roF-1"}]
