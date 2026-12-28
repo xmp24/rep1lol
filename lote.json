@@ -1,0 +1,1 @@
+[{"x":". ./prep_r.sh; NP=4 OMP=1 bash trozo.sh trat.py 9000 9450","o":"glob-bttra-a"},{"x":". ./prep_r.sh; NP=2 OMP=2 bash trozo.sh trat.py 9000 9450","o":"glob-bttra-b"}]
