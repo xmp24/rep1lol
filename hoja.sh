@@ -1,0 +1,3 @@
+# hoja.sh salida cols t... 
+o=$1; c=$2; shift 2; cd /home/claude/rec/swap2; export RES=720 SS=2 LOC=1 OMP_NUM_THREADS=${OMP:-2}; rm -f /dev/shm/stm/*; python3 muda2.py f "$@" | awk '{s+=$2} END{print NR, s/NR}'
+n=$#; montage $(for t in "$@"; do printf '/dev/shm/stm/%07.2f.jpg ' $t; done) -resize ${AN:-640}x -tile ${c}x -geometry +3+3 $o 2>/dev/null
