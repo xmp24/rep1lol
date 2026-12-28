@@ -1,0 +1,56 @@
+
+real	0m13.017s
+user	0m7.587s
+sys	0m0.942s
+39
+Mem:              15           1          11           0           3          13
+4
+240
+270
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/serie.py", line 436, in <module>
+    for i in range(a,b): p.stdin.write(cuadro(i/60).tobytes()); (i%30==0) and print(i,flush=True)
+                                       ~~~~~~^^^^^^
+  File "/home/runner/work/rep1lol/rep1lol/serie.py", line 426, in cuadro
+    QT.clear(); F=cuadro_s(t); F=cv2.multiply(F,VIG,scale=1/255)
+                  ~~~~~~~~^^^
+  File "/home/runner/work/rep1lol/rep1lol/serie.py", line 328, in cuadro_s
+    z=back((t-T[i]+.05)/.25); k_=i-1; caja_(cx,250,200,580,150,34); letra(cx,f'SUSPECT #{k_}',540,302,92,(1,.86,.2),.18,0,cl(z)); x,y=P2(cam,c); it={2:'pizza',3:'laptop',4:'teacup-without-handle',5:None}[i]
+                                                                    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/rep1lol/rep1lol/serie.py", line 186, in letra
+    an=ancho(s,tam); cx.save(); cx.translate(x,y); cx.rotate(ang); cx.scale(z,z); cx.set_line_join(ca.LINE_JOIN_ROUND); traza(cx,s,-an/2,0,tam); cx.set_source_rgb(.05,.04,.09); cx.set_line_width(tam*b); cx.stroke(); traza(cx,s,-an/2,0,tam); cx.set_source_rgb(*col); cx.fill(); cx.restore()
+                                                                   ~~~~~~~~^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/context.py", line 706, in scale
+    self._check_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/context.py", line 107, in _check_status
+    _check_status(cairo.cairo_status(self._pointer))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/__init__.py", line 100, in _check_status
+    raise exception(message, status)
+cairocffi.CairoError: cairo returned CAIRO_STATUS_INVALID_MATRIX: b'invalid matrix (not invertible)'
+240
+270
+Traceback (most recent call last):
+  File "/home/runner/work/rep1lol/rep1lol/serie.py", line 436, in <module>
+    for i in range(a,b): p.stdin.write(cuadro(i/60).tobytes()); (i%30==0) and print(i,flush=True)
+                                       ~~~~~~^^^^^^
+  File "/home/runner/work/rep1lol/rep1lol/serie.py", line 426, in cuadro
+    QT.clear(); F=cuadro_s(t); F=cv2.multiply(F,VIG,scale=1/255)
+                  ~~~~~~~~^^^
+  File "/home/runner/work/rep1lol/rep1lol/serie.py", line 328, in cuadro_s
+    z=back((t-T[i]+.05)/.25); k_=i-1; caja_(cx,250,200,580,150,34); letra(cx,f'SUSPECT #{k_}',540,302,92,(1,.86,.2),.18,0,cl(z)); x,y=P2(cam,c); it={2:'pizza',3:'laptop',4:'teacup-without-handle',5:None}[i]
+                                                                    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/rep1lol/rep1lol/serie.py", line 186, in letra
+    an=ancho(s,tam); cx.save(); cx.translate(x,y); cx.rotate(ang); cx.scale(z,z); cx.set_line_join(ca.LINE_JOIN_ROUND); traza(cx,s,-an/2,0,tam); cx.set_source_rgb(.05,.04,.09); cx.set_line_width(tam*b); cx.stroke(); traza(cx,s,-an/2,0,tam); cx.set_source_rgb(*col); cx.fill(); cx.restore()
+                                                                   ~~~~~~~~^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/context.py", line 706, in scale
+    self._check_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/context.py", line 107, in _check_status
+    _check_status(cairo.cairo_status(self._pointer))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/cairocffi/__init__.py", line 100, in _check_status
+    raise exception(message, status)
+cairocffi.CairoError: cairo returned CAIRO_STATUS_INVALID_MATRIX: b'invalid matrix (not invertible)'
+-rw-r--r-- 1 runner runner 48 Dec 28 19:59 s.mp4
