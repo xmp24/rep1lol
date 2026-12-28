@@ -1,0 +1,664 @@
+{
+"msgs": [
+{
+"id": "h1",
+"quien": "na",
+"texto": "Esta noche, mientras duermes, la frontera de México se va a mover un metro."
+},
+{
+"id": "h2",
+"quien": "na",
+"texto": "Un metro. Nadie se entera."
+},
+{
+"id": "h3",
+"quien": "na",
+"texto": "Pero mañana avanza el doble. Y pasado mañana, el doble otra vez."
+},
+{
+"id": "h4",
+"quien": "us",
+"texto": "Oye... ¿quién movió mi maceta?"
+},
+{
+"id": "h5",
+"quien": "na",
+"texto": "La pregunta es: ¿cuántas noches tarda México en llegar a Hollywood? ¿Y a Nueva York? ¿Y en cruzar el océano hasta España?"
+},
+{
+"id": "h6",
+"quien": "mx",
+"texto": "Yo ya compré la maleta."
+},
+{
+"id": "h7",
+"quien": "na",
+"texto": "Di un número ahora, en voz alta. Casi nadie acierta."
+},
+{
+"id": "h8",
+"quien": "na",
+"texto": "Y la segunda pregunta es peor. Si nadie la para... ¿dónde termina?"
+},
+{
+"id": "r1",
+"quien": "na",
+"texto": "Tres reglas. Uno: la frontera solo se mueve de noche."
+},
+{
+"id": "r2",
+"quien": "na",
+"texto": "Dos: avanza hacia todos los lados a la vez. También por el mar."
+},
+{
+"id": "r3",
+"quien": "na",
+"texto": "Y tres: cada noche avanza el doble que la noche anterior. Lo medimos sobre el mapa real. Vamos."
+},
+{
+"id": "a1",
+"quien": "na",
+"texto": "Noche uno. Un metro."
+},
+{
+"id": "a2",
+"quien": "na",
+"texto": "Estamos en Nogales. Hay un Nogales en México y otro en Estados Unidos, pegados. Solo los separa la línea."
+},
+{
+"id": "a3",
+"quien": "us",
+"texto": "Ayer este puesto de tacos estaba en Estados Unidos."
+},
+{
+"id": "a4",
+"quien": "mx",
+"texto": "Y hoy está en México. ¿Con todo, güero?"
+},
+{
+"id": "a5",
+"quien": "na",
+"texto": "Noche dos: tres metros en total. Noche tres: siete. Noche cuatro: quince."
+},
+{
+"id": "a6",
+"quien": "us",
+"texto": "Me dormí en Arizona... ¡y el baño está en el extranjero!"
+},
+{
+"id": "a7",
+"quien": "na",
+"texto": "Noche siete. Ciento veintisiete metros. Una semana entera, y no llegó ni a la segunda esquina."
+},
+{
+"id": "a8",
+"quien": "gt",
+"texto": "¿Y para esto hacen un video, vos?"
+},
+{
+"id": "a9",
+"quien": "na",
+"texto": "Eso pensaron todos. Y ese fue el error."
+},
+{
+"id": "b1",
+"quien": "na",
+"texto": "Noche diez. Un kilómetro y veintitrés metros."
+},
+{
+"id": "b2",
+"quien": "na",
+"texto": "En Ciudad Juárez, la frontera iba por el medio del río. Esta noche se levanta, cruza el agua y sale mojada por el otro lado."
+},
+{
+"id": "b3",
+"quien": "na",
+"texto": "Noche once. Dos kilómetros. Y en la Presa de la Amistad pasa algo raro."
+},
+{
+"id": "b4",
+"quien": "na",
+"texto": "Es una represa de verdad, sobre el río Bravo: mitad de México, mitad de Estados Unidos. La construyeron juntos, por eso se llama así."
+},
+{
+"id": "b5",
+"quien": "us",
+"texto": "Perdón... ¿y mi mitad?"
+},
+{
+"id": "b6",
+"quien": "mx",
+"texto": "¿Cuál mitad?"
+},
+{
+"id": "b7",
+"quien": "na",
+"texto": "Noche doce. Cuatro kilómetros. El centro de El Paso, el de Laredo y el de Brownsville amanecen en México."
+},
+{
+"id": "b8",
+"quien": "us",
+"texto": "¡Espera, espera! ¡Que tengo la parrilla prendida!"
+},
+{
+"id": "b9",
+"quien": "mx",
+"texto": "Tranquilo. Te la cuido yo."
+},
+{
+"id": "b10",
+"quien": "na",
+"texto": "Noche trece. Ocho kilómetros. En el mapa ya se nota... si lo miras con lupa."
+},
+{
+"id": "c1",
+"quien": "na",
+"texto": "Noche quince. Treinta y dos kilómetros. Y cae la primera ciudad gigante."
+},
+{
+"id": "c2",
+"quien": "na",
+"texto": "San Diego. Con su zoológico, sus playas y todos sus surfistas."
+},
+{
+"id": "c3",
+"quien": "us",
+"texto": "¡Esta playa es de California!"
+},
+{
+"id": "c4",
+"quien": "mx",
+"texto": "Y sigue siendo. De Baja California."
+},
+{
+"id": "c5",
+"quien": "us",
+"texto": "Eso... tiene sentido."
+},
+{
+"id": "c6",
+"quien": "na",
+"texto": "Los surfistas ni se enteran. Entran al agua en un país y salen en otro. Sin bajarse de la tabla."
+},
+{
+"id": "d1",
+"quien": "na",
+"texto": "Y aquí está la trampa. Quince noches, y solo avanzó treinta y dos kilómetros. Parece poco."
+},
+{
+"id": "d2",
+"quien": "na",
+"texto": "Pero cada noche avanza más que todas las noches anteriores juntas."
+},
+{
+"id": "d2b",
+"quien": "na",
+"texto": "Es el viejo truco del ajedrez: un grano de maíz en la primera casilla, dos en la segunda, cuatro en la tercera... y antes de llenar el tablero, se acaba el maíz del mundo."
+},
+{
+"id": "d3",
+"quien": "na",
+"texto": "O sea: lo de mañana siempre es peor que todo lo que ya viste."
+},
+{
+"id": "e1",
+"quien": "na",
+"texto": "Los vecinos hacen una reunión de emergencia."
+},
+{
+"id": "e2",
+"quien": "us",
+"texto": "Fácil. Construimos un muro."
+},
+{
+"id": "e3",
+"quien": "na",
+"texto": "Lo construyen. Se van a dormir. Y a la mañana siguiente, el muro está... en el medio de México."
+},
+{
+"id": "e4",
+"quien": "mx",
+"texto": "Qué bonito muro. Gracias."
+},
+{
+"id": "e5",
+"quien": "gt",
+"texto": "¿Y si no lo dejamos dormir? ¡Sin noche, no avanza!"
+},
+{
+"id": "e6",
+"quien": "na",
+"texto": "Le ponen mariachi, luces y café. México aguanta hasta las cinco de la mañana."
+},
+{
+"id": "e7",
+"quien": "mx",
+"texto": "Solo voy a cerrar... un ojito."
+},
+{
+"id": "e8",
+"quien": "na",
+"texto": "Noche dieciséis. Sesenta y cinco kilómetros."
+},
+{
+"id": "e9",
+"quien": "us",
+"texto": "¿Y si se lo pedimos por favor?"
+},
+{
+"id": "e10",
+"quien": "mx",
+"texto": "¡Pero si yo no hago nada! ¡Se mueve sola!"
+},
+{
+"id": "f1",
+"quien": "na",
+"texto": "Noche diecisiete. Ciento treinta y un kilómetros. Tucson ya es mexicana, y Guatemala ya tiene tres cuartas partes adentro."
+},
+{
+"id": "f2",
+"quien": "gt",
+"texto": "Yo ni me moví, vos. Me movieron."
+},
+{
+"id": "f3",
+"quien": "na",
+"texto": "Y llega la noche dieciocho. Doscientos sesenta y dos kilómetros. Phoenix, San Antonio... y Los Ángeles."
+},
+{
+"id": "f4",
+"quien": "na",
+"texto": "¡Hollywood! La primera respuesta: dieciocho noches."
+},
+{
+"id": "f5",
+"quien": "us",
+"texto": "¿Y ahora quién va a hacer las películas?"
+},
+{
+"id": "f6",
+"quien": "mx",
+"texto": "Los mismos. Pero con mejor comida."
+},
+{
+"id": "f6b",
+"quien": "na",
+"texto": "El letrero de Hollywood sigue en su sitio. Solo que ahora, al lado, hay un puesto de tacos al pastor abierto hasta las tres de la mañana."
+},
+{
+"id": "f7",
+"quien": "na",
+"texto": "Y al sur, esa misma noche, quedan adentro dos países enteros: Guatemala y Belice."
+},
+{
+"id": "f8",
+"quien": "bz",
+"texto": "¿Alguien quiere explicarme por qué ahora mi capital es la Ciudad de México?"
+},
+{
+"id": "g1",
+"quien": "na",
+"texto": "Noche diecinueve. Quinientos veinticuatro kilómetros. Las Vegas, el Gran Cañón, Houston y La Habana. En una sola noche."
+},
+{
+"id": "g2",
+"quien": "na",
+"texto": "Y Dallas se salva... por veintidós kilómetros."
+},
+{
+"id": "g3",
+"quien": "us",
+"texto": "¡Uf! Dallas aguanta."
+},
+{
+"id": "g3b",
+"quien": "na",
+"texto": "En Las Vegas, las máquinas tragamonedas ya pagan en pesos. Y en el Gran Cañón, el eco contesta con acento."
+},
+{
+"id": "g4",
+"quien": "na",
+"texto": "Hasta mañana."
+},
+{
+"id": "g5",
+"quien": "na",
+"texto": "El Salvador y Honduras también quedan enteros adentro."
+},
+{
+"id": "g6",
+"quien": "sv",
+"texto": "Una pregunta. ¿Las pupusas se quedan?"
+},
+{
+"id": "g7",
+"quien": "mx",
+"texto": "Pupusas y tacos. En la misma mesa."
+},
+{
+"id": "g8",
+"quien": "sv",
+"texto": "Me quedo."
+},
+{
+"id": "i1",
+"quien": "na",
+"texto": "Noche veinte. Esta noche avanza quinientos veinticuatro kilómetros de un tirón. Mira los dos lados a la vez."
+},
+{
+"id": "i2",
+"quien": "na",
+"texto": "Al norte... San Francisco, Dallas y Miami. ¡Y Disney World!"
+},
+{
+"id": "i3",
+"quien": "mx",
+"texto": "¡Que no cierren, que voy con sombrero!"
+},
+{
+"id": "i4",
+"quien": "na",
+"texto": "Y al sur, la misma noche... toda Nicaragua y casi toda Costa Rica."
+},
+{
+"id": "i5",
+"quien": "cr",
+"texto": "Pura vida. ¿Y el pasaporte?"
+},
+{
+"id": "i6",
+"quien": "na",
+"texto": "Veinte noches. Mil cuarenta y ocho kilómetros. De un metro en una calle... a un tercio de Estados Unidos."
+},
+{
+"id": "i7",
+"quien": "na",
+"texto": "¿Cuánto habías dicho para Nueva York? ¿Cien noches? ¿Mil?"
+},
+{
+"id": "i7b",
+"quien": "na",
+"texto": "Acuérdate de la trampa: en veinte noches avanzó mil kilómetros. Pero la noche que viene avanza otros mil... ella sola."
+},
+{
+"id": "i8",
+"quien": "cu",
+"texto": "Asere, yo me acosté en una isla... y me levanté en un estado."
+},
+{
+"id": "i9",
+"quien": "mx",
+"texto": "Pásale. Hay café."
+},
+{
+"id": "i10",
+"quien": "cu",
+"texto": "¿Café? El café lo pongo yo."
+},
+{
+"id": "j1",
+"quien": "na",
+"texto": "Podríamos parar aquí. Pero la frontera no paró."
+},
+{
+"id": "j2",
+"quien": "na",
+"texto": "Noche veintiuna. Dos mil noventa y siete kilómetros. Caen Chicago, el Canal de Panamá, Santo Domingo y las islas Galápagos."
+},
+{
+"id": "j3",
+"quien": "pa",
+"texto": "Un momento. ¿Y el peaje del Canal quién lo cobra?"
+},
+{
+"id": "j4",
+"quien": "mx",
+"texto": "A medias."
+},
+{
+"id": "j5",
+"quien": "do",
+"texto": "¡Oye, pero avisen! ¡Que estaba en la playa!"
+},
+{
+"id": "j6",
+"quien": "na",
+"texto": "Solo contando tierra, ya mide casi once millones de kilómetros cuadrados. Es el segundo país más grande del mundo. Únicamente le gana Rusia."
+},
+{
+"id": "j7",
+"quien": "na",
+"texto": "Y Bogotá se salva otra vez por casi nada: veintidós kilómetros."
+},
+{
+"id": "j8",
+"quien": "co",
+"texto": "Uy, parce. Por poquito."
+},
+{
+"id": "j9",
+"quien": "na",
+"texto": "Adivina qué pasa mañana."
+},
+{
+"id": "k1",
+"quien": "na",
+"texto": "Noche veintidós. Cuatro mil ciento noventa y cuatro. Nueva York, Washington, Toronto, Bogotá, Caracas, Lima, Alaska y Hawái."
+},
+{
+"id": "k2",
+"quien": "na",
+"texto": "Segunda respuesta: Nueva York, veintidós noches. Los taxis siguen siendo amarillos. Pero ahora venden elotes."
+},
+{
+"id": "k2b",
+"quien": "us",
+"texto": "Bueno. Al menos ya no necesito aprender español por gusto. Ahora es por hambre."
+},
+{
+"id": "k3",
+"quien": "co",
+"texto": "Parce, yo solo pregunto una cosa. ¿El café sigue siendo mío?"
+},
+{
+"id": "k4",
+"quien": "mx",
+"texto": "Nuestro."
+},
+{
+"id": "k5",
+"quien": "cu",
+"texto": "¡Que el café lo pongo yo!"
+},
+{
+"id": "k6",
+"quien": "ca",
+"texto": "Disculpe. ¿También el frío es de ustedes?"
+},
+{
+"id": "k7",
+"quien": "mx",
+"texto": "No, no. El frío se los regresamos."
+},
+{
+"id": "k7b",
+"quien": "na",
+"texto": "En Alaska, los osos polares miran la bandera, miran el chile... y dicen que sí con la cabeza."
+},
+{
+"id": "k8",
+"quien": "na",
+"texto": "Y alguien tiene una idea brillante: si solo avanza de noche... ¡que nunca se haga de noche!"
+},
+{
+"id": "k9",
+"quien": "na",
+"texto": "Problema: en algún lugar del planeta, siempre es de noche."
+},
+{
+"id": "l0",
+"quien": "na",
+"texto": "Y ahora sí. La última pregunta del principio: España."
+},
+{
+"id": "l1",
+"quien": "na",
+"texto": "Desde la frontera original, Madrid está a siete mil novecientos veinte kilómetros. Con un océano entero en medio."
+},
+{
+"id": "l2",
+"quien": "es",
+"texto": "Yo estoy tranquilo. Aquí no llega nadie nadando."
+},
+{
+"id": "l3",
+"quien": "na",
+"texto": "Llevamos cuatro mil ciento noventa y cuatro. Y esta noche avanza... otros cuatro mil ciento noventa y cuatro."
+},
+{
+"id": "l4",
+"quien": "es",
+"texto": "¿Eso alcanza?"
+},
+{
+"id": "l5",
+"quien": "na",
+"texto": "Noche veintitrés."
+},
+{
+"id": "l6",
+"quien": "na",
+"texto": "¡Alcanza! ¡Le sobran más de cuatrocientos kilómetros!"
+},
+{
+"id": "l7",
+"quien": "mx",
+"texto": "¡Ya llegué, primo! ¡Traje chile!"
+},
+{
+"id": "l8",
+"quien": "es",
+"texto": "Vale. Pasa. Pero límpiate los pies."
+},
+{
+"id": "l8b",
+"quien": "es",
+"texto": "Oye... ¿y esto pica?"
+},
+{
+"id": "l8c",
+"quien": "mx",
+"texto": "No. No pica nada."
+},
+{
+"id": "l9",
+"quien": "na",
+"texto": "Hace quinientos años el viaje en barco fue al revés. Y tardó bastante más."
+},
+{
+"id": "l10",
+"quien": "na",
+"texto": "Esa misma noche caen Buenos Aires, Río, París, el Polo Norte y toda Sudamérica."
+},
+{
+"id": "l11",
+"quien": "ar",
+"texto": "Perdón. ¿Cómo que \"caen\"?"
+},
+{
+"id": "l12",
+"quien": "br",
+"texto": "¿Y la Copa del Mundo ahora la jugamos en el mismo equipo?"
+},
+{
+"id": "l13",
+"quien": "mx",
+"texto": "¡Por fin pasamos del quinto partido!"
+},
+{
+"id": "m1",
+"quien": "na",
+"texto": "Noche veinticuatro. Dieciséis mil setecientos setenta y siete kilómetros. Tokio, Roma, El Cairo, la India, Australia y el Polo Sur."
+},
+{
+"id": "m2",
+"quien": "na",
+"texto": "Y solo queda sin pintar un pedacito de agua, en medio del océano Índico. ¿Por qué justo ahí?"
+},
+{
+"id": "m3",
+"quien": "na",
+"texto": "Porque si haces un agujero en México y sales por el otro lado del mundo... sales ahí. En el agua, lejos de todo."
+},
+{
+"id": "m4",
+"quien": "jp",
+"texto": "Entonces... ¿ya no queda ningún otro país? Voy preparando el té."
+},
+{
+"id": "m5",
+"quien": "na",
+"texto": "Ninguno. Solo peces. Y esta noche avanza dieciséis mil kilómetros más."
+},
+{
+"id": "m5b",
+"quien": "na",
+"texto": "Una sola noche más, y ya no queda ni una gota de agua que no sea mexicana."
+},
+{
+"id": "m6",
+"quien": "na",
+"texto": "Noche veinticinco. El planeta entero es México."
+},
+{
+"id": "m7",
+"quien": "na",
+"texto": "Todos los vuelos del mundo son nacionales. Y en los Juegos Olímpicos, México gana todas las medallas... y también las pierde."
+},
+{
+"id": "n1",
+"quien": "na",
+"texto": "Veinticinco noches. De una maceta... a la Tierra entera."
+},
+{
+"id": "n2",
+"quien": "na",
+"texto": "Y entonces pasa lo más raro de todo. Noche veintiséis: la frontera intenta moverse... y no puede."
+},
+{
+"id": "n3",
+"quien": "na",
+"texto": "Porque una frontera necesita dos lados. Y ya no queda otro lado."
+},
+{
+"id": "n4",
+"quien": "us",
+"texto": "Un momento. ¿Y contra quién jugamos el Mundial?"
+},
+{
+"id": "n5",
+"quien": "mx",
+"texto": "No lo había pensado."
+},
+{
+"id": "n6",
+"quien": "mx",
+"texto": "Bueno. Les devuelvo todo."
+},
+{
+"id": "n7",
+"quien": "na",
+"texto": "La línea vuelve a casa a toda velocidad. Todo queda como antes. Bueno... casi todo."
+},
+{
+"id": "n8",
+"quien": "us",
+"texto": "Oye. ¿Y mi maceta?"
+},
+{
+"id": "z1",
+"quien": "na",
+"texto": "¿Qué país debería mover su frontera mañana?"
+}
+]
+}
