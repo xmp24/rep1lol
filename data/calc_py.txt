@@ -1,0 +1,70 @@
+Itaipú (presa)          1.2 km  noche 11
+Posadas                 2.7 km  noche 12
+Clorinda                2.8 km  noche 12
+Formosa                 2.9 km  noche 12
+Cataratas Iguazú       15.7 km  noche 14
+Corrientes             28.1 km  noche 15
+Tarija                228.4 km  noche 18
+Campo Grande          241.6 km  noche 18
+Santa Cruz            256.2 km  noche 18
+Sucre                 355.3 km  noche 19
+Salta                 396.1 km  noche 19
+Curitiba              516.6 km  noche 19
+Tucumán               530.6 km  noche 20
+Uyuni                 547.1 km  noche 20
+Rosario               656.3 km  noche 20
+Córdoba               707.0 km  noche 20
+La Paz                759.2 km  noche 20
+São Paulo             776.7 km  noche 20
+Buenos Aires          799.1 km  noche 20
+Antofagasta           808.9 km  noche 20
+Montevideo            813.5 km  noche 20
+Brasilia             1106.1 km  noche 21
+Rio                  1133.5 km  noche 21
+Santiago             1340.3 km  noche 21
+Machu Picchu         1357.4 km  noche 21
+Lima                 1836.4 km  noche 21
+Bariloche            1924.7 km  noche 21
+Quito                2828.8 km  noche 22
+Bogotá               3024.8 km  noche 22
+Ushuaia              3155.6 km  noche 22
+Caracas              3395.6 km  noche 22
+Panamá               3730.6 km  noche 22
+Galápagos            3751.7 km  noche 22
+La Habana            5254.2 km  noche 23
+Miami                5432.0 km  noche 23
+Dakar                5871.1 km  noche 23
+CDMX                 5955.9 km  noche 23
+NY                   6826.6 km  noche 23
+Polo Sur             6940.0 km  noche 23
+Tijuana              8254.6 km  noche 23
+Madrid               8747.4 km  noche 24
+París                9694.2 km  noche 24
+Moscú               12174.2 km  noche 24
+Sídney              12518.3 km  noche 24
+Delhi               15181.9 km  noche 24
+Yakarta             15830.3 km  noche 24
+Tokio               17261.0 km  noche 25
+Pekín               17682.8 km  noche 25
+Taipéi              19326.3 km  noche 25
+Atlántico 506.9 [-51.28351723 -30.00742085]
+Pacífico 769.8 [-70.07141603 -21.52255607]
+10 1.023 km | total 403767 tierra 403767 | enteros 0 [] | {'Bolivia': 0, 'Argentina': 0, 'Brasil': 0}
+11 2.047 km | total 407308 tierra 407308 | enteros 0 [] | {'Bolivia': 0, 'Argentina': 0, 'Brasil': 0}
+12 4.095 km | total 416533 tierra 416533 | enteros 0 [] | {'Bolivia': 0, 'Argentina': 0, 'Brasil': 0}
+13 8.191 km | total 430697 tierra 430697 | enteros 0 [] | {'Bolivia': 1, 'Argentina': 1, 'Brasil': 0}
+14 16.383 km | total 456095 tierra 456095 | enteros 0 [] | {'Bolivia': 1, 'Argentina': 1, 'Brasil': 0}
+15 32.767 km | total 511411 tierra 511411 | enteros 0 [] | {'Bolivia': 2, 'Argentina': 2, 'Brasil': 0}
+16 65.535 km | total 622530 tierra 622530 | enteros 0 [] | {'Bolivia': 5, 'Argentina': 4, 'Brasil': 1}
+17 131.071 km | total 860255 tierra 860255 | enteros 0 [] | {'Bolivia': 10, 'Argentina': 7, 'Brasil': 2}
+18 262.143 km | total 1395389 tierra 1395389 | enteros 0 [] | {'Bolivia': 22, 'Argentina': 13, 'Brasil': 5}
+19 524.287 km | total 2773431 tierra 2773431 | enteros 0 [] | {'Chile': 1, 'Bolivia': 51, 'Argentina': 26, 'Brasil': 12, 'Uruguay': 32}
+20 1048.575 km | total 6775880 tierra 5824768 | enteros 1 ['Uruguay'] | {'Chile': 34, 'Bolivia': 93, 'Perú': 6, 'Argentina': 53, 'Brasil': 28, 'Uruguay': 100}
+21 2097.151 km | total 19788061 tierra 12120475 | enteros 2 ['Bolivia', 'Uruguay'] | 7
+22 4194.303 km | total 64342237 tierra 17937417 | enteros 19 ['Dominica', 'Islas Georgias del Sur y Sandwich del Sur', 'Islas Malvinas'] | 24
+23 8388.607 km | total 207880500 tierra 51494477 | enteros 56 ['Cabo Verde', 'Islas Georgias del Sur y Sandwich del Sur', 'Islas Malvinas'] | 76
+24 16777.215 km | total 485843714 tierra 137073286 | enteros 185 ['Vanuatu', 'Niue', 'Baréin'] | 194
+25 33554.431 km | total 510066286 tierra 146769947 | enteros 206 ['Guam', 'Islas Marianas del Norte', 'Baréin'] | 206
+max dist 19481.993703545573 121.125 23.625
+libres tras N24: [('Indonesia', 16), ('Malasia', 58), ('India', 4), ('China', 64), ('Corea del Sur', 100), ('Corea del Norte', 100), ('Mongolia', 29), ('Rusia', 1), ('Vietnam', 100), ('Camboya', 100), ('Laos', 100), ('Tailandia', 86), ('Brunéi', 100), ('Birmania', 83), ('Hong Kong', 100), ('Filipinas', 100), ('República de China', 100), ('Japón', 79), ('Palaos', 100), ('Guam', 100), ('Islas Marianas del Norte', 100)]
+libres N23 130 ['Sahara Occidental', 'Namibia', 'Sierra Leona', 'Guinea', 'Liberia', 'Costa de Marfil', 'Malí', 'Senegal', 'Benín', 'Angola', 'Botsuana', 'Lesoto', 'Gabón', 'Burkina Faso', 'Togo', 'Ghana', 'Guinea-Bisáu', 'México', 'Mauritania', 'Guinea Ecuatorial', 'Gambia', 'San Pedro y Miquelón', 'Santo Tomé y Príncipe', 'Cabo Verde']

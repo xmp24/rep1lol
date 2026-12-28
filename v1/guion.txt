@@ -1,0 +1,132 @@
+h1|na|intrigued, energetic|Esta noche, mientras duermes, la frontera de México se va a mover un metro.
+h2|na|dry|Un metro. Nadie se entera.
+h3|na|building up|Pero mañana avanza el doble. Y pasado mañana, el doble otra vez.
+h4|us|sleepy, confused|Oye... ¿quién movió mi maceta?
+h5|na|curious, challenging|La pregunta es: ¿cuántas noches tarda México en llegar a Hollywood? ¿Y a Nueva York? ¿Y en cruzar el océano hasta España?
+h6|mx|cheerful|Yo ya compré la maleta.
+h7|na|playful|Di un número ahora, en voz alta. Casi nadie acierta.
+h8|na|lower, ominous|Y la segunda pregunta es peor. Si nadie la para... ¿dónde termina?
+r1|na|fast, clear|Tres reglas. Uno: la frontera solo se mueve de noche.
+r2|na|fast, clear|Dos: avanza hacia todos los lados a la vez. También por el mar.
+r3|na|fast, clear|Y tres: cada noche avanza el doble que la noche anterior. Lo medimos sobre el mapa real. Vamos.
+a1|na|energetic|Noche uno. Un metro.
+a2|na|storytelling|Estamos en Nogales. Hay un Nogales en México y otro en Estados Unidos, pegados. Solo los separa la línea.
+a3|us|confused|Ayer este puesto de tacos estaba en Estados Unidos.
+a4|mx|warm|Y hoy está en México. ¿Con todo, güero?
+a5|na|quick|Noche dos: tres metros en total. Noche tres: siete. Noche cuatro: quince.
+a6|us|bewildered|Me dormí en Arizona... ¡y el baño está en el extranjero!
+a7|na|deadpan|Noche siete. Ciento veintisiete metros. Una semana entera, y no llegó ni a la segunda esquina.
+a8|gt|teasing|¿Y para esto hacen un video, vos?
+a9|na|dry, ominous|Eso pensaron todos. Y ese fue el error.
+b1|na|energetic|Noche diez. Un kilómetro y veintitrés metros.
+b2|na|storytelling|En Ciudad Juárez, la frontera iba por el medio del río. Esta noche se levanta, cruza el agua y sale mojada por el otro lado.
+b3|na|intrigued|Noche once. Dos kilómetros. Y en la Presa de la Amistad pasa algo raro.
+b4|na|clear|Es una represa de verdad, sobre el río Bravo: mitad de México, mitad de Estados Unidos. La construyeron juntos, por eso se llama así.
+b5|us|worried|Perdón... ¿y mi mitad?
+b6|mx|innocent|¿Cuál mitad?
+b7|na|energetic|Noche doce. Cuatro kilómetros. El centro de El Paso, el de Laredo y el de Brownsville amanecen en México.
+b8|us|alarmed|¡Espera, espera! ¡Que tengo la parrilla prendida!
+b9|mx|friendly|Tranquilo. Te la cuido yo.
+b10|na|playful|Noche trece. Ocho kilómetros. En el mapa ya se nota... si lo miras con lupa.
+c1|na|energetic|Noche quince. Treinta y dos kilómetros. Y cae la primera ciudad gigante.
+c2|na|amazed|San Diego. Con su zoológico, sus playas y todos sus surfistas.
+c3|us|proud, arguing|¡Esta playa es de California!
+c4|mx|amused|Y sigue siendo. De Baja California.
+c5|us|thinking|Eso... tiene sentido.
+c6|na|playful|Los surfistas ni se enteran. Entran al agua en un país y salen en otro. Sin bajarse de la tabla.
+d1|na|conspiratorial|Y aquí está la trampa. Quince noches, y solo avanzó treinta y dos kilómetros. Parece poco.
+d2|na|slow, emphatic|Pero cada noche avanza más que todas las noches anteriores juntas.
+d2b|na|fast, storytelling|Es el viejo truco del ajedrez: un grano de maíz en la primera casilla, dos en la segunda, cuatro en la tercera... y antes de llenar el tablero, se acaba el maíz del mundo.
+d3|na|ominous|O sea: lo de mañana siempre es peor que todo lo que ya viste.
+e1|na|energetic|Los vecinos hacen una reunión de emergencia.
+e2|us|confident|Fácil. Construimos un muro.
+e3|na|deadpan|Lo construyen. Se van a dormir. Y a la mañana siguiente, el muro está... en el medio de México.
+e4|mx|sincere|Qué bonito muro. Gracias.
+e5|gt|having an idea|¿Y si no lo dejamos dormir? ¡Sin noche, no avanza!
+e6|na|fast, playful|Le ponen mariachi, luces y café. México aguanta hasta las cinco de la mañana.
+e7|mx|very sleepy, yawning|Solo voy a cerrar... un ojito.
+e8|na|quick, dry|Noche dieciséis. Sesenta y cinco kilómetros.
+e9|us|resigned|¿Y si se lo pedimos por favor?
+e10|mx|defensive|¡Pero si yo no hago nada! ¡Se mueve sola!
+f1|na|energetic|Noche diecisiete. Ciento treinta y un kilómetros. Tucson ya es mexicana, y Guatemala ya tiene tres cuartas partes adentro.
+f2|gt|calm|Yo ni me moví, vos. Me movieron.
+f3|na|amazed|Y llega la noche dieciocho. Doscientos sesenta y dos kilómetros. Phoenix, San Antonio... y Los Ángeles.
+f4|na|excited|¡Hollywood! La primera respuesta: dieciocho noches.
+f5|us|dramatic|¿Y ahora quién va a hacer las películas?
+f6|mx|proud|Los mismos. Pero con mejor comida.
+f6b|na|playful|El letrero de Hollywood sigue en su sitio. Solo que ahora, al lado, hay un puesto de tacos al pastor abierto hasta las tres de la mañana.
+f7|na|clear|Y al sur, esa misma noche, quedan adentro dos países enteros: Guatemala y Belice.
+f8|bz|relaxed, friendly|¿Alguien quiere explicarme por qué ahora mi capital es la Ciudad de México?
+g1|na|energetic|Noche diecinueve. Quinientos veinticuatro kilómetros. Las Vegas, el Gran Cañón, Houston y La Habana. En una sola noche.
+g2|na|playful|Y Dallas se salva... por veintidós kilómetros.
+g3|us|relieved|¡Uf! Dallas aguanta.
+g3b|na|storytelling|En Las Vegas, las máquinas tragamonedas ya pagan en pesos. Y en el Gran Cañón, el eco contesta con acento.
+g4|na|deadpan|Hasta mañana.
+g5|na|clear|El Salvador y Honduras también quedan enteros adentro.
+g6|sv|cautious|Una pregunta. ¿Las pupusas se quedan?
+g7|mx|warm|Pupusas y tacos. En la misma mesa.
+g8|sv|instantly convinced|Me quedo.
+i1|na|energetic, building up|Noche veinte. Esta noche avanza quinientos veinticuatro kilómetros de un tirón. Mira los dos lados a la vez.
+i2|na|excited|Al norte... San Francisco, Dallas y Miami. ¡Y Disney World!
+i3|mx|ecstatic|¡Que no cierren, que voy con sombrero!
+i4|na|excited|Y al sur, la misma noche... toda Nicaragua y casi toda Costa Rica.
+i5|cr|calm, friendly|Pura vida. ¿Y el pasaporte?
+i6|na|satisfied, clear|Veinte noches. Mil cuarenta y ocho kilómetros. De un metro en una calle... a un tercio de Estados Unidos.
+i7|na|playful|¿Cuánto habías dicho para Nueva York? ¿Cien noches? ¿Mil?
+i7b|na|clever|Acuérdate de la trampa: en veinte noches avanzó mil kilómetros. Pero la noche que viene avanza otros mil... ella sola.
+i8|cu|cheerful, musical|Asere, yo me acosté en una isla... y me levanté en un estado.
+i9|mx|generous|Pásale. Hay café.
+i10|cu|offended|¿Café? El café lo pongo yo.
+j1|na|ominous|Podríamos parar aquí. Pero la frontera no paró.
+j2|na|energetic|Noche veintiuna. Dos mil noventa y siete kilómetros. Caen Chicago, el Canal de Panamá, Santo Domingo y las islas Galápagos.
+j3|pa|worried, businesslike|Un momento. ¿Y el peaje del Canal quién lo cobra?
+j4|mx|playful|A medias.
+j5|do|cheerful|¡Oye, pero avisen! ¡Que estaba en la playa!
+j6|na|amazed|Solo contando tierra, ya mide casi once millones de kilómetros cuadrados. Es el segundo país más grande del mundo. Únicamente le gana Rusia.
+j7|na|tense, precise|Y Bogotá se salva otra vez por casi nada: veintidós kilómetros.
+j8|co|relieved|Uy, parce. Por poquito.
+j9|na|deadpan|Adivina qué pasa mañana.
+k1|na|energetic|Noche veintidós. Cuatro mil ciento noventa y cuatro. Nueva York, Washington, Toronto, Bogotá, Caracas, Lima, Alaska y Hawái.
+k2|na|amazed|Segunda respuesta: Nueva York, veintidós noches. Los taxis siguen siendo amarillos. Pero ahora venden elotes.
+k2b|us|resigned|Bueno. Al menos ya no necesito aprender español por gusto. Ahora es por hambre.
+k3|co|calm, bargaining|Parce, yo solo pregunto una cosa. ¿El café sigue siendo mío?
+k4|mx|gentle|Nuestro.
+k5|cu|firm|¡Que el café lo pongo yo!
+k6|ca|very polite|Disculpe. ¿También el frío es de ustedes?
+k7|mx|shivering|No, no. El frío se los regresamos.
+k7b|na|amazed|En Alaska, los osos polares miran la bandera, miran el chile... y dicen que sí con la cabeza.
+k8|na|intrigued|Y alguien tiene una idea brillante: si solo avanza de noche... ¡que nunca se haga de noche!
+k9|na|deadpan|Problema: en algún lugar del planeta, siempre es de noche.
+l0|na|tense, slower|Y ahora sí. La última pregunta del principio: España.
+l1|na|tense, precise|Desde la frontera original, Madrid está a siete mil novecientos veinte kilómetros. Con un océano entero en medio.
+l2|es|smug|Yo estoy tranquilo. Aquí no llega nadie nadando.
+l3|na|tense|Llevamos cuatro mil ciento noventa y cuatro. Y esta noche avanza... otros cuatro mil ciento noventa y cuatro.
+l4|es|nervous, whispering|¿Eso alcanza?
+l5|na|suspenseful|Noche veintitrés.
+l6|na|excited|¡Alcanza! ¡Le sobran más de cuatrocientos kilómetros!
+l7|mx|overjoyed|¡Ya llegué, primo! ¡Traje chile!
+l8|es|flat, defeated|Vale. Pasa. Pero límpiate los pies.
+l8b|es|warming up|Oye... ¿y esto pica?
+l8c|mx|too innocent|No. No pica nada.
+l9|na|playful|Hace quinientos años el viaje en barco fue al revés. Y tardó bastante más.
+l10|na|fast, intense|Esa misma noche caen Buenos Aires, Río, París, el Polo Norte y toda Sudamérica.
+l11|ar|offended|Perdón. ¿Cómo que "caen"?
+l12|br|worried|¿Y la Copa del Mundo ahora la jugamos en el mismo equipo?
+l13|mx|innocent|¡Por fin pasamos del quinto partido!
+m1|na|amazed|Noche veinticuatro. Dieciséis mil setecientos setenta y siete kilómetros. Tokio, Roma, El Cairo, la India, Australia y el Polo Sur.
+m2|na|mysterious|Y solo queda sin pintar un pedacito de agua, en medio del océano Índico. ¿Por qué justo ahí?
+m3|na|clear, fascinated|Porque si haces un agujero en México y sales por el otro lado del mundo... sales ahí. En el agua, lejos de todo.
+m4|jp|polite, calm|Entonces... ¿ya no queda ningún otro país? Voy preparando el té.
+m5|na|tense|Ninguno. Solo peces. Y esta noche avanza dieciséis mil kilómetros más.
+m5b|na|building up|Una sola noche más, y ya no queda ni una gota de agua que no sea mexicana.
+m6|na|climactic|Noche veinticinco. El planeta entero es México.
+m7|na|playful|Todos los vuelos del mundo son nacionales. Y en los Juegos Olímpicos, México gana todas las medallas... y también las pierde.
+n1|na|quiet, awe|Veinticinco noches. De una maceta... a la Tierra entera.
+n2|na|mysterious, fast|Y entonces pasa lo más raro de todo. Noche veintiséis: la frontera intenta moverse... y no puede.
+n3|na|clever, clear|Porque una frontera necesita dos lados. Y ya no queda otro lado.
+n4|us|worried|Un momento. ¿Y contra quién jugamos el Mundial?
+n5|mx|realizing, horrified|No lo había pensado.
+n6|mx|sheepish|Bueno. Les devuelvo todo.
+n7|na|playful, fast|La línea vuelve a casa a toda velocidad. Todo queda como antes. Bueno... casi todo.
+n8|us|suspicious|Oye. ¿Y mi maceta?
+z1|na|direct, curious|¿Qué país debería mover su frontera mañana?
