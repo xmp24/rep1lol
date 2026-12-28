@@ -1,0 +1,11 @@
+
+real	0m12.928s
+user	0m8.337s
+sys	0m1.161s
+39
+Mem:              15           1          11           0           3          14
+4
+carga 9.0 1280 720
+listo 550 cuadros en 637.3 s · 1.16
+-rw-r--r-- 1 runner runner 8591156 Dec 28 23:57 s.mp4
+total 638
