@@ -1,0 +1,11 @@
+<|speaker:0|>[tiny old man, sneezing, Italian accent] Aah... achoo! [long pause]
+<|speaker:1|>[deep, dazed, from the floor, Russian accent] Respect. [long pause]
+<|speaker:2|>[loud, panicking, American accent] I am too big for this! Aaaah! [long pause]
+<|speaker:1|>[deep, calm, Russian accent] Do not touch me. Oh. [long pause]
+<|speaker:3|>[overjoyed, New Zealand accent] I am finally on the map! [long pause]
+<|speaker:4|>[out of breath, apologetic, Egyptian accent] Sorry! Sorry! Traffic! [long pause]
+<|speaker:1|>[deep, threatening then screaming, Russian accent] Do not even think about... aaaah! [long pause]
+<|speaker:5|>[elegant, snobbish, French accent] Parking is going to be expensive. [long pause]
+<|speaker:6|>[polite, confused, Japanese accent] Why am I in Africa? [long pause]
+<|speaker:7|>[melting, confused, Canadian accent] And why is it so hot? [long pause]
+<|speaker:3|>[dizzy, coughing, happy, Irish accent] Worth it.
