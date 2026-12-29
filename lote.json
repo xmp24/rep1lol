@@ -1,0 +1,1 @@
+[{"x": "export C=es; . ./prep_r.sh; bash trozo.sh serie.py 1628 1678", "o": "glob-she-s32a"}, {"x": "export C=es; . ./prep_r.sh; bash trozo.sh serie.py 1628 1678", "o": "glob-she-s32b"}, {"x": "export C=es; . ./prep_r.sh; bash trozo.sh serie.py 1831 1882", "o": "glob-she-s36a"}, {"x": "export C=es; . ./prep_r.sh; bash trozo.sh serie.py 1831 1882", "o": "glob-she-s36b"}]
