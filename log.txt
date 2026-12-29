@@ -1,0 +1,53 @@
+00:07.351  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:16.774  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 992.33 9.3
+GL 1340 vivos 711 de 889 fijos
+CUADRO 992.33 22.38
+00:39.802  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 995.94 9.9
+CUADRO 995.94 11.63
+00:51.216  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 997.84 9.7
+CUADRO 997.84 11.37
+01:02.823  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 999.58 9.9
+CUADRO 999.58 11.72
+01:13.938  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1003.14 9.3
+CUADRO 1003.14 12.33
+01:26.808  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1010.95 9.9
+CUADRO 1010.95 11.18
+01:36.989  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1016.6 8.9
+CUADRO 1016.6 11.68
+01:49.748  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1018.96 9.9
+CUADRO 1018.96 11.66
+02:00.474  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1022.89 9.0
+CUADRO 1022.89 12.07
+02:13.436  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1025.6 9.9
+CUADRO 1025.6 11.11
+02:23.849  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1028.88 9.2
+CUADRO 1028.88 12.72
+02:37.000  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1032.48 9.7
+CUADRO 1032.48 10.73
+02:48.255  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1035.04 10.2
+CUADRO 1035.04 11.38
+02:59.583  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1037.45 10.1
+CUADRO 1037.45 11.6
+03:10.779  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1039.65 9.7
+CUADRO 1039.65 14.3
+03:24.624  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1042.79 9.3
+CUADRO 1042.79 12.53
+03:37.328  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 1045.83 9.5
+CUADRO 1045.83 11.76
