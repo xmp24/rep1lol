@@ -1,0 +1,1 @@
+[{"x":"pip install -q resemblyzer; python3 e.py; bash cifra.sh E.json","o":"mu3o-spk"}]
