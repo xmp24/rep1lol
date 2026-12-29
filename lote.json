@@ -1,0 +1,1 @@
+[{"x": ". ./pt.sh; cd c; python3 tarea.py multi 9352-9440,9511-9627,10151-10258 ../s; cd ../s; for f in *.mp4; do mv $f z${f}; done", "o": "hi2e-0"}]
