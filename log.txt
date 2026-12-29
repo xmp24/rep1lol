@@ -1,0 +1,26 @@
+00:01.411  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO bear 0 21.7
+CUADRO bear 1 22.2
+CUADRO bear 2 22.7
+CUADRO bear 3 22.7
+CUADRO bear 4 21.7
+CUADRO bear 5 22.7
+CUADRO bear 6 23.2
+CUADRO bear 7 22.9
+00:00.369  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO truck 0 61.2
+CUADRO truck 1 61.0
+CUADRO truck 2 60.8
+00:00.378  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO grill 0 10.4
+00:00.362  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO croissant 0 4.7
+00:00.370  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO tornado 0 108.3
+CUADRO tornado 1 109.2
+CUADRO tornado 2 109.6
+CUADRO tornado 3 108.8
+CUADRO tornado 4 110.4
+CUADRO tornado 5 109.5
+CUADRO tornado 6 111.5
+CUADRO tornado 7 108.6
