@@ -1,0 +1,14 @@
+00:01.412  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO baggs 0 13.3
+CUADRO baggs 1 12.6
+CUADRO baggs 2 13.1
+00:00.361  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO scoot 0 5.9
+CUADRO scoot 1 5.8
+CUADRO scoot 2 5.8
+00:00.347  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO milk 0 2.8
+00:00.367  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO olive 0 2.3
+00:00.358  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO soda 0 10.2
