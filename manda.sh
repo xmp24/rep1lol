@@ -1,0 +1,2 @@
+# manda.sh rama : sube una copia sin node_modules (lote.json decide los trabajos)
+T=$(mktemp -d /dev/shm/evs_XXXX); tar cf - --exclude=node_modules --exclude=vo --exclude=tz --exclude=fo --exclude=.git --exclude='*.mp4' . | tar xf - -C $T; cd $T; git init -q -b $1; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm x; git push -q -f https://github.com/${2:-jordi-videos-org/render} $1 2>&1 | grep -i error; git rev-parse --short HEAD; cd /; rm -rf -- "${T:?}"

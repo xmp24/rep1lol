@@ -1,0 +1,2 @@
+# trae.sh rama destino [repo]
+T=$(mktemp -d /dev/shm/evt_XXXX); ( cd $T; git init -q; git fetch -q --depth 1 https://github.com/${3:-jordi-videos-org/render} refs/heads/$1 2>/dev/null && git archive FETCH_HEAD | tar x; openssl pkeyutl -decrypt -inkey ~/.atlas/render_priv.pem -in k.enc -out k 2>/dev/null && cat v.bin.* | openssl enc -d -aes-256-cbc -pbkdf2 -pass file:k -out s ) && cp $T/s $2; [ -s $2 ] && tail -${LOGN:-0} $T/log.txt; rm -rf -- "${T:?}"; [ -s $2 ]
