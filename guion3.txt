@@ -1,0 +1,335 @@
+@mus Managing Mischief
+@cam US+MX
+@hud US
+US|loud, happy|Hey, Mexico! How much for you?
+MX|laughing|Ha ha ha! You could never afford me!
+US|excited, shouting|DEAL!
+@cam US+MX*.68
+!buy US MX 1.8
+MX|horrified, screaming|ME?! I was only laughing!
+!carro
+US|loud, happy|Get in the shopping cart!
+MX|worried|This cart has a broken wheel!
+!fincarro
+@cam -75,22,2.25,16
+@hud
+!reglas
+N|excited|Every country just got a budget. All the money it makes in one year.
+N|playful|You pay, you own it. And you keep everything that country bought.
+@cam IN
+@hud
+!venta IN $4.1T
+IN|calm, smiling|I am also for sale. Four trillion. No discounts.
+US|loud, happy|You are next, my friend.
+@cam CN
+@hud CN
+N|mysterious|The rival. China. Nineteen trillion. And very patient.
+CN|calm, smiling|I will wait for the sales.
+@cam NZ
+@hud
+NZ|cheerful, excited|And me! New Zealand! I am very cheap!
+NZ|confused|Hello?
+@cam US+CA
+@hud US
+US|loud, happy|Canada! How much?
+CA|polite, apologetic|Sorry. Somebody was faster.
+US|outraged|WHO?!
+@hud CA
+CA|happy, proud|Me.
+!buy CA CA 2.2
+US|confused|Is that even legal?
+CA|polite, smug|Sorry. I am not for sale anymore.
+@hud US
+US|annoyed, loud|Fine! Panama! To go!
+@cam PA
+!buy US PA .09
+PA|businesslike|Parking is extra.
+@mus Silly Boy
+@cam AR+UY
+@hud AR
+N|amused|South America. Argentina has a small budget. And a very big printer.
+AR|proud, dramatic|Small? Look again.
+!plata AR 680
+!fx sube
+UY|suspicious|He just added zeros.
+AR|offended|They are REAL zeros!
+@cam AR+BR+UY
+AR|excited, shouting|I buy everything! Brazil! Spain! The Moon!
+N|furious|Cheater! That money is still WET!
+!plata AR .03
+!fx mal
+AR|nervous|It is... humidity.
+N|energetic|The punishment. Argentina is on sale. Ninety percent off!
+@cam AR+UY
+@hud UY
+UY|calm, slurping|Interesting. I have eighty billion.
+AR|desperate, screaming|No. Not you. ANYONE but you!
+UY|calm, smiling|I will take it.
+!buy UY AR .068
+AR|outraged|I am sixteen times BIGGER than you!
+UY|calm, amused|Now YOU are my balcony.
+@cam BR+AR+UY
+@hud BR
+BR|laughing|This is the best day of my life!
+BR|suspicious|Wait. Uruguay costs eighty billion. With Argentina INSIDE?
+UY|worried|Do not do the math.
+BR|excited, shouting|I did the math!
+!buy BR UY .08
+AR|outraged|I was the FREE one?!
+@cam ES+PT
+@hud ES
+ES|emotional, shouting|Portugal! Come home!
+!buy ES PT .31
+PT|horrified|Dinner is at ELEVEN there!
+@cam SE+NO+FI+DK
+@hud SE NO DK FI
+N|storytelling|Meanwhile, in the north, it was already night. At two in the afternoon.
+SE|serious|We need sun.
+NO|deadpan|I have half a trillion.
+DK|cheerful|I have the other half.
+FI|deadpan|I have a sauna.
+SE|serious, polite|One Spain, please. For four people.
+@cam ES+PT
+!buy4 SE ES 1.8
+ES|shocked|FOUR owners?! And who gets the beach?
+SE|shouting, loud|Me!
+NO|shouting, loud|<Me!
+DK|shouting, loud|<Me!
+FI|deadpan, sad|I am already burning.
+PT|horrified, screaming|So now I eat dinner at FIVE?!
+@mus Attic Secrets
+@cam EG+GR
+@hud EG
+EG|elegant|Greece, please. I collect old things.
+!buy EG GR .26
+GR|delighted|Finally! Somebody older than me!
+@cam GB+EG+GR
+@hud
+GB|elegant|May I have a look at your pyramids?
+EG|suspicious|Hands where I can see them.
+GR|furious|He still has my statues!
+GB|elegant, calm|They are... on loan.
+@cam TR+EG+GR
+@hud TR
+TR|cheerful, loud|Egypt! Wrapped as a gift!
+!buy TR EG .35
+GR|smug|Hello, neighbor.
+TR|horrified, screaming|Why is HE inside the box?!
+@cam KZ+MN
+@hud
+N|storytelling|Next, a very sad club. The countries with no sea.
+KZ|sad, serious|We have never seen a wave.
+MN|deep, calm|My horse thinks the ocean is a legend.
+@cam BO
+BO|emotional|I have a navy. In a lake.
+@cam BS
+@hud KZ MN BO
+BO|happy, shouting|One beach, please! The Bahamas!
+!buy3 KZ BS .015
+BS|relaxed, laughing|Welcome! So, who can swim?
+@cam KZ+MN
+MN|worried, quiet|Nobody.
+@mus Going Bananas
+@cam FR+BE
+@hud FR
+FR|dramatic|Belgium. I want the REAL fries.
+!buy FR BE .66
+BE|victorious, screaming|HE ADMITS IT!
+@cam FR+IT
+FR|elegant, dreamy|And Italy. The Mona Lisa misses her family.
+!buy FR IT 2.4
+IT|outraged|First the painting, and now the whole HOUSE?!
+VA|gentle old man|I live inside. Do I come too?
+@cam FR
+FR|elegant|And now, one coffee. In Paris.
+!plata FR 0
+!fx mal
+N|shocked|One coffee in Paris. And France is broke!
+@cam FR+DE
+DE|serious, smug|I told you to save.
+@hud LU
+LU|tiny voice, polite|Excuse me.
+FR|confused, annoyed|Who said that?
+@cam LU
+LU|tiny voice, polite|Down here.
+@cam FR+LU
+LU|tiny voice, proud, loud|I am buying France!
+!buy LU FR .09
+FR|outraged, screaming|You are the size of my PARKING LOT!
+LU|tiny voice, proud|And you, sir, are my parking lot.
+@cam NL+LU+FR
+@hud
+NL|suspicious|Hey. That is MY flag.
+LU|tiny voice, offended|Mine is lighter!
+N|deadpan|It is. A little.
+@mus Bollywood Groove
+@cam IN
+@hud IN
+N|mysterious|India has four trillion. And a very old receipt.
+IN|calm, smiling|The United Kingdom. All of it.
+@cam GB
+!buy IN GB 3.8
+GB|elegant, shocked|I beg your pardon?!
+IN|calm, smiling|I want my diamond back.
+GB|elegant, nervous|It was... on loan.
+@cam GB+GR
+GR|laughing, screaming|WHERE HAVE I HEARD THAT BEFORE?!
+@cam IN+PK+LK
+@hud PK
+PK|confident|Sri Lanka! You are on my cricket team now!
+!buy PK LK .09
+LK|smug|Then I bat first.
+@cam AU
+@hud AU
+AU|cheerful|I just want to fix one problem. Austria!
+@cam AT
+!buy AU AT .53
+AT|desperate, screaming|This makes it WORSE!
+@cam AU+NZ
+@hud
+NZ|cheerful, desperate|Neighbor! I am right NEXT to you!
+AU|confused|Did you hear that? Must be the wind.
+@cam JP
+@hud JP
+JP|polite|Excuse me. I would like to buy New...
+@cam NZ+PG+AU
+NZ|excited, screaming|YES! YES! HERE! ME!
+JP|polite|Guinea. Papua New Guinea.
+!buy JP PG .03
+PG|happy|Good morning, neighbor!
+NZ|sad, defeated|So close.
+@cam NG+GH
+@hud NG
+NG|determined, shouting|Ghana! And the rice recipe!
+!buy NG GH .11
+GH|laughing|You will still cook it wrong!
+@cam CL+PE
+@hud CL
+CL|excited, shouting|Peru! For the potatoes!
+!buy CL PE .3
+PE|proud|Which one? I have four thousand.
+@cam IE+HR
+@hud IE
+IE|happy, shouting|Croatia! For the sun!
+!buy IE HR .09
+HR|worried|You will burn in four minutes!
+@cam IS
+@hud SA
+SA|elegant|Iceland! One bag of ice!
+!buy SA IS .035
+IS|happy|Finally, somebody needs it!
+@mus Machinations
+@cam CN
+@hud CN
+N|ominous|And nobody noticed. China still has nineteen trillion. Untouched.
+CN|calm, smiling|Now.
+@cam ID+MY+TH+VN
+CN|calm, fast|Indonesia. Thailand.
+!buy CN ID 2.0
+!buy CN TH .9
+@cam KR
+!buy CN KR 2.4
+KR|tired|I was in the middle of a soup.
+@cam AU
+CN|calm, fast|Australia.
+!buy CN AU 2.3
+AU|shocked|During the BARBECUE?!
+AT|desperate|Now I am CHINESE?!
+@cam US
+@hud US
+US|outraged, loud|Hey! That was MY shopping cart!
+@cam US+MX
+!carro2
+US|loud, fast|Mexico! Push the cart! We are late!
+MX|tired, desperate|It STILL has a broken wheel!
+!fincarro
+@cam BR+AR+UY+CO
+US|loud, fast|Brazil! The whole party!
+!buy US BR 4.5
+AR|screaming, desperate|AGAIN?!
+UY|calm|Everybody hold on.
+@cam US+CA
+US|hopeful, happy|And is Canada still...
+CA|polite, apologetic|Sorry.
+US|furious|AAARGH!
+@cam JP
+US|loud, fast|Japan!
+!buy US JP 4.2
+JP|polite, crying|Please wrap me carefully.
+@cam CH
+US|loud, fast|Switzerland! How much?
+CH|calm, polite|Sorry. The bank is closed today.
+N|suspicious|Strange. That bank is never closed.
+@cam FR+DE+NL+LU
+US|loud, happy|And Luxembourg. What is inside?
+!buy US LU 8.0
+LU|tiny voice, proud|France. And Italy. And Belgium.
+FR|annoyed|Bonjour.
+IT|outraged|How many times are you going to SELL me?!
+@cam SA+TR+EG
+@hud CN
+CN|calm, fast|Turkey. Saudi Arabia.
+!buy CN TR 4.2
+!buy CN SA 1.2
+GR|desperate|I am changing boxes AGAIN!
+@cam SE+NO+FI+DK
+@hud US
+US|loud, fast|You four! With the beach!
+!buy4b US SE 5.41
+@cam ES+PT
+ES|confused, tired|How many owners is that now?
+PT|screaming, desperate|WHAT TIME IS DINNER?!
+@cam IN
+@hud US CN
+N|tense, whispering|One giant is left. India. With the United Kingdom inside.
+IN|calm, smiling|Six trillion. Who wants me?
+US|excited, shouting|ME! I have six!
+CN|calm, loud|I have six.
+IN|calm, amused|Same money. Then I choose.
+CN|calm, polite|Please.
+!buy CN IN 6.0
+US|furious, screaming|THAT IS NOT HOW MONEY WORKS!
+@cam GB
+GB|elegant, delighted|Manners. At last.
+@cam US
+US|furious, loud|Then I buy everything that is LEFT!
+@cam -15,15,2.25,14
+!resto
+CN|calm, loud|Not on this side.
+KE|smug|You bought me. You did not CATCH me!
+@cam -60,30,2.2
+N|excited|It is over! Both giants have zero dollars left!
+US|proud, loud|I won!
+CN|calm, smug|Count again.
+@mus Lurking Sloth
+@cam 8,40,2.0
+@hud
+!cuenta
+N|mysterious|But wait. All that money was spent today. So, where IS it?
+US|confused|I do not have it.
+CN|suspicious|I do not have it.
+FR|nervous|I had one coffee.
+N|whispering, mysterious|Only one country never bought anything. And its bank was closed.
+@cam CH
+@hud CH
+!fx tension
+!plata CH TOTAL
+CH|calm, polite|Good evening. The bank is open now.
+US|nervous|Is that... OUR money?
+CH|calm, polite|It was.
+CH|calm, polite|Everything, please. No bag.
+!todo
+@hud
+@mus Heroic_Age
+@cam 8.2,40,2.3,6
+N|awe|And that is how the neutral one bought the whole world!
+@cam CA+US
+CA|polite, apologetic|Sorry. Not the whole world.
+N|amazed|Canada! Still owned by Canada!
+US|crying, desperate|I saw him FIRST!
+CH|calm, polite|I can wait.
+@cam 8.2,30,2.3,14
+!final
+N|curious, direct|Which country would you buy first?
+@cam NZ
+NZ|cheerful, desperate|Say New Zealand! Please! ...Hello?
