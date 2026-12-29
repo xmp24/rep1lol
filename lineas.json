@@ -1,0 +1,3162 @@
+[
+{
+"id": "000",
+"sc": "zonas",
+"c": "TV",
+"e": "W",
+"t": "whispering, heartbroken",
+"tx": "If I don't say anything... you win."
+},
+{
+"id": "001",
+"sc": "zonas",
+"c": "US",
+"e": "A",
+"t": "whispering, trembling, at the end of his strength",
+"tx": "...Count it."
+},
+{
+"id": "002",
+"sc": "arena",
+"c": "US",
+"e": "E",
+"t": "shouting proudly, ecstatic",
+"tx": "I am the BEST country in the WORLD!"
+},
+{
+"id": "003",
+"sc": "arena",
+"c": "US",
+"e": "F",
+"t": "smiling, a little unsure",
+"tx": "I said... the BEST country in the WORLD!"
+},
+{
+"id": "004",
+"sc": "arena",
+"c": "RU",
+"e": "M",
+"t": "deadpan, deep, unimpressed",
+"tx": "Says who?"
+},
+{
+"id": "005",
+"sc": "arena",
+"c": "US",
+"e": "E",
+"t": "proud",
+"tx": "Says my MUG!"
+},
+{
+"id": "006",
+"sc": "arena",
+"c": "RU",
+"e": "L",
+"t": "dry, amused",
+"tx": "You bought that mug."
+},
+{
+"id": "007",
+"sc": "arena",
+"c": "US",
+"e": "V",
+"t": "quietly, embarrassed",
+"tx": "...It was on sale."
+},
+{
+"id": "008",
+"sc": "arena",
+"c": "CN",
+"e": "P",
+"t": "calm, matter of fact",
+"tx": "I am faster than you."
+},
+{
+"id": "009",
+"sc": "arena",
+"c": "FI",
+"e": "P",
+"t": "flat, no emotion",
+"tx": "I am happier than you."
+},
+{
+"id": "010",
+"sc": "arena",
+"c": "ES",
+"e": "M",
+"t": "sleepy, lazy",
+"tx": "I sleep better than you."
+},
+{
+"id": "011",
+"sc": "arena",
+"c": "US",
+"e": "N",
+"t": "fed up",
+"tx": "FINE! Test me! Anything you want! If I win, you ALL say it with me! And if I lose... you keep the mug!"
+},
+{
+"id": "012",
+"sc": "arena",
+"c": "GB",
+"e": "L",
+"t": "sly, very interested",
+"tx": "...Anything?"
+},
+{
+"id": "013",
+"sc": "arena",
+"c": "US",
+"e": "I",
+"t": "gulping, small voice",
+"tx": "...Anything."
+},
+{
+"id": "014",
+"sc": "arena",
+"c": "TV",
+"e": "E",
+"t": "bright, eager, tiny voice",
+"tx": "I can keep score! I brought my own chalk!"
+},
+{
+"id": "015",
+"sc": "arena",
+"c": "US",
+"e": "D",
+"t": "puzzled",
+"tx": "Who is that?"
+},
+{
+"id": "016",
+"sc": "arena",
+"c": "GB",
+"e": "L",
+"t": "crisp, delighted",
+"tx": "The USA against the whole world. First to seven points."
+},
+{
+"id": "017",
+"sc": "arena",
+"c": "RU",
+"e": "M",
+"t": "flat, commanding",
+"tx": "Get on the scale."
+},
+{
+"id": "018",
+"sc": "arena",
+"c": "US",
+"e": "L",
+"t": "cocky",
+"tx": "Easy. Look at me. I'm HUGE!"
+},
+{
+"id": "019",
+"sc": "arena",
+"c": "US",
+"e": "E",
+"t": "triumphant",
+"tx": "Nine point eight MILLION square kilometers! Beat THAT!"
+},
+{
+"id": "020",
+"sc": "arena",
+"c": "RU",
+"e": "L",
+"t": "calm, menacing, amused",
+"tx": "Cute."
+},
+{
+"id": "021",
+"sc": "arena",
+"c": "US",
+"e": "X",
+"t": "screaming, voice fading away",
+"tx": "Not FUUUUUNNYYYY!"
+},
+{
+"id": "022",
+"sc": "arena",
+"c": "TV",
+"e": "F",
+"t": "cheerful",
+"tx": "World, one! USA... very high."
+},
+{
+"id": "023",
+"sc": "arena",
+"c": "GB",
+"e": "P",
+"t": "polite newsreader, British",
+"tx": "Russia is about seventeen million square kilometers. You are under ten."
+},
+{
+"id": "024",
+"sc": "arena",
+"c": "US",
+"e": "R",
+"t": "dizzy, mumbling",
+"tx": "I was wearing a light jacket."
+},
+{
+"id": "025",
+"sc": "arena",
+"c": "RU",
+"e": "L",
+"t": "deadpan",
+"tx": "I was sitting down."
+},
+{
+"id": "026",
+"sc": "arena",
+"c": "RU",
+"e": "P",
+"t": "dry",
+"tx": "You would fit inside me. And there would be room for a pool."
+},
+{
+"id": "027",
+"sc": "arena",
+"c": "US",
+"e": "N",
+"t": "muffled, annoyed",
+"tx": "It is ONE point! Give me something FAST! I love fast!"
+},
+{
+"id": "028",
+"sc": "museo",
+"c": "US",
+"e": "L",
+"t": "whispering proudly, like a museum guide",
+"tx": "This is where it lives. Bulletproof glass. Four alarms. And one very angry goose."
+},
+{
+"id": "029",
+"sc": "museo",
+"c": "GB",
+"e": "D",
+"t": "baffled",
+"tx": "All that... for a mug?"
+},
+{
+"id": "030",
+"sc": "museo",
+"c": "US",
+"e": "T",
+"t": "heartfelt, tender",
+"tx": "It's not a mug. It's a FEELING. With a handle."
+},
+{
+"id": "031",
+"sc": "museo",
+"c": "GB",
+"e": "M",
+"t": "dry",
+"tx": "And what do you drink from it?"
+},
+{
+"id": "032",
+"sc": "museo",
+"c": "US",
+"e": "V",
+"t": "quick, evasive",
+"tx": "Nothing. It has a small hole. Nobody needs to know that."
+},
+{
+"id": "033",
+"sc": "museo",
+"c": "TV",
+"e": "T",
+"t": "shy, curious",
+"tx": "A hole? Can I see it?"
+},
+{
+"id": "034",
+"sc": "museo",
+"c": "US",
+"e": "L",
+"t": "dismissive",
+"tx": "From there, Chalk."
+},
+{
+"id": "035",
+"sc": "museo",
+"c": "TV",
+"e": "T",
+"t": "sincere, soft",
+"tx": "I still think it's really pretty."
+},
+{
+"id": "036",
+"sc": "museo",
+"c": "US",
+"e": "T",
+"t": "touched, caught off guard",
+"tx": "...Nobody ever says that."
+},
+{
+"id": "037",
+"sc": "vias",
+"c": "US",
+"e": "E",
+"t": "train conductor voice, proud",
+"tx": "All aboard the Acela! One hundred and sixty miles per hour!"
+},
+{
+"id": "038",
+"sc": "vias",
+"c": "CN",
+"e": "P",
+"t": "polite",
+"tx": "Nice."
+},
+{
+"id": "039",
+"sc": "vias",
+"c": "US",
+"e": "D",
+"t": "offended",
+"tx": "Nice? That's FLYING!"
+},
+{
+"id": "040",
+"sc": "vias",
+"c": "CN",
+"e": "P",
+"t": "calm",
+"tx": "Two hundred and seventeen."
+},
+{
+"id": "041",
+"sc": "vias",
+"c": "US",
+"e": "D",
+"t": "confused",
+"tx": "Two hundred and seventeen WHAT?"
+},
+{
+"id": "042",
+"sc": "vias",
+"c": "CN",
+"e": "L",
+"t": "calm, slightly smug",
+"tx": "Miles per hour. With coffee. The coffee does not move."
+},
+{
+"id": "043",
+"sc": "vias",
+"c": "TV",
+"e": "E",
+"t": "excited announcer, tiny voice",
+"tx": "Ready! Set!"
+},
+{
+"id": "044",
+"sc": "vias",
+"c": "TV",
+"e": "S",
+"t": "baffled",
+"tx": "...Go?"
+},
+{
+"id": "045",
+"sc": "vias",
+"c": "US",
+"e": "D",
+"t": "confused",
+"tx": "Where did he..."
+},
+{
+"id": "046",
+"sc": "vias",
+"c": "US",
+"e": "E",
+"t": "roaring with joy",
+"tx": "Full SPEEEED!"
+},
+{
+"id": "047",
+"sc": "vias",
+"c": "US",
+"e": "D",
+"t": "puzzled",
+"tx": "Why are we stopping?"
+},
+{
+"id": "048",
+"sc": "vias",
+"c": "TV",
+"e": "V",
+"t": "apologetic",
+"tx": "You only reach top speed on some pieces of the track."
+},
+{
+"id": "049",
+"sc": "vias",
+"c": "US",
+"e": "M",
+"t": "flat",
+"tx": "And the rest of the time?"
+},
+{
+"id": "050",
+"sc": "vias",
+"c": "TV",
+"e": "F",
+"t": "sweetly",
+"tx": "You enjoy the view."
+},
+{
+"id": "051",
+"sc": "vias",
+"c": "US",
+"e": "N",
+"t": "through his teeth",
+"tx": "Don't look at me like that."
+},
+{
+"id": "052",
+"sc": "vias",
+"c": "CN",
+"e": "F",
+"t": "friendly",
+"tx": "I went to the finish. I had lunch. I brought you a dumpling."
+},
+{
+"id": "053",
+"sc": "vias",
+"c": "US",
+"e": "S",
+"t": "amazed, mouth full",
+"tx": "...It's still HOT."
+},
+{
+"id": "054",
+"sc": "vias",
+"c": "CN",
+"e": "P",
+"t": "matter of fact",
+"tx": "Of course it is hot. It has been four minutes."
+},
+{
+"id": "055",
+"sc": "vias",
+"c": "US",
+"e": "V",
+"t": "mouth full, defeated",
+"tx": "It's delicious. I hate that it's delicious."
+},
+{
+"id": "056",
+"sc": "vias",
+"c": "TV",
+"e": "V",
+"t": "careful, gentle",
+"tx": "World, two. USA... zero."
+},
+{
+"id": "057",
+"sc": "vias",
+"c": "US",
+"e": "V",
+"t": "trying to laugh it off",
+"tx": "Two! Two is nothing! I'm just warming up!"
+},
+{
+"id": "058",
+"sc": "playa",
+"c": "US",
+"e": "E",
+"t": "fast, businesslike",
+"tx": "I am GREAT at vacation! I scheduled mine! It starts at two fifteen and it ends at two forty!"
+},
+{
+"id": "059",
+"sc": "playa",
+"c": "ES",
+"e": "P",
+"t": "half asleep",
+"tx": "Shhh."
+},
+{
+"id": "060",
+"sc": "playa",
+"c": "US",
+"e": "D",
+"t": "whispering loudly",
+"tx": "What are you doing?"
+},
+{
+"id": "061",
+"sc": "playa",
+"c": "ES",
+"e": "M",
+"t": "blissful",
+"tx": "Nothing."
+},
+{
+"id": "062",
+"sc": "playa",
+"c": "US",
+"e": "D",
+"t": "curious",
+"tx": "Okay, but AFTER that?"
+},
+{
+"id": "063",
+"sc": "playa",
+"c": "ES",
+"e": "L",
+"t": "content",
+"tx": "More nothing."
+},
+{
+"id": "064",
+"sc": "playa",
+"c": "ES",
+"e": "P",
+"t": "lazy, informative",
+"tx": "In my country, the law gives every worker thirty calendar days a year. Paid."
+},
+{
+"id": "065",
+"sc": "playa",
+"c": "US",
+"e": "X",
+"t": "horrified",
+"tx": "Thirty DAYS? In a ROW?"
+},
+{
+"id": "066",
+"sc": "playa",
+"c": "ES",
+"e": "M",
+"t": "yawning",
+"tx": "If I wake up."
+},
+{
+"id": "067",
+"sc": "playa",
+"c": "TV",
+"e": "F",
+"t": "reading aloud, official",
+"tx": "And in the United States, the national law guarantees..."
+},
+{
+"id": "068",
+"sc": "playa",
+"c": "TV",
+"e": "V",
+"t": "small voice",
+"tx": "...zero."
+},
+{
+"id": "069",
+"sc": "playa",
+"c": "US",
+"e": "D",
+"t": "in denial",
+"tx": "Zero what?"
+},
+{
+"id": "070",
+"sc": "playa",
+"c": "TV",
+"e": "V",
+"t": "gentle",
+"tx": "Zero days. It depends on your boss."
+},
+{
+"id": "071",
+"sc": "playa",
+"c": "US",
+"e": "D",
+"t": "suspicious",
+"tx": "Who's my boss?"
+},
+{
+"id": "072",
+"sc": "playa",
+"c": "US",
+"e": "I",
+"t": "nervous, on the phone",
+"tx": "Hello? No, sir. Yes, sir! Right away, sir!"
+},
+{
+"id": "073",
+"sc": "playa",
+"c": "ES",
+"e": "D",
+"t": "opening one eye",
+"tx": "Who was that?"
+},
+{
+"id": "074",
+"sc": "playa",
+"c": "US",
+"e": "V",
+"t": "ashamed",
+"tx": "Me. I'm very strict."
+},
+{
+"id": "075",
+"sc": "playa",
+"c": "US",
+"e": "I",
+"t": "panicking",
+"tx": "Wait! That one's important!"
+},
+{
+"id": "076",
+"sc": "playa",
+"c": "ES",
+"e": "M",
+"t": "calm",
+"tx": "Is it on fire?"
+},
+{
+"id": "077",
+"sc": "playa",
+"c": "US",
+"e": "V",
+"t": "quiet",
+"tx": "...No."
+},
+{
+"id": "078",
+"sc": "playa",
+"c": "ES",
+"e": "P",
+"t": "closing the case",
+"tx": "Then it is not important."
+},
+{
+"id": "079",
+"sc": "playa",
+"c": "US",
+"e": "E",
+"t": "bursting, proud",
+"tx": "I did it! I relaxed! How long was that?"
+},
+{
+"id": "080",
+"sc": "playa",
+"c": "TV",
+"e": "T",
+"t": "encouraging",
+"tx": "Four seconds."
+},
+{
+"id": "081",
+"sc": "playa",
+"c": "US",
+"e": "V",
+"t": "the smile falls off",
+"tx": "...Four."
+},
+{
+"id": "082",
+"sc": "playa",
+"c": "ES",
+"e": "T",
+"t": "softly, for once awake",
+"tx": "My friend. When was the last time you were happy, and nobody was watching?"
+},
+{
+"id": "083",
+"sc": "playa",
+"c": "US",
+"e": "V",
+"t": "quiet",
+"tx": "...What kind of question is that?"
+},
+{
+"id": "084",
+"sc": "playa",
+"c": "TV",
+"e": "V",
+"t": "small voice",
+"tx": "World, three. USA... still zero."
+},
+{
+"id": "085",
+"sc": "sauna",
+"c": "US",
+"e": "E",
+"t": "over the top, party host",
+"tx": "NOBODY is happier than me! Look at this smile! FORTY TEETH!"
+},
+{
+"id": "086",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "flat",
+"tx": "Hello."
+},
+{
+"id": "087",
+"sc": "sauna",
+"c": "US",
+"e": "D",
+"t": "whispering, worried",
+"tx": "What happened? Did somebody die?"
+},
+{
+"id": "088",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "flat, monotone",
+"tx": "No. This is me very happy."
+},
+{
+"id": "089",
+"sc": "sauna",
+"c": "US",
+"e": "S",
+"t": "incredulous",
+"tx": "THAT'S your happy face?"
+},
+{
+"id": "090",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "flat",
+"tx": "That was my surprised face."
+},
+{
+"id": "091",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "monotone, reciting",
+"tx": "Every year, they ask people to score their own lives. This year I am number one. Ninth year in a row."
+},
+{
+"id": "092",
+"sc": "sauna",
+"c": "US",
+"e": "X",
+"t": "stunned",
+"tx": "NINE? And ME?"
+},
+{
+"id": "093",
+"sc": "sauna",
+"c": "TV",
+"e": "V",
+"t": "apologetic",
+"tx": "Twenty-third."
+},
+{
+"id": "094",
+"sc": "sauna",
+"c": "US",
+"e": "N",
+"t": "desperate",
+"tx": "But I had a PARADE! I had a marching band! I had CHEESE IN A CAN!"
+},
+{
+"id": "095",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "flat",
+"tx": "I have a lake."
+},
+{
+"id": "096",
+"sc": "sauna",
+"c": "US",
+"e": "D",
+"t": "waiting",
+"tx": "...And?"
+},
+{
+"id": "097",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "deeply content but flat",
+"tx": "And nobody is talking there."
+},
+{
+"id": "098",
+"sc": "sauna",
+"c": "US",
+"e": "I",
+"t": "babbling nervously, fast",
+"tx": "So! How about this weather! Do you like sports! I love your towel!"
+},
+{
+"id": "099",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "calm",
+"tx": "You are doing the thing."
+},
+{
+"id": "100",
+"sc": "sauna",
+"c": "US",
+"e": "D",
+"t": "innocent",
+"tx": "What thing?"
+},
+{
+"id": "101",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "calm",
+"tx": "The noise."
+},
+{
+"id": "102",
+"sc": "sauna",
+"c": "US",
+"e": "D",
+"t": "lost",
+"tx": "What do I do instead?"
+},
+{
+"id": "103",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "simple",
+"tx": "Sit."
+},
+{
+"id": "104",
+"sc": "sauna",
+"c": "US",
+"e": "T",
+"t": "softly, discovering",
+"tx": "...Oh. It's quiet."
+},
+{
+"id": "105",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "soft",
+"tx": "Yes."
+},
+{
+"id": "106",
+"sc": "sauna",
+"c": "US",
+"e": "V",
+"t": "very quiet, honest",
+"tx": "I have the biggest everything. Why am I twenty-third?"
+},
+{
+"id": "107",
+"sc": "sauna",
+"c": "FI",
+"e": "P",
+"t": "gentle, still flat",
+"tx": "Maybe you are looking at the score."
+},
+{
+"id": "108",
+"sc": "sauna",
+"c": "FI",
+"e": "L",
+"t": "flat with a hint of mischief",
+"tx": "Also, you are overheating. Come. Outside."
+},
+{
+"id": "109",
+"sc": "sauna",
+"c": "US",
+"e": "I",
+"t": "rising panic",
+"tx": "Outside WHERE? Why are you pushing me? Finland? FINLAND?!"
+},
+{
+"id": "110",
+"sc": "hielo",
+"c": "US",
+"e": "E",
+"t": "shivering, wild with joy",
+"tx": "AGAIN!"
+},
+{
+"id": "111",
+"sc": "hielo",
+"c": "TV",
+"e": "W",
+"t": "hating to say it",
+"tx": "World... four. USA... zero."
+},
+{
+"id": "112",
+"sc": "hielo",
+"c": "US",
+"e": "W",
+"t": "the joy drains away",
+"tx": "...They're all laughing."
+},
+{
+"id": "113",
+"sc": "museo2",
+"c": "US",
+"e": "W",
+"t": "alone at night, talking to a mug",
+"tx": "Okay, mug. That's it. You're going to a better country."
+},
+{
+"id": "114",
+"sc": "museo2",
+"c": "US",
+"e": "W",
+"t": "voice cracking",
+"tx": "I told everybody I was the best. I said it so loud... I forgot to check."
+},
+{
+"id": "115",
+"sc": "museo2",
+"c": "US",
+"e": "W",
+"t": "tired",
+"tx": "Don't look at me like that. Zero to four. ZERO."
+},
+{
+"id": "116",
+"sc": "museo2",
+"c": "TV",
+"e": "T",
+"t": "shy, careful",
+"tx": "Um... the light was on."
+},
+{
+"id": "117",
+"sc": "museo2",
+"c": "US",
+"e": "N",
+"t": "bitter, turning away",
+"tx": "Go home, little guy. The show is over."
+},
+{
+"id": "118",
+"sc": "museo2",
+"c": "TV",
+"e": "T",
+"t": "gathering courage",
+"tx": "Do you know what I saw today?"
+},
+{
+"id": "119",
+"sc": "museo2",
+"c": "US",
+"e": "M",
+"t": "flat",
+"tx": "A disaster?"
+},
+{
+"id": "120",
+"sc": "museo2",
+"c": "TV",
+"e": "T",
+"t": "sincere, warm",
+"tx": "I saw you fall out of the sky. And you got up. You missed the train. And you got up. You fell through the ICE... and you said, again."
+},
+{
+"id": "121",
+"sc": "museo2",
+"c": "TV",
+"e": "T",
+"t": "soft, simple",
+"tx": "Everybody else counted the points. I counted how many times you got up."
+},
+{
+"id": "122",
+"sc": "museo2",
+"c": "US",
+"e": "A",
+"t": "barely a whisper",
+"tx": "...How many?"
+},
+{
+"id": "123",
+"sc": "museo2",
+"c": "TV",
+"e": "F",
+"t": "smiling",
+"tx": "Four. You're winning."
+},
+{
+"id": "124",
+"sc": "museo2",
+"c": "US",
+"e": "A",
+"t": "remembering, slow",
+"tx": "You know why I bought that mug? When I was new, nobody thought I'd last a week. So every morning I said... get up. One more try."
+},
+{
+"id": "125",
+"sc": "museo2",
+"c": "US",
+"e": "V",
+"t": "ashamed little laugh",
+"tx": "And one day I started saying I'm the best instead. It was shorter."
+},
+{
+"id": "126",
+"sc": "museo2",
+"c": "TV",
+"e": "T",
+"t": "simple",
+"tx": "I like the long one."
+},
+{
+"id": "127",
+"sc": "museo2",
+"c": "US",
+"e": "Q",
+"t": "quiet, to himself",
+"tx": "...Get up."
+},
+{
+"id": "128",
+"sc": "museo2",
+"c": "TV",
+"e": "J",
+"t": "hopeful",
+"tx": "One more try?"
+},
+{
+"id": "129",
+"sc": "museo2",
+"c": "US",
+"e": "Q",
+"t": "the fire coming back, determined",
+"tx": "One. More. TRY!"
+},
+{
+"id": "130",
+"sc": "noche",
+"c": "US",
+"e": "V",
+"t": "humble, brave",
+"tx": "Hey. World. I was loud, and I was a jerk about it. I'm sorry."
+},
+{
+"id": "131",
+"sc": "noche",
+"c": "US",
+"e": "Q",
+"t": "honest",
+"tx": "I want to try again. And I need help."
+},
+{
+"id": "132",
+"sc": "noche",
+"c": "CA",
+"e": "T",
+"t": "warm",
+"tx": "He said sorry. That's MY word!"
+},
+{
+"id": "133",
+"sc": "noche",
+"c": "RU",
+"e": "M",
+"t": "gruff but kind",
+"tx": "Push the rock."
+},
+{
+"id": "134",
+"sc": "noche",
+"c": "US",
+"e": "D",
+"t": "confused",
+"tx": "What rock?"
+},
+{
+"id": "135",
+"sc": "noche",
+"c": "RU",
+"e": "L",
+"t": "deadpan",
+"tx": "Me."
+},
+{
+"id": "136",
+"sc": "noche",
+"c": "US",
+"e": "E",
+"t": "straining, thrilled",
+"tx": "I'm doing it! I'M DOING IT!"
+},
+{
+"id": "137",
+"sc": "noche",
+"c": "RU",
+"e": "L",
+"t": "gently humoring",
+"tx": "Yes. Very strong."
+},
+{
+"id": "138",
+"sc": "noche",
+"c": "CN",
+"e": "P",
+"t": "calm",
+"tx": "Faster."
+},
+{
+"id": "139",
+"sc": "noche",
+"c": "US",
+"e": "E",
+"t": "panting",
+"tx": "I'm going FAST!"
+},
+{
+"id": "140",
+"sc": "noche",
+"c": "CN",
+"e": "P",
+"t": "sincere",
+"tx": "That was not advice. I was just surprised."
+},
+{
+"id": "141",
+"sc": "noche",
+"c": "ES",
+"e": "M",
+"t": "sleepy coach",
+"tx": "Lesson one. Do nothing."
+},
+{
+"id": "142",
+"sc": "noche",
+"c": "US",
+"e": "L",
+"t": "straining hard",
+"tx": "I'm doing nothing as HARD as I can!"
+},
+{
+"id": "143",
+"sc": "noche",
+"c": "ES",
+"e": "D",
+"t": "gently",
+"tx": "Softer."
+},
+{
+"id": "144",
+"sc": "noche",
+"c": "FI",
+"e": "P",
+"t": "flat",
+"tx": "Breathe."
+},
+{
+"id": "145",
+"sc": "noche",
+"c": "JP",
+"e": "F",
+"t": "proud",
+"tx": "NOW he can breathe."
+},
+{
+"id": "146",
+"sc": "noche",
+"c": "US",
+"e": "T",
+"t": "touched",
+"tx": "Why are you helping me? I'm trying to BEAT you!"
+},
+{
+"id": "147",
+"sc": "noche",
+"c": "GB",
+"e": "F",
+"t": "warm, British wit",
+"tx": "Because it is no fun beating you when you are sad."
+},
+{
+"id": "148",
+"sc": "noche",
+"c": "TV",
+"e": "J",
+"t": "ready",
+"tx": "World, four. USA, zero. You need seven."
+},
+{
+"id": "149",
+"sc": "noche",
+"c": "US",
+"e": "Q",
+"t": "steady",
+"tx": "Get up."
+},
+{
+"id": "150",
+"sc": "noche",
+"c": "RU",
+"e": "L",
+"t": "gruff, joining in",
+"tx": "One more try."
+},
+{
+"id": "151",
+"sc": "cumbre",
+"c": "NP",
+"e": "F",
+"t": "serene, warm, Nepali accent",
+"tx": "Welcome to Everest. Tea?"
+},
+{
+"id": "152",
+"sc": "cumbre",
+"c": "US",
+"e": "I",
+"t": "shivering, teeth chattering",
+"tx": "It's... so... COLD. How is your tea hot?"
+},
+{
+"id": "153",
+"sc": "cumbre",
+"c": "NP",
+"e": "L",
+"t": "calm",
+"tx": "Practice."
+},
+{
+"id": "154",
+"sc": "cumbre",
+"c": "NP",
+"e": "P",
+"t": "calm, factual, proud",
+"tx": "Eight thousand, eight hundred and forty-nine meters above the sea. The highest point on Earth."
+},
+{
+"id": "155",
+"sc": "cumbre",
+"c": "US",
+"e": "L",
+"t": "shivering but boasting",
+"tx": "Well, I have Denali! In Alaska! It's ENORMOUS!"
+},
+{
+"id": "156",
+"sc": "cumbre",
+"c": "NP",
+"e": "M",
+"t": "kindly",
+"tx": "Six thousand, one hundred and ninety."
+},
+{
+"id": "157",
+"sc": "cumbre",
+"c": "US",
+"e": "V",
+"t": "muttering",
+"tx": "...Round it up."
+},
+{
+"id": "158",
+"sc": "cumbre",
+"c": "US",
+"e": "F",
+"t": "exhausted, relieved",
+"tx": "At least we made it to the top."
+},
+{
+"id": "159",
+"sc": "cumbre",
+"c": "NP",
+"e": "L",
+"t": "gentle amusement",
+"tx": "My friend. This is the parking lot."
+},
+{
+"id": "160",
+"sc": "cumbre",
+"c": "US",
+"e": "X",
+"t": "shocked",
+"tx": "There's MORE?!"
+},
+{
+"id": "161",
+"sc": "cumbre",
+"c": "US",
+"e": "Q",
+"t": "determined, climbing",
+"tx": "One more try!"
+},
+{
+"id": "162",
+"sc": "cumbre",
+"c": "US",
+"e": "Q",
+"t": "strained, not giving up",
+"tx": "One MORE try!"
+},
+{
+"id": "163",
+"sc": "cumbre",
+"c": "US",
+"e": "X",
+"t": "yelling, falling away",
+"tx": "Tell my mug I LOVE IIIIT!"
+},
+{
+"id": "164",
+"sc": "cumbre",
+"c": "NP",
+"e": "P",
+"t": "peaceful",
+"tx": "You fell three times. Tea?"
+},
+{
+"id": "165",
+"sc": "cumbre",
+"c": "US",
+"e": "Q",
+"t": "out of breath",
+"tx": "Get up. One more."
+},
+{
+"id": "166",
+"sc": "cumbre",
+"c": "TV",
+"e": "D",
+"t": "shy, hesitant",
+"tx": "Um. Excuse me. The question says TALLEST. Not highest. Tallest is... from the bottom to the top."
+},
+{
+"id": "167",
+"sc": "cumbre",
+"c": "US",
+"e": "L",
+"t": "slowly, scheming",
+"tx": "...From the BOTTOM?"
+},
+{
+"id": "168",
+"sc": "mar",
+"c": "US",
+"e": "E",
+"t": "showman, thrilled",
+"tx": "Ladies and gentlemen... Hawaii!"
+},
+{
+"id": "169",
+"sc": "mar",
+"c": "US",
+"e": "L",
+"t": "straining, pulling hard",
+"tx": "One... little... plug..."
+},
+{
+"id": "170",
+"sc": "mar",
+"c": "US",
+"e": "E",
+"t": "triumphant",
+"tx": "MAUNA KEA!"
+},
+{
+"id": "171",
+"sc": "mar",
+"c": "TV",
+"e": "E",
+"t": "excited, reading fast",
+"tx": "It starts at the bottom of the ocean! From base to peak... more than TEN thousand meters! That's over a kilometer taller than Everest!"
+},
+{
+"id": "172",
+"sc": "mar",
+"c": "NP",
+"e": "M",
+"t": "unimpressed",
+"tx": "Most of it is underwater."
+},
+{
+"id": "173",
+"sc": "mar",
+"c": "US",
+"e": "L",
+"t": "smooth",
+"tx": "I like to be mysterious."
+},
+{
+"id": "174",
+"sc": "mar",
+"c": "NP",
+"e": "M",
+"t": "dry",
+"tx": "You did not even know until ten seconds ago."
+},
+{
+"id": "175",
+"sc": "mar",
+"c": "US",
+"e": "F",
+"t": "cheerful",
+"tx": "I like to surprise MYSELF!"
+},
+{
+"id": "176",
+"sc": "mar",
+"c": "NP",
+"e": "F",
+"t": "gracious, laughing softly",
+"tx": "Fair is fair. Your point. More tea?"
+},
+{
+"id": "177",
+"sc": "mar",
+"c": "US",
+"e": "R",
+"t": "freezing, grateful",
+"tx": "Yes please. I can't feel my stripes."
+},
+{
+"id": "178",
+"sc": "mar",
+"c": "TV",
+"e": "E",
+"t": "bursting",
+"tx": "World four, USA... ONE!"
+},
+{
+"id": "179",
+"sc": "mar",
+"c": "US",
+"e": "J",
+"t": "like a kid",
+"tx": "ONE! I have a ONE!"
+},
+{
+"id": "180",
+"sc": "grada",
+"c": "GB",
+"e": "L",
+"t": "unimpressed commentator",
+"tx": "One point. Beginner's luck."
+},
+{
+"id": "181",
+"sc": "grada",
+"c": "RU",
+"e": "D",
+"t": "thinking",
+"tx": "No. He got up differently."
+},
+{
+"id": "182",
+"sc": "llano",
+"c": "US",
+"e": "D",
+"t": "suspicious",
+"tx": "Wait. Is most tornadoes a GOOD thing?"
+},
+{
+"id": "183",
+"sc": "llano",
+"c": "TV",
+"e": "F",
+"t": "innocent",
+"tx": "You said anything."
+},
+{
+"id": "184",
+"sc": "llano",
+"c": "CA",
+"e": "V",
+"t": "apologetic, polite Canadian",
+"tx": "Sorry, I also have some. I'm number two in the world. Sorry."
+},
+{
+"id": "185",
+"sc": "llano",
+"c": "US",
+"e": "D",
+"t": "puzzled, listening",
+"tx": "What's that sound?"
+},
+{
+"id": "186",
+"sc": "llano",
+"c": "US",
+"e": "T",
+"t": "baby talk",
+"tx": "Aww. That's not so bad. Hey, little guy."
+},
+{
+"id": "187",
+"sc": "llano",
+"c": "TV",
+"e": "S",
+"t": "reading, voice trembling",
+"tx": "The United States gets more than a THOUSAND a year! More than anybody!"
+},
+{
+"id": "188",
+"sc": "llano",
+"c": "US",
+"e": "X",
+"t": "yelling over wind",
+"tx": "Can I give some BACK?!"
+},
+{
+"id": "189",
+"sc": "llano",
+"c": "US",
+"e": "N",
+"t": "outraged",
+"tx": "YOU AGAIN?!"
+},
+{
+"id": "190",
+"sc": "llano",
+"c": "CA",
+"e": "E",
+"t": "brave, shouting over wind",
+"tx": "Hold my hand! We can do this TOGETHER!"
+},
+{
+"id": "191",
+"sc": "llano",
+"c": "US",
+"e": "X",
+"t": "screaming",
+"tx": "We don't HAVE hands!"
+},
+{
+"id": "192",
+"sc": "llano",
+"c": "CA",
+"e": "I",
+"t": "screaming politely",
+"tx": "SORRYYYY!"
+},
+{
+"id": "193",
+"sc": "dentro",
+"c": "US",
+"e": "T",
+"t": "calm, surprised",
+"tx": "Huh. It's kind of nice in here."
+},
+{
+"id": "194",
+"sc": "dentro",
+"c": "CA",
+"e": "F",
+"t": "hospitable",
+"tx": "Do you want a pancake?"
+},
+{
+"id": "195",
+"sc": "dentro",
+"c": "US",
+"e": "D",
+"t": "suspicious",
+"tx": "Where did you get a pancake?"
+},
+{
+"id": "196",
+"sc": "dentro",
+"c": "CA",
+"e": "L",
+"t": "casual",
+"tx": "I always have a pancake."
+},
+{
+"id": "197",
+"sc": "dentro",
+"c": "TV",
+"e": "F",
+"t": "proud",
+"tx": "World four, USA two! I held on to my chalk!"
+},
+{
+"id": "198",
+"sc": "dentro",
+"c": "US",
+"e": "L",
+"t": "realizing",
+"tx": "I finally won something... and I want to give it back."
+},
+{
+"id": "199",
+"sc": "dentro",
+"c": "CA",
+"e": "V",
+"t": "calm",
+"tx": "Oh. It stopped. Sorry."
+},
+{
+"id": "200",
+"sc": "dentro",
+"c": "US",
+"e": "X",
+"t": "screaming, falling",
+"tx": "AAAAAAAH!"
+},
+{
+"id": "201",
+"sc": "boveda",
+"c": "US",
+"e": "L",
+"t": "whispering like a secret agent",
+"tx": "The next test is inside this vault. In Switzerland."
+},
+{
+"id": "202",
+"sc": "boveda",
+"c": "TV",
+"e": "I",
+"t": "whispering",
+"tx": "Is there a door?"
+},
+{
+"id": "203",
+"sc": "boveda",
+"c": "US",
+"e": "L",
+"t": "whispering",
+"tx": "Doors are for people with less rope."
+},
+{
+"id": "204",
+"sc": "boveda",
+"c": "US",
+"e": "F",
+"t": "whispering, straining",
+"tx": "Left... down... and... EASY."
+},
+{
+"id": "205",
+"sc": "boveda",
+"c": "CH",
+"e": "M",
+"t": "precise, stern, Swiss French",
+"tx": "Please. Wipe. Your feet."
+},
+{
+"id": "206",
+"sc": "boveda",
+"c": "US",
+"e": "X",
+"t": "panicking",
+"tx": "I can explain!"
+},
+{
+"id": "207",
+"sc": "boveda",
+"c": "CH",
+"e": "P",
+"t": "precise",
+"tx": "There was a door. You are here to count the money. Most of it... appears to be yours."
+},
+{
+"id": "208",
+"sc": "boveda",
+"c": "US",
+"e": "D",
+"t": "stopping",
+"tx": "...Mine?"
+},
+{
+"id": "209",
+"sc": "boveda",
+"c": "CH",
+"e": "P",
+"t": "counting, robotic, speeding up",
+"tx": "Ten trillion. Twenty trillion. I need a second pencil. Thirty trillion."
+},
+{
+"id": "210",
+"sc": "boveda",
+"c": "TV",
+"e": "E",
+"t": "astonished",
+"tx": "More than thirty-two trillion dollars! It's the biggest economy in the WORLD!"
+},
+{
+"id": "211",
+"sc": "boveda",
+"c": "US",
+"e": "E",
+"t": "thrilled",
+"tx": "I'm RICH! I'm going SWIMMING!"
+},
+{
+"id": "212",
+"sc": "boveda",
+"c": "US",
+"e": "R",
+"t": "in pain, squeaky",
+"tx": "...Ow."
+},
+{
+"id": "213",
+"sc": "boveda",
+"c": "CH",
+"e": "M",
+"t": "weary",
+"tx": "Everybody tries that once."
+},
+{
+"id": "214",
+"sc": "boveda",
+"c": "US",
+"e": "D",
+"t": "whispering",
+"tx": "Who's THAT?"
+},
+{
+"id": "215",
+"sc": "boveda",
+"c": "CH",
+"e": "P",
+"t": "whispering",
+"tx": "Luxembourg. Per person, he has much more than you. Do not make eye contact."
+},
+{
+"id": "216",
+"sc": "boveda",
+"c": "US",
+"e": "V",
+"t": "deflated",
+"tx": "But... the question said BIGGEST."
+},
+{
+"id": "217",
+"sc": "boveda",
+"c": "CH",
+"e": "P",
+"t": "fair, stamping",
+"tx": "It did. The point is yours."
+},
+{
+"id": "218",
+"sc": "boveda",
+"c": "US",
+"e": "J",
+"t": "quiet joy",
+"tx": "Three."
+},
+{
+"id": "219",
+"sc": "boveda",
+"c": "TV",
+"e": "E",
+"t": "counting fast",
+"tx": "World four, USA THREE!"
+},
+{
+"id": "220",
+"sc": "gimnasio",
+"c": "US",
+"e": "D",
+"t": "heroic, then confused",
+"tx": "I can't see. Is it dramatic?"
+},
+{
+"id": "221",
+"sc": "gimnasio",
+"c": "TV",
+"e": "E",
+"t": "whispering, thrilled",
+"tx": "VERY!"
+},
+{
+"id": "222",
+"sc": "gimnasio",
+"c": "NO",
+"e": "E",
+"t": "bubbly, Norwegian",
+"tx": "Hei! Where is the snow?"
+},
+{
+"id": "223",
+"sc": "gimnasio",
+"c": "US",
+"e": "D",
+"t": "confused",
+"tx": "There's no snow. It's a GYM."
+},
+{
+"id": "224",
+"sc": "gimnasio",
+"c": "NO",
+"e": "F",
+"t": "happy",
+"tx": "That is okay! I do not need snow. I need only skis."
+},
+{
+"id": "225",
+"sc": "gimnasio",
+"c": "TV",
+"e": "S",
+"t": "reading, worried",
+"tx": "Norway has more WINTER Olympic medals than anybody on Earth! More than four hundred!"
+},
+{
+"id": "226",
+"sc": "gimnasio",
+"c": "US",
+"e": "X",
+"t": "panicked",
+"tx": "More than ME?!"
+},
+{
+"id": "227",
+"sc": "gimnasio",
+"c": "NO",
+"e": "F",
+"t": "proud, simple",
+"tx": "We are born with the skis on. It is difficult for our mothers."
+},
+{
+"id": "228",
+"sc": "gimnasio",
+"c": "US",
+"e": "N",
+"t": "exasperated",
+"tx": "Would you STOP?!"
+},
+{
+"id": "229",
+"sc": "gimnasio",
+"c": "NO",
+"e": "E",
+"t": "gleeful, passing by",
+"tx": "I do not have BRAKES!"
+},
+{
+"id": "230",
+"sc": "gimnasio",
+"c": "TV",
+"e": "E",
+"t": "excited, building",
+"tx": "But the test is ALL medals! Summer AND winter!"
+},
+{
+"id": "231",
+"sc": "gimnasio",
+"c": "TV",
+"e": "E",
+"t": "shouting with joy",
+"tx": "More than THREE THOUSAND! Nobody else is even CLOSE!"
+},
+{
+"id": "232",
+"sc": "gimnasio",
+"c": "US",
+"e": "E",
+"t": "roaring",
+"tx": "THREE THOUSAND! I'm BACK! I'm BAAAACK!"
+},
+{
+"id": "233",
+"sc": "gimnasio",
+"c": "NO",
+"e": "E",
+"t": "delighted",
+"tx": "Now it is a GOOD gym!"
+},
+{
+"id": "234",
+"sc": "gimnasio",
+"c": "RU",
+"e": "M",
+"t": "grudging pride",
+"tx": "I pushed him. A little."
+},
+{
+"id": "235",
+"sc": "gimnasio",
+"c": "CA",
+"e": "T",
+"t": "crying happily",
+"tx": "He's doing AMAZING!"
+},
+{
+"id": "236",
+"sc": "gimnasio",
+"c": "TV",
+"e": "E",
+"t": "voice breaking with joy",
+"tx": "World four, USA FOUR! It's a TIE!"
+},
+{
+"id": "237",
+"sc": "grada",
+"c": "GB",
+"e": "D",
+"t": "suspicious",
+"tx": "Are you... chanting?"
+},
+{
+"id": "238",
+"sc": "grada",
+"c": "RU",
+"e": "M",
+"t": "caught, deadpan",
+"tx": "No."
+},
+{
+"id": "239",
+"sc": "grada",
+"c": "RU",
+"e": "V",
+"t": "very quietly",
+"tx": "...U. S. A."
+},
+{
+"id": "240",
+"sc": "canon",
+"c": "AU",
+"e": "F",
+"t": "cheerful Aussie",
+"tx": "G'day! Easy one, mate! Royal National Park, right next to Sydney! Eighteen seventy-NINE!"
+},
+{
+"id": "241",
+"sc": "canon",
+"c": "US",
+"e": "V",
+"t": "heart sinking",
+"tx": "Eighteen seventy-nine. That's... really old."
+},
+{
+"id": "242",
+"sc": "canon",
+"c": "AU",
+"e": "T",
+"t": "kind",
+"tx": "Aw, you alright, mate?"
+},
+{
+"id": "243",
+"sc": "canon",
+"c": "US",
+"e": "Q",
+"t": "a breath, then a small smile",
+"tx": "Yeah. Get up. One more try."
+},
+{
+"id": "244",
+"sc": "canon",
+"c": "TV",
+"e": "L",
+"t": "gently amused",
+"tx": "You might want to read the sign."
+},
+{
+"id": "245",
+"sc": "canon",
+"c": "US",
+"e": "D",
+"t": "puzzled",
+"tx": "What sign?"
+},
+{
+"id": "246",
+"sc": "canon",
+"c": "TV",
+"e": "F",
+"t": "sweet",
+"tx": "The one you're leaning on."
+},
+{
+"id": "247",
+"sc": "canon",
+"c": "US",
+"e": "S",
+"t": "reading slowly, disbelief",
+"tx": "Yellowstone. Eighteen... seventy... TWO?!"
+},
+{
+"id": "248",
+"sc": "canon",
+"c": "AU",
+"e": "E",
+"t": "laughing",
+"tx": "You beat me by seven years, ya sneaky legend!"
+},
+{
+"id": "249",
+"sc": "canon",
+"c": "TV",
+"e": "E",
+"t": "proud",
+"tx": "It's widely called the first national park in the WORLD!"
+},
+{
+"id": "250",
+"sc": "canon",
+"c": "US",
+"e": "T",
+"t": "moved",
+"tx": "You mean I looked at something beautiful... and decided NOT to put a parking lot on it?"
+},
+{
+"id": "251",
+"sc": "canon",
+"c": "TV",
+"e": "V",
+"t": "honest",
+"tx": "You put the parking lot next to it."
+},
+{
+"id": "252",
+"sc": "canon",
+"c": "US",
+"e": "E",
+"t": "tearing up",
+"tx": "I'm so PROUD of me!"
+},
+{
+"id": "253",
+"sc": "canon",
+"c": "AU",
+"e": "E",
+"t": "whooping",
+"tx": "Best view in the world, MATE!"
+},
+{
+"id": "254",
+"sc": "canon",
+"c": "US",
+"e": "E",
+"t": "laughing",
+"tx": "YOURS is good too!"
+},
+{
+"id": "255",
+"sc": "canon",
+"c": "AU",
+"e": "S",
+"t": "stunned",
+"tx": "...Did he just say something NICE?"
+},
+{
+"id": "256",
+"sc": "canon",
+"c": "US",
+"e": "D",
+"t": "very still, whispering",
+"tx": "What is on my head?"
+},
+{
+"id": "257",
+"sc": "canon",
+"c": "AU",
+"e": "L",
+"t": "whispering seriously",
+"tx": "Don't move. He lives there now."
+},
+{
+"id": "258",
+"sc": "canon",
+"c": "TV",
+"e": "E",
+"t": "breathless",
+"tx": "World four, USA FIVE! You are WINNING!"
+},
+{
+"id": "259",
+"sc": "luna",
+"c": "IN",
+"e": "F",
+"t": "serene, Indian",
+"tx": "Welcome."
+},
+{
+"id": "260",
+"sc": "luna",
+"c": "US",
+"e": "S",
+"t": "amazed, quiet",
+"tx": "India! How long have you been here?"
+},
+{
+"id": "261",
+"sc": "luna",
+"c": "IN",
+"e": "P",
+"t": "calm, dry humor",
+"tx": "Since twenty twenty-three. I landed near the south pole. Nobody had done that before. It is quiet. There is parking."
+},
+{
+"id": "262",
+"sc": "luna",
+"c": "US",
+"e": "T",
+"t": "sincere",
+"tx": "That's... actually amazing."
+},
+{
+"id": "263",
+"sc": "luna",
+"c": "IN",
+"e": "L",
+"t": "modest",
+"tx": "Thank you. It was also a very good price."
+},
+{
+"id": "264",
+"sc": "luna",
+"c": "US",
+"e": "D",
+"t": "careful",
+"tx": "So... is it your point?"
+},
+{
+"id": "265",
+"sc": "luna",
+"c": "IN",
+"e": "P",
+"t": "honest",
+"tx": "My lander touched the Moon. But the question says PEOPLE. People who WALKED here."
+},
+{
+"id": "266",
+"sc": "luna",
+"c": "IN",
+"e": "T",
+"t": "soft, awed",
+"tx": "Twelve human beings, in all of history. How many are yours?"
+},
+{
+"id": "267",
+"sc": "luna",
+"c": "US",
+"e": "T",
+"t": "very quiet",
+"tx": "...All of them."
+},
+{
+"id": "268",
+"sc": "luna",
+"c": "US",
+"e": "T",
+"t": "quiet wonder",
+"tx": "Hey. Which one's me?"
+},
+{
+"id": "269",
+"sc": "luna",
+"c": "IN",
+"e": "L",
+"t": "gentle",
+"tx": "From here? You cannot tell."
+},
+{
+"id": "270",
+"sc": "luna",
+"c": "US",
+"e": "T",
+"t": "softly",
+"tx": "...Huh. It's smaller than I remember."
+},
+{
+"id": "271",
+"sc": "luna",
+"c": "IN",
+"e": "P",
+"t": "dry",
+"tx": "It is the same size. You are farther away."
+},
+{
+"id": "272",
+"sc": "luna",
+"c": "US",
+"e": "D",
+"t": "thinking hard",
+"tx": "Is that wise... or is that math?"
+},
+{
+"id": "273",
+"sc": "luna",
+"c": "IN",
+"e": "L",
+"t": "calm",
+"tx": "In India, it is the same class."
+},
+{
+"id": "274",
+"sc": "luna",
+"c": "US",
+"e": "M",
+"t": "deadpan",
+"tx": "I'm not even going to ask."
+},
+{
+"id": "275",
+"sc": "luna",
+"c": "TV",
+"e": "E",
+"t": "out of breath, thrilled",
+"tx": "World four, USA SIX! One more point... and you WIN!"
+},
+{
+"id": "276",
+"sc": "luna",
+"c": "US",
+"e": "O",
+"t": "growing, too loud",
+"tx": "One more. ONE more... and I'm the BEST! I TOLD you! I told ALL of you!"
+},
+{
+"id": "277",
+"sc": "capsula",
+"c": "US",
+"e": "O",
+"t": "pumped up, full of himself",
+"tx": "ONE more point, Chalk! I'm going to need a BIGGER mug!"
+},
+{
+"id": "278",
+"sc": "capsula",
+"c": "IN",
+"e": "L",
+"t": "calm",
+"tx": "You were wiser on the Moon."
+},
+{
+"id": "279",
+"sc": "capsula",
+"c": "US",
+"e": "L",
+"t": "not listening",
+"tx": "On the Moon I only had FIVE!"
+},
+{
+"id": "280",
+"sc": "capsula",
+"c": "TV",
+"e": "J",
+"t": "excited, at the window",
+"tx": "Look! From up here you can see my home! It's nine little islands. It's called Tuvalu. That's me. I'm Tuvalu."
+},
+{
+"id": "281",
+"sc": "capsula",
+"c": "TV",
+"e": "T",
+"t": "dreamy",
+"tx": "You have to know where to look."
+},
+{
+"id": "282",
+"sc": "capsula",
+"c": "US",
+"e": "L",
+"t": "distracted, not looking",
+"tx": "Uh-huh. Super. Should it say STILL number one? Or number one AGAIN?"
+},
+{
+"id": "283",
+"sc": "capsula",
+"c": "TV",
+"e": "W",
+"t": "small, to himself",
+"tx": "...Nobody ever sees it."
+},
+{
+"id": "284",
+"sc": "capsula",
+"c": "IN",
+"e": "P",
+"t": "gentle, to the USA",
+"tx": "He was talking to you."
+},
+{
+"id": "285",
+"sc": "capsula",
+"c": "US",
+"e": "D",
+"t": "blank",
+"tx": "Who?"
+},
+{
+"id": "286",
+"sc": "capsula",
+"c": "US",
+"e": "E",
+"t": "roaring",
+"tx": "I'm coming, WOOOORLD!"
+},
+{
+"id": "287",
+"sc": "mercado",
+"c": "US",
+"e": "O",
+"t": "cocky, arms wide",
+"tx": "Good afternoon! I'm here to pick up my last point! Do you speak English?"
+},
+{
+"id": "288",
+"sc": "mercado",
+"c": "PG",
+"e": "E",
+"t": "joyful, warm, Papua New Guinean",
+"tx": "I speak English! And Tok Pisin! And Motu! And my mother's language! And my father's language! And..."
+},
+{
+"id": "289",
+"sc": "mercado",
+"c": "US",
+"e": "D",
+"t": "impatient",
+"tx": "How many languages do you HAVE here?"
+},
+{
+"id": "290",
+"sc": "mercado",
+"c": "TV",
+"e": "E",
+"t": "impressed, reading",
+"tx": "About eight hundred and FORTY! More than any other country!"
+},
+{
+"id": "291",
+"sc": "mercado",
+"c": "US",
+"e": "X",
+"t": "stunned",
+"tx": "Eight hundred and FORTY? How do you order LUNCH?"
+},
+{
+"id": "292",
+"sc": "mercado",
+"c": "PG",
+"e": "F",
+"t": "cheerful",
+"tx": "Slowly!"
+},
+{
+"id": "293",
+"sc": "mercado",
+"c": "US",
+"e": "L",
+"t": "cocky",
+"tx": "I have languages too! English! Spanish! LOUD English!"
+},
+{
+"id": "294",
+"sc": "mercado",
+"c": "PG",
+"e": "L",
+"t": "playful",
+"tx": "So! Say hello to everybody!"
+},
+{
+"id": "295",
+"sc": "mercado",
+"c": "US",
+"e": "D",
+"t": "dizzy, answering in every direction",
+"tx": "Hello. Hello. Hi. Hello. Okay, that one's just a bird."
+},
+{
+"id": "296",
+"sc": "mercado",
+"c": "PG",
+"e": "F",
+"t": "laughing",
+"tx": "That one is my cousin!"
+},
+{
+"id": "297",
+"sc": "mercado",
+"c": "US",
+"e": "L",
+"t": "careful, repeating a foreign word badly",
+"tx": "I am the best... lamo lala?"
+},
+{
+"id": "298",
+"sc": "mercado",
+"c": "US",
+"e": "I",
+"t": "worried",
+"tx": "What did I say?"
+},
+{
+"id": "299",
+"sc": "mercado",
+"c": "PG",
+"e": "E",
+"t": "laughing warmly",
+"tx": "You said... my grandmother is a very fast canoe!"
+},
+{
+"id": "300",
+"sc": "mercado",
+"c": "US",
+"e": "D",
+"t": "curious",
+"tx": "...IS she?"
+},
+{
+"id": "301",
+"sc": "mercado",
+"c": "PG",
+"e": "F",
+"t": "proud",
+"tx": "The FASTEST!"
+},
+{
+"id": "302",
+"sc": "mercado",
+"c": "PG",
+"e": "F",
+"t": "warm",
+"tx": "No point today, my friend. But today, a banana!"
+},
+{
+"id": "303",
+"sc": "mercado",
+"c": "US",
+"e": "R",
+"t": "muffled under bananas",
+"tx": "Thank you."
+},
+{
+"id": "304",
+"sc": "mercado",
+"c": "TV",
+"e": "V",
+"t": "worried",
+"tx": "World FIVE, USA six."
+},
+{
+"id": "305",
+"sc": "mercado",
+"c": "US",
+"e": "I",
+"t": "too fast, too cheerful",
+"tx": "It's fine! It's FINE! I only need ONE!"
+},
+{
+"id": "306",
+"sc": "jardin",
+"c": "JP",
+"e": "F",
+"t": "calm, gentle, Japanese",
+"tx": "Good morning. We begin with breathing."
+},
+{
+"id": "307",
+"sc": "jardin",
+"c": "US",
+"e": "M",
+"t": "tired",
+"tx": "I already know how to breathe."
+},
+{
+"id": "308",
+"sc": "jardin",
+"c": "JP",
+"e": "L",
+"t": "softly",
+"tx": "No."
+},
+{
+"id": "309",
+"sc": "jardin",
+"c": "TV",
+"e": "V",
+"t": "reading",
+"tx": "In Japan, people live about eighty-four years. In the United States... seventy-nine."
+},
+{
+"id": "310",
+"sc": "jardin",
+"c": "US",
+"e": "V",
+"t": "stunned",
+"tx": "Five years. I lost by five BIRTHDAYS."
+},
+{
+"id": "311",
+"sc": "jardin",
+"c": "JP",
+"e": "P",
+"t": "gentle teaching",
+"tx": "We say, stop eating when you are eighty percent full."
+},
+{
+"id": "312",
+"sc": "jardin",
+"c": "US",
+"e": "D",
+"t": "genuinely curious",
+"tx": "How do you know when you're eighty percent full?"
+},
+{
+"id": "313",
+"sc": "jardin",
+"c": "JP",
+"e": "D",
+"t": "puzzled",
+"tx": "How do YOU know?"
+},
+{
+"id": "314",
+"sc": "jardin",
+"c": "US",
+"e": "P",
+"t": "honest",
+"tx": "I wake up in a different room."
+},
+{
+"id": "315",
+"sc": "jardin",
+"c": "JP",
+"e": "F",
+"t": "polite",
+"tx": "This is my grandfather. He wishes to race you."
+},
+{
+"id": "316",
+"sc": "jardin",
+"c": "US",
+"e": "L",
+"t": "trying to be cocky",
+"tx": "Aww. I'll go easy on him."
+},
+{
+"id": "317",
+"sc": "jardin",
+"c": "US",
+"e": "R",
+"t": "gasping on the floor",
+"tx": "How... OLD... is he?"
+},
+{
+"id": "318",
+"sc": "jardin",
+"c": "JP",
+"e": "P",
+"t": "polite",
+"tx": "That is his YOUNGER brother."
+},
+{
+"id": "319",
+"sc": "jardin",
+"c": "US",
+"e": "N",
+"t": "breathless",
+"tx": "The COW too?!"
+},
+{
+"id": "320",
+"sc": "jardin",
+"c": "TV",
+"e": "W",
+"t": "small, sad voice",
+"tx": "World... six. USA... six."
+},
+{
+"id": "321",
+"sc": "jardin",
+"c": "US",
+"e": "W",
+"t": "quiet, honest",
+"tx": "I was ahead. And I stopped trying... and started celebrating."
+},
+{
+"id": "322",
+"sc": "jardin",
+"c": "JP",
+"e": "T",
+"t": "kind, soft",
+"tx": "Here."
+},
+{
+"id": "323",
+"sc": "jardin",
+"c": "US",
+"e": "T",
+"t": "softly",
+"tx": "...Is this eighty percent?"
+},
+{
+"id": "324",
+"sc": "jardin",
+"c": "JP",
+"e": "L",
+"t": "tender",
+"tx": "It is one hundred percent soup."
+},
+{
+"id": "325",
+"sc": "jardin",
+"c": "US",
+"e": "T",
+"t": "moved, quiet",
+"tx": "It's really good soup."
+},
+{
+"id": "326",
+"sc": "jardin",
+"c": "US",
+"e": "I",
+"t": "small voice",
+"tx": "What if I lose?"
+},
+{
+"id": "327",
+"sc": "jardin",
+"c": "JP",
+"e": "T",
+"t": "wise, gentle",
+"tx": "Then you will have lost. And tomorrow, there will be soup."
+},
+{
+"id": "328",
+"sc": "jardin",
+"c": "US",
+"e": "Q",
+"t": "barely audible, steady",
+"tx": "...Get up."
+},
+{
+"id": "329",
+"sc": "jardin",
+"c": "TV",
+"e": "T",
+"t": "answering him",
+"tx": "One more try."
+},
+{
+"id": "330",
+"sc": "zonas",
+"c": "GB",
+"e": "P",
+"t": "host voice, grave, low",
+"tx": "Six to six. One test left. Whoever has the most time zones on Earth... takes everything."
+},
+{
+"id": "331",
+"sc": "zonas",
+"c": "GB",
+"e": "P",
+"t": "low, building tension",
+"tx": "Every light is one hour. And every island counts, no matter how far from home."
+},
+{
+"id": "332",
+"sc": "zonas",
+"c": "RU",
+"e": "O",
+"t": "deep, certain",
+"tx": "I am very wide."
+},
+{
+"id": "333",
+"sc": "zonas",
+"c": "RU",
+"e": "O",
+"t": "proud",
+"tx": "Eleven."
+},
+{
+"id": "334",
+"sc": "zonas",
+"c": "US",
+"e": "I",
+"t": "whispering",
+"tx": "Eleven?!"
+},
+{
+"id": "335",
+"sc": "zonas",
+"c": "TV",
+"e": "Q",
+"t": "calling out",
+"tx": "USA! Go!"
+},
+{
+"id": "336",
+"sc": "zonas",
+"c": "US",
+"e": "Q",
+"t": "counting, tense",
+"tx": "New York! Chicago! Denver! Los Angeles!"
+},
+{
+"id": "337",
+"sc": "zonas",
+"c": "US",
+"e": "Q",
+"t": "faster",
+"tx": "Alaska! Hawaii!"
+},
+{
+"id": "338",
+"sc": "zonas",
+"c": "US",
+"e": "I",
+"t": "running out",
+"tx": "Come on. Come on... I have little islands! Everywhere!"
+},
+{
+"id": "339",
+"sc": "zonas",
+"c": "TV",
+"e": "E",
+"t": "counting with him",
+"tx": "Seven! Eight! Nine!"
+},
+{
+"id": "340",
+"sc": "zonas",
+"c": "TV",
+"e": "E",
+"t": "louder",
+"tx": "TEN!"
+},
+{
+"id": "341",
+"sc": "zonas",
+"c": "US",
+"e": "Q",
+"t": "eyes shut, straining",
+"tx": "One. More. TRY!"
+},
+{
+"id": "342",
+"sc": "zonas",
+"c": "TV",
+"e": "E",
+"t": "screaming with joy",
+"tx": "ELEVEN! Wake Island! ELEVEN!"
+},
+{
+"id": "343",
+"sc": "zonas",
+"c": "GB",
+"e": "S",
+"t": "breathless",
+"tx": "A tie with Russia! If nobody has more than eleven... the USA wins the point!"
+},
+{
+"id": "344",
+"sc": "zonas",
+"c": "US",
+"e": "J",
+"t": "looking at everybody, not breathing",
+"tx": "Anybody? ...Anybody?"
+},
+{
+"id": "345",
+"sc": "zonas",
+"c": "FR",
+"e": "M",
+"t": "apologetic, French",
+"tx": "Pardon. May I?"
+},
+{
+"id": "346",
+"sc": "zonas",
+"c": "US",
+"e": "L",
+"t": "nervous laugh",
+"tx": "You? You're ONE hour! You're TINY!"
+},
+{
+"id": "347",
+"sc": "zonas",
+"c": "FR",
+"e": "P",
+"t": "thoughtful",
+"tx": "Paris is one. But I left some islands... around."
+},
+{
+"id": "348",
+"sc": "zonas",
+"c": "TV",
+"e": "S",
+"t": "counting, slower and slower",
+"tx": "Two. Three. Four. Five. Six."
+},
+{
+"id": "349",
+"sc": "zonas",
+"c": "FR",
+"e": "P",
+"t": "casual",
+"tx": "Tahiti. Reunion. Guadeloupe..."
+},
+{
+"id": "350",
+"sc": "zonas",
+"c": "TV",
+"e": "I",
+"t": "scared",
+"tx": "Seven. Eight. Nine."
+},
+{
+"id": "351",
+"sc": "zonas",
+"c": "TV",
+"e": "W",
+"t": "whisper",
+"tx": "Ten."
+},
+{
+"id": "352",
+"sc": "zonas",
+"c": "TV",
+"e": "W",
+"t": "whisper",
+"tx": "...Eleven."
+},
+{
+"id": "353",
+"sc": "zonas",
+"c": "FR",
+"e": "D",
+"t": "checking pockets",
+"tx": "And... no. I think that is all. Eleven."
+},
+{
+"id": "354",
+"sc": "zonas",
+"c": "GB",
+"e": "S",
+"t": "voice rising",
+"tx": "Eleven! Nobody has beaten eleven! Then the winner of the mug is..."
+},
+{
+"id": "355",
+"sc": "zonas",
+"c": "US",
+"e": "D",
+"t": "smile fading",
+"tx": "...What is it? What did you see?"
+},
+{
+"id": "356",
+"sc": "zonas",
+"c": "TV",
+"e": "W",
+"t": "whispering, trembling",
+"tx": "There is one more. It's very small. It's next to my home."
+},
+{
+"id": "357",
+"sc": "zonas",
+"c": "TV",
+"e": "W",
+"t": "whispering, heartbroken",
+"tx": "If I don't say anything... you win."
+},
+{
+"id": "358",
+"sc": "zonas",
+"c": "US",
+"e": "A",
+"t": "soft, slow, looking up",
+"tx": "...Nine little islands. You have to know where to look."
+},
+{
+"id": "359",
+"sc": "zonas",
+"c": "TV",
+"e": "S",
+"t": "stunned",
+"tx": "...You were listening?"
+},
+{
+"id": "360",
+"sc": "zonas",
+"c": "US",
+"e": "A",
+"t": "sad smile",
+"tx": "Not enough. I'm sorry."
+},
+{
+"id": "361",
+"sc": "zonas",
+"c": "US",
+"e": "A",
+"t": "whispering, trembling, at the end of his strength",
+"tx": "...Count it."
+},
+{
+"id": "362",
+"sc": "zonas",
+"c": "TV",
+"e": "W",
+"t": "crying",
+"tx": "You'll lose."
+},
+{
+"id": "363",
+"sc": "zonas",
+"c": "US",
+"e": "A",
+"t": "tender, certain",
+"tx": "Count it... Tuvalu."
+},
+{
+"id": "364",
+"sc": "zonas",
+"c": "TV",
+"e": "Q",
+"t": "deep breath, loud, voice breaking",
+"tx": "Wallis and Futuna! TWELVE!"
+},
+{
+"id": "365",
+"sc": "zonas",
+"c": "GB",
+"e": "W",
+"t": "quiet, shaken",
+"tx": "Twelve... to eleven. World, seven. USA... six."
+},
+{
+"id": "366",
+"sc": "zonas",
+"c": "FR",
+"e": "V",
+"t": "mortified, tiny",
+"tx": "I forgot I had that one."
+},
+{
+"id": "367",
+"sc": "final",
+"c": "US",
+"e": "W",
+"t": "broken, tiny laugh",
+"tx": "By one. I lost... by ONE."
+},
+{
+"id": "368",
+"sc": "final",
+"c": "RU",
+"e": "T",
+"t": "gruff, gentle",
+"tx": "By one very small island. With one very small tree."
+},
+{
+"id": "369",
+"sc": "final",
+"c": "US",
+"e": "A",
+"t": "laughing through a tear",
+"tx": "It's a nice tree."
+},
+{
+"id": "370",
+"sc": "final",
+"c": "TV",
+"e": "T",
+"t": "soft",
+"tx": "You fell."
+},
+{
+"id": "371",
+"sc": "final",
+"c": "US",
+"e": "A",
+"t": "slow smile, eyes wet",
+"tx": "...I'm up."
+},
+{
+"id": "372",
+"sc": "final",
+"c": "US",
+"e": "D",
+"t": "overwhelmed",
+"tx": "Why are you clapping? I lost!"
+},
+{
+"id": "373",
+"sc": "final",
+"c": "CN",
+"e": "F",
+"t": "sincere",
+"tx": "You ran the whole way."
+},
+{
+"id": "374",
+"sc": "final",
+"c": "FI",
+"e": "P",
+"t": "flat, meaning it",
+"tx": "I am very happy. This is my face."
+},
+{
+"id": "375",
+"sc": "final",
+"c": "US",
+"e": "T",
+"t": "looking around, discovering it",
+"tx": "This morning I had a mug, and zero points. Now I have six points. And dumplings. And soup. And... all of you."
+},
+{
+"id": "376",
+"sc": "final",
+"c": "GB",
+"e": "F",
+"t": "gentle",
+"tx": "I am afraid the mug belongs to the world now."
+},
+{
+"id": "377",
+"sc": "final",
+"c": "US",
+"e": "T",
+"t": "at peace",
+"tx": "Then I know who should carry it."
+},
+{
+"id": "378",
+"sc": "final",
+"c": "TV",
+"e": "S",
+"t": "breathless",
+"tx": "Me? But... it has a hole."
+},
+{
+"id": "379",
+"sc": "final",
+"c": "US",
+"e": "V",
+"t": "honest, soft",
+"tx": "I know. That's why I never let anybody close."
+},
+{
+"id": "380",
+"sc": "final",
+"c": "TV",
+"e": "T",
+"t": "simple",
+"tx": "I can fix that. I have chalk."
+},
+{
+"id": "381",
+"sc": "final",
+"c": "US",
+"e": "T",
+"t": "whisper",
+"tx": "It holds."
+},
+{
+"id": "382",
+"sc": "final",
+"c": "TV",
+"e": "F",
+"t": "proud, shy",
+"tx": "I fixed the words, too."
+},
+{
+"id": "383",
+"sc": "final",
+"c": "US",
+"e": "A",
+"t": "voice breaking, reading",
+"tx": "Number one... friend."
+},
+{
+"id": "384",
+"sc": "final",
+"c": "RU",
+"e": "L",
+"t": "teasing, warm",
+"tx": "So. Say it. What you said this morning."
+},
+{
+"id": "385",
+"sc": "final",
+"c": "US",
+"e": "A",
+"t": "calm, clear, moved",
+"tx": "I am... a country."
+},
+{
+"id": "386",
+"sc": "final",
+"c": "US",
+"e": "J",
+"t": "bright, sure, tears in his voice",
+"tx": "In the BEST WORLD there is!"
+},
+{
+"id": "387",
+"sc": "isla",
+"c": "US",
+"e": "T",
+"t": "relaxed, amazed",
+"tx": "So this is Tuvalu."
+},
+{
+"id": "388",
+"sc": "isla",
+"c": "TV",
+"e": "F",
+"t": "proud",
+"tx": "This is the big one."
+},
+{
+"id": "389",
+"sc": "isla",
+"c": "US",
+"e": "T",
+"t": "warm, looking around",
+"tx": "It's very, very flat."
+},
+{
+"id": "390",
+"sc": "isla",
+"c": "US",
+"e": "T",
+"t": "peaceful",
+"tx": "...Oh. THAT'S the view."
+},
+{
+"id": "391",
+"sc": "isla",
+"c": "US",
+"e": "L",
+"t": "casual",
+"tx": "Same time tomorrow?"
+},
+{
+"id": "392",
+"sc": "isla",
+"c": "TV",
+"e": "D",
+"t": "curious",
+"tx": "What for?"
+},
+{
+"id": "393",
+"sc": "isla",
+"c": "US",
+"e": "Q",
+"t": "smiling",
+"tx": "One more try."
+},
+{
+"id": "394",
+"sc": "isla",
+"c": "US",
+"e": "F",
+"t": "cheerful, to the viewer",
+"tx": "So... what is YOUR country number one at?"
+}
+]
