@@ -1,0 +1,3 @@
+# fotos.sh W H SP modo n:v n:v ...
+W=$1; H=$2; P=$3; M=$4; shift 4
+for a in "$@"; do $PY esc.py ${a%%:*} ${a##*:} $M $W $H $P 2>&1 | grep -E "CUADRO|rror|line" ; done; bash cifra.sh fr
