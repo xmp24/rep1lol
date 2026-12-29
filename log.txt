@@ -1,0 +1,66 @@
+19852 446 ms
+19972 120 ms
+20092 104 ms
+20212 97 ms
+node:fs:625
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open '/home/runner/work/rep1lol/rep1lol/v3d.json'
+    at Object.openSync (node:fs:625:18)
+    at Object.readFileSync (node:fs:491:35)
+    at Module.J (file:///home/runner/work/rep1lol/rep1lol/eng.mjs:8:33)
+    at lee3d (file:///home/runner/work/rep1lol/rep1lol/play.mjs:198:45)
+    at prep3d (file:///home/runner/work/rep1lol/rep1lol/play.mjs:200:283)
+    at file:///home/runner/work/rep1lol/rep1lol/play.mjs:210:50 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/runner/work/rep1lol/rep1lol/v3d.json'
+}
+
+Node.js v24.24.0
+19852 445 ms
+19972 116 ms
+20092 102 ms
+20212 95 ms
+node:fs:625
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open '/home/runner/work/rep1lol/rep1lol/v3d.json'
+    at Object.openSync (node:fs:625:18)
+    at Object.readFileSync (node:fs:491:35)
+    at Module.J (file:///home/runner/work/rep1lol/rep1lol/eng.mjs:8:33)
+    at lee3d (file:///home/runner/work/rep1lol/rep1lol/play.mjs:198:45)
+    at prep3d (file:///home/runner/work/rep1lol/rep1lol/play.mjs:200:283)
+    at file:///home/runner/work/rep1lol/rep1lol/play.mjs:210:50 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/runner/work/rep1lol/rep1lol/v3d.json'
+}
+
+Node.js v24.24.0
+19852 459 ms
+19972 111 ms
+20092 99 ms
+20212 94 ms
+node:fs:625
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open '/home/runner/work/rep1lol/rep1lol/v3d.json'
+    at Object.openSync (node:fs:625:18)
+    at Object.readFileSync (node:fs:491:35)
+    at Module.J (file:///home/runner/work/rep1lol/rep1lol/eng.mjs:8:33)
+    at lee3d (file:///home/runner/work/rep1lol/rep1lol/play.mjs:198:45)
+    at prep3d (file:///home/runner/work/rep1lol/rep1lol/play.mjs:200:283)
+    at file:///home/runner/work/rep1lol/rep1lol/play.mjs:210:50 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/runner/work/rep1lol/rep1lol/v3d.json'
+}
+
+Node.js v24.24.0
