@@ -1,0 +1,1 @@
+[{"x": ". ./pb.sh; cd b3; $PY placa.py 1504x846x48 ../s stadium 2>&1 | grep -vE 'Fra:|Saved:|^Time'", "o": "o3di-t0"}, {"x": ". ./pb.sh; cd b3; $PY vuelo.py 1280x720x16 ../s hampi 40 46 78 2>&1 | grep -vE 'Fra:|Saved:|^Time'", "o": "o3di-t1"}, {"x": ". ./pb.sh; cd b3; NN=300 $PY anima.py 1280x720x16 ../s moon aluniza 120 126 2>&1 | grep -vE 'Fra:|Saved:|^Time'", "o": "o3di-t2"}]
