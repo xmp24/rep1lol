@@ -1,0 +1,2 @@
+# baja.sh PREFIJO n : baja, descifra y comprueba cada trozo en tz/
+mkdir -p tz; for i in ${3:-$(seq 0 $(($2-1)))}; do [ -s tz/$i.mp4 ] && continue; T=$(mktemp -d); ( cd $T; git init -q; git fetch -q --depth 1 https://github.com/jordi-videos-org/render refs/heads/$1$i 2>/dev/null && git archive FETCH_HEAD | tar x && openssl pkeyutl -decrypt -inkey ~/.atlas/render_priv.pem -in k.enc -out k && cat v.bin.* | openssl enc -d -aes-256-cbc -pbkdf2 -pass file:k -out s.mp4 && cp s.mp4 /home/claude/rec/sh_estado/tz/$i.mp4 ); rm -rf $T; done; ls tz | wc -l
