@@ -1,0 +1,1 @@
+[{"x": "export RES=720 SS=1 DB=-DBORR NP=4 OMP=1; . ./prep_r.sh; bash trozo.sh buy3.py 13016 13582", "o": "glob-b3w0104-23"}]
