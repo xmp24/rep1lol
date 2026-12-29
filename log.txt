@@ -1,0 +1,96 @@
+00:02.606  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:19.406  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 857.26 16.8
+GL 71 vivos 76 de 76 fijos
+CUADRO 857.26 28.97
+00:47.975  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 860.33 16.3
+CUADRO 860.33 17.26
+01:05.295  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 861.73 16.4
+CUADRO 861.73 17.42
+01:23.002  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 863.81 16.7
+CUADRO 863.81 17.61
+01:39.790  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 865.76 15.9
+CUADRO 865.76 16.67
+01:56.846  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 867.85 16.2
+CUADRO 867.85 17.22
+02:14.108  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 870.24 16.3
+CUADRO 870.24 17.4
+02:31.131  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 872.42 15.9
+CUADRO 872.42 17.63
+02:48.787  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 876.17 15.9
+CUADRO 876.17 18.22
+03:07.119  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 879.73 16.1
+CUADRO 879.73 17.18
+03:24.333  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 882.25 16.1
+CUADRO 882.25 17.09
+03:41.438  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 885.23 16.1
+CUADRO 885.23 16.92
+03:58.862  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 887.83 16.6
+CUADRO 887.83 17.42
+04:16.299  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 891.13 16.6
+CUADRO 891.13 18.78
+/home/runner/work/rep1lol/rep1lol/e_int2.py:188: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  MP=vac(5.0,2.6,0); caja(0,0,2.3,3.8,.12,2.5,mat('#12183a',.4),MP,.08); o=D.materials.new('mp'); o.use_nodes=True; n=o.node_tree; b=next(q for q in n.nodes if q.type=='BSDF_PRINCIPLED'); im=n.nodes.new('ShaderNodeTexImage'); im.image=D.images.load(os.path.abspath('fl/_gb.png')); n.links.new(im.outputs[0],b.inputs['Base Color']); n.links.new(im.outputs[0],b.inputs['Emission Color']); b.inputs['Emission Strength'].default_value=.55; me=D.meshes.new('m'); me.from_pydata([(-1.8,-.07,1.4),(1.8,-.07,1.4),(1.8,-.07,3.2),(-1.8,-.07,3.2)],[],[(0,1,2,3)]); u=me.uv_layers.new(); [setattr(u.data[i],'uv',c) for i,c in enumerate(((0,.08),(1,.08),(1,.95),(0,.95)))]; me.materials.append(o); link(D.objects.new('m',me),MP)
+00:02.064  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:15.077  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 798.78 13.0
+GL 142 vivos 132 de 132 fijos
+CUADRO 798.78 20.66
+00:37.255  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 803.83 14.5
+CUADRO 803.83 15.52
+00:51.887  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 809.06 13.6
+CUADRO 809.06 14.88
+01:06.563  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 812.25 13.4
+CUADRO 812.25 14.32
+01:21.820  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 815.47 14.3
+CUADRO 815.47 15.28
+01:37.218  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 818.84 14.4
+CUADRO 818.84 15.17
+01:52.390  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 823.89 14.4
+CUADRO 823.89 15.53
+02:08.558  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 827.58 15.1
+CUADRO 827.58 16.32
+02:25.026  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 829.19 15.2
+CUADRO 829.19 16.81
+02:41.791  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 830.7 15.2
+CUADRO 830.7 16.6
+02:57.667  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 833.71 14.5
+CUADRO 833.71 15.65
+03:12.856  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 839.54 14.0
+CUADRO 839.54 14.93
+03:28.041  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 843.32 14.3
+CUADRO 843.32 14.96
+03:43.690  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 844.48 15.0
+CUADRO 844.48 15.79
+03:58.225  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 847.6 13.7
+CUADRO 847.6 15.16
+04:14.091  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 852.81 14.4
+CUADRO 852.81 15.86
