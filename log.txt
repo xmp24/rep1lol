@@ -1,0 +1,74 @@
+00:02.668  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:10.120  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 325.3 7.4
+GL 247 vivos 76 de 76 fijos
+CUADRO 325.3 20.98
+00:30.682  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 328.46 7.0
+CUADRO 328.46 9.39
+00:40.540  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 331.6 7.5
+CUADRO 331.6 8.41
+00:48.774  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 335.29 7.3
+CUADRO 335.29 8.59
+00:57.160  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 338.94 7.1
+CUADRO 338.94 8.69
+01:05.785  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 342.82 7.0
+CUADRO 342.82 8.65
+01:14.371  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 346.62 7.0
+CUADRO 346.62 8.72
+01:23.184  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 350.63 7.1
+CUADRO 350.63 8.32
+01:31.502  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 352.77 7.1
+CUADRO 352.77 8.2
+01:39.814  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 353.64 7.2
+CUADRO 353.64 8.33
+01:48.469  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 354.73 7.5
+CUADRO 354.73 8.39
+01:57.099  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 356.01 7.7
+CUADRO 356.01 8.35
+02:04.698  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 357.67 7.0
+CUADRO 357.67 8.16
+02:13.124  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 360.62 7.3
+CUADRO 360.62 9.09
+02:22.044  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 364.34 7.1
+CUADRO 364.34 8.07
+02:30.271  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 369.44 7.2
+CUADRO 369.44 10.21
+02:40.023  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 373.47 6.8
+CUADRO 373.47 7.76
+02:47.677  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 375.73 6.7
+CUADRO 375.73 7.73
+02:55.483  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 377.61 6.8
+CUADRO 377.61 7.73
+03:03.774  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 381.4 7.3
+CUADRO 381.4 10.16
+03:13.336  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 383.6 6.7
+CUADRO 383.6 7.8
+03:21.496  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 384.16 7.1
+CUADRO 384.16 7.9
+03:29.571  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 385.21 7.2
+CUADRO 385.21 8.57
+03:38.221  render           | Saved: '/home/runner/work/rep1lol/rep1lol/_b.png'
+FONDO 389.12 7.3
+CUADRO 389.12 10.17
