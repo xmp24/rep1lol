@@ -1,0 +1,14 @@
+00:01.163  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO rick 0 11.1
+CUADRO rick 1 11.0
+CUADRO rick 2 11.0
+00:00.281  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO sauce2 0 3.3
+00:00.279  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO chai 0 2.0
+00:00.279  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO phone 0 2.2
+CUADRO phone 1 2.3
+00:00.273  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO hielo 0 11.6
+CUADRO hielo 1 9.5
