@@ -1,0 +1,17 @@
+00:00.885  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO komodo_ 0 7.7
+CUADRO komodo_ 1 8.2
+CUADRO komodo_ 2 8.1
+CUADRO komodo_ 3 8.1
+CUADRO komodo_ 4 7.8
+CUADRO komodo_ 5 7.8
+CUADRO komodo_ 6 7.9
+CUADRO komodo_ 7 8.0
+00:00.242  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO cake 0 3.5
+00:00.229  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO mate_ 0 1.5
+00:00.239  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO cheese 0 2.9
+00:00.233  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO splat 0 3.9
