@@ -1,0 +1,3 @@
+#!/bin/bash
+# hoja.sh salida cols fotogramas...
+o=$1; c=$2; shift 2; rm -rf /dev/shm/st; mkdir -p /dev/shm/st; cd /home/claude/sol_render; node arte/stills.mjs /dev/shm/st "$@" 2>&1 | grep -vE "memory|Memory|docker" ; n=$(ls /dev/shm/st/*.jpg | wc -l); ffmpeg -v error -y -pattern_type glob -i '/dev/shm/st/*.jpg' -vf "scale=800:-1,tile=${c}x$(( (n+c-1)/c )):padding=6" -frames:v 1 -q:v 3 $o

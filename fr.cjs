@@ -1,0 +1,1 @@
+const L=JSON.parse(require('fs').readFileSync(__dirname+'/src/SolTL.json')).LN;console.log(process.argv.slice(2).map(a=>{const[t,k]=a.split('@');const l=L.find(l=>l.t.startsWith(t));if(!l){console.error('no',t);return''}return Math.floor(l.a+(l.b-l.a)*(k||.8))}).join(' '))
