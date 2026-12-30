@@ -1,0 +1,30 @@
+[31mError: ENOENT: no such file or directory, open '/home/runner/work/rep1lol/rep1lol/bag/bundle.js.map'[39m
+[31m    at readFileSync (node:fs:487:20)[39m
+[31m    at getSourceMap (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/renderer/dist/symbolicate-stacktrace.js:58:89)[39m
+[31m    at getSourceMapFromLocalFile (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/renderer/dist/symbolicate-stacktrace.js:153:12)[39m
+[31m    at Object.prepareServer (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/renderer/dist/prepare-server.js:64:60)[39m
+[31m    at renderVideoFlow (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/cli/dist/render-flows/render.js:223:53)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[31m    at async render (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/cli/dist/render.js:168:5)[39m
+[31m    at async cli (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/cli/dist/index.js:121:13)[39m
+[31mError: ENOENT: no such file or directory, open '/home/runner/work/rep1lol/rep1lol/bag/bundle.js.map'[39m
+[31m    at readFileSync (node:fs:487:20)[39m
+[31m    at getSourceMap (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/renderer/dist/symbolicate-stacktrace.js:58:89)[39m
+[31m    at getSourceMapFromLocalFile (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/renderer/dist/symbolicate-stacktrace.js:153:12)[39m
+[31m    at Object.prepareServer (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/renderer/dist/prepare-server.js:64:60)[39m
+[31m    at renderVideoFlow (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/cli/dist/render-flows/render.js:223:53)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[31m    at async render (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/cli/dist/render.js:168:5)[39m
+[31m    at async cli (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/cli/dist/index.js:121:13)[39m
+[31mError: ENOENT: no such file or directory, open '/home/runner/work/rep1lol/rep1lol/bag/bundle.js.map'[39m
+[31m    at readFileSync (node:fs:487:20)[39m
+[31m    at getSourceMap (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/renderer/dist/symbolicate-stacktrace.js:58:89)[39m
+[31m    at getSourceMapFromLocalFile (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/renderer/dist/symbolicate-stacktrace.js:153:12)[39m
+[31m    at Object.prepareServer (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/renderer/dist/prepare-server.js:64:60)[39m
+[31m    at renderVideoFlow (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/cli/dist/render-flows/render.js:223:53)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+[31m    at async render (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/cli/dist/render.js:168:5)[39m
+[31m    at async cli (/home/runner/work/rep1lol/rep1lol/node_modules/@remotion/cli/dist/index.js:121:13)[39m
+Can't open "s.mp4" for reading, No such file or directory
+40B75F53F67F0000:error:80000002:system library:BIO_new_file:No such file or directory:../crypto/bio/bss_file.c:67:calling fopen(s.mp4, rb)
+40B75F53F67F0000:error:10000080:BIO routines:BIO_new_file:no such file:../crypto/bio/bss_file.c:75:
