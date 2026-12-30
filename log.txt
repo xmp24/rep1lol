@@ -1,0 +1,6 @@
+/usr/bin/ffmpeg
+00:09.031  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO 512 8.53 74.3
+CUADRO 513 8.55 73.0
+CUADRO 514 8.57 72.6
+CUADRO 515 8.58 73.4
