@@ -1,0 +1,23 @@
+00:02.001  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_globo_022.jpg 15.4
+CUADRO fr/c_globo_023.jpg 15.4
+CUADRO fr/c_globo_024.jpg 15.4
+CUADRO fr/c_globo_025.jpg 15.5
+CUADRO fr/c_globo_026.jpg 15.4
+CUADRO fr/c_globo_027.jpg 15.5
+CUADRO fr/c_globo_028.jpg 15.5
+CUADRO fr/c_globo_029.jpg 15.6
+CUADRO fr/c_globo_030.jpg 15.6
+CUADRO fr/c_globo_031.jpg 15.6
+CUADRO fr/c_globo_032.jpg 15.7
+CUADRO fr/c_globo_033.jpg 15.8
+CUADRO fr/c_globo_034.jpg 15.9
+CUADRO fr/c_globo_035.jpg 16.0
+CUADRO fr/c_globo_036.jpg 15.9
+CUADRO fr/c_globo_037.jpg 15.9
+CUADRO fr/c_globo_038.jpg 16.0
+CUADRO fr/c_globo_039.jpg 16.0
+CUADRO fr/c_globo_040.jpg 16.1
+CUADRO fr/c_globo_041.jpg 16.0
+CUADRO fr/c_globo_042.jpg 16.1
+CUADRO fr/c_globo_043.jpg 16.2
