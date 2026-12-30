@@ -28,4 +28,6 @@ def hace(x0,x1,y0,y1,k,lw,n):
     for i in range(0,len(borde),400): cv2.polylines(L_,borde[i:i+400],True,255,lw,cv2.LINE_AA,4)
     a=(L_/255.).astype(np.float32)[...,None]; B[...,:3]=(B[...,:3]*(1-a)+np.array([52,24,18],np.float32)*a).astype(np.uint8); sol=cv2.erode((ot>127).astype(np.uint8),np.ones((2*lw+3,2*lw+3),np.uint8)); A_=np.maximum(ot,L_); A_=np.where((L_>60)&(sol==0),np.minimum(A_,200),A_); B[...,3]=A_
     np.save(f'{FL}/{n}.npy',B); cv2.imwrite(f'{FL}/{n}.jpg',cv2.resize(B[...,:3],None,fx=1600/w,fy=1600/w,interpolation=cv2.INTER_AREA)); print(n,B.shape)
-hace(-180,180,-90,90,12288/360,2,'G'); hace(-128,-58,2,54,110,5,'R')
+
+P_=dict(G=(-180,180,-90,90,12288/360,2),R=(-128,-58,2,54,110,5),E=(-30,46,24,64,100,5))
+for n in(sys.argv[1:] or P_): hace(*P_[n],n)

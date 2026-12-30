@@ -6,7 +6,7 @@ static inline void bil(const uint8_t*p,int w,int h,float x,float y,int wrap,floa
 static void tex(const T*t,float lon,float lat,float dpp,int wrap,float*o){float l=log2f(fmaxf(1.f,dpp*t->k));int a=(int)l;float f=l-a;if(a>=t->n-1){a=t->n-1;f=0;}float x=(lon-t->x0),y=(t->y1-lat);float u[4];float k=t->k/(1<<a);bil(t->p[a],t->w[a],t->h[a],x*k,y*k,wrap,o);if(f>.02f){bil(t->p[a+1],t->w[a+1],t->h[a+1],x*k*.5f,y*k*.5f,wrap,u);for(int q=0;q<4;q++)o[q]=o[q]*(1-f)+u[q]*f;}}
 static inline float ss(float a,float b,float x){x=(x-a)/(b-a);x=x<0?0:x>1?1:x;return x*x*(3-2*x);}
 // D: radio km de México; g[3]: radios fantasma; ga alfa; bandera fl (fw,fh BGR) centrada en c0 con semiejes sx,sy (grados)
-void globo(const T*G,const T*R,const double*cam,float foco,float ox,float oy,const float*dist,int dw,int dh,float D,const float*g,const float*ga,int ng,const uint8_t*fl,int fw,int fh,const float*fc,float noche,float t,int SS,int W,int H,const uint8_t*bg,uint8_t*out){
+void globo(const T*G,const T*R,const double*cam,float foco,float ox,float oy,const float*dist,int dw,int dh,float D,const float*g,const float*ga,int ng,const uint8_t*fl,int fw,int fh,const float*fc,float noche,float tx,float br,float Dm,const uint8_t*luz,int lw,int lh,const float*bn,int nb,float ba,const uint8_t*bc,float t,int SS,int W,int H,const uint8_t*bg,uint8_t*out){
  const double*P=cam,*r=cam+3,*u=cam+6,*f=cam+9;double d2=P[0]*P[0]+P[1]*P[1]+P[2]*P[2],dd=sqrt(d2);
  #pragma omp parallel for schedule(dynamic,8)
  for(int y=0;y<H;y++)for(int x=0;x<W;x++){float ac[3]={0,0,0};const uint8_t*b=bg+3*((long)y*W+x);
@@ -25,8 +25,13 @@ void globo(const T*G,const T*R,const double*cam,float foco,float ox,float oy,con
    for(int i=ng-1;i>=0;i--)if(g[i]>0){float m=1-ss(g[i]-pk,g[i]+pk,dk);float l=1-ss(1.6f*pk,3.0f*pk,fabsf(dk-g[i]));int st=((int)floorf((lon+lat)*1.1f/fmaxf(1.f,pk*.14f)+t*3))&1;for(int k=0;k<3;k++){col[k]+=(M[k]-col[k])*m*ga[i]*(st?1.f:.72f);col[k]+=((k==0?66:k==1?208:255)-col[k])*l*fminf(1,ga[i]*1.8f);}}
    if(D>0){float m=1-ss(D-pk,D+pk,dk);float il=(1-ss(110,190,c[0]+c[1]+c[2]))*(Ar<.90f?.85f:dk>30?.12f:0);for(int k=0;k<3;k++)col[k]+=(M[k]*(1-il)-col[k])*m;float l=1-ss(1.9f*pk,3.1f*pk,fabsf(dk-D));float l2=1-ss(.6f*pk,1.4f*pk,fabsf(dk-D));for(int k=0;k<3;k++){col[k]+=((k==0?56:k==1?26:20)-col[k])*l;if(D>8)col[k]+=((k==0?90:k==1?214:255)-col[k])*l2;}}
    for(int i=0;i<ng;i++)if(g[i]>0&&g[i]<D){float l=1-ss(2.2f*pk,3.6f*pk,fabsf(dk-g[i])),l2=1-ss(4.2f*pk,5.6f*pk,fabsf(dk-g[i]));for(int k=0;k<3;k++){col[k]+=((k==0?56:k==1?26:20)-col[k])*l2*ga[i]*ss(0,1.f,dk);col[k]+=((k==0?70:k==1?208:255)-col[k])*l*ga[i]*ss(0,1.f,dk);}}
-   float sh=.80f+.20f*ss(0,.55f,mu),rim=1-ss(.0f,.10f,mu);for(int k=0;k<3;k++){float v=(sea[k]*(1-A)+col[k]*A);v*=sh;v+=((k==0?255:k==1?226:190)-v)*rim*.35f;
-     float nt=k==0?.80f:k==1?.60f:.54f;v*=1-noche*(1-nt);ac[k]+=v;}
+   if(nb>0&&ba>0){int q=0;while(q<nb&&dk>bn[q])q++;if(q<nb){float ed=0;for(int i=0;i<nb;i++){float e=1-ss(.8f*pk,2.2f*pk,fabsf(dk-bn[i]));ed=ed>e?ed:e;}float lin=1-ss(110,190,c[0]+c[1]+c[2]);for(int k=0;k<3;k++){float v=bc[3*q+k]*(1-.55f*lin);v+=(255-v)*ed;col[k]+=(v-col[k])*ba;}}}
+   if(Dm>0){float m=1-ss(Dm-pk*2,Dm+pk*2,dk),l=1-ss(2*pk,6*pk,fabsf(dk-Dm));float wv=.90f+.10f*w;for(int k=0;k<3;k++){sea[k]+=(M[k]*.86f*wv-sea[k])*m;sea[k]+=((k==0?120:k==1?225:255)-sea[k])*l*.8f;}}
+   if(br>0&&D>0){float z=(D-dk)/(pk*46);float g2=dk<=D?expf(-z*z):expf(-(dk-D)/(pk*16));for(int k=0;k<3;k++){float o_=k==0?40:k==1?170:255;col[k]+=o_*g2*br*.85f;sea[k]+=(k==0?-95.f:k==1?120.f:235.f)*g2*br*.62f;}}
+   float sh=.80f+.20f*ss(0,.55f,mu),rim=1-ss(.0f,.10f,mu);float nl=noche,wa=0,lz=0;if(tx<900){float q=lon-tx;q-=360*floorf((q+180)/360);nl=noche*ss(-10,14,q);wa=noche*expf(-(q/9)*(q/9));}
+   if(nl>.05f&&luz&&A>.5f){float X=(lon+180)/360*lw,Y=(90-lat)/180*lh;int i=(int)X%lw,j=(int)Y;if(j>=lh-1)j=lh-2;float a=X-(int)X,bb=Y-j;int i1=(i+1)%lw;lz=((luz[(long)j*lw+i]*(1-a)+luz[(long)j*lw+i1]*a)*(1-bb)+(luz[(long)(j+1)*lw+i]*(1-a)+luz[(long)(j+1)*lw+i1]*a)*bb)/255;lz=ss(.35f,.95f,lz)*.8f*fminf(1,.25f+pk/9);}
+   for(int k=0;k<3;k++){float v=(sea[k]*(1-A)+col[k]*A);v*=sh;v+=((k==0?255:k==1?226:190)-v)*rim*.35f;
+     float nt=k==0?.80f:k==1?.60f:.56f;v*=1-nl*(1-nt);v+=((k==0?90:k==1?150:255)-v)*wa*.62f;if(nl>0)v+=lz*nl*(1-ba)*(k==0?90:k==1?190:235);ac[k]+=v;}
   }
   uint8_t*o=out+3*((long)y*W+x);for(int k=0;k<3;k++){float v=ac[k]/(SS*SS);o[k]=v>255?255:v<0?0:(uint8_t)(v+.5f);}
  }}
