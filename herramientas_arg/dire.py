@@ -45,7 +45,7 @@ def grupos(cs):
 def gcv(h):
     la=[P[z]['c'][1] for z in h];lo=[P[z]['c'][0] for z in h];sv=(max(la)-min(la))*111;sh=(max(lo)-min(lo))*111*math.cos(math.radians(sum(la)/len(la)))
     return [round((max(lo)+min(lo))/2,3),round((max(la)+min(la))/2,3)],max(max(vk(z) for z in h),sv*1.75,sh/1.777*1.95)
-AUD=[];lastK=-9
+AUD=[];SV=[];lastK=-9
 for i,(w,e,tx,o) in enumerate(G):
     c=CL[i];d=len(c['x'])/SR;plain=s(tx);ws=plain.split()
     pv=G[i-1] if i else None
@@ -67,10 +67,19 @@ for i,(w,e,tx,o) in enumerate(G):
     kl=[(z[1:3],pt(k)) for z,k in tg if z[0]=='{'];ml=[(z[1:3],pt(k)) for z,k in tg if z[0]=='['];txs=[(z[1:-1].rsplit(':',1),pt(k)) for z,k in tg if z[0]=='<']
     for (T,nn),q in txs: TX.append([round(q,3),round(min(max(t+d+.25,q+1.6),q+3.4),3),T,int(nn)])
     if 'r' in o:
-        cur=o['r'];RO.append([round(t-.25,3),cur]); 
-        if ini is None: ini=round(t-.6,3)
+        cur=o['r'];RO.append([round(t-.15,3),cur]); 
+        if ini is None: ini=round(t-.15,3)
     H=ST[cur]['c']
     a=o.get('a')
+    def rot():
+        if ml and not o.get('du') and a is None:
+            if len(ml)>=3 and not kl: SV.append([round(t-.15,3),round(t+d+.15,3)])
+            for j,(z,q) in enumerate(ml):
+                V=max(vk(z),P[z]['h']*1.9)
+                if z in('ES','DE','CZ','GB','OM'): V=max(1500,V)
+                V=min(V,5200)
+                T=max(q-.6,t-.12,lastK+.35 if kl else 0) if (j or 'r' in o or kl) else t-.15
+                cam(T,.6,P[z]['c'],V);ME.append([z,round(max(q,T+.2),3)])
     # ---- camara
     itc=P['IT']['c'];itc=[12.3,42.0]
     if a=='h1': cam(.06,1,itc,2250,False)
@@ -81,7 +90,7 @@ for i,(w,e,tx,o) in enumerate(G):
     elif a=='h7':
         for j,(z,q) in enumerate(ml): cam(q-.22 if j else t-.15,.5,P[z]['c'],1700,j>0);ME.append([z,round(q,3)])
     elif a=='f2':
-        cam(t-.2,1,[-74,-9],8300,False)
+        cam(t-.2,1,[-76,-6.5],8850,False)
         for z,q in ml: ME.append([z,round(q,3)])
     elif a=='f3': cam(t-.15,1,[-63.5,-38.6],5200,True)
     elif 'lat' in o:
@@ -97,13 +106,14 @@ for i,(w,e,tx,o) in enumerate(G):
     elif w!='N':
         q=CAM[-1]
         if w in ST:
-            if o.get('home') : cam(t-.25,1,ST[w]['c'],casa(.95),None)
+            if o.get('home') : cam(t-.15,1,ST[w]['c'],casa(.95),True)
             elif q[2]!='G' and dist(q[2],H)<5: cam(t-.25,1,H,casa(.78),False)
             elif q[2]!='G': cam(t-.25,1,q[2],q[3]*.86,False)
         else:
             V=max(900,P[w]['h']*1.9,P[w]['w']*1.1,hs()*1.9);
             if P[w]['r']*2<60: V=max(700,hs()*1.9)
-            cam(t-.25,1,P[w]['c'],V)
+            q=CAM[-1];lj=q[2]=='G' or dist(q[2],P[w]['c'])>.2*q[3]
+            cam(t-.06 if lj else t-.25,1,P[w]['c'],V,lj)
     else:
         if o.get('du'):
             z=o['du']
@@ -113,31 +123,29 @@ for i,(w,e,tx,o) in enumerate(G):
                     cam(t-.15,1,H,casa(),True);idx=max(k for k,x in enumerate(ws) if x in('Le','Y'));s0=pt(idx)
                 elif i in ():pass
                 elif z in ('GB','UY','AM','PT','CU') : s0=t
-                du=[z,s0];cam(s0-.15,1,P[z]['c'],vd(z)*1.12)
+                du=[z,s0];cam(s0-.15,1,P[z]['c'],vd(z)*1.12,CAM[-1][2]=='G' or dist(CAM[-1][2],P[z]['c'])>.2*CAM[-1][3])
             else: cam(t-.2,1,P[z]['c'],vd(z)*(.94 if CAM[-1][3]>vd(z) else 1.06),False)
         elif 'r' in o or o.get('home'):
-            if o.get('home') or not kl or kl[0][1]-t>1.9: cam(t-.15,1,H,casa() if 'r' in o else casa(.82))
-        if ml and not o.get('du') and a is None:
-            for j,(z,q) in enumerate(ml):
-                V=max(vk(z),P[z]['h']*1.9)
-                if z in('ES','DE','CZ','GB','OM'): V=max(1500,V)
-                V=min(V,5200)
-                cam(max(q-.6,t-.12) if (j or 'r' in o or kl) else t-.15,.6,P[z]['c'],V);ME.append([z,round(q,3)])
+            if o.get('home') or not kl or kl[0][1]-t>1.9: cam(t-.15,1,H,casa() if 'r' in o else casa(.82),True if 'r' in o or CAM[-1][2]=='G' else None)
+        if not kl: rot()
     # ---- borrados
     if kl:
         if o.get('du') and len(kl)==1:
             k=max(kl[0][1],lastK+.8);K.append([kl[0][0],round(k,3),cur]);lastK=k;DU.append([round(du[1]-.1,3),round(k-.44,3),kl[0][0],cur,0]);du=None
         else:
             tw=dict(kl);ord_=[z for z,_ in kl]
-            for g in grupos(ord_):
+            for gi,g in enumerate(grupos(ord_)):
                 cc,V=gcv(g)
                 for j,z in enumerate(g):
                     k=tw[z]+.06
                     if j==0:
                         far=CAM[-1][2]=='G' or dist(CAM[-1][2],cc)>1.15*max(V,CAM[-1][3])
-                        k=max(k,t+.45,lastK+(.98 if far else .74));dur=min(.7,k-.06-max(lastK+.1,t-.15));cam(k-.06-dur,max(.3,dur),cc,V)
+                        k=max(k,t+.5,lastK+(1.06 if far else .8));dur=min(.7,k-.06-max(lastK+.3,t-.15))
+                        if gi==0 and 'r' not in o and not o.get('home'): cam(t-.12,.6,cc,V)
+                        else: cam(k-.06-dur,max(.3,dur),cc,V)
                     else: k=max(k,lastK+.46)
                     K.append([z,round(k,3),cur]);lastK=k
+    if kl: rot()
     # fin de duelo sin borrado
     nx=G[i+1] if i+1<len(G) else None
     if du and o.get('du') and (nx is None or nx[3].get('du')!=o['du']): DU.append([round(du[1]-.1,3),round(t+d+.1,3),du[0],cur,1]);du=None
@@ -146,12 +154,18 @@ CAM[-1]=[CAM[-1][0],1.5,'G',-30]
 nc=[]
 for j,x in enumerate(CAM):
     nc.append(x);T1=CAM[j+1][0] if j+1<len(CAM) else 0
-    if x[2]!='G' and T1-x[0]>5.2:
+    if x[2]!='G' and T1-x[0]>5.2 and x[3]<8000:
         n=2 if T1-x[0]>9 else 1
         for z in range(1,n+1): nc.append([round(x[0]+(T1-x[0])*z/(n+1),3),1.1,x[2],round(x[3]*(.86 if z%2 else .97),1)])
 CAM=nc
+qs=[l['t'] for l in L if l['w']!='N']
+for x in TX:
+    n=[z for z in qs if x[0]<z<x[1]]
+    if n: x[1]=round(max(n[0]-.03,x[0]+.8),3)
+    n=[z[0] for z in RO if x[0]<z[0]<x[1]]
+    if n: x[1]=round(n[0]-.02,3)
 total=int((t+.55)*60)
-TL=dict(total=total,L=L,K=K,CAM=CAM,RO=RO,DU=DU,TX=TX,ME=ME,OL=OL,GBH=[HK[1],HK[2]],ini=ini)
+TL=dict(total=total,SV=SV,L=L,K=K,CAM=CAM,RO=RO,DU=DU,TX=TX,ME=ME,OL=OL,GBH=[HK[1],HK[2]],ini=ini)
 json.dump(TL,open(R+'arg_tl.json','w'),ensure_ascii=False,separators=(',',':'))
 v=np.zeros(int(total/60*SR)+SR,np.float32)
 for i,q in AUD:
