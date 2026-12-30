@@ -1,0 +1,1 @@
+[{"x": ". ./prep.sh; timeout 3200 $PY e.py c globo .8 32 0 22 2>&1 | grep -E \"CUADRO|rror|line\" | tail -60; $PY e.py o casco 1 2>&1 | grep -E \"CUADRO|rror|line\" | tail -60; bash cifra.sh fr", "o": "n8d-globo-00"}, {"x": ". ./prep.sh; timeout 3200 $PY e.py c globo .8 32 22 44 2>&1 | grep -E \"CUADRO|rror|line\" | tail -60; bash cifra.sh fr", "o": "n8d-globo-22"}]
