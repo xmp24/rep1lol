@@ -1,0 +1,1 @@
+[{"x":". ./prep3.sh; bash trozo.sh vid.py 0 180","o":"r3t-000"},{"x":". ./prep3.sh; bash trozo.sh vid.py 480 600","o":"r3t-001"},{"x":". ./prep3.sh; bash trozo.sh vid.py 15120 15240","o":"r3t-002"},{"x":". ./prep3.sh; bash trozo.sh vid.py 27240 27360","o":"r3t-003"}]
