@@ -1,0 +1,3 @@
+00:01.641  cycles           | WARNING CUEW initialization failed: Error opening the library
+CUADRO fr/c_canones_004.jpg 141.8
+CUADRO fr/c_canones_006.jpg 142.8
