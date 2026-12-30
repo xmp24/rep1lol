@@ -22,7 +22,7 @@ for i,g in enumerate(G):
 RT=6371.0088
 def dist(a,b):
     la,lb=math.radians(a[1]),math.radians(b[1]);d=math.radians(a[0]-b[0]);return RT*math.acos(max(-1,min(1,math.sin(la)*math.sin(lb)+math.cos(la)*math.cos(lb)*math.cos(d))))
-PAC=set('NR TV MH PW FM KI TO WS FJ VU'.split()); GR={'RU':([108.19,61.9],6210),'CA':([-113.2,57.95],5709),'CN':([108.2,32.5],5637),'US':([-98.2,39.3],9000),'BR':([-49.1,-12.7],6461),'AU':([132.3,-23.3],5000),'IN':([79.4,22.5],5000)}
+PAC=set('NR TV MH PW FM KI TO WS FJ VU'.split()); GR={'RU':([108.19,61.9],6210),'CA':([-113.2,57.95],5709),'CN':([108.2,32.5],5637),'US':([-101,42],7200),'BR':([-49.1,-12.7],6461),'AU':([132.3,-23.3],5000),'IN':([79.4,22.5],5000)}
 L=[];K=[];CAM=[];RO=[[-1,'bue']];DU=[];TX=[];ME=[];OL=[];t=.31;cur='bue';HK=None;ini=None;du=None
 def cam(T,d,c,v,corte=None):
     T=max(T,CAM[-1][0]+.05) if CAM else T
@@ -94,7 +94,7 @@ for i,(w,e,tx,o) in enumerate(G):
         for z,q in ml: ME.append([z,round(q,3)])
     elif a=='f3': cam(t-.15,1,[-63.5,-38.6],5200,True)
     elif 'lat' in o:
-        for j,(z,q) in enumerate(ml): cam(max(q-.12,t-.1),.6,GR[z][0],GR[z][1],j>0);ME.append([z,round(q,3)])
+        for j,(z,q) in enumerate(ml): cam(max(q-.12,t-.1),.6,GR[z][0],GR[z][1],True);ME.append([z,round(q,3)])
         cam(ml[-1][1]+1.3,1.5,'G',0);CAM[-1].append(-50)
     elif o.get('g'):
         cam(t-.25,1.5,'G',0)
