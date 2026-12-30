@@ -1,0 +1,116 @@
+from cap import Cap
+P4=dict(US=(-1.5,-2.3),BR=(-3.1,-.5),IN=(1.6,-2.3),CH=(2.9,-.4))
+def c7():
+    c=Cap(7,'FRANCE IS BACK?',43.0,4); q='US BR IN CH'; c.pon(**P4,FX=(4.9,2.5),UX=(90,90)); c.flags.update(repisa=['boina','reloj','cinta','chistera'],mancha={'CH':-1},doble=-5,puerta=[(-1,1,.01),(3.0,0,.35)])
+    c.ob('cupula',(-1,2.9,-.4,0),(28.05,2.9,-.4,0),(28.06,None)); c.ob('balon',(-1,-2.2,-3.6,.42),(27.5,-2.2,-3.6,.42),(28.05,2.5,-.8,1.2,12,9,0,1.,'lin'),(28.9,.2,-3.4,.42,22,9,0,1.,'a.9'),(43,.2,-3.4,.42,22,9,0,1.))
+    c.cam(0,'m','FX',up=.2,golpe=[(.05,.08)]); c.ca(-1,'FX','euforia'); c.mi(-1,'FX','cam'); c.di(0,1.6,'FX','HELLO,|MY FRIENDS!','euforia','g'); c.mv(0,'FX','salta',4); c.big(0,1.9,'FRANCE IS BACK?!','a',1490,130); c.ca(-1,'US BR IN','ilusion'); c.mi(-1,q,'FX'); c.sfx(0,'dun',0)
+    c.cam(1.9,'raw',-1.6,-8.6,3.2,1.2,0,1.7,36); c.mv(1.8,'FX','ve',2.2,1.6,.0); c.mv(1.9,'FX','ve',-.6,-2.2,1.1); c.mv(2.1,'US','ve',-2.2,-2.3,.4); c.mv(2.2,'BR','ve',-1.9,-.9,.6); c.di(2.2,1.3,'BR','YOU\'RE ALIVE!','euforia','g'); c.sfx(3.35,'boom',-1); c.vib(3.35,.6); c.ca(3.3,'IN','duda')
+    c.cam(4.0,'t','US','FX',tm=.4); c.di(4.1,1.4,'US','HOW IS IT|UP THERE?','ilusion')
+    c.cam(5.7,'c','FX',up=.3); c.ca(5.6,'FX','pena'); c.di(5.9,1.2,'FX','HORRIBLE.','pena'); c.ca(7.2,'FX','decidido'); c.di(7.3,1.7,'FX','NEVER PRESS|THE BUTTON.','decidido','r'); c.sfx(7.3,'grave',0); c.mi(5.7,'FX','cam')
+    c.cam(9.2,'c','IN',up=.28); c.ca(9.1,'IN','duda'); c.mi(9.1,'IN','pantalla'); c.di(9.5,1.0,'IN','HMM...','duda')
+    c.cam(10.7,'raw',-2.0,2.5,3.6,-2.2,6.1,3.05,32,emp=.12); c.big(10.9,1.7,'TWO|BERETS?','a',1250,190); c.sfx(10.9,'dun',-1)
+    c.cam(12.8,'c','CH',z=1.6,up=.28); c.ca(12.7,'CH','susto'); c.mi(12.7,'CH','FX'); c.di(12.9,1.5,'CH','LOOK AT|HIS FLAG!','susto','g'); c.mv(12.9,'CH','salta',3)
+    c.cam(14.6,'c','FX',z=1.15,up=.42); c.flags['carta']=(14.8,2.7); c.ca(14.5,'FX','feliz'); c.sfx(14.8,'pum',-2); c.mi(14.5,'FX','cam')
+    c.cam(17.6,'c','IN',up=.3,golpe=[(17.8,.1)]); c.mi(17.5,'IN','FX'); c.di(17.7,1.3,'IN','IT\'S|BACKWARDS!','susto','g')
+    c.cam(19.2,'c','FX',up=.25); c.ca(19.1,'FX','plano'); c.ca(20.0,'FX','enfado'); c.flags['ojr']={'FX':20.0,'UX':99}; c.luz(20.0,'r',.1); c.sfx(20.0,'glitch',2); c.sfx(20.05,'alarma',-9); c.big(20.1,1.4,'FAKE!','r',480,240); c.vib(20.0,.8)
+    c.cam(21.6,'w'); c.timer(21.6,31.05,11,1.); c.mv(21.3,'FX','ve',-.1,-1.9,.5); c.di(21.8,1.4,'FX','NOBODY|LEAVES.','enfado','r'); c.ca(21.6,'US BR IN CH','miedo'); c.mv(21.6,'US','ve',-3.2,-2.2,.5); c.mv(21.6,'BR','ve',-3.0,-.4,.5)
+    c.cam(23.5,'raw',-1.6,-8.4,2.4,-1.6,-2,1.6,36); c.di(23.6,.9,'US','OH YEAH?!','enfado','g'); c.mv(24.3,'US','ir',-1.65,-2.0,.25); c.sfx(24.5,'bonk',2); c.vib(24.5,.8); c.mv(24.55,'US','lanza',-3.4,-2.6,0,.7,1.0,1); c.ca(24.55,'US','mareo')
+    c.cam(25.6,'t','IN','CH',tm=.4,quita=['FX']); c.di(25.7,1.3,'IN','BRAZIL!|THE GLASS!','susto','g'); c.mi(25.6,'IN','BR')
+    c.cam(27.0,'raw',-.4,-9.4,2.8,.2,0,1.7,37); c.mv(26.6,'BR','ve',-3.1,-3.6,.4); c.ca(26.9,'BR','decidido'); c.mv(27.2,'BR','ir',-2.75,-3.6,.28); c.sfx(27.48,'patada',2); c.sfx(28.05,'cristal',2); c.flags['cristal']=(28.05,2.9,-.4,1.2); c.vib(28.05,.9); c.ca(28.1,'CH','sorpresa'); c.mi(27,'US IN','balon')
+    c.cam(28.8,'c','CH',up=.25); c.ca(28.7,'CH','decidido'); c.mi(28.7,'CH','boton'); c.di(28.9,1.0,'CH','MY TURN.','decidido'); c.sfx(29.0,'latido',2)
+    c.cam(30.0,'raw',.4,-8.0,3.0,.2,0,2.0,34,golpe=[(30.9,.12)]); c.mv(30.05,'CH','en',-.44,-.05,1.34,.82,2.4); c.sfx(30.05,'silbido',0); c.press(30.88); c.big(30.9,1.0,'CLICK!','r',480,230); c.mv(31.0,'FX','lanza',2.4,-2.4,0,.7,.9,1); c.ca(31.0,'FX','mareo'); c.luz(31.0,'n',.2)
+    c.cam(31.9,'m','BR',up=.3); c.ca(31.8,'BR','sorpresa'); c.mi(31.8,'BR','techo'); c.di(32.0,1.5,'BR','HE WAS RIGHT!','euforia','g'); c.fuera(33.0,'BR')
+    c.cam(34.3,'t','US','IN',tm=.3); c.mv(32.6,'US','ve',-1.6,-2.4,.5); c.mv(32.6,'IN','ve',.4,-2.5,.5); c.mv(32.5,'CH','en',-3.0,-.6,0,.6,.6); c.mv(32.4,'FX','ve',2.7,-1.4,.5); c.left(34.3,3); c.di(34.5,1.5,'US','UP IS OUT!','euforia','g'); c.ca(34.3,'IN','ilusion'); [c.mv(34.5,k,'salta',4) for k in('US','IN')]; c.mi(34.3,'US IN','cam')
+    c.cam(36.3,'c','FX',up=.25); c.ca(36.2,'FX','enfado'); c.mi(36.2,'FX','cam'); c.mv(36.3,'FX','tiem',1.3,3); c.sfx(36.4,'glitch',2); c.sfx(37.0,'glitch',2); [c.luz(a,e,.03) for a,e in((36.5,'o'),(36.65,'n'),(37.0,'o'),(37.15,'n'))]; c.di(36.5,1.0,'FX','NEW... FACE...','enfado','r')
+    c.flags['flash']=[37.6]; c.mv(37.6,'FX','fuera'); c.mv(37.6,'UX','surge',2.7,-1.4,0); c.ca(0,'UX','listo'); c.sfx(37.6,'explota',0)
+    c.cam(38.2,'t','US','UX',tm=.9); c.mv(38.0,'IN','ve',-.3,2.6,.4); c.mv(38.0,'US','ve',-1.0,-2.3,.4); c.mv(38.0,'UX','ve',1.0,-2.3,.5); c.ca(38.7,'US UX','susto'); c.mi(38.4,'US','UX'); c.mi(38.4,'UX','US'); c.di(38.9,1.3,'US','WHAT?!','susto','g'); c.di(38.95,1.3,'UX','WHAT?!','susto','g'); c.big(40.2,2.8,'TWO USAs?!','r',1480,190); c.sfx(40.2,'dun',2)
+    c.mus=[(0,'Heroic_Age',4,1),(5.7,None,0,0),(9.2,'Hitman',12,0),(17.6,None,0,0),(20.0,'Volatile_Reaction',30,2),(30.9,None,0,0),(32.0,'Finally See The Light',10,1),(36.3,'Dangerous',8,2)]
+    return c
+def c8():
+    c=Cap(8,'TWO USAs',44.0,3); q='US UX IN CH'; c.pon(US=(-.95,-2.3),UX=(.95,-2.3),IN=(-3.2,-.5),CH=(3.2,-.5)); c.flags.update(repisa=['boina','reloj','cinta','chistera','balon'],mancha={'CH':-1},doble=-5,ojr={'UX':30.9})
+    c.cam(0,'t','US','UX',golpe=[(.05,.08)]); c.ca(-1,'US UX','enfado'); c.mi(-1,'US','UX'); c.mi(-1,'UX','US'); c.mi(-1,'IN CH','boton'); c.ca(-1,'IN CH','duda'); c.di(0,1.4,'US','I\'M REAL!','enfado','g'); c.di(.35,1.3,'UX','NO, I\'M REAL!','enfado','g'); c.big(0,2.1,'WHICH ONE IS REAL?','a',1490,125); c.sfx(0,'dun',0); [c.mv(.1,k,'salta',5) for k in('US','UX')]
+    c.cam(2.1,'w'); R=[(-.95,-2.3),(2.4,-1.4),(1.6,2.2),(-1.6,2.2),(-2.4,-1.4),(.95,-2.3)]; S=[(.95,-2.3),(-2.4,-1.4),(-1.6,2.2),(1.6,2.2),(2.4,-1.4),(-.95,-2.3)]
+    for i in range(1,6): c.mv(2.2+.44*(i-1),'US','ir',*R[i],.44); c.mv(2.2+.44*(i-1),'UX','ir',*S[i],.44); c.sfx(2.2+.44*(i-1),'silbido',-4)
+    c.big(2.2,2.3,'LOOK CLOSELY...','c',1420,140); c.mv(2.1,'IN','ve',-3.9,-.4,.4); c.mv(2.1,'CH','ve',3.9,-.4,.4)
+    c.cam(4.6,'c','IN',up=.28); c.mv(4.4,'IN','ve',-3.2,-.8,.3); c.di(4.7,1.1,'IN','TEST ONE!','decidido'); c.mi(4.5,'IN','cam')
+    for n,x in(('burger',-.95),('burger#2',.95)): c.ob(n,(5.9,x,-3.75,7,0,0,0,1.15),(6.4,x,-3.75,.02,0,0,0,1.15,'cae'),(7.35,x,-3.75,.02,0,0,0,1.15),(7.45,x,-3.75,.02,0,0,0,.8),(7.7,x,-3.75,.02,0,0,0,.8),(7.8,x,-3.75,.02,0,0,0,.4),(8.0,x,-3.75,.02,0,0,0,.4),(8.05,None))
+    c.cam(5.9,'raw',0,-8.6,2.2,0,-2.4,1.5,38); c.mv(4.8,'US','gira',0); c.ca(5.9,'US UX','ilusion'); c.mi(5.9,'US','burger'); c.mi(5.9,'UX','burger#2'); c.sfx(6.4,'pop',2); [c.sfx(a,'mordisco',2) for a in(7.4,7.75,8.02)]; c.mv(7.1,'US','ir',.95,-2.8,.2); c.mv(7.1,'UX','ir',-.95,-2.8,.2); c.big(8.1,1.2,'TIE!','a',480,230); c.sfx(8.1,'fallo',0)
+    c.mv(9.0,'US','ir',.95,-2.3,.2); c.mv(9.0,'UX','ir',-.95,-2.3,.2)
+    c.cam(9.4,'c','IN',up=.3); c.di(9.5,1.6,'IN','WHO\'S THE BEST|COUNTRY?','listo'); c.mi(9.4,'IN',(0,-2.3,1))
+    c.cam(11.2,'t','US','UX',tm=.3); c.ca(11.1,'US UX','euforia'); c.mi(11.1,'US UX','cam'); c.di(11.3,1.1,'UX','ME!','euforia','g'); c.di(11.35,1.1,'US','ME!','euforia','g'); [c.mv(11.3,k,'salta',3) for k in('US','UX')]; c.big(12.3,.9,'TIE AGAIN!','a',1450,170); c.sfx(12.3,'fallo',0)
+    c.cam(13.3,'c','CH',up=.28); c.ca(13.2,'CH','listo'); c.di(13.5,1.6,'CH','I KNOW HIS|WEAKNESS...','listo'); c.sfx(13.5,'brillo',-2)
+    c.ob('cartel',(15.3,0,-1.75,6.5),(15.9,0,-1.75,.0,0,0,0,1.,'cae'),(36,0,-1.75,0)); c.sfx(15.9,'boom',-1); c.vib(15.9,.6); c.timer(15.3,27.0,13,1.)
+    c.cam(15.3,'raw',0,-8.4,2.6,0,-1.5,1.9,36); c.mv(15.0,'US','ve',2.1,-2.4,.3); c.mv(15.0,'UX','ve',-2.1,-2.4,.3); c.mi(15.3,'US UX','cartel'); c.ca(15.3,'US UX','duda'); c.big(16.0,1.4,'TEST THREE','a',480,170)
+    c.cam(17.7,'c','UX',up=.28); c.ca(17.6,'UX','plano'); c.mi(17.6,'UX','cartel'); c.di(18.0,1.1,'UX','OK.','plano')
+    c.cam(19.4,'c','US',up=.28); c.ca(19.3,'US','miedo'); c.mi(19.3,'US','boton'); c.mv(19.4,'US','tiem',6); c.di(19.6,1.5,'US','DON\'T PRESS...|DON\'T PRESS...','miedo'); c.sfx(19.6,'latido',2)
+    c.cam(21.4,'raw',0,-3.6,2.3,0,0,1.4,34,emp=.14,quita=['cartel']); c.sfx(21.5,'latido',3); c.sfx(22.1,'coro',-3)
+    c.cam(22.7,'c','US',z=.85,up=.25); c.ca(22.6,'US','verguenza'); c.di(22.9,1.3,'US','IT\'S SO RED...','ilusion'); c.sfx(23.5,'latido',3)
+    c.cam(24.5,'w'); c.mi(24.4,'IN CH UX','US'); c.di(24.6,1.0,'US','I CAN\'T!!','euforia','g'); c.mv(25.2,'US','en',-.44,-.1,1.34,.75,2.0); c.sfx(25.2,'silbido',0); c.press(25.95); c.ca(25.9,'UX','sorpresa'); c.ca(26,'IN CH','euforia')
+    c.cam(26.4,'raw',.3,-7.4,3.0,-.2,0,2.4,34); c.big(26.5,1.7,'THAT\'S HIM!','v',1490,170); c.sfx(26.5,'publico',0); c.mi(26.4,'US','cam')
+    c.cam(28.3,'m','IN',up=.3,quita=['US']); c.ca(28.2,'IN','ternura'); c.mi(28.2,'IN','cam'); c.di(28.4,1.3,'IN','SEE YOU|UP THERE!','ternura'); c.fuera(29.4,'IN'); c.mv(27.4,'US','en',.3,-2.8,0,.5,.6); c.mv(33.5,'US','ve',-1.9,-2.0,.6)
+    c.cam(30.6,'c','UX',up=.28); c.left(30.4,2); c.ca(30.5,'UX','enfado'); c.mi(30.5,'UX','cam'); c.mv(30.6,'UX','tiem',2.6,3); c.di(31.0,1.6,'UX','DOES NOT...|COMPUTE...','mareo','r'); [c.sfx(a,'glitch',1) for a in(30.9,31.6,32.3)]; c.flags['ob_r']=1
+    c.cam(32.9,'w'); c.sfx(33.2,'explota',1); c.flags['flash']=[33.2]; c.vib(33.2,.9); c.mv(33.2,'UX','lanza',4.4,1.9,0,.9,1.6,2); c.mv(34.15,'UX','incl',.6); c.ca(33.2,'UX','mareo'); c.flags['polvo']=[(34.1,4.4,1.9,.05,1.2)]; c.sfx(34.1,'bonk',1); c.mv(32.9,'CH','ve',1.9,-2.0,.7)
+    c.cam(35.3,'pantalla',emp=.12); c.left(35.8,'ONE MUST STAY'); c.sfx(35.8,'dun',2); c.big(36.0,1.6,'ONE MUST|STAY','r',1230,190)
+    c.cam(37.9,'t','US','CH',tm=.5); c.ca(37.8,'US CH','miedo'); c.mi(37.8,'US','cam'); c.mi(37.8,'CH','cam'); c.mi(39.2,'US','CH'); c.mi(39.2,'CH','US'); c.ca(39.2,'US CH','pena'); c.di(39.3,1.5,'US','...ONLY ONE?','pena')
+    c.cam(41.0,'raw',0,-7.6,2.3,0,0,1.8,36); c.big(41.2,3.3,'WHO|STAYS?','r',480,220); c.sfx(41.2,'grave',2)
+    c.mus=[(0,'Mistake_the_Getaway',12,1),(4.6,'Comic Game Loop - Mischief',0,0),(13.3,'Hitman',12,0),(17.7,None,0,0),(24.5,'Take_a_Chance',2,1),(28.3,'Wisdom in the Sun',10,0),(30.6,None,0,0),(33.2,'Dangerous',8,1)]
+    return c
+def c9():
+    c=Cap(9,'ONE MUST STAY',43.2,2); q='US CH'; c.pon(US=(-2.0,-2.0),CH=(2.0,-2.0),UX=(4.4,1.9)); c.mv(.001,'UX','incl',.6); c.ca(-1,'UX','mareo'); c.mi(-1,'UX','cam'); c.flags.update(repisa=['boina','reloj','cinta','chistera','balon','lupa'],mancha={'CH':-1},doble=-5,quitagafas={'US':16.0,'CH':19.2},gaf={'CH':16.75})
+    c.cam(0,'raw',0,-8.6,2.7,0,-.8,1.9,36,golpe=[(.62,.12)]); c.ca(-1,'US CH','decidido'); c.mi(-1,'US CH','boton'); c.di(0,1.2,'US','I STAY!','decidido','g'); c.di(.2,1.2,'CH','NO, I STAY!','decidido','g'); c.big(0,2.0,'ONE MUST STAY','r',1480,140); c.sfx(0,'dun',0)
+    c.mv(.1,'US','ir',-.75,-1.75,.5); c.mv(.1,'CH','ir',.68,-1.75,.5); c.sfx(.6,'bonk',3); c.vib(.6,1.); c.mv(.62,'US','lanza',-2.2,-2.2,0,.6,.7,1); c.mv(.62,'CH','lanza',2.2,-2.2,0,.6,.7,1); c.ca(.62,'US CH','mareo'); c.ca(1.6,'US CH','decidido')
+    c.cam(2.3,'w'); c.mv(2.5,'US','en',-.9,-1.3,0,.5,1.4); c.mv(2.55,'CH','ir',-.2,-2.0,.35); c.di(2.6,.9,'CH','NOPE!','decidido'); c.mv(3.2,'US','ve',-2.2,-2.2,.4); c.sfx(3.0,'boing',1); c.mv(3.7,'CH','en',.7,-1.3,0,.5,1.4); c.mv(3.75,'US','ir',.0,-2.2,.35); c.di(3.9,.9,'US','NOPE!','decidido'); c.mv(4.4,'CH','ve',2.0,-2.2,.4); c.mv(4.5,'US','ve',-1.6,-2.2,.4); c.sfx(4.2,'boing',1)
+    c.cam(5.3,'c','CH',up=.28); c.ca(5.2,'CH','ternura'); c.mi(5.2,'CH','US'); c.di(5.5,1.8,'CH','THEY\'RE WAITING|FOR YOU.','ternura')
+    c.cam(7.5,'c','US',up=.28); c.ca(7.4,'US','agridulce'); c.mi(7.4,'US','CH'); c.di(7.7,1.5,'US','FOR YOU TOO.','agridulce')
+    c.cam(9.4,'pantalla'); c.timer(9.4,24.0,16,1.); c.sfx(9.4,'pitido',0); c.big(9.6,1.1,'0:16','r',1200,220); c.mi(9.4,q,'pantalla')
+    c.cam(10.9,'c','US',up=.3); c.ca(10.8,'US','verguenza'); c.mi(10.8,'US','cam'); c.di(11.1,1.9,'US','I ALWAYS PRESS|WITHOUT THINKING.','verguenza'); c.ca(13.1,'US','decidido'); c.di(13.2,1.8,'US','THIS TIME|I THOUGHT.','decidido')
+    c.cam(15.3,'t','US','CH',tm=.3); c.mi(15.2,'US','CH'); c.mi(15.2,'CH','US'); c.ob('L_gafas',(16.0,'@US',0,0,.35,-.42,0,.2,.8),(16.75,'@CH',0,0,.0,0,0,.0,.7,'a1.1'),(16.76,None)); c.sfx(16.0,'silbido',-3); c.sfx(16.75,'pop',2); c.ca(16.7,'CH','sorpresa'); c.di(17.0,1.3,'CH','YOUR GLASSES?','sorpresa')
+    c.cam(18.6,'raw',.2,-7.8,2.2,.1,-2,1.45,40); c.ob('L_campana',(19.2,'@CH',0,-.75,-.4,0,0,0,.9),(19.9,'@US',.75,-.75,-.45,0,.2,0,.9,'a.9'),(45,'@US',.75,-.75,-.45,0,.1,0,.9)); c.sfx(19.9,'campanita',3); c.di(19.3,1.1,'CH','TAKE THIS.','feliz'); c.ca(19.9,'US','ternura')
+    c.cam(21.0,'c','US',z=.9,up=.25); c.ca(20.9,'US','decidido'); c.mi(20.9,'US','boton'); c.sfx(21.1,'latido',3); c.sfx(22.1,'latido',3); c.big(21.2,1.4,'0:04','r',480,220)
+    c.cam(22.7,'raw',.2,-7.0,2.8,-.1,0,1.9,34,golpe=[(23.7,.1)],quita=['L_campana']); c.mv(22.95,'US','en',-.44,-.05,1.34,.75,1.7); c.sfx(22.95,'silbido',0); c.press(23.7)
+    c.cam(24.5,'m','CH',up=.3); c.mi(24.4,'CH','cam'); c.ca(24.4,'CH','feliz'); c.di(24.6,1.3,'CH','GOODBYE,|FRIEND.','feliz'); c.fuera(25.7,'CH')
+    c.cam(27.0,'w'); c.left(27.1,1); c.mv(26.4,'US','en',-1.4,-2.2,0,.5,.5); c.ca(26.9,'US','agridulce'); c.mi(26.9,'US','techo')
+    c.cam(29.6,'c','US',up=.25); c.mi(29.5,'US','cam'); c.ca(30.2,'US','ilusion'); c.di(30.4,1.2,'US','MY TURN!','ilusion')
+    c.cam(31.8,'raw',.3,-7.2,2.9,-.2,0,2.0,34); c.mv(31.9,'US','en',-.44,-.05,1.34,.6,1.4); c.press(32.5,'r',0); c.ca(32.6,'US','feliz'); c.mi(31.8,'US','techo'); c.big(32.9,1.2,'...NOTHING','b',480,170)
+    [(c.mv(a-.17,'US','salta',1),c.press(a+.17,'r',0)) for a in(34.2,34.7,35.2)]; c.ca(34.3,'US','miedo')
+    c.cam(36.0,'c','US',up=.28); c.ca(35.9,'US','susto'); c.mi(35.9,'US','cam'); c.di(36.2,1.4,'US','...HELLO?','susto')
+    c.cam(37.9,'pantalla'); c.timer(37.9,45,25,1.); c.sfx(37.9,'pitido',2); c.luz(37.9,'r',.2); c.sfx(38.2,'grave',0)
+    c.cam(39.4,'alto',emp=.12); c.big(39.7,5.2,'WHO PRESSES|FOR HIM?','r',470,170); c.sfx(39.7,'dun',2); c.ca(39.4,'US','pena')
+    c.mus=[(0,'Volatile_Reaction',30,1),(5.3,"Burt's Requiem",20,0),(15.3,'Finally See The Light',10,0),(21.0,None,0,0),(24.0,'Go On Without Me',10,1),(31.8,None,0,0),(37.9,'Dangerous',8,2)]
+    return c
+def c10():
+    I=20.9; c=Cap(10,'THE LAST ONE',46.0,1); c.pon(US=(-.44,-.05,1.34),UX=(4.4,1.9)); c.mv(.001,'UX','incl',.6); c.ca(-1,'UX','mareo'); c.mi(-1,'UX','cam'); c.sitio=[(0,'sala'),(I,'isla')]
+    c.flags.update(repisa=['boina','reloj','cinta','chistera','balon','lupa'],doble=-5,sin=['UX'],acc=dict(US='campana',CH='campana'),gaf={'CH':-1},sinhasta=dict(FR=27.6,GB=27.6,DE=27.6,JP=27.6,CH=99),confeti=21.6)
+    c.luz(-1,'r',.01); c.timer(0,17.6,19,1.); c.sfx(0,'alarma',-9)
+    c.cam(0,'raw',.3,-7.0,2.9,-.2,0,2.2,34,golpe=[(.05,.06)]); c.ca(-1,'US','susto'); c.mi(-1,'US','boton'); [(c.mv(a,'US','salta',1),c.press(a+.34,'r',0)) for a in(.0,.45,.9,1.35)]; c.di(0,1.7,'US','COME ON!!','susto','g'); c.big(0,2.1,'HE\'S ALONE','r',1450,190)
+    c.cam(2.2,'pantalla'); c.big(2.4,1.2,'0:00 = GONE','r',1200,160); c.sfx(2.4,'pum',0)
+    c.cam(3.8,'c','US',up=.28); c.ca(3.7,'US','pena'); c.mi(3.7,'US','cam'); c.di(4.0,1.6,'US','NOBODY LEFT|TO PRESS...','pena')
+    c.cam(5.8,'raw',0,.6,3.7,0,6.1,3.05,30,emp=.10); c.sfx(5.9,'brillo',0)
+    c.cam(7.4,'c','US',up=.25); c.mv(7.0,'US','en',-1.6,-2.2,0,.3,.4); c.mi(7.3,'US',(5,0,.8)); c.ca(7.3,'US','duda'); c.ca(8.1,'US','sorpresa'); c.sfx(8.1,'dun',0)
+    c.cam(8.7,'raw',1.5,-4.2,1.8,4.1,1.9,.9,40,emp=.12); c.big(8.9,1.2,'WAIT...','a',480,220); c.sfx(8.9,'glitch',0)
+    c.cam(10.2,'c','US',up=.28); c.ca(10.1,'US','listo'); c.di(10.3,1.3,'US','HELLO, ME.','listo'); c.sfx(10.3,'brillo',0)
+    c.cam(11.8,'w'); c.mv(11.8,'US','ve',5.3,.2,.9); c.mv(12.75,'US','ir',4.9,1.0,.15); c.sfx(12.9,'bonk',2); c.vib(12.9,.6); c.mv(12.9,'UX','rueda',2.4,-1.9,1.0); c.mv(13.1,'US','ve',3.9,-1.9,.7); c.mi(11.8,'US','UX')
+    c.cam(14.2,'t','US','UX',tm=.4); c.ca(14.1,'US','euforia'); c.di(14.3,1.6,'US','YOU\'RE ME...|SO PRESS IT!','euforia','g')
+    c.cam(16.1,'raw',.5,-8.6,3.0,.6,0,2.1,34,golpe=[(17.4,.12)]); c.mv(16.2,'US','ir',4.3,-1.9,.2); c.mv(16.42,'US','ir',3.5,-1.9,.12); c.sfx(16.54,'patada',3); c.mv(16.54,'UX','lanza',-.44,-.05,1.34,.84,1.6,2); c.sfx(16.54,'silbido',0); c.press(17.38); c.big(17.4,1.0,'CLICK!','v',480,240)
+    c.cam(18.2,'raw',1.8,-7.4,1.0,2.6,-1.5,3.6,28); c.luz(18.2,'n',.3); c.mi(18.0,'US','techo'); c.mv(17.7,'US','ve',2.9,-2.1,.3); c.ca(18.1,'US','euforia'); c.di(18.3,1.1,'US','YEEES!!','euforia','g',dy=560); c.fuera(18.75,'US')
+    c.cam(19.8,'pantalla'); c.left(19.9,0); c.big(20.0,.9,'0 LEFT','v',1200,220); c.sfx(20.0,'publico',0)
+    # arriba
+    PP=dict(FR=(-1.6,-1.5),GB=(1.7,-1.6),JP=(-3.1,-.5),BR=(3.2,-.6),DE=(-1.9,1.3),IN=(1.9,1.3),CH=(.0,1.7))
+    for k,p in PP.items(): c.pon(**{k:(90,90)}); c.mv(I,k,'pos',*p); c.mv(I+.7+.07*len(k+k)*(ord(k[0])%4),k,'salta',7); c.ca(I,k,'euforia'); c.mi(I,k,'US')
+    c.mv(I,'UX','fuera'); c.mv(I,'US','cae',0,-2.4,.6); c.ca(I,'US','sorpresa'); c.mi(I,'US','cam'); c.flags['polvo']=[(I+.6,0,-2.4,.05,1.3)]; c.sfx(I+.6,'pop',2); c.flags['flash']=[I]; c.flags['sinhud_isla']=1
+    PR=((0,-11.2,3.2),(0,0,2.1),40)
+    c.cam(I,'raw',*PR[0],*PR[1],PR[2]); c.big(I+.7,1.9,'YOU MADE IT!','v',480,175); c.sfx(I+.7,'publico',2); c.ca(I+1,'US','euforia'); c.mv(I+1.0,'US','salta',6)
+    c.cam(23.9,'c','CH',up=.28,quita=['US']); c.mi(23.8,'CH','cam'); c.ca(23.8,'CH','feliz'); c.di(24.0,1.4,'CH','NICE PLAN.','feliz')
+    c.cam(25.7,'m','US',up=.3); c.mi(25.6,'US','cam'); c.di(25.9,1.5,'US','YOU FORGOT|THESE!','listo'); c.ca(25.6,'US','listo')
+    c.cam(27.4,'raw',*PR[0],*PR[1],PR[2]); c.sfx(27.6,'pop',4); c.sfx(27.65,'brillo',2); [c.ca(27.5,k,'ilusion') for k in PP]; [c.mi(27.5,k,'cam') for k in PP]; [c.mv(27.6,k,'salta',2) for k in PP]
+    c.cam(28.9,'c','FR',up=.3); c.di(29.0,1.2,'FR','MY BERET!','euforia'); c.ca(28.9,'FR','euforia')
+    c.cam(30.5,'raw',-.5,-7.6,1.0,0,-1,2.4,30); c.di(30.7,1.5,'US','WE\'RE FREE!!','euforia','g'); [c.mv(30.6+.05*i,k,'salta',5) for i,k in enumerate([*PP,'US'])]; c.sfx(30.7,'publico',1)
+    c.cam(32.7,'c','IN',up=.28,quita=['GB','US']); c.ca(32.6,'IN','duda'); c.mi(32.6,'IN',(2.2,-2,0)); c.di(33.0,1.9,'IN','WHY IS THE GRASS|SO... ROUND?','duda'); c.sfx(33.0,'raya',0)
+    s_=lambda x:x*x*(3-2*x)
+    def aleja(t): u=s_(max(0,min(1,(t-35.3)/3.2))); return (0,-11.2-29*u,3.2+13*u),(0,0,1.8-3.0*u),40-3*u
+    c.cam(35.2,'raw',0,-20,7,0,0,.2,40); c.cam(36.1,'raw',0,-29,11.5,0,0,-.3,38); c.cam(37.0,'raw',0,-40,16,0,0,1.6,37); [c.sfx(a,'pum',0) for a in(35.2,36.1,37.0)]; c.sfx(35.4,'grave',2); [c.ca(35.2,k,'sorpresa') for k in[*PP,'US']]; [c.mi(35.2,k,'cam') for k in[*PP,'US']]; c.big(37.1,2.1,'A GREEN|BUTTON?!','v',520,170); c.sfx(37.1,'dun',2)
+    c.pon(EA=(90,90)); c.flags['rad']={'EA':8.}; c.mv(39.3,'EA','pos',0,9,26); c.mv(39.31,'EA','en',0,7,3.5,2.2,0); c.ca(0,'EA','ilusion'); c.mi(0,'EA',(0,-4,-2))
+    c.cam(39.3,'raw',0,-38,13,0,3,5.2,36); c.sfx(39.3,'motor',2); c.di(40.6,1.7,'EA','OOH!|A BUTTON!','ilusion','g'); [c.ca(39.3,k,'susto') for k in[*PP,'US']]
+    c.cam(42.6,'raw',0,-9.4,2.2,0,.5,3.0,30); [c.mi(42.6,k,'cam') for k in[*PP,'US']]; [c.mv(42.6,k,'tiem',4) for k in[*PP,'US']]; c.di(42.7,1.3,'US','NOT AGAIN!!','susto','g'); c.mv(42.6,'EA','pos',0,13,1.5); c.big(43.9,2.2,'DO NOT PRESS IT!','r',1490,140); c.sfx(43.9,'pum',2); c.vib(43.9,1.)
+    c.mus=[(0,'Movement_Proposition',2,2),(3.8,'Go On Without Me',10,0),(8.1,None,0,0),(10.2,'Prelude_and_Action',12,2),(17.4,None,0,0),(18.2,'Finally See The Light',10,2),(33.0,None,0,0),(35.4,'Dangerous',8,2)]
+    return c
