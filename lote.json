@@ -1,0 +1,1 @@
+[{"x": "BUCLE=1 RAP=1 FPS=60 bash vid.sh 'e_fab2.py' 1080x1920x14 504 508 .10", "o": "m6w-fab2-00504"}, {"x": "BUCLE=1 RAP=1 FPS=60 bash vid.sh 'e_fab2.py' 1080x1920x14 508 512 .10", "o": "m6w-fab2-00508"}, {"x": "BUCLE=1 RAP=1 FPS=60 bash vid.sh 'e_fab2.py' 1080x1920x14 512 516 .10", "o": "m6w-fab2-00512"}]
