@@ -203,7 +203,7 @@ def cuadro(t):
     for c,s in caras:
         y=l and l['c']==c; b=boca_(l,uu) if y else (0,.5); p,_=cam.p1(v3(*(s.get('pcara') or POS.get(c) or G[c]['c']))); px=G[c]['r']*cam.px*.0175
         if not y and c!='MX' and px<27*Z: continue
-        if not y and (p[1]>H-(200 if c!='MX' else 130)*Z or p[1]<60*Z or (p[0]>1420*Z and p[1]<330*Z and sc!='M1') or (p[0]<560*Z and p[1]<120*Z)): continue
+        if not y and (p[1]>H-(200 if c!='MX' else 390 if sc=='M4' and t<it('t4')['t']-.3 else 130)*Z or p[1]<60*Z or (p[0]>1420*Z and p[1]<330*Z and sc!='M1') or (p[0]<560*Z and p[1]<120*Z)): continue
         desp=c=='MX' and sc=='M4' and it('t4')['t']-.25<t<it('t4')['t']+1.1
         ex=ROS.get(l['id'],'feliz') if y else ('listo' if desp else 'sueno' if c=='MX' or (no and n==0) or (sc=='M1' and t>RE) or(sc=='M2' and t<CR+.2) else 'miedo'); s['tcara']=1.35 if y and c!='MX' else 1.
         if ex=='sueno':
