@@ -242,7 +242,7 @@ def cuadro(t):
     if p.get('S'): rn=p['S']
     RT,IR=reg(rn); bg=fondo(t,no); F=np.empty((H,W,3),np.uint8); lk=0. if any(l['o'].get('b') for l in L_S) else 1.
     Lf.mundo(C.byref(TG),C.byref(RT),C.byref(IG),C.byref(IR),f8(cam.arr),cf(FOCO),cf(cam.ox),cf(cam.oy),f4(np.ascontiguousarray(st)),cf(no),cf(999.),u8(LUZ),LUZ.shape[1],LUZ.shape[0],cf(lk),cf(t),SS,W,H,u8(bg),u8(F))
-    l,uu=habla(t); S,cx=lienzo(); Q=TB.get(s['i']); bcol=any(z['o'].get('b') and t>z['t']+.1 for z in L_S); mm=cuantos(t,s); bot=250 if any(z['c']!='N' and z['t']-.1<=t<z['t']+z['d']+.2 for z in L_S) else 190; kc=any('k' in z['o'] and z['t']<=t<z['t']+z['d']+4.4 for z in L_S)
+    l,uu=habla(t); S,cx=lienzo(); Q=TB.get(s['i']); bcol=any(z['o'].get('b') and t>z['t']+.1 for z in L_S); mm=cuantos(t,s); bot=250 if any(z['c']!='N' and z['t']-.1<=t<z['t']+z['d']+.2 for z in L_S) else 60; kc=any('k' in z['o'] and z['t']<=t<z['t']+z['d']+4.4 for z in L_S)
     # caras, de grande a pequeña
     for c in sorted(R195,key=lambda c:-G[c]['r']):
         if bcol: break
@@ -303,7 +303,7 @@ def cuadro(t):
         if 'b' in o and o['b']==1 and t>=z['t']+1.0:
             for x,c_,T,Y,w_ in(('¿EL ABUELO?',BLA,74,250,'abuelo'),('¿EL PEQUEÑO?',CEL,74,370,'pequeño'),('¿Y TÚ?',AMA,150,540,'cuántos')): u=t-pw(z,w_); letra(cx,x,1262,Y,T,c_,.5,.17,z=back(u/.25) if u>0 else 0,ang=-.03)
     if hook: titulo(cx,t,s)
-    panel(cx,t,s,y); subt(cx,t); dialogo(cx,t,s); mezcla(F,S); q_=S_.index(s); f1=max(0,1-(t-s['A'])/.13) if q_ and S_[q_-1]['ty']!='M' else 0
+    panel(cx,t,s,y); dialogo(cx,t,s); mezcla(F,S); q_=S_.index(s); f1=max(0,1-(t-s['A'])/.13) if q_ and S_[q_-1]['ty']!='M' else 0
     if s['i']==5 or 1: pass
     return cv2.addWeighted(F,1-.8*f1,np.full_like(F,255),.8*f1,0) if f1>0 else F
 LUZ=np.ascontiguousarray(cv2.imread('noche.jpg',0))
@@ -347,7 +347,7 @@ def reloj(t):
         if foc and x>=SEG[foc]-1: n=ORD.index(foc); X_=x1-(x1-x0)*(86400-SEG[foc])/v; Y_=yb-60-3*78; linea(cx,[(X_*Z,yb*Z),(X_*Z,Y_*Z)],5*Z,(*AMA,1)); bolae(cx,foc,X_+(60 if foc=='JP' else 0),Y_,100,t,'feliz' if foc=='SS' else 'listo',(0,.5),1.); tw=t-pw(L[{'JP':2,'US':3,'SS':5}[foc]],{'JP':'once','US':'setenta','SS':'cuatro'}[foc]); etiqueta(cx,{'JP':'23:47','US':'72 SEGUNDOS','SS':'4 SEGUNDOS'}[foc],min(1660,max(1110,X_)),Y_-165,58,ROJ,back(tw/.25) if tw>0 else 0,-.04)
         if T[4]<=t<T[5]: tw=t-pw(L[4],'diecinueve'); etiqueta(cx,'LA MITAD DEL MUNDO',1375,350,62,ROJ,back(tw/.25) if tw>0 else 0,-.04)
         if t>T[6]+1: etiqueta(cx,'ACABAMOS DE LLEGAR',1375,340,66,ROJ,back((t-T[6]-1)/.25),-.03)
-    subt(cx,t); mezcla(F,S); f1=max(0,1-(t-s['A'])/.13); return cv2.addWeighted(F,1-.8*f1,np.full_like(F,255),.8*f1,0) if f1>0 else F
+    mezcla(F,S); f1=max(0,1-(t-s['A'])/.13); return cv2.addWeighted(F,1-.8*f1,np.full_like(F,255),.8*f1,0) if f1>0 else F
 def foto(t): return reloj(t) if esc(t)['ty']=='reloj' else cuadro(t)
 if __name__=='__main__':
     if sys.argv[1]=='f':
