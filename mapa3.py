@@ -215,7 +215,7 @@ def panel(cx,t,s,y):
                 u=back((t-Q[c])/.25) if k==0 else 1; Y=yy+H_+14+k*50; X=x+(1-u)*460; caja(cx,X,Y,w,42,10,NAVY,.93); bandera(cx,c,X+14,Y+8,40); traza(cx,NOM[c],(X+68)*Z,(Y+30)*Z,26*Z); cx.set_source_rgb(1,1,1); cx.fill(); letra(cx,f'{EDAD[c]:,}'.replace(',','.')+' años',X+w-16,Y+31,28,AMA,1,0)
     q=cuantos(t,s)
     if q:
-        m,n,l,u=q; u0=t-[z for z in s['L'] if 'm' in z['o']][0]['t']; x,yy,w,H_=1450,24,444,400; cx.save(); cx.translate((1-back(u0/.3))*520*Z,0); caja(cx,x,yy,w,H_,20,NAVY,.96,AMA if 0<u<1 else None); mm=min(m,67); z=1+.10*math.exp(-max(0,t-l['t'])*6); letra(cx,'SI TIENES',x+w/2,yy+46,34,CEL,.5,0); letra(cx,f'{m} AÑOS',x+w/2,yy+124,80,BLA,.5,0,z=z); letra(cx,'ERES MAYOR QUE',x+w/2,yy+182,34,CEL,.5,0); letra(cx,str(n),x+w/2,yy+318,150,AMA,.5,0,z=1+.08*math.exp(-max(0,u-.6)*6)*(u>.6)); letra(cx,'PAÍS' if n==1 else 'PAÍSES',x+w/2,yy+376,46,BLA,.5,0); cx.restore()
+        m,n,l,u=q; u0=t-[z for z in s['L'] if 'm' in z['o']][0]['t']; x,yy,w,H_=1450,24,444,400; cx.save(); cx.translate((1-back(u0/.3))*520*Z,0); caja(cx,x,yy,w,H_,20,NAVY,.96,AMA if 0<u<1 else None); mm=min(m,67); z=1+.10*math.exp(-max(0,t-l['t'])*6); letra(cx,'SI TIENES',x+w/2,yy+46,34,CEL,.5,0); letra(cx,f'{m} AÑOS',x+w/2,yy+124,80,BLA,.5,0,z=z); letra(cx,'ERES MAYOR QUE',x+w/2,yy+182,34,CEL,.5,0); letra(cx,str(n) if u>0 else '?',x+w/2,yy+318,150,AMA if u>0 else BLA,.5,0,z=1+(.08*math.sin(t*9) if u<=0 else 0)+.08*math.exp(-max(0,u-.6)*6)*(u>.6)); letra(cx,'PAÍS' if n==1 and u>0 else 'PAÍSES',x+w/2,yy+376,46,BLA,.5,0); cx.restore()
 def leyenda(cx,x,y,u,T=30):
     for i,(a,nm,c) in enumerate(TR):
         z=back((u-.12-.21*i)/.24) if u>.12+.21*i else 0
@@ -318,6 +318,16 @@ def reloj(t):
     for h in range(24): a=h/24*2*math.pi; r1=R-(34 if h%6==0 else 18); cx.move_to(math.sin(a)*r1*Z,-math.cos(a)*r1*Z); cx.line_to(math.sin(a)*(R-6)*Z,-math.cos(a)*(R-6)*Z); cx.set_source_rgb(1,1,1); cx.set_line_width((9 if h%6==0 else 4)*Z); cx.stroke(); (h%6==0) and letra(cx,str(h) if h else '24',math.sin(a)*(R-70),-math.cos(a)*(R-70)+18,54,BLA,.5,.18)
     cx.move_to(0,0); cx.line_to(math.sin(A)*(R-46)*Z,-math.cos(A)*(R-46)*Z); cx.set_line_cap(ca.LINE_CAP_ROUND); cx.set_source_rgb(*TIN); cx.set_line_width(22*Z); cx.stroke_preserve(); cx.set_source_rgb(*ROJ); cx.set_line_width(12*Z); cx.stroke(); cx.new_path(); cx.arc(0,0,20*Z,0,7); cx.set_source_rgb(*AMA); cx.fill_preserve(); cx.set_source_rgb(*TIN); cx.set_line_width(6*Z); cx.stroke()
     m=int(x); d=f'{m//3600%24:02d}:{m//60%60:02d}:{m%60:02d}'; caja(cx,-170,84,340,92,16,NAVY,1,AMA,5); letra(cx,d,0,152,66,BLA,.5,0); cx.restore()
+    if t<T[1]+.6: # sol y luna dan vueltas
+        f_=back((u0-.35)/.4)*(1-ss((t-T[1]-.2)/.35))
+        if f_>.03:
+            for k_,a0 in enumerate((0,math.pi)):
+                a_=a0+u0*1.15-1.2; sx,sy=(960+math.sin(a_)*560)*Z,(500-math.cos(a_)*400)*Z; R_=(74+4*math.sin(t*5))*Z*f_
+                if not k_:
+                    for i in range(12): b_=i*math.pi/6+t*.8; cx.move_to(sx+math.cos(b_-.16)*R_*1.1,sy+math.sin(b_-.16)*R_*1.1); cx.line_to(sx+math.cos(b_)*R_*1.5,sy+math.sin(b_)*R_*1.5); cx.line_to(sx+math.cos(b_+.16)*R_*1.1,sy+math.sin(b_+.16)*R_*1.1); cx.close_path(); cx.set_source_rgb(1,.72,.16); cx.fill_preserve(); cx.set_source_rgb(*TIN); cx.set_line_width(4*Z); cx.stroke()
+                cx.new_path(); cx.arc(sx,sy,R_,0,7); cx.set_source_rgb(*((1,.85,.32) if not k_ else (.93,.93,.84))); cx.fill_preserve(); cx.set_source_rgb(*TIN); cx.set_line_width(7*Z); cx.stroke()
+                if k_:
+                    for p_,q_,r_ in((-.3,-.35,.2),(.35,.1,.26),(-.2,.42,.14)): cx.new_path(); cx.arc(sx+p_*R_,sy+q_*R_,r_*R_,0,7); cx.set_source_rgb(.80,.79,.68); cx.fill()
     w=ancho('300.000 AÑOS EN UN DÍA',54*Z,'lilita')/Z
     letra(cx,'300.000 AÑOS EN UN DÍA',960 if k<.02 else 960,80,54,CEL,.5,.17,z=back((t-T[0]-L[0]['d']*.6)/.3) if t>T[0]+L[0]['d']*.6 else 0)
     if T[0]+L[0]['d']<=t<T[2]-.2: # la vida pasando
