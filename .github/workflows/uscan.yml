@@ -1,0 +1,34 @@
+name: uscan
+on:
+  push:
+    branches: ['uscan-src']
+permissions:
+  contents: write
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs: {m: '${{ steps.m.outputs.m }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: job.json, sparse-checkout-cone-mode: false}
+      - id: m
+        run: echo "m=$(jq -c .jobs job.json)" >> "$GITHUB_OUTPUT"
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: {j: '${{ fromJSON(needs.prep.outputs.m) }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: sudo mkdir -p /home/claude && sudo ln -s "$PWD/pk/m3" /home/claude/m3 && sudo ln -s "$PWD/pk/uscan" /home/claude/uscan && sudo chmod -R a+rwX /home/claude && mkdir -p out && nproc
+      - run: pip install -q -r req.txt && (which ffmpeg || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null))
+      - run: python3 pk/unpack.py && python3 -c "import sys;sys.path.insert(0,'/home/claude/m3/src');import film;film.Film('${{ matrix.j.v }}').frame(3.)" && CRF=21 python3 /home/claude/m3/src/render.py ${{ matrix.j.v }} ${{ matrix.j.a }} ${{ matrix.j.b }} out/c.mp4 && ls -la out
+      - name: Encrypt and push
+        run: |
+          openssl rand -hex 32 > k; openssl enc -aes-256-cbc -pbkdf2 -pass file:k -in out/c.mp4 -out c.enc; openssl pkeyutl -encrypt -pubin -inkey pub.pem -in k -out k.enc; rm k
+          mkdir o && split -b 90M c.enc o/c.enc. && mv k.enc o/ && cd o && git init -q -b out && git add -A && git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm out
+          for i in 1 2 3 4 5; do git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:refs/heads/uscan-o-${{ matrix.j.id }} && break; sleep $((RANDOM%20+5)); done
