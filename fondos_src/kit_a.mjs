@@ -7,7 +7,7 @@ export const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imu
 const hh = (i, j) => { let n = Math.imul(i, 374761393) + Math.imul(j, 668265263) | 0; n = Math.imul(n ^ n >>> 13, 1274126177); return ((n ^ n >>> 16) >>> 0) / 4294967296; };
 export const ruido = (x, y) => { const i = Math.floor(x), j = Math.floor(y), u = x - i, v = y - j, a = u * u * (3 - 2 * u), b = v * v * (3 - 2 * v); return (hh(i, j) * (1 - a) + hh(i + 1, j) * a) * (1 - b) + (hh(i, j + 1) * (1 - a) + hh(i + 1, j + 1) * a) * b; };
 // ---- color
-const hx = h => { h = h.slice(1); return [0, 2, 4].map(i => parseInt(h.substr(i, 2), 16)); };
+const hx = h => { h = h.slice(1); if (h.length === 3) h = [...h].map(q => q + q).join(''); return [0, 2, 4].map(i => parseInt(h.substr(i, 2), 16)); };
 export const mez = (a, b, t) => { const A = hx(a), B = hx(b); return '#' + A.map((v, i) => Math.max(0, Math.min(255, Math.round(v + (B[i] - v) * t))).toString(16).padStart(2, '0')).join(''); };
 export const osc = (a, t) => mez(a, '#1a0a1e', t), cla = (a, t) => mez(a, '#fff6dc', t);
 export const al = (a, t) => { const [r, g, b] = hx(a); return `rgba(${r},${g},${b},${t})`; };
