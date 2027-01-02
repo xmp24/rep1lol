@@ -1,1 +1,1 @@
-COLS=3 ANCHO=820 node hoja.mjs salida/h.jpg 211@.3 211@.45 220@.3 220@.6 221@.3 221@.8 222@.7 154@.85 153@.07 139@.5 137@.5 140@.9
+for n in museum alps_meadow paris_market english_kitchen cricket_ground german_bakery; do node fondos_src/a.mjs salida $n & done; wait
