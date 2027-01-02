@@ -6,5 +6,5 @@ export const V={
  pl:{r:'eu',giro:'it',con:['va','sm'],falta:'lt',dif:{t:'swap',a:'at',b:'lv'},tx:['TA MAPA MA','1 BŁĄD!','KŁAMAŁEM!','3 BŁĘDY!','SZUKAJCIE!','ILE?','KOMENTUJCIE!'],sea:0},
  mc1:{r:'la',giro:'ar',con:[],falta:'uy',dif:{t:'swap',a:'hn',b:'ni'},tx:['ESTE MAPA TIENE','¡1 ERROR!','¡MENTIRA!','¡3 ERRORES!','¡BÚSCALOS!','¿CUÁNTOS?','¡COMENTA!'],sea:1},
  mc2:{r:'la',giro:'mx',con:[],falta:'ec',dif:{t:'swap',a:'cu',b:'pr'},tx:['ESTE MAPA TIENE','¡1 ERROR!','¡TE MENTÍ!','¡3 ERRORES!','¡CORRE!','¿Y EL TERCERO?','¡COMENTA!'],sea:1},
- aow1:{r:'as',giro:'th',con:[],falta:'lk',dif:{t:'inv',a:'mm'},tx:['THIS MAP HAS','1 MISTAKE!','I LIED!','3 MISTAKES!','FIND THEM!','HOW MANY?','COMMENT!'],sea:2},
+ aow1:{r:'as',giro:'kz',con:[],falta:'lk',dif:{t:'inv',a:'mm'},tx:['THIS MAP HAS','1 MISTAKE!','I LIED!','3 MISTAKES!','FIND THEM!','HOW MANY?','COMMENT!'],sea:2},
  aow2:{r:'as',giro:'jp',con:[],falta:'kr',dif:{t:'inv',a:'la'},tx:['THIS MAP HAS','1 MISTAKE!','JUST KIDDING!','3 MISTAKES!','HURRY UP!','THE 3RD ONE?','COMMENT!'],sea:2}};

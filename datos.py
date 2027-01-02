@@ -51,7 +51,7 @@ for n,z in Z.items():
         al=unary_union(P);o=dict(c=c,g=gr,p=[round(pt.x,3),round(pt.y,3)],r=round(r,3),b=[round(v,3) for v in al.bounds])
         # giro 180: desplazamiento que mas tapa su hueco
         M=MultiPolygon([q for q in K[0]['P']]).buffer(0);bb=K[0]['b'];ce=((bb[0]+bb[2])/2,(bb[1]+bb[3])/2);rt=rotate(M,180,origin=ce);best=(0,0,0);w=max(bb[2]-bb[0],bb[3]-bb[1])
-        if c in('it','es','fr','gb','ar','mx','th','jp'):
+        if c in('it','es','fr','gb','ar','mx','th','jp','kz'):
             for st in(.06,.015):
                 x0,y0=best[1:]
                 for i in range(-5,6):

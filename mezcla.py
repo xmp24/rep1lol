@@ -11,7 +11,7 @@ def rms(y):
     q=np.sqrt((y.mean(1)[:len(y)//2400*2400].reshape(-1,2400)**2).mean(1));return np.sqrt((q[q>q.max()*.15]**2).mean())
 def voz(k):
     b=np.zeros((N,2));n,L=S[k];y=lee(V+n+'.mp3');y/=rms(y)/db(-17)
-    alt=lee(V+'es1.mp3');alt/=rms(alt)/db(-17);IN=[0,None,5.17,5.95,6.85,7.75,8.5];MX=[2.3,2.9,.74,.84,.84,.7,2.5];inf=[]
+    alt=lee(V+'es1.mp3');alt/=rms(alt)/db(-17);IN=[0,None,5.17,5.95,6.85,7.75,8.5];MX=[2.3,2.4,.74,.84,.84,.7,2.5];inf=[]
     for j,g in enumerate(L):
         src=y
         if g is None:g=S['es1'][1][j];src=alt
