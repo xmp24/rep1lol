@@ -142,7 +142,7 @@ mx|[serious] Ahí vas al hospital.|c; mx:flat; *idea:cruz
 es|[whispering] ¿Y si un día dices que SÍ pica?|c; es:scared!shiver
 mx|[grave, whispering] Ese día... corre.|c; mx:flat>scared; ~dark; z
 #6
-=arepa bg:cocina_caribe es:960:230:love co:400:210:happy ve:1520:210:happy
+=arepa bg:cocina_caribe es:960:190:love co:290:170:happy ve:1630:170:happy
 es|[mouth full, blissful] ¡Qué rica la arepa! ¿De dónde es?|w; *arepa; es:love; co:happy; ve:happy
 co|[proud] Mía.|c; co:smug
 ve|[prouder] MÍA.|c; ve:smug>angry
@@ -151,7 +151,7 @@ co|[icy] ¿Cómo así, parce?|w; *duelo:1; co:angry; ve:furious; es:scared; ~dar
 ve|[icy] Que diga el gallego. ¿De quién es?|w; *duelo:2; ve:angry; co:angry; es:scared!shiver
 es|[sweating] Es... del... ¿horno?|c; es:scared>squint; *sudor
 N|España ha sobrevivido.|w; *duelo:3; co:think>happy; ve:think>happy; es:dead
-=pisco bg:cocina_caribe es:960:230:happy pe:400:210:happy cl:1520:210:happy
+=pisco bg:cocina_caribe es:900:190:happy pe:290:170:happy cl:1630:170:happy
 es|[happy] Por cierto, ponme un pisco.|w; es:happy; pe:happy>flat; cl:happy>flat; *copa
 pe|[slowly] ¿Un pisco... de QUIÉN?|c; pe:angry; ~dark
 cl|[slowly] Sí, po. ¿De quién?|c; cl:angry; ~dark
@@ -273,7 +273,7 @@ pr|[energetic] ¡Y la canción del verano es mía!|w; *notas; pr:laugh!hop; es:s
 es|[curious] ¿Cuál?|c; es:think
 pr|[cool] Todas.|c; *notas; pr:smug
 #9
-=fiesta bg:fiesta_caribe es:960:230:sleepy do:420:205:laugh cu:1500:205:laugh
+=fiesta bg:fiesta_caribe es:900:185:sleepy do:330:165:laugh cu:1620:165:laugh
 es|[yawning] Bueno, pues... una siesta.|w; es:sleepy>sleep; do:happy; cu:happy; *luces; *hamaca2
 do|[shouting] ¿SIESTA? ¡Si la fiesta empieza AHORA!|w; *luces; do:laugh!hop; cu:laugh!hop; es:shock!jump; ~burst; *confeti
 do|[shouting over music] ¡Suelta la cadera, España!|w; *luces; *baile; do:laugh!hop; cu:laugh!hop; es:scared
@@ -299,7 +299,7 @@ ar|[happy] A treinta y cinco grados. En chancletas.|c; *navidad; ar:happy
 es|[very slowly] ¿Y... agosto?|c; es:scared!shiver; z
 uy|[calm] Uh. Agosto es lo peor.|w; *asoma:uy; es:scared; ar:cold; ~dark
 es|[panicking] ¡Yo VIVO de agosto!|c; es:shock!shake; ~burst; *idea:sombrilla
-=agosto bg:playa_fria es:460:205:scared ar:1460:200:cold
+=agosto bg:playa_fria es:400:190:scared ar:1580:178:cold
 N|Agosto. Cuatro grados.|w; *viento; es:cold!shiver; ar:cold; *termo
 es|[fake smile, shivering] Tranquilos. Las hamacas... están listas.|c; *viento; es:cold; *hamacas
 es|[confused] ¿Y ESE quién es?|w; *pinguino:1; es:think>shock; ar:happy
@@ -309,7 +309,7 @@ ar|[honest] No. Pero viene con los primos.|w; *pinguino:2; ar:happy; es:shock
 es|[hopeful] ¡Un millón de turistas!|c; *pinguino:2; es:shock>love
 ar|[gently] No pagan, gallego.|c; ar:sad; *pinguino:2
 es|[broken] ¿Ni una caña?|c; es:sad>cry
-=turistas bg:playa_fria de:420:210:happy gb:820:205:happy es:1420:225:scared
+=turistas bg:playa_fria de:300:172:happy gb:760:165:happy es:1600:185:scared
 de|[excited, German accent] ¡Por fin! ¡Sol! ¡Playa! ¡Pin... güinos?|w; de<l; gb<l; *viento; de^shades; de:laugh>shock; gb:happy; es:scared; *pinguino:3
 gb|[delighted, British accent] ¡Cuatro grados! ¡Qué calor!|c; *viento; gb:love!hop; *rojo
 de|[icy] Quiero hablar con el encargado.|c; *viento; de^shades; de:flat>angry; *toallahielo
@@ -351,7 +351,7 @@ N|Diez mil kilómetros. Con una parada para la siesta.|w; *viaje:vuelve; es:slee
 =casa map:hueco pt:460:205:love fr:1460:200:happy
 pt|[sunbathing] Ay, qué paz. Mi playa nueva...|c; *dosmares; pt:love
 es|[shouting from far away] ¡CUIDADOOOO!|w; *encaja:viene; pt:love>shock; fr:shock; ~speed
-pt|[squashed] ¡AY!|w; *encaja:choca; pt:squash!shake; fr:squash; ~burst
+pt|[squashed] ¡AY!|w; *encaja:choca; pt:squash!shake; fr:squash
 =casa2 map:iberia es:1000:190:love pt:420:170:squash fr:1560:165:flat
 es|[sighing happily] Hogar, dulce hogar.|w; es:love; pt:squash>angry; fr:flat
 fr|[flat, French accent] Devuélveme la playa.|c; fr:flat>sad
@@ -361,7 +361,7 @@ pt|[uneasy] España...|c; pt:think>scared
 pt|[pointing at the sea] ¿Qué es ESO?|w; *sombra; pt:shock!shake; es:sleep; ~dark; z
 =ahora map:atl2 es:1620:150:sleep mx:330:170:laugh
 N|¿Se acuerdan de «ahorita»?|w; *latam:0; mx:smug; es:sleep
-mx|[screaming, overjoyed] ¡AHORITA LLEGAMOOOOS!|w; *latam:1; mx:laugh!hop; es:sleep>shock!jump; ~burst; ~speed
+mx|[screaming, overjoyed] ¡AHORITA LLEGAMOOOOS!|w; *latam:1; mx:laugh!hop; es:sleep>shock!jump; ~speed
 ar|[shouting, happy] ¡Traje la parrilla!|w; *latam:2; *vienen:ar; es:shock; mx:laugh
 do|[shouting, happy] ¡Y yo la música!|w; *latam:2; *vienen:do; es:scared; mx:laugh!hop
 ve|[shouting, moved] ¡PAPÁÁÁ!|w; *latam:3; *vienen:ve; es:shock!shake; mx:laugh

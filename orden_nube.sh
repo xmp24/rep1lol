@@ -1,1 +1,1 @@
-node fondos_src/b.mjs salida
+P=$(node -e "import(\"./guion.mjs\").then(m=>{const a=m.LIN.flatMap(l=>l.sh.map((_,i)=>l.id+\".\"+i+\"@.62\"));const n=24;console.log(a.slice($I*n*3.5,$I*n*3.5+n*3.5).join(\" \"))})"); set -- $P; j=0; while [ $# -gt 0 ]; do ANCHO=460 COLS=5 node hoja.mjs salida/h${I}_$j.jpg ${@:1:30}; shift $(( $# < 30 ? $# : 30 )); j=$((j+1)); done

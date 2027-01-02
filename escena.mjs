@@ -8,7 +8,7 @@ for(const f of fs.readdirSync(D+'anim').filter(f=>f.endsWith('.mjs')).sort()){tr
 // camaras de mapa
 const c=(lo,la,z,o)=>({p:N.LL(lo,la),z,o}),u=(lo,la,z,o)=>({p:N.usP(lo,la,1),z,o}),h=(lo,la,z,o)=>({p:N.usP(lo,la,0),z,o:{k:0,...o}});
 const HUE={k:null};
-export const CAM={atl:c(-20,34,14),hueco:c(-3,35.5,44,HUE),canarias:c(-15.7,25.6,100,HUE),carib:c(-74,8.8,36),pacifico:c(-79,-38,24),plata:c(-55,-46,34),plata2:c(-55,-46,34,{nieve:.35}),partida:c(-3.5,38.5,62),iberia:c(-3.5,35.5,40),atl2:c(-38,10,8.5),iberia2:c(-8,31,27),final:c(-30,20,6)};
+export const CAM={atl:c(-20,34,14),hueco:c(-3,35.5,44,HUE),canarias:c(-15.7,25.6,100,HUE),carib:c(-74,8.8,36,{us:N.DE(-73.6,15.2)}),pacifico:c(-79,-38,24,{us:N.DE(-83,-29.5)}),plata:c(-55,-46,34,{us:N.DE(-50.6,-39.3)}),plata2:c(-55,-46,34,{nieve:.35,us:N.DE(-50.6,-39.3)}),partida:c(-3.5,38.5,62),iberia:c(-3.5,35.5,40),atl2:c(-38,10,8.5),iberia2:c(-8,31,27),final:c(-30,20,6)};
 // ---- tiempos
 let LT=null;if(fs.existsSync(D+'linea.json')&&!process.env.SINAUDIO)LT=JSON.parse(fs.readFileSync(D+'linea.json'));
 if(!LT){let t=.2;const L=LIN.map(l=>{const w=/[a-z]/i.test(l.cap)?l.cap.split(/\s+/):[],n=w.length,d=n?.35+n*.31:1.1,s0=t-.2,t0=t;t+=d+.2;return{id:l.id,t0,t1:t0+d,s0,s1:t-.2,w:w.map((z,i)=>[z,t0+i*d/n,t0+(i+1)*d/n])}});LT={dur:t,L}}
