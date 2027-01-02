@@ -43,7 +43,7 @@ cl|[putting down the cup] Ya. Ese sí fue temblor.|c; *tecito:fin; cl:think>flat
 es|[running away] ¡Adiós, adiós, adiós!|w; es:scared!hop; es>l; cl:happy; ~speed
 =plata map:plata es:1500:175:happy ar:420:170:sleep
 N|Y a la tercera... encaja perfecto.|w; *plata:llega; es:smug>happy; ar:sleep
-N|Entre Argentina y el océano, justo delante de Uruguay.|w; *plata:clic; es:laugh!hop; ar:sleep>shock; ~burst
+N|Entre Argentina y el océano, justo delante de Uruguay.|w; *plata:clic; es:laugh!hop; ar:sleep>shock
 ar|[waking up] Pará, pará, pará. ¿Y esto?|c; ar:shock>think
 es|[cheerful] ¡Vecinooo!|c; es:laugh
 N|La esquina que toca Argentina... es Galicia.|w; *plata:galicia; es:happy; ar:think>laugh
@@ -73,7 +73,7 @@ pe|[handing over a bill] Y debe el estacionamiento. Quinientos años.|w; *recibo
 es|[sweating] ¿Aceptáis... jamón?|c; *jamon; es:scared>happy
 mx|[sniffing, long pause] ...Pásale.|w; *jamon:huele; mx:think>love; pe:love; co:love; cu:love; es:laugh!hop; *confeti
 #4
-=bus bg:calle_latina es:640:230:happy ar:1330:215:happy
+=bus bg:calle_latina es:460:205:happy ar:1460:200:happy
 es|[relieved] ¡Qué gusto! ¡Aquí todos hablamos el mismo idioma!|w; es:love; ar:happy
 N|No.|w; es:love>flat; ar:smug; z
 es|[cheerful] Bueno, voy a coger el autobús.|2; *parada; es:happy; ar:happy>shock
@@ -83,7 +83,7 @@ es|[confused] ¡Pero si lo cojo todos los días!|c; es:think>happy; *parada
 ar|[faint] ¿TODOS LOS DÍAS?|c; ar:shock>dead!faint
 ar|[whispering] Acá se dice «tomar».|2; ar:squint; es:think
 es|[puzzled] ¿Me tomo el autobús? ¿Con hielo?|c; *busvaso; es:think>happy
-=guagua bg:calle_latina es:960:225:happy cu:420:205:happy cl:1500:205:happy
+=guagua bg:calle_latina cu:215:160:happy es:560:172:happy cl:1715:165:happy
 cu|[helpful] Olvida eso. Coge la guagua, chico.|w; cu:happy!hop; es:happy; cl:happy>shock; *idea:bus
 cl|[horrified] ¡¿LA GUAGUA?!|c; cl:shock!shake; ~burst
 es|[lost] ¿Qué es una guagua?|c; es:think!look
@@ -92,7 +92,7 @@ cl|[obvious] ¡Un BEBÉ!|c; *idea:bebe; cl:angry
 cu|[proud] La mía pasa a las ocho. Llena de gente.|w; *guagua:1; cu:smug; cl:shock; es:scared
 cu|[cheerful] ¡Y la gente va COLGANDO!|w; *guagua:2; cu:laugh!hop; cl:scared!shake; es:shock
 cl|[screaming] ¡CUIDEN A ESA GUAGUA, PO!|w; *guagua:3; cl:cry!shake; cu:think; es:dead; ~burst
-=torta bg:fonda_mexicana es:600:225:love mx:1330:215:happy
+=torta bg:fonda_mexicana es:460:205:love mx:1460:200:happy
 es|[birthday voice, happy] ¡Es mi cumpleaños! ¡Quiero una tarta!|2; es:love; mx:happy; *idea:tarta
 mx|[helpful] ¿Una torta? ¡Órale!|c; mx:happy>wink
 es|[slowly] Esto es un bocadillo.|w; *torta:sale; es:happy>flat; mx:smug
@@ -103,7 +103,7 @@ ar|[popping in] ¡Torta es la dulce, animal!|w; *asoma:ar; es:shock; mx:angry; *
 es|[nervous] En mi casa... una torta es otra cosa.|c; es:scared; *torta:vela
 mx|[curious] ¿Cuál?|c; mx:think
 N|Esta.|w; *guante; mx:happy>dead!faint; es:squint; ~burst
-=tortilla bg:fonda_mexicana es:600:225:smug mx:1330:215:happy
+=tortilla bg:fonda_mexicana es:460:205:smug mx:1460:200:happy
 es|[proud] Mira. Tortilla.|2; *tortilla:es; es:smug; mx:happy>think
 mx|[polite] Qué bonito pastel de papa.|c; mx:smug; *tortilla:es
 mx|[presenting] ESTO es una tortilla.|c; *tortilla:mx; mx:love
@@ -113,13 +113,13 @@ es|[panicking] ¡Que me la como! ¡Me la como!|w; *tortilla:come; es:scared!shak
 es|[mouth full, moved] ...Está buenísima.|c; es:scared>love
 mx|[calm again] ¿Y la tuya lleva cebolla?|2; *tortilla:es; mx:happy; es:love>shock
 es|[terrified whisper] No. Hagas. Esa. Pregunta.|c; es:scared!shiver; ~dark; z
-=cebolla map:partida es:960:210:scared
+=cebolla map:partida es:330:175:scared
 N|Demasiado tarde.|w; *parte:0; es:scared!shake
 e1|[shouting] ¡CON CEBOLLA!|w; *parte:1; es:angry; ~burst
 e2|[shouting] ¡SIN CEBOLLA!|w; *parte:2; es:furious; ~burst
 mx|[awed whisper] Se partió solo...|w; *parte:3; *asoma:mx; es:dead
 #5
-=ahorita bg:mercado_mexicano es:620:225:happy mx:1330:215:happy
+=ahorita bg:mercado_mexicano es:460:205:happy mx:1460:200:happy
 es|[polite] ¿Me pone unos tacos, por favor?|2; es:happy; mx:happy; *puesto
 mx|[friendly] ¡Claro! Ahorita te los traigo.|c; mx:wink
 es|[pleased] Perfecto. Espero.|c; es:happy; *reloj:0
@@ -130,7 +130,7 @@ mx|[thinking] Pues... ahorita es ahora. O al rato. O mañana.|c; *ruleta; mx:thi
 mx|[cheerful] O nunca.|c; *ruleta:fin; mx:smug
 es|[desperate] ¿Y cómo sabéis cuál es?|c; *telarana; es:squint!shake
 mx|[honest] Ah, no sabemos.|c; mx:flat>laugh
-=picante bg:mercado_mexicano es:620:225:happy mx:1330:215:smug
+=picante bg:mercado_mexicano es:460:205:happy mx:1460:200:smug
 es|[suspicious] ¿Esto pica?|2; *salsa; es:think; mx:smug
 mx|[too calm] No pica.|c; *salsa:no; mx:smug
 es|[relieved] Ah, vale.|c; *salsa:come; es:happy
@@ -158,7 +158,7 @@ cl|[slowly] Sí, po. ¿De quién?|c; cl:angry; ~dark
 es|[very fast] Agua. Quiero agua. De la nube. De nadie.|w; *copa:agua; es:scared!shake; pe:smug; cl:smug
 uy|[from behind, calm] El dulce de leche es mío.|w; *asoma:uy; es:cry; pe:think; cl:think
 es|[begging] ¡Por favor, NO!|c; es:cry!shake
-=tinto bg:cafetal co:1320:215:happy es:600:225:sleepy
+=tinto bg:cafetal es:460:205:sleepy co:1460:200:happy
 co|[sweet] Buenos días, parce. ¿Un tintico?|2; *taza:co; co:happy; es:sleepy>shock
 es|[shocked] ¿VINO? ¿A las siete de la mañana?|c; es:shock; *idea:vino
 co|[confused] Café. Un tinto es un café.|c; *taza:co; co:think
@@ -168,7 +168,7 @@ es|[amazed] ¿Te la REGALAN?|c; es:shock>love
 co|[patient] No. Es una forma de hablar.|c; co:flat>happy
 es|[shouting, overjoyed] ¿Me regala OTRO café? ¿Y un jamón? ¿Y el burro?|w; *regalos; es:laugh!hop; co:dead
 co|[sighing] Ay, juepucha.|c; co:dead
-=usted bg:cafetal co:1320:215:happy es:600:225:happy
+=usted bg:cafetal es:460:205:happy co:1460:200:happy
 co|[to a little dog] ¿Y usted ya comió, mi amor?|w; *perro; co:love; es:happy>think
 es|[surprised] ¿Le hablas de USTED al perro?|c; *perro; es:think>shock
 co|[whispering, offended] Claro. Es una persona muy seria.|c; *perro:corbata; co:flat
@@ -185,14 +185,14 @@ cl|[extremely fast] Ya po, si al tiro vamos, pero la micro venía llena y quedé
 es|[slowly] ¿Alguien tiene subtítulos?|c; es:dead
 mx|[sympathetic] Tranquilo. Nosotros también los ponemos.|c; mx:smug
 #7
-=doblaje bg:cine_latino es:600:225:happy mx:1330:215:happy
+=doblaje bg:cine_latino es:460:205:happy mx:1460:200:happy
 mx|[excited] ¡Me encanta esta película!|2; *pantalla:robot; mx:love; es:happy
 mx|[proud] Aquí el robot dice: «¡Hasta la vista!»|w; *pantalla:hasta; mx:laugh; es:think
 es|[proud] En la mía dice: «¡Sayonara!»|w; *pantalla:sayo; es:smug; mx:happy>flat
 mx|[slowly] ¿Por QUÉ?|c; mx:flat>think
 es|[obvious] Porque «hasta la vista» ya era español.|c; es:smug
 mx|[long pause] ...Tiene sentido. Y lo odio.|c; mx:think>squint; z
-=novela bg:mansion_novela es:960:235:happy ve:420:205:sad
+=novela bg:mansion_novela ve:460:205:sad es:1460:200:happy
 ve|[dramatic, telenovela] España... hay algo que debes saber.|w; *foco; ve:sad>cry; es:happy>think
 es|[nervous] ¿El qué?|c; es:scared
 ve|[very dramatic, voice breaking] Yo... soy... ¡tu HIJO!|c; *foco; ve:cry; ~dark; z
@@ -205,14 +205,14 @@ es|[overwhelmed] ¿Cuántos sois?|c; es:dead; *foco
 cu|[holding a paper] Y son quinientos años de mesada.|w; *pension; es:shock; ve:happy
 es|[weak] ¿Aceptáis... jamón?|c; *jamon; es:scared
 N|Continuará.|w; *continuara; es:scared; ve:cry
-=hueco1 map:hueco pt:560:215:happy fr:1340:205:flat
+=hueco1 map:hueco pt:460:205:happy fr:1460:200:flat
 fr|[bored, French accent] ¿Quién ha puesto una playa en mi sur?|2; *playafr; fr:flat>think; pt:happy
 pt|[proud] Ahora soy una isla. Una isla de LUJO.|c; *dosmares; pt:smug
 br|[calling, warm, Brazilian accent] ¡Portugal! ¡Vente para acá!|w; *llama:br; pt:shock>love; fr:flat
 pt|[tempted] No puedo. Estoy clavado.|c; *ancla; pt:sad
 ad|[tiny voice, far away] ¿Hola? ¿Alguien me ve?|w; *andorra; fr:think; pt:think
 fr|[lying] No.|c; fr:flat
-=hueco2 map:hueco de:560:215:happy gb:1340:205:happy fr:960:170:flat
+=hueco2 map:hueco de:430:185:happy gb:1520:180:happy fr:1020:150:flat
 de|[excited, German accent] ¡Vacaciones! Quince días en España.|w; de<l; *maletas; de^shades; de:happy; gb:happy
 de|[proud] Ya he puesto la toalla.|c; *toalla; de^shades; de:smug
 de|[watching it sink] Se ha hundido.|c; *toalla:hunde; de^shades; de:smug>shock
@@ -220,7 +220,7 @@ gb|[panicking, British accent] ¿Dónde está mi BAR?|c; gb:shock!shake; *idea:p
 fr|[pointing west] Se fue. A América.|w; *cartelamerica; de:shock; gb:cry; de^shades
 de|[determined] La reserva es para agosto. Vamos.|c; *maletas; de^shades; de:flat>angry; z
 #8
-=asado bg:parrilla_argentina ar:1330:220:smug es:600:225:happy
+=asado bg:parrilla_argentina es:460:205:happy ar:1460:200:smug
 ar|[solemn] Esto es un asado. Se necesita paciencia.|2; *parrilla:0; ar:smug; es:happy
 es|[rubbing tummy] ¿A qué hora se come?|c; es:happy
 ar|[calm] Cuando esté.|c; *parrilla:1; ar:flat
@@ -231,7 +231,7 @@ ar|[proud] ¡Ahora sí! Cinco kilos de carne. Por persona.|w; *parrilla:3; ar:la
 es|[polite] ¿Y la ensalada?|c; *carne; es:happy
 ar|[confused] ¿La qué?|c; ar:think
 uy|[from behind, calm] En mi casa queda mejor.|w; *asoma:uy; ar:flat>furious; es:scared; ~dark
-=mate bg:pampa_mate uy:1330:215:happy es:600:225:happy ar:960:190:happy
+=mate bg:pampa_mate uy:1540:185:happy es:380:195:happy ar:940:165:happy
 uy|[calm, generous] Tomá un mate, bo.|w; *mate:pasa; uy:happy; es:happy; ar:happy
 es|[bitter face, polite] Mmm. Qué... amargo. Gracias.|c; *mate:sorbe; es:happy>squint>happy
 ar|[gasping] ¡Dijo GRACIAS!|c; ar:shock!shake; ~burst
@@ -299,7 +299,7 @@ ar|[happy] A treinta y cinco grados. En chancletas.|c; *navidad; ar:happy
 es|[very slowly] ¿Y... agosto?|c; es:scared!shiver; z
 uy|[calm] Uh. Agosto es lo peor.|w; *asoma:uy; es:scared; ar:cold; ~dark
 es|[panicking] ¡Yo VIVO de agosto!|c; es:shock!shake; ~burst; *idea:sombrilla
-=agosto bg:playa_fria es:620:225:scared ar:1400:200:cold
+=agosto bg:playa_fria es:460:205:scared ar:1460:200:cold
 N|Agosto. Cuatro grados.|w; *viento; es:cold!shiver; ar:cold; *termo
 es|[fake smile, shivering] Tranquilos. Las hamacas... están listas.|c; *viento; es:cold; *hamacas
 es|[confused] ¿Y ESE quién es?|w; *pinguino:1; es:think>shock; ar:happy
@@ -348,7 +348,7 @@ es|[shouting, heroic] ¡A CASAAAA!|w; *plata:sale; es:laugh!hop; mx:happy; ~spee
 #12
 =vuelta map:atl es:1400:165:happy
 N|Diez mil kilómetros. Con una parada para la siesta.|w; *viaje:vuelve; es:sleep; ~speed
-=casa map:hueco pt:420:170:love fr:1560:165:happy
+=casa map:hueco pt:460:205:love fr:1460:200:happy
 pt|[sunbathing] Ay, qué paz. Mi playa nueva...|c; *dosmares; pt:love
 es|[shouting from far away] ¡CUIDADOOOO!|w; *encaja:viene; pt:love>shock; fr:shock; ~speed
 pt|[squashed] ¡AY!|w; *encaja:choca; pt:squash!shake; fr:squash; ~burst
@@ -374,6 +374,6 @@ pe|[sniffing] ...¿Tienes jamón?|c; *jamon; pe:smug>love
 N|¿Y qué país debería mudarse ahora?|w; *pregunta; es:cry; mx:laugh; ar:laugh; do:laugh; pe:happy
 `;
 export const LIN=[],ESC=[];let ac=0,es=null;for(const l of RAW.trim().split('\n')){if(!l.trim())continue;if(l[0]=='#'){ac=+l.slice(1);continue}
- if(l[0]=='='){const[id,bg,...p]=l.slice(1).trim().split(/\s+/);const nn=p.length;es={n:ESC.length,id,bg,ac,p:Object.fromEntries(p.map(q=>{const[c,x,r,e]=q.split(':');return[c,nn>4?{c,x:960+(+x-960)*1.13,r:+r*(c=='es'||+r>200?.84:.9),e:e||'flat'}:{c,x:+x,r:+r,e:e||'flat'}]})),l:[]};ESC.push(es);continue}
+ if(l[0]=='='){const[id,bg,...p]=l.slice(1).trim().split(/\s+/);const nn=p.length;es={n:ESC.length,id,bg,ac,p:Object.fromEntries(p.map(q=>{const[c,x,r,e]=q.split(':');return[c,nn>4?{c,x:960+(+x-960)*1.13,r:+r*(c=='es'||+r>200?.72:.8),e:e||'flat'}:{c,x:+x,r:+r,e:e||'flat'}]})),l:[]};ESC.push(es);continue}
  const i=l.indexOf('|'),j=l.indexOf('|',i+1),sp=l.slice(0,i),tx=l.slice(i+1,j).trim();const o={id:LIN.length,ac,sp,tx,cap:tx.replace(/\[[^\]]*\]\s*/g,'').trim(),sh:l.slice(j+1).split('||').map(s=>s.trim()),e:es.n};LIN.push(o);es.l.push(o.id)}
 if(process.argv[1]?.endsWith('guion.mjs')){const w=LIN.reduce((a,l)=>a+l.cap.split(/\s+/).length,0);console.log('lineas',LIN.length,'palabras',w,'letras',LIN.reduce((a,l)=>a+l.cap.length,0),'escenas',ESC.length);const A={};for(const l of LIN)for(const s of l.sh)for(const m of s.matchAll(/\*(\w+)(?::(\w+))?/g))((A[m[1]]??=new Set())).add(m[2]||'-');console.log(Object.entries(A).map(([k,v])=>k+'('+[...v].join()+')').join(' '));console.log([...new Set(ESC.map(e=>e.bg))].join(' '));const S={};for(const l of LIN)S[l.sp]=(S[l.sp]||0)+1;console.log(JSON.stringify(S))}
