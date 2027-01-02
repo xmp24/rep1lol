@@ -186,7 +186,7 @@ campo:{bolas:['au','nz'],cam:()=>({x:960,y:540,z:1}),
   const g0=-.5+.16*sin(T*7),sw=q>.36&&q<.62?sin(seg(q,.38,.6)*PI):0;bateador(x,C,170,92,lerp(g0,-2.4,sw),{e:sw>.2?'laugh':'angry',rot:.18*sw,mira:[1,-.3]});const la=q<.16?sin(q/.16*PI):0;lanzador(x,C,1768,92,{al:la*70,rot:-.5*la,e:la?'angry':'smug'});
   const pos=p=>{if(p<.45){const k=p/.45;return[lerp(1690,275,k),lerp(660,725,k)-Math.pow(max(0,sin(k*PI)),.55)*490]}const k=(p-.45)/.55;return[lerp(275,1700,k),lerp(725,700,k)-Math.pow(max(0,sin(k*PI)),.55)*500]};
   for(let i=7;i>0;i--){const p=q-i*.012;if(p<0||(q>.45&&p<.45))continue;const z=pos(p);x.save();x.globalAlpha*=.5-i*.06;F(x,'#fff',ci(z[0],z[1],22-i*2),0);x.restore()}const z=pos(q);pel(x,z[0],z[1],27,T*9);
-  if(q>.44&&q<.56){const k=seg(q,.44,.56);F(x,'#ffd42e',est(285,720,100*sin(k*PI),.5,9,n),9);F(x,'#fff',est(285,720,55*sin(k*PI),.5,9,n),0)}puf(x,1768,842,70,seg(q,.1,.3),n+2,'#e9dcc0')}},
+  if(q>.44&&q<.56){const k=seg(q,.44,.56);F(x,'#ffd42e',est(285,720,100*sin(k*PI),.5,9,n),9);F(x,'#fff',est(285,720,55*sin(k*PI),.5,9,n),0)}puf(x,1862,846,42,seg(q,.1,.3),n+2,'#e9dcc0')}},
 dia:{bolas:['au','nz'],
  cam:q=>({gb:cL(500),de:{x:830,y:573,z:1.28},in:{x:1170,y:573,z:1.28},it:{x:1170,y:573,z:1.28}})[q.k=='c'?q.p.l.sp:'-']||{x:960,y:540,z:1},
  mueve(V,C){if(C.p.k=='w')grada(V,C);else solo(V,C.p.l.sp);if(C.arg=='4'&&C.p.l.sp=='in')V.in.mira=[1,.1];if(C.arg=='3')for(const k in V)V[k].mira=[k=='de'?-.8:.8,.1];if(C.p.l.sp=='it'&&C.p.k=='c')V.it.mira=[-.8,0]},

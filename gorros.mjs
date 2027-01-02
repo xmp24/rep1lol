@@ -238,4 +238,4 @@ const TODOS={star:'sombrerito'},EXTRA={shades:['shades'],napkin:['servilleta'],b
 /** 'blanco' = no dibuja nada (la ropa la pinta otra animacion encima) */
 export function hat(x,nombre,pais,R,t=0){if(nombre=='-'||nombre=='blanco')return;x.save();x.scale(R,R);x.lineJoin=x.lineCap='round';
  let g;if(!nombre||nombre=='napkin'||nombre=='blanket'||nombre=='shades')g=pais;else if(nombre=='waiter')g='fr';else g=TODOS[nombre]||nombre;
- if(g&&Object.hasOwn(H,g))H[g](x,t);for(const e of EXTRA[nombre]||[])X[e](x,t);x.restore()}
+ if(g&&Object.hasOwn(H,g)){x.save();const q={in:.74,baile4:.72,baile1:.8,boda:.85}[g];if(q){x.translate(0,-.62);x.scale(1,q);x.translate(0,.62)}H[g](x,t);x.restore()}for(const e of EXTRA[nombre]||[])X[e](x,t);x.restore()}
