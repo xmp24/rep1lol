@@ -1,1 +1,1 @@
-AN=2560 CRF=18 bash trozo.sh
+echo hola > salida/x.txt
