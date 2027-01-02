@@ -42,7 +42,7 @@ export default{
    if(g=='pasa'){const q=eio(seg(C.ta,.25,1.3));at(x,lerp(u.x-u.r,e.x+e.r*1.3,q),lerp(800,820,q)-Math.sin(q*3.14)*330,1.3,Math.sin(q*6.28)*.5,x=>D.mate(x,T))}
    if(g=='sorbe'){const X=e.x+e.r*1.05;at(x,X,e.y+e.r*.92,1.35,-.34,x=>D.mate(x,T));for(let i=0;i<3;i++){const k=(T*2+i/3)%1;ci(x,X-50-k*30,e.y+e.r*.35,6+k*4,'#7fb040',4,{s:0})}}
    if(g=='quita'){const q=eio(seg(C.ta,.15,.8));at(x,u.x-u.r*1.5+q*60,810-Math.sin(q*3.14)*60,1.25,-.1,x=>D.mate(x,T,{sv:1}))}
-   if(g=='bombilla'||g=='alarma'){const s=g=='alarma'?Math.sin(T*50)*.05:seg(C.ta,C.d*.5,C.d)*Math.sin(T*16)*.5;at(x,e.x+e.r*1.35,836,1.6,0,x=>D.mate(x,T,{g:s}));if(g=='bombilla')at(x,e.x+e.r*1.35,836,pop(C.ta,C.d*.45),0,x=>{for(const k of[-1,1])L(x,`M${40+k*64} -250q${k*26} 26 ${k*6} 60`,'#fff',12)})}
+   if(g=='bombilla'||g=='alarma'){const s=g=='alarma'?Math.sin(T*50)*.05:seg(C.ta,C.d*.5,C.d)*Math.sin(T*16)*.5;at(x,e.x+e.r*1.5,836,1.4,0,x=>D.mate(x,T,{g:s}));if(g=='bombilla')at(x,e.x+e.r*1.35,836,pop(C.ta,C.d*.45),0,x=>{for(const k of[-1,1])L(x,`M${40+k*64} -250q${k*26} 26 ${k*6} 60`,'#fff',12)})}
    if(g=='alarma'){for(const X of[150,1770])at(x,X,200,pop(C.ta),0,x=>{F(x,'M-54 40C-54 -66 54 -66 54 40Z','#ff3a2a',10,{b:60});re(x,-74,36,148,34,10,'#4a4458',9);x.globalAlpha=.5;for(const a of[T*9,T*9+3.14])F(x,`M0 0L${Math.cos(a-.25)*330} ${Math.sin(a-.25)*330}L${Math.cos(a+.25)*330} ${Math.sin(a+.25)*330}Z`,'#ffd0a0',0,{s:0});x.globalAlpha=1})}
    if(g=='roto'){const X=u.x-u.r*1.6;at(x,X,838,1.35,-1.35,x=>D.mate(x,T,{sv:1}));F(x,`M${X-250} 852C${X-210} 800 ${X-130} 812 ${X-90} 790C${X-40} 812 ${X+10} 820 ${X+40} 852Z`,'#7fb040',8);D.trozos(x,X-90,800,C.ta,{n:14,c:['#7fb040','#5a8a2e'],r:12})}}},
 };

@@ -192,7 +192,7 @@ es|[proud] En la mía dice: «¡Sayonara!»|w; *pantalla:sayo; es:smug; mx:happy
 mx|[slowly] ¿Por QUÉ?|c; mx:flat>think
 es|[obvious] Porque «hasta la vista» ya era español.|c; es:smug
 mx|[long pause] ...Tiene sentido. Y lo odio.|c; mx:think>squint; z
-=novela bg:mansion_novela ve:460:205:sad es:1460:200:happy
+=novela bg:mansion_novela es:860:190:happy ve:320:175:sad
 ve|[dramatic, telenovela] España... hay algo que debes saber.|w; *foco; ve:sad>cry; es:happy>think
 es|[nervous] ¿El qué?|c; es:scared
 ve|[very dramatic, voice breaking] Yo... soy... ¡tu HIJO!|c; *foco; ve:cry; ~dark; z
@@ -231,7 +231,7 @@ ar|[proud] ¡Ahora sí! Cinco kilos de carne. Por persona.|w; *parrilla:3; ar:la
 es|[polite] ¿Y la ensalada?|c; *carne; es:happy
 ar|[confused] ¿La qué?|c; ar:think
 uy|[from behind, calm] En mi casa queda mejor.|w; *asoma:uy; ar:flat>furious; es:scared; ~dark
-=mate bg:pampa_mate uy:1540:185:happy es:380:195:happy ar:940:165:happy
+=mate bg:pampa_mate uy:1540:185:happy es:380:195:happy ar:1000:160:happy
 uy|[calm, generous] Tomá un mate, bo.|w; *mate:pasa; uy:happy; es:happy; ar:happy
 es|[bitter face, polite] Mmm. Qué... amargo. Gracias.|c; *mate:sorbe; es:happy>squint>happy
 ar|[gasping] ¡Dijo GRACIAS!|c; ar:shock!shake; ~burst
@@ -241,7 +241,7 @@ ar|[strict] «Gracias» es «no quiero más». Perdiste el turno.|2; ar:flat; es
 es|[reaching out] Vale. ¿Y esta pajita se mueve?|w; *mate:bombilla; es:think; ar:happy>shock; uy:happy>shock
 ar|[screaming] ¡NO TOQUES LA BOMBILLA!|w; *mate:alarma; ar:shock!shake; uy:shock!jump; es:scared; ~burst
 uy|[whispering, hurt] Se fue todo al tacho.|c; *mate:roto; uy:dead
-=futbol bg:football_stadium ar:420:200:smug br:780:195:happy uy:1160:195:happy es:1510:205:happy
+=futbol bg:football_stadium ar:300:165:smug br:720:155:happy uy:1130:155:happy es:1570:170:happy
 ar|[proud] Tres Mundiales.|w; *copas:3; ar:smug
 br|[sweet, Brazilian accent] Cinco.|c; *copas:5; br:smug
 uy|[calm] Cuatro.|c; *copas:4; uy:flat
@@ -251,7 +251,7 @@ es|[humming innocently] ¿Y quién ganó el último?|w; *copaes; es:smug; ar:sho
 ar|[looking away] Acá no se habla de eso.|c; ar:flat!look; ~dark
 es|[sweetly] Uno a cero, me parece que fue.|c; *copaes; es:wink
 ar|[taking out a notebook] El estacionamiento te sube al doble.|c; *multa; ar:smug; es:shock
-=pases bg:football_stadium ar:420:200:flat br:780:195:think uy:1160:195:sleepy es:1510:205:happy
+=pases bg:football_stadium ar:300:165:flat br:720:155:think uy:1130:155:sleepy es:1570:170:happy
 es|[concentrated] Pase. Pase. Pase. Pase. Pase.|w; *pases:1; es:happy!hop; br:think; ar:flat; uy:sleepy
 br|[bored] ¿Y cuándo tira?|c; br:sleepy
 es|[offended] ¿Tirar? No, no. PASAR.|c; *pases:2; es:smug
