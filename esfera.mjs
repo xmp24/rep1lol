@@ -13,7 +13,7 @@ export async function bandera(k){if(FL[k])return FL[k];const c=k.toLowerCase();l
 const PK={};let COLA=[];
 export async function pack(n){if(PK[n])return PK[n];const J=JSON.parse(fs.readFileSync(D+'dat/'+n+'.json'));const rd=async(f)=>{const im=await loadImage(fs.readFileSync(D+'dat/'+f)),W=im.width,H=im.height,o=new Uint8Array(W*H),B=512;const cv=createCanvas(W,B),q=cv.getContext('2d',{willReadFrequently:true});for(let y=0;y<H;y+=B){q.clearRect(0,0,W,B);q.drawImage(im,0,-y);const d=q.getImageData(0,0,W,Math.min(B,H-y)).data;for(let i=0,j=y*W;i<d.length;i+=4)o[j++]=d[i]}return{o,W,H}};
  const a=await rd(n+'_id.png'),b=await rd(n+'_d.png');const P={n,m:J.m,R:J.R,id:a.o,W:a.W,H:a.H,ds:b.o,dw:b.W,dh:b.H,P:J.P,by:{},idx:new Array(256).fill(null)};for(const c of J.P){P.by[c.k]=c;P.idx[c.id]=c;const w=c.bb[2]-c.bb[0],h=c.bb[3]-c.bb[1],q=Math.max(w/4,h/3);c.q=q;c.fx=(c.bb[0]+c.bb[2])/2;c.fy=(c.bb[1]+c.bb[3])/2;await bandera(c.k);c.area=SIL[c.k]?SIL[c.k].a:1e5;c.rad=Math.sqrt(c.area/Math.PI)/J.R}
- COLA.push(n);if(COLA.length>(+process.env.PACKS||3)){const x=COLA.shift();delete PK[x]}return PK[n]=P}
+ COLA.push(n);if(COLA.length>(+process.env.PACKS||4)){const x=COLA.shift();delete PK[x]}return PK[n]=P}
 // ---------- geometria: M = [derecha, arriba, frente]
 export const ll=(lo,la)=>{lo*=Math.PI/180;la*=Math.PI/180;const c=Math.cos(la);return[c*Math.cos(lo),c*Math.sin(lo),Math.sin(la)]};
 export const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];export const nor=a=>{const l=Math.hypot(...a)||1;return a.map(v=>v/l)};

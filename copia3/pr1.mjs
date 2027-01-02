@@ -1,0 +1,4 @@
+import {createCanvas} from './nucleo.mjs';import * as E from './esfera.mjs';import fs from 'fs';
+const W=1280,esc=W/1920,c=createCanvas(W*3,720*3),X=c.getContext('2d');let i=0;
+for(const[n,pk,lo,la]of[['pluto','p1',0,0],['moon','s_moon',0,0],['mars','s_mars',0,10],['europa','e1',0,0],['mercury',null,0,0],['titan',null,20,0],['earth','tierra',20,15],['mars',null,-30,8],['pluto',null,178,8]]){const cv=createCanvas(W,720),x=cv.getContext('2d');x.fillStyle='#1b2050';x.fillRect(0,0,W,720);x.setTransform(esc,0,0,esc,0,0);const V={cx:960,cy:540,R:480,M:E.mira(E.ll(lo,la)),esc};E.planeta(x,V,n);const t=Date.now();if(pk){const P=await E.pack(pk),st={};for(const q of P.P)st[q.id]={r:9};const t1=Date.now();E.paises(x,V,P,st);console.log(pk,Date.now()-t1,'ms pinta',t1-t,'carga')}E.luz(x,V,n);X.drawImage(cv,(i%3)*W,(i/3|0)*720);i++}
+fs.writeFileSync('/dev/shm/pla3/pr1.jpg',c.toBuffer('image/jpeg',85));

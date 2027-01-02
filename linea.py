@@ -1,7 +1,7 @@
 import json,re,numpy as np,os,corta3b as c3
-G=json.load(open('lin.json'));L=G['L'];C=json.load(open('voz/cortes.json'));FR=json.load(open('voz/frases.json')) if os.path.exists('voz/frases.json') else {}
+G=json.load(open('lin.json'));L=G['L'];C=json.load(open('voz/cortes4.json'));FR=json.load(open('voz/frases.json')) if os.path.exists('voz/frases.json') else {}
 dur=lambda lg,i:C[lg][str(i)]['v1']-C[lg][str(i)]['v0'] if str(i) in C[lg] else 1.7
-MX=1.12;t=0.;O={};EV=[];SC=[]
+MX=1.15;t=0.;O={};EV=[];SC=[]
 AJ=json.load(open('gaps.json')) if os.path.exists('gaps.json') else {}
 def pal(i,t0,d):
     w=L[i]['en'].split();m=len(w);R=c3.tiempos(i,FR.get(f'voz/en/{i}.wav'),C['en'].get(str(i)))
@@ -18,7 +18,7 @@ def pal(i,t0,d):
         o.append([w[k],round(t0+st[k],3),round(t0+f,3)])
     return o
 for s in G['S']:
-    s0=t;FIN=0;CL=0;LE=None;t+=.02 if s['id']=='h1' else .22
+    s0=t;FIN=0;CL=0;LE=None;t+=.02 if s['id']=='h1' else .18
     for n,i in enumerate(s['l']):
         l=L[i];de,ds=dur('en',i),dur('es',i);d=max(de,ds/MX) if l['t']!='x' else 1.7;fx=l['fx']
         ob=FIN-.1 if 'esp' in fx else FIN-.78*d if 'esp2' in fx else 0
@@ -38,8 +38,8 @@ for s in G['S']:
             if k=='cae':e['t1']=t0+v(1,.6);FIN=max(FIN,e['t1']+.15)
             if k=='rebota':e['t1']=t0+v(1,.1)+.45
             EV.append(e)
-        g=max(.15,min(.85,AJ.get(str(i),l['g'])))
-        if n==len(s['l'])-1:g=max(g,.2)
+        g=max(.1,min(.6,l['g']*.6))
+        if n==len(s['l'])-1:g=max(g,.16)
         O[i]=(dict(i=i,t0=round(t0,3),t1=round(t0+de if l['t']!='x' else t0+1.7,3),d=round(d,3),es=round(max(1,ds/d),4)));t=t0+d+g
     t=max(t,FIN+.25) if FIN>t-.6 else t
     SC.append(dict(id=s['id'],t0=round(s0,3),t1=round(t,3)))
@@ -57,6 +57,6 @@ for o in O:o['w']=pal(o['i'],o['t0'],o['t1']-o['t0']) if str(o['i']) in C['en'] 
 for e in EV:
     for k in('t','t1','fin'):
         if k in e:e[k]=round(e[k],3)
-O_=[O_[i] for i in range(len(L))];json.dump(dict(dur=round(t,3),L=O_,EV=EV,SC=SC),open('linea.json','w'),ensure_ascii=False)
+O_=[O_.get(i) for i in range(len(L))];json.dump(dict(dur=round(t,3),L=O_,EV=EV,SC=SC),open('linea.json','w'),ensure_ascii=False)
 print('dur',f'{int(t//60)}:{t%60:05.2f}');print(' · '.join(f"{s['id']} {int(s['t0']//60)}:{s['t0']%60:04.1f}" for s in SC))
 hu=[(round(O[k+1]['t0']-O[k]['t0']-O[k]['d'],2),k) for k in range(len(O)-1)];print('huecos >.9:',[h for h in hu if h[0]>.9]);print('EN mas corto que hueco:',[(o['i'],round(o['d']-(o['t1']-o['t0']),2)) for o in O if o['d']-(o['t1']-o['t0'])>.7])

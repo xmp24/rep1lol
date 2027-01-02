@@ -29,7 +29,7 @@ export function pintaCara(x,R,c,o={}){const L=o.fino?.8:1,ex=.3*R,ey=-.03*R,lw=.
  for(const q of[-1,1]){const w=c.w*R,h=c.h*R;let lt=c.lt,ca=c.ca;if(q>0&&c.asim){if(c.asim>.9)ca=1;else lt+=c.asim*.22}else if(c.asim)lt-=c.asim*.1;
   x.save();x.translate(q*ex,ey);const ov=()=>{x.beginPath();x.ellipse(0,0,w,h,0,0,7)};
   if(ca>.93){x.beginPath();const fe=c.m>.5&&c.ca<.99?-1:1;x.moveTo(-w*.95,0);x.quadraticCurveTo(0,fe*h*.62,w*.95,0);x.lineWidth=.14*R;x.strokeStyle='#fff';x.stroke();x.lineWidth=.062*R;x.strokeStyle=INK;x.stroke();if(c.lt>=1)for(const a of[-.55,0,.55]){x.beginPath();x.moveTo(w*a,h*(.3-.12*Math.abs(a)*2));x.lineTo(w*a*1.25,h*(.56-.12*Math.abs(a)*2));x.lineWidth=.04*R;x.stroke()}}
-  else{ov();x.fillStyle='#fff';x.fill();x.save();x.clip();
+  else{ov();x.lineWidth=(o.fino?.17:.12)*R;x.strokeStyle='rgba(255,255,255,.92)';x.stroke();ov();x.fillStyle='#fff';x.fill();x.save();x.clip();
    let g=x.createLinearGradient(0,-h,0,h);g.addColorStop(0,'rgba(72,84,170,.38)');g.addColorStop(.42,'rgba(72,84,170,0)');g.addColorStop(1,'rgba(72,84,170,.10)');x.fillStyle=g;x.fillRect(-w,-h,2*w,2*h);
    const pr=.112*R*c.p,px=c.gx*(w-pr*.8)*.72-q*w*.1,py=c.gy*(h-pr)*.62+h*.04;
    // iris + pupila
