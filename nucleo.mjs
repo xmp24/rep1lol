@@ -46,7 +46,7 @@ const FC={};export async function cargaBola(c){if(FC[c])return FC[c];const R=560
  else{let s=fs.readFileSync((fs.existsSync(D+"banderas")?D+"banderas/":D+"node_modules/flag-icons/flags/1x1/")+c+".svg",'utf8').replace('<svg ','<svg width="1200" height="1200" ');f=await loadImage(Buffer.from(s))}
  // bandera curvada como una esfera (se calcula una vez por bola)
  {const w=Math.round(R*2.2),h=Math.round(R*2.1),t=createCanvas(w,h),q=t.getContext('2d');q.drawImage(f,0,0,w,h);const A=q.getImageData(0,0,w,h),B=q.createImageData(w,h),d=A.data,o=B.data;for(let j=0;j<h;j++)for(let i=0;i<w;i++){const u=i/w*2-1,v=j/h*2-1,r2=u*u+v*v,k=.87+.13*Math.min(1.35,r2),X=clamp((u*k+1)/2*w,0,w-1.01),Y=clamp((v*k+1)/2*h,0,h-1.01),xi=X|0,yi=Y|0,fx=X-xi,fy=Y-yi,p0=(yi*w+xi)*4,p1=p0+w*4,z=(j*w+i)*4;for(let c=0;c<4;c++)o[z+c]=(d[p0+c]*(1-fx)+d[p0+4+c]*fx)*(1-fy)+(d[p1+c]*(1-fx)+d[p1+4+c]*fx)*fy}q.putImageData(B,0,0);f=t}
- x.translate(S/2,S/2);x.save();forma(x,R);x.clip();x.drawImage(f,-R*1.1,-R*1.05,R*2.2,R*2.1);const caja=()=>x.fillRect(-R*1.2,-R*1.2,2.4*R,2.4*R);
+ x.translate(S/2,S/2);x.save();forma(x,R);x.clip();x.fillStyle='#fff';x.fillRect(-R*1.2,-R*1.2,2.4*R,2.4*R);x.drawImage(f,-R*1.1,-R*1.05,R*2.2,R*2.1);const caja=()=>x.fillRect(-R*1.2,-R*1.2,2.4*R,2.4*R);
  // luz calida que satura el color (sin manchas blancas)
  let g=x.createRadialGradient(-R*.4,-R*.5,0,-R*.3,-R*.35,R*1.25);g.addColorStop(0,'rgba(255,226,170,.55)');g.addColorStop(.55,'rgba(255,226,170,.16)');g.addColorStop(1,'rgba(255,226,170,0)');x.globalCompositeOperation='soft-light';x.fillStyle=g;caja();
  // sombra de dibujos en dos tonos, borde suave
