@@ -254,7 +254,7 @@ const aceite={cam:()=>({x:1120,y:545,z:1.16}),mueve(V,C){if(V.in){lugar(C,V.in,7
  f0(x,C){agujero(x,0,C.T)},
  f1(x,C){const{t,d,T}=C,k=pop(t,.02,.25),g=eio(seg(t,d*.22,d*.42))*1.15,X=1085+sin(T*3)*6,Y=440+sin(T*4)*8;agujero(x,1,T);
   const on=seg(t,d*.36,d*.5);
-  if(on>0){const x0=X+84,y0=Y+52,y1=lerp(y0,812,on),W=20+sin(T*20)*2,P=[];for(let i=0;i<=10;i++){const u=i/10;P.push([x0+34*(1-(1-u)**2)+sin(u*9-T*16)*4,lerp(y0,y1,u)])}
+  if(on>0){const x0=X+62,y0=Y+94,y1=lerp(y0,812,on),W=20+sin(T*20)*2,P=[];for(let i=0;i<=10;i++){const u=i/10;P.push([x0+34*(1-(1-u)**2)+sin(u*9-T*16)*4,lerp(y0,y1,u)])}
    // charco brillante que rodea el hueco
    const e=eo(seg(t,d*.48,d)),YY=806,pt=u=>{const g=lerp(PI*1.02,-.02,u);return[HX+cos(g)*214,YY+sin(g)*50]};if(e>0){const A=[],B=[];for(let i=0;i<=20;i++){const u=i/20*e,q=pt(u),w=30*(.55+.45*sin(u*17+1)**2);A.push([q[0],q[1]-9]);B.unshift([q[0]*1+(q[0]-HX)*.06,q[1]+w])}S(x,poli([...A,...B]),'#ffd95a',{lw:8,sh:0,hl:7});for(const u of[.22,.45,.68,.88])if(u<e){const q=pt(u),l=min(1,(e-u)*3)*(34+16*sin(u*40))+sin(T*3+u*9)*4;S(x,x=>{x.moveTo(q[0]-15,q[1]+14);x.lineTo(q[0]-12,q[1]+20+l);x.arc(q[0],q[1]+20+l,12,PI,0,true);x.lineTo(q[0]+15,q[1]+14);x.closePath()},'#ffd95a',{lw:7,sh:0,hl:5})}}
    L2(x,P,W*2,'#ffd95a',9);L(x,P.map(([a,b])=>[a-9,b]),8,'rgba(255,255,255,.85)');if(on>=1)salpica2(x,x0+34,812,T)}
@@ -295,13 +295,15 @@ const llovizna={cam:()=>({x:960,y:540,z:1}),f0(x,C){const{T,ts}=C;x.save();pan(x
   const X=-80+((T*130)%2100),Y=890+sin(T*4)*5;en(x,X,Y,x=>{S(x,poli([[-70,0],[70,0],[44,36],[-44,36]]),'#fffaf0',{lw:8,sh:9});S(x,poli([[0,-62],[34,0],[-34,0]]),'#fff',{lw:8,sh:9});S(x,estrella(6,-72,20,.7,8,T),'#ff9a2e',{lw:5,sh:4})},{rot:sin(T*4)*.1})}};
 // siluetas de paises en coordenadas de pantalla
 const pais=(x,C,c,f)=>{const z=C.cam.z;x.save();x.translate(960,540);x.scale(z,z);x.translate(-C.cam.x,-C.cam.y);f(centro(c).p,z);x.restore()};
+let GS=null;/** contorno simplificado de la isla grande, para que el punteado se lea */
+const gbSimple=()=>GS??=(()=>{centro('gb');const R=RAW.filter(z=>z.c=='gb').flatMap(z=>z.R).sort((a,b)=>b.length-a.length)[0],P=[];for(let i=0;i<R.length;i+=2){const q=P.at(-1);if(!q||Math.hypot(R[i]-q[0],R[i+1]-q[1])>.85)P.push([R[i],R[i+1]])}const p=new N.Path2D();P.forEach((a,i)=>{const b=P[(i+1)%P.length],m=[(a[0]+b[0])/2,(a[1]+b[1])/2];i?p.quadraticCurveTo(a[0],a[1],m[0],m[1]):p.moveTo(m[0],m[1])});p.closePath();return p})();
 const GBC=()=>LL(-1.9,53.2);
 const CUENTA=[[-3.6,40],[-8.3,39.6],[2.2,46.8],[10.3,51],[12.4,43],[8.2,46.8],[19.3,52.2],[14.6,47.5],[15.5,49.8],[25,45.9],[9.3,56],[-8,53.2]];
 const cuenta2={cam:QUIETO,mapa(C){const h=C.arg=='hueco',k=eio(seg(C.t,0,.5));return{cam:h?{x:lerp(4,3.5,k),y:lerp(-54,-66.5,k),z:lerp(22,40,k)}:{x:4,y:-54,z:22},k:0,oculta:['gb']}},
  mueve(V,C){if(C.arg=='hueco'){for(const k in V)if(k!='es')V[k].oculta=true;if(V.es){lugar(C,V.es,330,655,190);V.es.mira=[.8,-.4]}return}const P={de:[150,108],fr:[405,108],it:[1535,108],es:[1785,108]};for(const k in P)if(V[k]){lugar(C,V[k],P[k][0],728,P[k][1]);V[k].mira=[P[k][0]<960?.7:-.7,-.7]}},
  f0(x,C){const{t,d,T}=C,h=C.arg=='hueco';x.save();pan(x,C);const gp=C.scr(GBC()),on=h?1:seg(t,d*.58,d*.66),par=.5+.5*sin(T*11);
   // hueco de Gran Bretaña
-  if(on>0){luz(x,gp[0],gp[1],h?520:330,'255,232,120',.5*on*(.7+.3*par));pais(x,C,'gb',(p,z)=>{x.globalAlpha*=on;x.fillStyle=`rgba(14,22,70,${.45+.2*par})`;x.fill(p);x.lineJoin=x.lineCap='round';x.setLineDash([30/z,24/z]);x.lineDashOffset=-T*46/z;x.lineWidth=14/z;x.strokeStyle=INK;x.stroke(p);x.lineWidth=7/z;x.strokeStyle='#fff';x.stroke(p)})}
+  if(on>0){luz(x,gp[0],gp[1],h?520:330,'255,232,120',.5*on*(.7+.3*par));pais(x,C,'gb',(p,z)=>{p=gbSimple();x.globalAlpha*=on;x.fillStyle=`rgba(225,236,255,${.2+.2*par})`;x.fill(p);x.lineJoin=x.lineCap='round';x.setLineDash([26/z,24/z]);x.lineDashOffset=-T*46/z;x.lineWidth=19/z;x.strokeStyle=INK;x.stroke(p);x.lineWidth=9/z;x.strokeStyle='#fff';x.stroke(p)})}
   if(!h){CUENTA.forEach((c,i)=>{const a=.02+i*min(.075,d*.045),q=t-a;if(q<0)return;const p=C.scr(LL(...c)),k=back(seg(q,0,.18)),s=i%2?4:-4;en(x,p[0],p[1]+(q<.3?-sin(seg(q,0,.3)*PI)*26:0),x=>{S(x,circ(0,0,35),'#3fae5a',{lw:8,sh:8,hl:6});txt(x,String(i+1),0,2,42,{sw:.14})},{k:max(.01,k),rot:s*.03+sin(T*4+i)*.06})})}
   if(on>0){const k=h?1:pop(t,d*.58,.25),s=h?290:200;txt(x,'?',gp[0]+(h?10:6),gp[1]+(h?30:20)+sin(T*7)*10,s*max(.01,k)*(1+.05*sin(T*14)),{fill:'#ffd42e',sw:.14,rot:sin(T*5)*.12})}
   if(h){ // boya con cartel y gaviota
@@ -325,11 +327,11 @@ function maletaD(x,ab,T){ // origen abajo-centro; ab 0..1 abierta
 const cuchara=x=>{S(x,caja(-7,-8,14,92,7),'#d5dbea',{lw:7,sh:0});S(x,el(0,-34,25,35),'#e6ebf6',{lw:7,sh:8,hl:6})};
 const my23=N.my(23);
 const maleta={cam:({k})=>k=='c'?{x:1290,y:535,z:1.18}:{x:960,y:540,z:1},
- mapa(C){if(C.arg=='te')return null;const q=seg(C.t,.05,.42),im=C.t-.42,b=im>0?Math.exp(-im*6)*sin(im*24)*-1.3:0;return{cam:{x:77.5,y:-22.5,z:17.5},k:0,off:{gb:[lerp(36,70.3,q*q*(3-2*q)*.4+q*q*.6)+b,55+sin(C.T*2.3)*.25]},us:{x:80-(im>0?b*.8:0),y:-my23,a:im>0?-b*.03:0,e:1}}},
+ mapa(C){if(C.arg=='te')return null;const q=seg(C.t,.05,.42),im=C.t-.42,b=im>0?Math.exp(-im*6)*sin(im*24)*-1.3:0;return{cam:{x:77.5,y:-22.5,z:17.5},k:0,off:{gb:[lerp(36,71.6,q*q*(3-2*q)*.4+q*q*.6)+b,50.5+sin(C.T*2.3)*.25]},us:{x:80-(im>0?b*.8:0),y:-my23,a:im>0?-b*.03:0,e:1}}},
  mueve(V,C){if(C.arg=='te'){if(V.in){lugar(C,V.in,640,700,150);V.in.mira=[.9,0]}if(V.gb){lugar(C,V.gb,1230,640,212);V.gb.rot+=.07*sin(C.T*2.1);V.gb.mira=[.55,.25]}}else{if(V.in){lugar(C,V.in,285,655,178);V.in.mira=[.9,-.2]}if(V.gb){const b=C.e.p.gb;V.gb.r=170;V.gb.x+=1450-b.x;V.gb.y+=30;V.gb.mira=[-.8,-.1]}}},
- f0(x,C){const{T,t}=C;if(C.arg=='te')return;x.save();pan(x,C);const p=C.scr([67.5,-12]),im=t-.42;
+ f0(x,C){const{T,t}=C;if(C.arg=='te')return;x.save();pan(x,C);const p=C.scr([68.5,-16.5]),im=t-.42;
   // estela y golpe de aparcar
-  if(im<0)for(let i=0;i<4;i++)L2(x,[[p[0]-620+t*900-i*40,p[1]-130+i*90],[p[0]-460+t*900-i*40,p[1]-130+i*90]],9,'#fff',5);else{for(let i=0;i<3;i++)salpica(x,p[0]-60+i*70,p[1]+150,seg(im,i*.05,.55+i*.05),80,8,i+3);for(let i=0;i<9;i++){const g=-1.9+i*.28,q=seg(im,0,.35);if(q<1)L2(x,[[p[0]+95+cos(g)*(60+80*eo(q)),p[1]-120+sin(g)*(60+80*eo(q))],[p[0]+95+cos(g)*(100+110*eo(q)),p[1]-120+sin(g)*(100+110*eo(q))]],11*(1-q)+1,'#ffd42e',5)}}
+  if(im<0)for(let i=0;i<3;i++)L2(x,[[p[0]-620+t*900-i*40,p[1]-130+i*90],[p[0]-460+t*900-i*40,p[1]-130+i*90]],9,'#fff',5);else{for(let i=0;i<3;i++)salpica(x,p[0]-60+i*70,p[1]+150,seg(im,i*.05,.55+i*.05),80,8,i+3);for(let i=0;i<9;i++){const g=-1.9+i*.28,q=seg(im,0,.35);if(q<1)L2(x,[[p[0]+95+cos(g)*(60+80*eo(q)),p[1]-120+sin(g)*(60+80*eo(q))],[p[0]+95+cos(g)*(100+110*eo(q)),p[1]-120+sin(g)*(100+110*eo(q))]],11*(1-q)+1,'#ffd42e',5)}}
   x.restore()},
  f1(x,C){const{t,d,T}=C;if(C.arg!='te'){const q=seg(t,.18,.5),im=t-.5,sq=im>0?Math.exp(-im*8)*cos(im*26)*.2:-.06*sin(q*PI),X=1758,Y=lerp(-200,872,q*q);suelo(x,X,874,150*q,.3);en(x,X,Y,x=>maletaD(x,0,T),{rot:(1-q)*.8+sin(T*5)*.02,sx:.9*(1+sq),sy:.9*(1-sq)});if(im>0){puf(x,X-110,868,seg(im,0,.4),100,8,'#efe2c8',2);puf(x,X+110,868,seg(im,0,.4),100,8,'#efe2c8',3)}return}
   // te: maleta detras y taza que se acerca a la boca
@@ -341,7 +343,7 @@ const maleta={cam:({k})=>k=='c'?{x:1290,y:535,z:1.18}:{x:960,y:540,z:1},
   en(x,X,Y,x=>{for(const[w,c]of[[36,INK],[18,'#fffaf0']]){x.beginPath();x.arc(-84,-6,30,1.3,5);x.lineWidth=w;x.strokeStyle=c;x.stroke()}S(x,x=>{x.moveTo(-84,-58);x.lineTo(84,-58);x.bezierCurveTo(82,24,52,62,0,62);x.bezierCurveTo(-52,62,-82,24,-84,-58);x.closePath()},'#fffaf0',{lw:10,sh:16,hl:9,den:x=>{x.fillStyle='#3b6fd8';x.fillRect(-100,-26,200,12);for(let i=-3;i<4;i++){x.beginPath();x.arc(i*26,8,7,0,TAU);x.fillStyle='#ff7f98';x.fill()}}});S(x,el(0,-58,84,17),'#fffaf0',{lw:9,sh:0});S(x,el(0,-56,66,11),'#c27a3a',{lw:5,sh:0})},{rot:so*.38});vapor(x,X-20,Y-80,T,150,11,3,40)}};
 // ================= pregunta final
 // pais, tamaño cara (grados), ancla opcional, lado de la mano, desfase
-const FI=[['us',17,[-98,40],-1],['x076',16,null,1],['in',13.5,[79,22],1],['au',17,[134,-25],-1],['ru',19,[92,60],1],['cn',16,[103,35],1],['ca',15,[-107,57],-1],['za',11,null,-1],['mx',10,null,-1],['eg',10.5,null,-1],['x032',10,[-65,-35],1]];
+const FI=[['us',17,[-98,40],-1],['x076',16,null,1],['in',13.5,[79,22],1],['au',17,[134,-25],-1],['ru',15,[95,55],1],['cn',16,[103,35],1],['ca',15,[-107,57],-1],['za',11,null,-1],['mx',10,null,-1],['eg',10.5,null,-1],['x032',10,[-65,-35],1]];
 const FE=['love','happy','laugh','smug','think','shock','happy','laugh','love','scared','happy'];
 const ORD=[2,1,3,0,5,7,8,4,6,10,9];
 const final={cam:QUIETO,mapa(C){return{cam:{x:18,y:-33,z:6.15*(1+.03*C.u)},k:0,sea:'#4a8ed0',oculta:FI.map(f=>f[0]).filter(c=>c!='in')}},mueve(V){for(const k in V)V[k].oculta=true},
