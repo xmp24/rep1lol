@@ -1,1 +1,1 @@
-node mini.mjs salida
+export COLS=4 ANCHO=600; node hoja.mjs salida/a.jpg 51@.7 53@.5 61@.35 61@.7 67@.3 67@.75 68@.7 70@.3 70@.55 74@.5 75@.5 84@.6 90@.2 90@.6 93@.6 201@.5; node hoja.mjs salida/b.jpg 52@.2 52@.35 52@.5 52@.65 86@.2 86@.25 86@.3 86@.35
