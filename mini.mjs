@@ -1,0 +1,14 @@
+// node mini.mjs carpeta : 3 miniaturas 2560x1440
+import {createCanvas} from './nucleo.mjs';import * as N from './nucleo.mjs';import fs from 'fs';import {AN} from './escena.mjs';import {actua} from './cara.mjs';
+const O=process.argv[2],W=2560,e=W/1920;for(const c of ['in','pt','es','fr','gb','de','it','pk','bd','np','nl'])await N.cargaBola(c);
+const B=(x,c,X,Y,r,f,o={})=>N.bola(x,{c,x:X,y:Y,r,t:1.3,...o,cara:actua([f],3,3.2,1.3,o.hab||0,o.mira||null,7)});
+const T=(x,L,y,z,o={})=>{x.font=`${z}px M9`;const ws=L.map(([s])=>x.measureText(s).width),sp=z*.28;let X=960-(ws.reduce((a,b)=>a+b,0)+sp*(L.length-1))/2;L.forEach(([s,c],i)=>{x.save();x.translate(X+ws[i]/2,y);x.font=`${z}px M9`;x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';x.strokeStyle=N.INK;x.lineWidth=z*.3;x.strokeText(s,0,z*.05);x.lineWidth=z*.22;x.strokeText(s,0,0);const g=x.createLinearGradient(0,-z*.4,0,z*.4);if(c=='y'){g.addColorStop(0,'#ffe83a');g.addColorStop(1,'#ff9a12')}else{g.addColorStop(0,'#fff');g.addColorStop(1,'#e4ecff')}x.fillStyle=g;x.fillText(s,0,0);x.restore();X+=ws[i]+sp})};
+const vi=(x,c='rgba(8,6,40,.5)')=>{const g=x.createRadialGradient(960,560,420,960,540,1180);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,c);x.fillStyle=g;x.fillRect(0,0,1920,1080)};
+const ray=(x,X,Y,c,n=22)=>{x.save();x.translate(X,Y);for(let i=0;i<n;i++){const a=i/n*6.283;x.beginPath();x.moveTo(0,0);x.lineTo(Math.cos(a)*2200,Math.sin(a)*2200);x.lineTo(Math.cos(a+.14)*2200,Math.sin(a+.14)*2200);x.fillStyle=c;x.fill()}x.restore()};
+const H=(n,f)=>{const cv=createCanvas(W,W*9/16),x=cv.getContext('2d');x.scale(e,e);N.setBase([e,0,0,e,0,0]);f(x);fs.writeFileSync(`${O}/${n}.jpg`,cv.toBuffer('image/jpeg',93))};
+// 1: India aparcada en Europa, aplastando a Portugal
+H('india_1_wrong_continent',x=>{x.save();N.mapa(x,{x:-6,y:-45,z:31},{k:1});x.restore();vi(x);B(x,'gb',1560,420,150,'shock');B(x,'fr',1750,690,165,'angry');B(x,'es',1330,905,170,'scared');B(x,'in',640,690,345,'love');B(x,'pt',1085,900,120,'dead',{sy:.72,sx:1.18,hat:'-'});T(x,[['WRONG','w'],['CONTINENT','y']],140,178)});
+// 2: cara a cara
+H('india_2_new_neighbor',x=>{N.mapa(x,{x:-9,y:-46,z:46},{k:1});ray(x,960,620,'rgba(255,230,120,.10)');vi(x);B(x,'in',560,690,370,'laugh');B(x,'gb',1385,720,330,'shock');T(x,[['NEW','w'],['NEIGHBOR','y']],140,190)});
+// 3: hueco en Asia
+H('india_3_where_is_india',x=>{N.mapa(x,{x:82,y:-22,z:30},{k:null});vi(x);x.save();x.setLineDash([26,20]);x.lineWidth=11;x.strokeStyle='#fff';const u=N.PAIS.in;x.translate(960,540);x.scale(30,30);x.translate(-82,22);x.lineWidth=.36;x.setLineDash([.9,.7]);x.stroke(u.p);x.restore();N.txt(x,'?',925,640,330,{fill:'#ffd42e',sw:.2});B(x,'pk',380,720,290,'shock');B(x,'bd',1540,730,280,'cry');B(x,'np',1180,395,135,'scared');T(x,[['WHERE','w'],['IS','w'],['INDIA?','y']],135,178)});
