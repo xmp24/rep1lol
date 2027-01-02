@@ -1,1 +1,1 @@
-CEL=330 EXP=happy,shock,angry node prueba_gorros.mjs salida/a.jpg in,np,za,ch,in+boda,in+baile2,in+baile3,in+baile4,in+baile5,in+baile1 2
+COLS=4 ANCHO=620 node hoja.mjs salida/h.jpg 134@.15 134@.4 134@.95 135@.5 137@.15 137@.7 138@.5 139@.3 139@.5 139@.7 139@.95 140@.3 140@.6 140@.85
