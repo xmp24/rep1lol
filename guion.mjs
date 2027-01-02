@@ -1,8 +1,8 @@
 // formato igual que usa2/guion.mjs (ver CONTRATO.md)
 export const RAW=String.raw`
 #1
-=salida map:atl es:1250:230:smug
-N|[urgent, excited] ¡España se acaba de arrancar de Europa!|w; *viaje:arranca; es:smug>laugh!shake; ~burst
+=salida map:atl es:1400:175:smug
+N|[urgent, excited] ¡España se acaba de arrancar de Europa!|w; *viaje:arranca; es:smug>laugh!shake
 es|[shouting, overjoyed] ¡ME MUDOOOO!|w; *viaje:cruza; es:laugh!hop; ~speed
 N|Son las tres de la mañana. Y va en pijama.|w; *viaje:cruza; es:happy>smug; ~speed
 N|¿Qué pasaría si España se mudara a Latinoamérica?|w; *viaje:cruza; *titulo; es:smug>wink; ~speed
@@ -11,12 +11,12 @@ pt|[half asleep] España... deja de dar vueltas.|c; pt:sleep>sleepy
 pt|[waking up] ¿España?|c; pt:think>shock!look
 N|Portugal se ha quedado solo. Con agua por los dos lados.|w; *olasol; pt:shock>scared
 pt|[realizing, thrilled] Espera... ¡Tengo DOS mares!|w; *dosmares; pt:shock>laugh!hop; ~burst
-=cajita map:canarias ic:960:200:sleep
+=cajita map:canarias ic:960:175:sleep
 ic|[sleepy] ¿Y nosotras?|c; ic:sleep>think
 N|Canarias iba en su cajita. Como en todos los mapas.|w; *cajita:tira; ic:shock!shake; ~speed
 ic|[resigned] Siempre igual.|c; *cajita:dentro; ic:flat
 #2
-=caribe map:carib es:960:235:love cu:420:180:sleep do:1500:180:happy
+=caribe map:carib es:960:165:love cu:330:150:sleep do:1590:150:happy
 N|Primera parada: el Caribe.|w; *caribe:0; es:love!hop; do:happy>think
 es|[delighted] ¡Sol, playa y sitio de sobra!|c; es:love>laugh
 do|[alarmed] ¡Loco, eso viene pa' ACÁ!|w; *caribe:1; do:shock!shake; cu:sleep>shock; ~speed
@@ -25,12 +25,12 @@ es|[straining] ¡Que cabe, que cabe!|w; *caribe:3; es:squash!shake; do:squash; c
 do|[squashed] ¡Tíguere, sácame el CODO!|c; do:squash!shake
 cu|[outraged] ¡Asere, se me mojó el dominó!|c; *domino; cu:angry>cry
 es|[hopeful] ¿Y si meto barriga?|c; *barriga; es:think>squint!shiver
-=aparca map:carib es:1200:230:squint ve:560:215:smug
+=aparca map:carib es:1420:165:squint ve:430:165:smug
 ve|[shouting directions] Dale, chamo, dale, dale, dale...|w; *gorrilla; *caribe:4; ve:happy!hop; es:squint
 ve|[shouting] ¡PARA!|w; *caribe:5; ve:shock!jump; es:shock!shake; ~burst
 ve|[casual] Bueno. Eso ya estaba roto.|c; *chapa; ve:flat>smug
 es|[embarrassed] Me busco otro sitio.|2; es:scared; es>l; ve:smug
-=chile map:pacifico es:600:230:happy cl:1340:215:flat
+=chile map:pacifico es:520:190:happy cl:1420:180:flat
 N|Segunda parada: el Pacífico.|w; *pacifico; es:happy; cl:flat
 es|[sighing, relaxed] Ahhh. Qué tranquilo.|c; es:happy>sleepy
 es|[terrified] ¡¿QUÉ HA SIDO ESO?!|w; *temblor:1; es:shock!shake; cl:flat
@@ -41,7 +41,7 @@ cl|[casual] Si se cae la lámpara, avísame.|c; *lampara:cuelga; cl:smug
 es|[screaming] ¡SE HA CAÍDO LA LÁMPARA!|w; *lampara:cae; es:shock!jump; ~burst; cl:flat
 cl|[putting down the cup] Ya. Ese sí fue temblor.|c; *tecito:fin; cl:think>flat
 es|[running away] ¡Adiós, adiós, adiós!|w; es:scared!hop; es>l; cl:happy; ~speed
-=plata map:plata es:1260:235:happy ar:640:220:sleep
+=plata map:plata es:1500:175:happy ar:420:170:sleep
 N|Y a la tercera... encaja perfecto.|w; *plata:llega; es:smug>happy; ar:sleep
 N|Entre Argentina y el océano, justo delante de Uruguay.|w; *plata:clic; es:laugh!hop; ar:sleep>shock; ~burst
 ar|[waking up] Pará, pará, pará. ¿Y esto?|c; ar:shock>think
@@ -52,7 +52,7 @@ es|[patient] No, no. Soy España entera.|2; es:flat; ar:happy
 ar|[warm] Sí, sí. Los gallegos.|c; ar:smug
 es|[losing patience] ¡Que Galicia es solo una ESQUINA!|c; es:angry!shake; *esquina
 ar|[soothing] Tranquilo, gallego.|2; ar:wink; es:angry>dead
-=uy1 map:plata uy:620:215:flat es:1320:230:happy
+=uy1 map:plata uy:480:180:flat es:1450:185:happy
 uy|[slow, calm] Bo. Me tapaste la vista.|2; *mateuy; uy:flat; es:happy>scared
 es|[guilty] Perdón.|c; es:scared
 uy|[after a long pause] ...Bueno. ¿Un mate?|c; *mateuy; uy:flat>happy
@@ -288,7 +288,7 @@ es|[begging] ¿Y cuándo dormís?|c; *luces:dia; es:cry
 do|[cheerful] ¡Ahorita!|c; *luces:dia; do:wink
 es|[broken] Otra vez no.|c; *luces:dia; es:cry!faint
 #10
-=junio map:plata2 es:1260:235:happy ar:640:215:cold
+=junio map:plata2 es:1380:190:happy ar:520:180:cold
 es|[stretching, happy] ¡Junio! ¡Por fin, el verano!|w; es^shades; es:love!hop; ar:cold; *sombrillaes
 ar|[wrapped in a scarf, shivering] ¿Qué verano?|c; *bufandaar; ar:cold!shiver
 es|[laughing] El de junio, hombre.|c; es^shades; es:laugh>flat
@@ -339,27 +339,27 @@ co|[whispering, proud] Aprendió.|c; co:shock>cry
 cl|[serious] Y cuídame a la guagua.|w; *regalo:cl; cl:sad; es:shock
 es|[relieved] ¡Ah, el autobús!|c; *regalo:bus; es:scared>laugh
 pe|[handing a paper] Y su estacionamiento.|w; *recibo; pe:smug; es:laugh>dead
-=empuja map:plata es:1260:235:love mx:640:215:sad
+=empuja map:plata es:1420:180:love mx:470:170:sad
 es|[emotional] Oye, ¿y cuándo venís a verme?|2; es:love; mx:sad>happy
 mx|[wiping a tear] Ahorita.|c; mx:cry>wink
 es|[laughing, moved] O sea, nunca.|c; es:laugh>cry
 N|Recuerden esa palabra.|w; mx:smug; es:happy; ~dark; z
 es|[shouting, heroic] ¡A CASAAAA!|w; *plata:sale; es:laugh!hop; mx:happy; ~speed
 #12
-=vuelta map:atl es:1000:230:happy
+=vuelta map:atl es:1400:165:happy
 N|Diez mil kilómetros. Con una parada para la siesta.|w; *viaje:vuelve; es:sleep; ~speed
-=casa map:hueco pt:420:200:love fr:1500:200:happy
+=casa map:hueco pt:420:170:love fr:1560:165:happy
 pt|[sunbathing] Ay, qué paz. Mi playa nueva...|c; *dosmares; pt:love
 es|[shouting from far away] ¡CUIDADOOOO!|w; *encaja:viene; pt:love>shock; fr:shock; ~speed
 pt|[squashed] ¡AY!|w; *encaja:choca; pt:squash!shake; fr:squash; ~burst
-=casa2 map:iberia es:960:235:love pt:400:200:squash fr:1520:200:flat
+=casa2 map:iberia es:1000:190:love pt:420:170:squash fr:1560:165:flat
 es|[sighing happily] Hogar, dulce hogar.|w; es:love; pt:squash>angry; fr:flat
 fr|[flat, French accent] Devuélveme la playa.|c; fr:flat>sad
 ic|[muffled, from a box] ¿Nos abre alguien?|w; *cajita:casa; es:shock; pt:think
 es|[lying down] Verano. Silencio. Siesta.|c; *hamaca2; es:happy>sleep
 pt|[uneasy] España...|c; pt:think>scared
 pt|[pointing at the sea] ¿Qué es ESO?|w; *sombra; pt:shock!shake; es:sleep; ~dark; z
-=ahora map:atl2 es:1560:215:sleep mx:500:225:laugh
+=ahora map:atl2 es:1620:150:sleep mx:330:170:laugh
 N|¿Se acuerdan de «ahorita»?|w; *latam:0; mx:smug; es:sleep
 mx|[screaming, overjoyed] ¡AHORITA LLEGAMOOOOS!|w; *latam:1; mx:laugh!hop; es:sleep>shock!jump; ~burst; ~speed
 ar|[shouting, happy] ¡Traje la parrilla!|w; *latam:2; *vienen:ar; es:shock; mx:laugh

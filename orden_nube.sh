@@ -1,1 +1,1 @@
-node prueba_gorros.mjs salida/g1.jpg
+ANCHO=560 COLS=4 node hoja.mjs salida/m2.jpg 0@.3 0@.75 1@.5 3@.75 7@.6 9@.5 11@.6 14@.8 15@.5 17@.5 19@.6 20@.5 21@.6 25@.5 28@.6 30@.5

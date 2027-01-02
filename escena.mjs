@@ -8,7 +8,7 @@ for(const f of fs.readdirSync(D+'anim').filter(f=>f.endsWith('.mjs')).sort()){tr
 // camaras de mapa
 const c=(lo,la,z,o)=>({p:N.LL(lo,la),z,o}),u=(lo,la,z,o)=>({p:N.usP(lo,la,1),z,o}),h=(lo,la,z,o)=>({p:N.usP(lo,la,0),z,o:{k:0,...o}});
 const HUE={k:null};
-export const CAM={atl:c(-20,34,14),hueco:c(-3,35.5,44,HUE),canarias:c(-15.7,26.6,100,HUE),carib:c(-74,8,34),pacifico:c(-79,-38,24),plata:c(-55,-46,34),plata2:c(-55,-46,34,{nieve:.35}),partida:c(-3.5,38.5,62),iberia:c(-3.5,35.5,40),atl2:c(-38,10,8.5),iberia2:c(-8,31,27),final:c(-30,20,6)};
+export const CAM={atl:c(-20,34,14),hueco:c(-3,35.5,44,HUE),canarias:c(-15.7,25.6,100,HUE),carib:c(-74,8.8,36),pacifico:c(-79,-38,24),plata:c(-55,-46,34),plata2:c(-55,-46,34,{nieve:.35}),partida:c(-3.5,38.5,62),iberia:c(-3.5,35.5,40),atl2:c(-38,10,8.5),iberia2:c(-8,31,27),final:c(-30,20,6)};
 // ---- tiempos
 let LT=null;if(fs.existsSync(D+'linea.json')&&!process.env.SINAUDIO)LT=JSON.parse(fs.readFileSync(D+'linea.json'));
 if(!LT){let t=.2;const L=LIN.map(l=>{const w=/[a-z]/i.test(l.cap)?l.cap.split(/\s+/):[],n=w.length,d=n?.35+n*.31:1.1,s0=t-.2,t0=t;t+=d+.2;return{id:l.id,t0,t1:t0+d,s0,s1:t-.2,w:w.map((z,i)=>[z,t0+i*d/n,t0+(i+1)*d/n])}});LT={dur:t,L}}
@@ -43,6 +43,7 @@ export function encuadre(p,t){const e=p.e,mp=e.bg[0]=='m',d=p.t1-p.t0,uu=clamp(t
  if(q){X=q.x??960;Y=q.y??540;z=q.z??1}
  else if(p.k=='c'&&sp){const b=e.p[sp],by=Yb(b,mp),rs=p.an.length?255:Object.keys(e.p).length>4?258:290;z=clamp(rs/b.r,1,2.15);X=b.x+(b.x<930?1:b.x>990?-1:0)*(p.an.length?330:170)/z*.9;Y=by+b.r*.95-372/z}
  else if(p.k=='2'&&sp&&p.otro&&V.length>1){const a=e.p[sp],b=e.p[p.otro],x0=Math.min(a.x-a.r*1.5,b.x-b.r*1.5),x1=Math.max(a.x+a.r*1.5,b.x+b.r*1.5);z=clamp(1780/(x1-x0),1,1.32);X=(x0+x1)/2;Y=Math.max(Yb(a,mp)+a.r*.95,Yb(b,mp)+b.r*.95)-352/z}
+ else if(p.k=='w'&&mp&&V.length<4){X=960;Y=540;z=1}
  else if(p.k=='w'&&V.length&&!e.todo){const x0=Math.min(...V.map(k=>e.p[k].x-e.p[k].r*1.6)),x1=Math.max(...V.map(k=>e.p[k].x+e.p[k].r*1.6));z=clamp(1860/(x1-x0),1,V.length==1?1.12:1.1);X=z>1?(x0+x1)/2:960;Y=540+(z-1)*300;
   // con mucha gente, la camara se va hacia quien habla
   if(V.length>3&&sp&&p.vis[sp]){const b=e.p[sp],q=eio(seg(t,.05,.6)),Z=clamp(215/b.r,1.12,1.34);z=lerp(z,Z,q);X=lerp(X,b.x+(960-b.x)*.5,q);Y=lerp(Y,Yb(b,mp)+b.r*.95-360/Z,q)}}
