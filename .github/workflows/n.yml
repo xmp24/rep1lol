@@ -1,20 +1,20 @@
 name: nube
-run-name: nube esp682a6210
+run-name: nube esp35e9c09a
 on: {push: {branches: ["nube-*"]}}
 permissions: {contents: write}
 jobs:
   a:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    strategy: {fail-fast: false, matrix: {i: [0, 1, 2, 3]}}
+    strategy: {fail-fast: false, matrix: {i: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
         with: {path: node_modules, key: canvas-121-b}
-      - env: {I: "${{ matrix.i }}", N: "4"}
+      - env: {I: "${{ matrix.i }}", N: "20"}
         run: |
           mkdir -p salida; [ -d node_modules/@napi-rs/canvas ] || npm i --no-save @napi-rs/canvas@1.2.1 >/dev/null 2>&1
           timeout 2400 bash orden_nube.sh > salida/log$I.txt 2>&1 || echo "SALIO CON ERROR" >> salida/log$I.txt
           tar czf v.tgz -C salida .; openssl rand -hex 32 > k.txt; mkdir o; openssl pkeyutl -encrypt -pubin -inkey render_pub.pem -in k.txt -out o/k.enc; openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in v.tgz -out v.bin; split -b 90m -d v.bin o/v.p; rm v.tgz v.bin
           cd o; git init -q -b o; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
-          for t in 1 2 3 4 5; do git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/nres-esp682a6210-$I && exit 0; sleep 4; done; exit 1
+          for t in 1 2 3 4 5; do git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/nres-esp35e9c09a-$I && exit 0; sleep 4; done; exit 1
