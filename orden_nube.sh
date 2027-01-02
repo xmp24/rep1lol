@@ -1,1 +1,1 @@
-which ffmpeg >/dev/null || sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; export ESTRICTO=1; T=38400; A=$((T*I/N)); B=$((T*(I+1)/N)); D=$(((B-A)/3)); for j in 0 1 2; do a=$((A+D*j)); b=$((j==2?B:A+D*(j+1))); ( for t in 1 2 3; do node render.mjs $a $b salida/$(printf %05d $a).mp4 && [ "$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 salida/$(printf %05d $a).mp4)" = "$((b-a))" ] && break; done ) & done; wait
+node mini.mjs salida
