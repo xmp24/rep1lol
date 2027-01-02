@@ -1,0 +1,1 @@
+import * as m from './guion.mjs';import fs from 'fs';fs.writeFileSync('guion_tx.py','import json\nTX=json.loads('+JSON.stringify(JSON.stringify(m.LIN.map(l=>l.tx)))+')\n');fs.writeFileSync('guion_ac.py','AC='+JSON.stringify(m.LIN.map(l=>l.ac))+'\n');fs.writeFileSync('lin.json',JSON.stringify(m.LIN));fs.writeFileSync('esc.json',JSON.stringify(m.ESC));

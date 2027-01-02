@@ -1,0 +1,6 @@
+// node hoja.mjs out.jpg id.plano@frac ... | node hoja.mjs out.jpg t:12.5 t:13 | COLS=4 ANCHO=640 | "cada:a-b:paso"
+import {createCanvas} from './nucleo.mjs';import fs from 'fs';import {PL,pinta,precarga} from './escena.mjs';
+const a=process.argv.slice(3).flatMap(s=>{const m=s.match(/^planos:(\d+)-(\d+)(?:@(.+))?/);return m?PL.filter(p=>p.n>=+m[1]&&p.n<=+m[2]).map(p=>p.l.id+'.'+p.i+'@'+(m[3]||.6)):[s]});const T=a.map(s=>{if(s.startsWith('t:'))return+s.slice(2);const m=s.match(/^(\d+)(?:\.(\d+))?(?:@([\d.]+))?/);const p=PL.find(q=>q.l.id==+m[1]&&q.i==+(m[2]||0));return p.t0+(p.t1-p.t0)*(m[3]?+m[3]:.6)});
+const co=+(process.env.COLS||Math.min(4,T.length)),w=+(process.env.ANCHO||640),h=w*9/16,S=createCanvas(co*w,Math.ceil(T.length/co)*(h+22)),q=S.getContext('2d');q.fillStyle='#111';q.fillRect(0,0,S.width,S.height);const cv=createCanvas(w,h),x=cv.getContext('2d');
+for(let i=0;i<T.length;i++){const p=PL.find(z=>T[i]<z.t1)||PL.at(-1);await precarga([p]);try{pinta(x,T[i],w/1920)}catch(e){console.log('FALLO',a[i],e.stack.split('\n').slice(0,4).join(' | '))}q.drawImage(cv,(i%co)*w,Math.floor(i/co)*(h+22)+22);q.fillStyle='#fff';q.font='16px M7';q.fillText(p.l.id+'.'+p.i+'  '+T[i].toFixed(1)+'s',(i%co)*w+6,Math.floor(i/co)*(h+22)+17)}
+fs.writeFileSync(process.argv[2],S.toBuffer('image/jpeg',86));

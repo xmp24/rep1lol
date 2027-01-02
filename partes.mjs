@@ -1,0 +1,6 @@
+import fs from 'fs';import crypto from 'crypto';import {LIN} from './guion.mjs';
+const src=fs.readFileSync('../ind/partes.mjs','utf8');const V=eval('({'+src.match(/export const V=\{([^}]*)\}/)[1]+'})');
+Object.assign(V,{er:'00731df901a74de5b9b000713f14718c',an:V.lu,jp:'7dc7084215d44059a48bd06de0185376',br:'7877e89f1be043469eb690dd093d19b5',bt:V.ad,mg:V.za,al:V.us});
+const AC={in:'Indian accent',pk:'Pakistani accent',bd:'Bangladeshi accent',gb:'British accent',de:'German accent',it:'Italian accent',fr:'French accent',np:'Nepali accent',ch:'Swiss accent',jp:'Japanese accent',br:'Brazilian accent',mx:'Mexican accent'};
+const tg=l=>AC[l.sp]&&!/accent/.test(l.tx)?l.tx.replace(']',', '+AC[l.sp]+']'):l.tx;const P=[];let c=[],n=0;for(const l of LIN){const k=Buffer.byteLength(tg(l))+16;if(n+k>2780&&l.sp!=c.at(-1)?.sp){P.push(c);c=[];n=0}c.push(l);n+=k}P.push(c);
+const out=[];P.forEach((p,i)=>{const vs=[...new Set(p.map(l=>V[l.sp]))];const t=p.map(l=>`<|speaker:${vs.indexOf(V[l.sp])}|>${tg(l)}`).join('\n');const f=`/home/claude/mem/tts/p${i}.txt`;fs.writeFileSync(f,t);out.push({i,ids:p.map(l=>l.id),vs});console.log(i,p[0].id,p.at(-1).id,Buffer.byteLength(t),`sha256:${crypto.createHash('sha256').update(t).digest('hex')}:${f}`);console.log(JSON.stringify(vs))});fs.writeFileSync('tts/partes.json',JSON.stringify(out));
