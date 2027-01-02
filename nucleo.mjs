@@ -11,7 +11,8 @@ export async function cargaIcono(n){if(IC[n])return IC[n];const k=iconoBody(n);i
  const sil=createCanvas(S,S),q=sil.getContext('2d');q.drawImage(im,0,0,S,S);q.globalCompositeOperation='source-in';q.fillStyle=INK;q.fillRect(0,0,S,S);
  const P=24,cv=createCanvas(S+2*P,S+2*P),x=cv.getContext('2d');for(let i=0;i<24;i++){const a=i/24*6.2832;x.drawImage(sil,P+Math.cos(a)*15,P+Math.sin(a)*15)}x.drawImage(im,P,P,S,S);cv.k=(S+2*P)/S;return IC[n]=cv}
 /** icon(x,nombre,cx,cy,alto,rot=0,flip=false,alpha=1) : hay que haberlo precargado con cargaIcono */
-export function icon(x,n,cx,cy,s,rot=0,flip=false,al=1){const c=IC[n];if(!c)return;x.save();x.globalAlpha*=al;x.translate(cx,cy);x.rotate(rot);if(flip)x.scale(-1,1);const z=s*c.k;x.drawImage(c,-z/2,-z/2,z,z);x.restore()}
+const MIP=new WeakMap();const mip=(c,px)=>{if(!(px>0))return c;let L=MIP.get(c);if(!L)MIP.set(c,L=[c]);let i=0;while(L[i].width>px*1.7&&L[i].width>40){if(!L[i+1]){const p=L[i],w=Math.max(8,Math.round(p.width/2)),q=createCanvas(w,w),y=q.getContext('2d');y.imageSmoothingEnabled=true;y.imageSmoothingQuality='high';y.drawImage(p,0,0,w,w);L[i+1]=q}i++}return L[i]};const esc_=x=>{const m=x.getTransform();return Math.hypot(m.a,m.b)};
+export function icon(x,n,cx,cy,s,rot=0,flip=false,al=1){const c=IC[n];if(!c||!(s>.5))return;x.save();x.globalAlpha*=al;x.translate(cx,cy);x.rotate(rot);if(flip)x.scale(-1,1);const z=s*c.k;x.imageSmoothingQuality='high';x.drawImage(mip(c,z*esc_(x)),-z/2,-z/2,z,z);x.restore()}
 // ---------- texto
 export function txt(x,s,px,py,size,{font='M9',fill='#fff',stroke=INK,sw=.2,align='center',rot=0,al=1,sombra=true}={}){x.save();x.globalAlpha*=al;x.translate(px,py);x.rotate(rot);x.font=`${size}px ${font}`;x.textAlign=align;x.textBaseline='middle';x.lineJoin='round';if(sw){if(sombra){x.lineWidth=size*sw;x.strokeStyle='rgba(10,6,20,.4)';x.strokeText(s,0,size*.07)}x.lineWidth=size*sw;x.strokeStyle=stroke;x.strokeText(s,0,0)}x.fillStyle=fill;x.fillText(s,0,0);x.restore()}
 export const YEL='#ffd42e';
@@ -78,7 +79,7 @@ let PC=null;export const setCara=f=>{PC=f};export const PIEL={in:'#e8903a',pk:'#
 /** bola(x,{c,x,y,r,e='flat',hat=undefined(la suya)|'-'|nombre,rot,sx,sy,bl,t,al,frio}) */
 export function bola(x,o){const c=FC[o.c];if(!c)return;const{r,e='flat',rot=0,sx=1,sy=1,bl=0,t=0,al=1}=o;x.save();x.globalAlpha*=al;x.translate(o.x,o.y);
  x.save();x.globalAlpha*=.28;x.fillStyle='#0a0618';x.beginPath();x.ellipse(r*.06,r*.93,r*.95*sx,r*.16,0,0,7);x.fill();x.restore();
- if(o.cen){x.rotate(rot);x.scale(sx,sy)}else{x.translate(0,r*.95);x.rotate(rot);x.scale(sx,sy);x.translate(0,-r*.95)}const k=r/c.R;x.drawImage(c,-c.S/2*k,-c.S/2*k,c.S*k,c.S*k);
+ if(o.cen){x.rotate(rot);x.scale(sx,sy)}else{x.translate(0,r*.95);x.rotate(rot);x.scale(sx,sy);x.translate(0,-r*.95)}const k=r/c.R;{const m=x.getTransform(),e=Math.max(Math.hypot(m.a,m.b),Math.hypot(m.c,m.d));x.imageSmoothingQuality='high';x.drawImage(mip(c,c.S*k*e),-c.S/2*k,-c.S/2*k,c.S*k,c.S*k)}
  if(e=='melt'){x.save();x.globalAlpha*=.55;x.fillStyle='#ff6a3c';forma(x,r*.97);x.globalCompositeOperation='source-atop';x.globalAlpha=.25;x.fill();x.restore()}
  if(o.frio){x.save();forma(x,r*.98);x.clip();x.fillStyle='rgba(150,215,255,.32)';x.fillRect(-r*1.2,-r*1.2,r*2.4,r*2.4);x.restore()}
  if(o.cara&&PC)PC(x,r,o.cara,{piel:PIEL[o.c]});else ojos(x,r,e,bl,t);if(HAT&&o.hat!='-')HAT(x,o.hat,o.c,r,t);x.restore()}

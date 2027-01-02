@@ -31,11 +31,12 @@ export function escenaA(x,q,cfg){const R=REG[cfg.reg],c=R.cam;
   if(d<0){const v=(d+.27)/.27,X=lerp(s.X,CX,eio(v)*.3+v*.7),Y=lerp(s.Y,yT,v)-Math.sin(v*Math.PI)*210;return bola(q,x,{c:k,x:X,y:Y,r:lerp(s.r,RT,v),cen:1,rot:lado*(1-v)*1.1,sy:1.12,sx:.92,cara:cara(q,{w:[[1,'furious']],sem:i})})}
   if(d<.5){const r=Math.exp(-d*9)*Math.cos(d*24),pr=seg(d,.36,.5);return bola(q,x,{c:k,x:CX+6*Math.sin(q.t*30),y:yT+sq*10,r:RT,hat:'-',sx:1+r*.2,sy:1-r*.22,rot:.07*Math.sin(d*18),cara:cara(q,{w:[[1,'laugh'],[1.2*seg(d,.12,.2)*(1-pr),'smug'],[4*pr,'shock']],gy:-.5*pr,sem:i})})}
   const v=clamp((d-.5)/.5),sl=-(((i+1)%10)%2?1:-1)*-1,px=CX+sl*-1*560*Math.sin(Math.min(1,v*1.25)*Math.PI*.5),X=lerp(px,s.X,eio(seg(v,.45,1))),Y=lerp(yT,s.Y,v*v)-Math.sin(v*Math.PI)*170;bola(q,x,{c:k,x:X,y:Y,r:lerp(RT,s.r,v),cen:1,rot:sl*-1*v*TAU*1,cara:cara(q,{w:[[1,'squash'],[3*seg(v,.3,.6),'scared']],sem:i})})};
+ pum(x,CX-175,TOP-8,u,.8,['#ffd42e','#fff'],n);pum(x,CX+175,TOP-8,u,.8,['#ffd42e','#fff'],n+5);
  const act=R.ch[mod(n,10)];for(const k of R.ch)if(est[k]>=.5&&est[k]<1)vuela(k);vuela(act);for(const k of R.ch)if(est[k]<0)vuela(k);
  // corona: bota en cada cambio
  const cy=yT-RT*.95-38-Math.sin(clamp(u/.3)*Math.PI)*150+sq*16,gi=(n%2?1:-1)*eo(clamp(u/.3))*TAU;icon(x,'crown',CX,cy,196*(1+.12*Math.sin(clamp(u/.3)*Math.PI)),u<.3?gi:.08*Math.sin(u*26));
  for(let i=0;i<7;i++){const p=mod(q.t/q.L*10+i/7,1);BRILLO(x,CX+Math.cos(i*2.3+.4)*240,870+Math.sin(i*2.3+.4)*210,44*Math.sin(p*Math.PI),p)}
- pum(x,CX,yT+90,u,1.3,['#ffd42e','#fff'],n);humo(x,CX-90,TOP,u,1.1);humo(x,CX+90,TOP,u,1.1);
+humo(x,CX-90,TOP,u,1.1);humo(x,CX+90,TOP,u,1.1);
  // tarjeta de comentario del campeon con sus likes subiendo
  return()=>{const z=.72+.28*back(clamp(u/.13)),y=482;x.save();x.translate(CX,y);x.rotate((n%2?.018:-.018)*(1-seg(u,0,.4)*.5));x.scale(z,z);const b=x=>{x.roundRect(-440,-76,880,152,46)};x.fillStyle='rgba(12,4,34,.35)';x.beginPath();x.roundRect(-434,-62,880,152,46);x.fill();fig(x,'#fff',b,13);fig(x,'#fff',x=>{x.moveTo(-40,70);x.lineTo(0,128);x.lineTo(40,70)},11);x.fillStyle='#fff';x.fillRect(-46,56,92,18);
   N.bola(x,{c:act,x:-352,y:-2,r:60,hat:'-',cara:cara(q,{w:[[1,'laugh']],sem:n})});let s=62;x.font='100px M9';const nm=R.nom[act];s=Math.min(62,100*330/x.measureText(nm).width);txt(x,nm,-268,2,s,{align:'left',fill:INK,sw:0});icon(x,'thumbs-up',146,-6-10*Math.abs(Math.sin(q.t/q.L*TAU*5)),112*(1+.25*Math.exp(-u*8)),-.1);const v=q.t>4.72?lerp(99900,900,eo((q.t-4.72)/.28)):900+99000*Math.pow(q.t/4.72,1.35);txt(x,num(v,q.es),212,2,62,{align:'left',fill:'#2f6bff',sw:0});x.restore()}}
