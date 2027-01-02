@@ -232,7 +232,7 @@ let HAYB={};const hayGorro=n=>HAYB[n]??=(()=>{const cv=createCanvas(300,300),q=c
 const baile={carga,cam:q=>q.arg=='fin'?{x:600,y:575,z:1.42}:q.arg=='5'?{x:960,y:560,z:1.05}:q.arg=='3'?{x:960,y:540,z:1.03}:LLENO,
  mueve(V,C){const{T,arg,u,ta,t}=C,i=V.in,c=V.ch;if(!i||!c)return;const L=lado(T);
   if(arg=='5'){pon(V,C,'in',985+L*40,205);pon(V,C,'ch',560+L*40*seg(u,.45,.7),185);i.rot+=L*.16;c.rot+=L*.16*seg(u,.45,.7)}else if(arg=='fin'){pon(V,C,'ch',470,180);pon(V,C,'in',930,180);if(u<.5){c.rot+=sin(T*8)*.03}else c.rot+=L*.14}
-  else{pon(V,C,'in',960,arg=='3'?185:arg=='2'?225:215),arg=='3'?-64:0);pon(V,C,'ch',205,140);if(arg!='3')i.rot+=L*.14;c.mira=[.9,-.2]}
+  else{pon(V,C,'in',960,arg=='3'?185:arg=='2'?225:215,arg=='3'?-64:0);pon(V,C,'ch',205,140);if(arg!='3')i.rot+=L*.14;c.mira=[.9,-.2]}
   i.hat='baile'+(arg=='fin'?5:arg);i.skin='baile';i._a=arg;if(arg=='fin'||arg=='5'&&u>.55){c.skin='baile';c._a=arg;c._t=1}
   if(C.ta<.3&&arg!='fin'){const q=seg(C.ta,0,.3);i.sx*=abs(cos(q*PI*3))*.85+.15}},
  bola(x,q,C){const te=TEMA[q._a]||TEMA[1],g=q.hat;const K={1:'#b81f3c',2:'#2b2f6e',3:'#ff6fb0',4:'#e0a012',5:'#14964a',fin:'#14964a'}[q._a];viste(x,q,{cuerpo:x=>{if(q._t){kurta(x,te[0],te[2]);guirnalda(x)}else kurta(x,K)},gorro:(x,r)=>{if(!q._t&&hayGorro(g))GORRO(x,g,q.c,r,q.t);else{x.scale(r,r);turb(x,te[0],te[2],sin(q.t*6)*.08)}}})},
