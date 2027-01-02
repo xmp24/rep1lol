@@ -1,1 +1,1 @@
-for v in m2 m3 m4 a1 a2 a3 a4; do node hoja.mjs salida/$v.jpg mundial $v 0.3 1.7 2.2 2.6-10.6:0.42 11.4; done
+AN=360 COLS=6 node hoja.mjs salida/s.jpg serie serie 0 0.15 0.35 0.6 0.9 1.15 1.4 1.7 2.0 2.4 2.7 3.0 3.3 3.7 4.1 4.6 5.2 5.9;node hoja.mjs salida/b.jpg mundial a4 0 0.1 3.1 4.3 5 6.5 12.0; node hoja.mjs salida/c.jpg mundial m1 0 0.1 1.5 3.3 4.0 5.1 12.45
