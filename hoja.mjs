@@ -1,0 +1,4 @@
+// node hoja.mjs salida.jpg t1 t2 .. (t o id+desfase) ; COLS ANCHO
+import {createCanvas} from '@napi-rs/canvas';import fs from 'fs';import * as E from './esc.mjs';
+const A=+(process.env.ANCHO||640),n=+(process.env.COLS||3),R=process.argv.slice(3);await E.prepara();const H=A*9/16,W0=+(process.env.AN||960),H0=W0*9/16,c=createCanvas(W0,H0),x=c.getContext('2d'),o=createCanvas(A*n,H*Math.ceil(R.length/n)),y=o.getContext('2d');
+R.forEach((r,i)=>{const[k,d]=r.split('+');const t=isNaN(+k)?E.TL.L.find(l=>l.id==k).a+ +(d||.6):+k;try{E.cuadro(x,t,W0,H0)}catch(e){console.log('ERR',r,e.stack.split('\n').slice(0,3).join('|'));x.setTransform(1,0,0,1,0,0)}y.drawImage(c,(i%n)*A,Math.floor(i/n)*H,A,H);y.fillStyle='#ff0';y.font='16px LIL';y.fillText(r+' '+t.toFixed(1),(i%n)*A+6,Math.floor(i/n)*H+H-6)});fs.writeFileSync(process.argv[2],o.toBuffer('image/jpeg',84))

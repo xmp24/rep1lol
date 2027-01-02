@@ -1,0 +1,1 @@
+import {createCanvas} from '@napi-rs/canvas';import fs from 'fs';import * as E from './esc.mjs';await E.prepara();const W=+(process.env.AN||2560),c=createCanvas(W,W*9/16),x=c.getContext('2d');for(const a of process.argv.slice(3)){E.cuadro(x,+a,W,W*9/16);fs.writeFileSync(process.argv[2]+a+'.jpg',c.toBuffer('image/jpeg',92))}

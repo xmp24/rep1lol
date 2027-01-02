@@ -1,0 +1,5 @@
+// node render.mjs F0 F1 salida.mp4 ; AN CRF PRE
+import {createCanvas} from '@napi-rs/canvas';import {spawn} from 'child_process';import * as E from './esc.mjs';
+const[f0,f1,out]=[+process.argv[2],+process.argv[3],process.argv[4]],W=+(process.env.AN||2560),H=W*9/16,CRF=process.env.CRF||'18';await E.prepara();const c=createCanvas(W,H),x=c.getContext('2d');
+const p=spawn('ffmpeg',['-v','error','-y','-f','rawvideo','-pix_fmt','rgba','-s',`${W}x${H}`,'-r','60','-i','-','-an','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset',process.env.PRE||'medium','-crf',CRF,...(process.env.MR?['-maxrate',process.env.MR,'-bufsize',(parseFloat(process.env.MR)*2)+'M']:[]),'-g','120','-bf','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-movflags','+faststart',out],{stdio:['pipe','inherit','inherit']});
+const t0=Date.now();for(let f=f0;f<f1;f++){E.cuadro(x,f/60,W,H);const b=c.data();if(!p.stdin.write(Buffer.from(b)))await new Promise(r=>p.stdin.once('drain',r));if((f-f0)%60==0)console.log(f,((Date.now()-t0)/1000).toFixed(0)+'s')}p.stdin.end();await new Promise(r=>p.on('close',r));console.log('hecho')
