@@ -2,7 +2,7 @@
 export const RAW=String.raw`
 #1
 =old map:old in:620:230:happy
-N|Fifty million years ago, India got bored, and moved.|w; *viejo:corre; in:happy!shake; ~speed
+N|Fifty million years ago, India got bored, and moved.|w; *viejo:corre; in:happy!shake
 N|He hit Asia so hard, he made the Himalayas.|w; *viejo:choca; in:squash>dead; ~burst
 np|[calm, flat] Ow.|c; *cumbre; np<u; np:flat
 in|[small voice] Sorry.|c; in:dead>scared
@@ -171,7 +171,7 @@ de|[looking at a fax machine] ...We have a fax.|c; *fax; de:think>sad
 =puntual bg:german_station de:560:215:sad in:1330:230:happy
 de|[ashamed] My train is two hours late.|2; *anden:tarde; de:sad; in:happy
 in|[delighted] Only TWO? What a railway!|c; in:love!hop; *anden:tarde
-de|[tearing up] Nobody has ever said that to me.|c; de:sad>cry>love; z
+de|[tearing up] Nobody has ever said that to me.|c; *anden:tarde; de:sad>cry>love; z
 =tren bg:german_station in:560:225:happy de:1330:205:think
 in|[helpful] How many people fit in this train?|2; *vagon:vacio; in:think; de:think
 de|[reading] Two hundred and eighty.|c; *vagon:vacio; de:smug
@@ -179,13 +179,13 @@ in|[whistling to everyone] I have an idea!|w; *vagon:llena; in:laugh!hop; de:sho
 de|[tiny voice] Two thousand... and it is ON TIME.|c; *vagon:sale; de:shock>love
 =bici bg:amsterdam_canal nl:560:215:smug in:1330:230:happy
 nl|[proud, Dutch accent] Me. Two kids. A fridge. One bicycle.|w; *bici:nl; nl:smug; in:shock
-in|[respectful] Not bad.|c; in:smug
+in|[respectful] Not bad.|c; *bici:nl; in:smug
 in|[presenting] Me. My wife. Three kids. Grandmother. And a door.|w; *bici:in; in:happy; nl:shock
-nl|[bowing] ...Teach me.|c; nl:shock>love; z
+nl|[bowing] ...Teach me.|c; *bici:in; nl:shock>love; z
 =suiza1 bg:alps_meadow ch:560:210:happy in:1330:230:love
 ch|[calm, pleased] Ahh. My mountains. So quiet.|w; *vaca; ch:happy; in:think>love
-in|[gasping] I KNOW this place!|c; in:shock!hop
-ch|[confused] You have been here?|c; ch:think
+in|[gasping] I KNOW this place!|c; *vaca; in:shock!hop
+ch|[confused] You have been here?|c; *vaca; ch:think
 in|[trembling with excitement] It's in every MOVIE!|c; in:love!shiver; *idea:cine
 ch|[scared] Which movie? What movie? Why is the wind...|2; *viento2; ch:think>scared; in:smug; z
 =suiza2 bg:alps_meadow in:960:235:laugh ch:330:170:scared
@@ -248,7 +248,7 @@ in|[relaxed] Small. Just family.|c; in:smug
 de|[whispering, staring] There are four THOUSAND people here.|w; *invitados; de:shock; es:shock; it:love; gb:shock
 in|[apologetic] I know. The others couldn't make it.|c; *invitados; in:sad>happy
 gb|[polite] And which one is the groom?|w; *novio; gb:think; in:happy
-in|[squinting] Good question.|c; in:think
+in|[squinting] Good question.|c; *invitados; in:think
 =comida bg:indian_buffet fr:420:190:happy gb:760:190:happy in:1180:225:happy de:1560:190:think
 fr|[cautious] Is it spicy?|w; *curry:olla; fr:think; in:happy
 in|[honest] Not spicy.|c; *cabeceo; in:happy
@@ -264,16 +264,16 @@ es|[weak] The WHAT?|c; es:shock>dead!faint
 =baile2 bg:indian_wedding de:420:185:flat in:800:225:laugh gb:1220:185:flat fr:1570:185:happy
 in|[shouting over music] It's easy! Change the light bulb! Pet the dog!|w; *bombilla; in:laugh!hop; de:think; gb:think; fr:happy
 de|[concentrating very hard] Light bulb. Dog. Light bulb. Dog.|c; *bombilla:de; de:squint!nod
-gb|[dancing stiffly, ecstatic] I'm DOING it! I'm petting the DOG!|w; *bombilla:gb; gb:laugh!hop; in:laugh!hop; de:happy!hop; fr:laugh!hop; *confeti
+gb|[dancing stiffly, ecstatic] I'm DOING it! I'm petting the DOG!|w; *bombilla:gb; gb:laugh!hop; in:laugh!hop; de:happy!hop; fr:laugh!hop
 =boda5 bg:indian_wedding de:420:185:dead it:760:185:dead in:1180:225:happy es:1560:185:dead
 es|[broken voice, hoarse] It is four in the morning. Even I want to go to bed.|w; es:dead; de:dead; it:dead; in:happy; *resaca
-de|[weak] It was a beautiful wedding.|c; de:dead>happy
+de|[weak] It was a beautiful wedding.|c; *resaca; de:dead>happy
 in|[confused] This is the REHEARSAL.|c; in:think; *cartelensayo
-it|[from the floor] Mamma.|c; it:dead!faint
+it|[from the floor] Mamma.|c; *cartelensayo; it:dead!faint
 =holi bg:holi_street gb:420:195:happy in:800:225:smug fr:1220:195:smug es:1570:195:think
 fr|[proud] Look at my new white suit.|w; *traje; fr:smug; in:smug; gb:happy; es:think
 es|[slowly backing away] Why is everybody wearing white? I KNOW this. I know how this ENDS.|c; es:think>scared; *traje
-in|[sweetly] Happy Holi.|c; in:smug>laugh; z
+in|[sweetly] Happy Holi.|c; *traje; in:smug>laugh; z
 N|Happy Holi.|w; *polvos:1; in:laugh!hop; fr:shock!shake; gb:shock; es:laugh!hop; ~burst
 gb|[laughing for the first time in his life] I am PURPLE! I have never been a COLOR before!|w; *polvos:2; gb:laugh!hop; fr:shock; in:laugh; es:laugh
 fr|[looking at himself, quietly] ...It is the best I have ever looked.|c; *polvos:3; fr:flat>love; z
@@ -281,15 +281,15 @@ fr|[looking at himself, quietly] ...It is the best I have ever looked.|c; *polvo
 =nube map:eurain nl:960:200:happy
 N|And then came June.|w; *nubes; nl:happy>think
 nl|[sniffing the air] What is that noise?|c; *nubes:trueno; nl:think>scared
-N|India does not travel alone. He brings the monsoon.|w; *monzon:0; nl:scared || w; *monzon:1; nl:shock; ~burst
+N|India does not travel alone. He brings the monsoon.|w; *monzon:0; nl:scared || w; *monzon:1; nl:shock
 =lluvia1 bg:london_flood gb:560:220:smug in:1330:230:love
 gb|[smug, under an umbrella] Rain? Please. I INVENTED rain.|2; *paraguas; gb:smug; in:happy
 in|[counting down] Three. Two.|c; in:smug; *paraguas
-gb|[underwater, gargling] Blub.|w; *cubo; gb:shock; in:laugh; ~burst
+gb|[underwater, gargling] Blub.|w; *cubo; gb:shock; in:laugh
 in|[dancing, overjoyed] RAIN DANCE!|w; *bailelluvia; in:laugh!spin; gb:dead
 =lluvia2 map:eurain nl:960:210:scared
 nl|[heroic, tiny crack in his voice] I have trained my WHOLE LIFE for this.|c; *dique:1; nl:flat>angry; z
-nl|[screaming] THE WATER IS COMING FROM ABOVE!|w; *dique:2; nl:shock!shake; ~burst
+nl|[screaming] THE WATER IS COMING FROM ABOVE!|w; *dique:2; nl:shock!shake
 =tejado map:eurain de:960:190:flat it:560:165:scared fr:1360:165:sad es:230:155:sad gb:1690:155:dead
 de|[on a roof, exhausted] When does it stop?|w; *tejados; de:flat; in:happy
 in|[from off screen, happy] September!|w; *tejados; de:dead; it:shock; fr:cry
@@ -326,7 +326,7 @@ pt|[flying out, screaming] WHEEEEE!|w; *pop; pt:shock!spin; in:laugh; ~burst; ~s
 in|[calling back] Come visit! Bring NOBODY! I have enough people!|w; *vuelta:0; in:laugh>love
 za|[watching, used to it] Oh. He's back.|c; *pasa:2; za:flat
 =llega map:asia np:330:180:scared pk:620:215:shock bd:1310:195:shock lk:1600:160:happy
-np|[panicking] No. No, no, no! Slow DOWN! Not my BEACH!|w; *frena; np:shock!shake; pk:shock; bd:shock; ~speed
+np|[panicking] No. No, no, no! Slow DOWN! Not my BEACH!|w; *frena; np:shock!shake; pk:shock; bd:shock
 np|[calm, flat, from very high up] Ow.|w; *masalto; np:flat; ~burst
 N|Mount Everest is now a little taller.|w; *masalto:mide; np:flat>dead
 =casa3 map:home in:960:245:happy pk:480:215:flat bd:1440:200:love

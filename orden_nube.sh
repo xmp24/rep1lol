@@ -1,1 +1,1 @@
-for n in museum alps_meadow paris_market english_kitchen cricket_ground german_bakery; do node fondos_src/a.mjs salida $n & done; wait
+F=.25 S=24 ANCHO=400 bash hojas_todo.sh; mkdir -p salida/b; for f in salida/t*.jpg;do mv $f salida/b/;done; F=.88 S=24 ANCHO=400 bash hojas_todo.sh; for f in salida/t*.jpg;do mv $f salida/z$(basename $f);done; mv salida/b/* salida/; rmdir salida/b
