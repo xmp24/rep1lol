@@ -1,4 +1,3 @@
-node mini.mjs
-node hoja.mjs salida/zoom.jpg 640 3 i:0@.15 124.0 126 227.8 229 230.5 302.2 303.5 305 373 374.2 453.6 458.2 459.5 460.5 246 &
-node hoja.mjs salida/hd.jpg 2560 1 226.5 30.1 &
+node mini.mjs &
+node hoja.mjs salida/zoom.jpg 500 4 300.5 301.5 302.5 303.5 304.5 305.5 454.5 455.5 456.5 458 459 459.6 460.2 461 581 15.9 &
 wait
