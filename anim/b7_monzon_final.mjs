@@ -63,7 +63,7 @@ function ambiente(x,C,{k=1,y=120,os=.34,dx=0,n=230}={}){oscu(x,os);if(n)lluv(x,C
 const delante=(x,C,k=1,mas)=>lluv(x,C.T,{n:floor(95*k),lw:8,len:120,v:3300,c:'rgba(236,248,255,.8)',sd:9,evita:caras(C,mas)});
 
 // ================= monzon
-const nubes={f0(x,C){const{t,d,T,arg}=C;x.save();pan(x,C);const e=(1-eo(seg(C.ts,0,.95)))*2300;oscu(x,.42*eo(seg(C.ts,0,1)));const f1=arg?[.16,.5,.78].map(k=>k*d):[];if(arg)f1.forEach((a,i)=>destello(x,t,a,.6));if(arg)lluv(x,T,{n:floor(110*seg(t,d*.45,d)),lw:5,sd:3});banco(x,190,T,'#56608e',11,e*1.2,135);if(arg)f1.forEach((a,i)=>rayo(x,[330,1560,520][i],150,[330,390,300][i],i+4,seg(t,a,a+.42)));banco(x,128,T+3,'#747eab',23,e,112);
+const nubes={f0(x,C){const{t,d,T,arg}=C;x.save();pan(x,C);const e=(1-eo(seg(C.ts,0,.95)))*2300;oscu(x,.42*eo(seg(C.ts,0,1)));const f1=arg?[.16,.5,.78].map(k=>k*d):[];if(arg)f1.forEach((a,i)=>destello(x,t,a,.6));if(arg)lluv(x,T,{n:floor(110*seg(t,d*.45,d)),lw:5,sd:3});banco(x,190,T,'#56608e',11,e*1.2,135);if(arg)f1.forEach((a,i)=>rayo(x,[330,560,420][i],150,[330,390,300][i],i+4,seg(t,a,a+.42)));banco(x,128,T+3,'#747eab',23,e,112);
  // hojas que arrastra el viento
  const r=rnd(8);for(let i=0;i<11;i++){const a=r()*2300,b=260+r()*540,v=900+r()*700,X=2050-((a+T*v)%2300),Y=b+sin(T*5+i*2)*40;en(x,X,Y,x=>S(x,x=>{x.moveTo(-26,0);x.quadraticCurveTo(0,-22,28,0);x.quadraticCurveTo(0,20,-26,0);x.closePath()},['#7fbf4a','#f0b02e','#e8703a'][i%3],{lw:6,sh:5}),{rot:T*7+i})}
  if(arg){const W='RUMBLE',k=pop(t,.06,.25);for(let i=0;i<6;i++)txt(x,W[i],1290+i*92+sin(T*61+i*2)*6,330+i*12+cos(T*53+i*3)*7,110*k,{fill:'#ffd42e',rot:-.1+.05*i+sin(T*40+i)*.05})}
