@@ -42,7 +42,7 @@ export async function crea(id,limpio=false){
  P.sort((a,b)=>a.mini-b.mini||b.area-a.area);
  const r=rnd(id.length*77+id.charCodeAt(0)+id.charCodeAt(id.length-1)*7),N=P.length,or=P.map((_,i)=>i).sort(()=>r()-.5);
  const cols=6,fil=Math.ceil(N/cols);P.forEach((p,i)=>{const j=or[i];p.qx=70+(j%cols+.5+(r()-.5)*.7)*940/cols;p.qy=430+(Math.floor(j/cols)+.5+(r()-.5)*.7)*1180/fil;p.qr=(r()-.5)*2.6;const m=Math.max(p.w,p.h);p.qs=m>420?.75:m>200?1.25:m>90?1.9:2.6;p.t0=.03+.44*(or[i]/N);p.du=.42+.05*r();p.ph=r();p.sal=r()*.08});
- const ojo=P.filter(p=>!p.mini&&p.er>19&&!['mx','ec','ve','py','bo','kz','kg','af','pk','pt','rs','kh','ca'].includes(p.c)&&![v.dif.a,v.dif.b].includes(p.c)&&(p.ex>-40&&p.ex<1120));
+ const ojo=P.filter(p=>!p.mini&&p.er>19&&!['mx','es','ec','ve','py','bo','kz','kg','af','pk','pt','rs','kh','ca'].includes(p.c)&&![v.dif.a,v.dif.b].includes(p.c)&&(p.ex>-40&&p.ex<1120));
  // tierra gris y mar en una capa grande
  const k0=1.25,GX=620,GY=520,fo=createCanvas((1080+2*GX)*k0,(1920+2*GY)*k0);{const q=fo.getContext('2d');q.scale(k0,k0);q.translate(GX,GY);const g=q.createLinearGradient(0,-200,0,2100);g.addColorStop(0,MAR[v.sea][0]);g.addColorStop(1,MAR[v.sea][1]);q.fillStyle=g;q.fillRect(-GX,-GY,4000,4000);
   const pg=pas(d.gris,0,0,1);q.lineJoin='round';q.save();q.translate(0,7);q.fillStyle=q.strokeStyle='rgba(8,24,70,.35)';q.lineWidth=3;q.fill(pg,'evenodd');q.stroke(pg);q.restore();q.fillStyle='#9fb0c2';q.fill(pg,'evenodd');q.lineWidth=1.6;q.strokeStyle='#8497ac';q.stroke(pg);
@@ -62,7 +62,7 @@ export async function crea(id,limpio=false){
    P.forEach((p,i)=>{const e=E[i];if(!cond(e))return;x.save();x.translate(0,6);T1(x,p,e);x.drawImage(p.bs,p.x0,p.y0,p.w,p.h);x.restore()})
    P.forEach((p,i)=>{const e=E[i];if(!cond(e))return;x.save();T1(x,p,e);x.drawImage(p.cv,p.x0,p.y0,p.w,p.h);x.restore()})};
   lay(e=>e.f<.002);
-  if(lag&&t>.9&&t<SAL){x.fillStyle=MAR[v.sea][0];x.fill(lag);x.lineWidth=1.2;x.strokeStyle='rgba(20,20,50,.6)';x.stroke(lag)}
+  if(lag&&t>.9&&t<SAL){x.fillStyle=MAR[v.sea][0];x.fill(lag);x.lineWidth=.7;x.strokeStyle='rgba(20,20,50,.45)';x.stroke(lag)}
   lay(e=>e.f>=.002);
   if(!o.sinojos){const j=t<2.3||t>T-.5?'big':t<HIT?'happy':t<BUS?'big':t<FIN?'smug':'happy',lx=Math.sin(t/T*TAU*4)*.05,ly=Math.cos(t/T*TAU*3)*.03;
    for(const p of ojo){const e=est(p,t),R=Math.min(105,p.er*1.45),b=(t+p.ph*2.1)%2.25,bl=b<.13?1:0,ab=j=='big'?1+.10*Math.sin(t/T*TAU*9+p.ph*6):1;x.save();T1(x,p,e);x.translate(p.ex+lx*R,p.ey+ly*R+Math.sin(t/T*TAU*6+p.ph*6)*R*.02);x.scale(ab,ab);ojos(x,R,j,bl,t);x.restore()}}}

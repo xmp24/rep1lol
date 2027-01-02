@@ -1,1 +1,1 @@
-node hoja.mjs salida/a$I.jpg 660 $(python3 -c "print([\"de@sol pl@sol fr@sol\",\"mc1@sol mc2@sol aow1@sol\",\"aow2@sol as@x\".replace(\" as@x\",\" aow2@bien mc2@bien\"),\"it@sol it@bien pl@7.4\"][$I])")
+V=(de mc2 aow2); node hoja.mjs salida/$I.jpg 250 $(for i in $(seq 0 23); do python3 -c "print(\"${V[$I]}@\"+str($i*.47))"; done)
