@@ -1,0 +1,52 @@
+/home/claude/vis/mus_no/Bavarian Seascape.mp3
+/home/claude/vis/mus/Be Jammin.mp3
+/home/claude/vis/mus/Bollywood Groove.mp3
+/home/claude/vis/mus/Bonfire.mp3
+/home/claude/vis/mus/Breaking Bollywood.mp3
+/home/claude/eur/mz/mus/Burt's Requiem.mp3
+/home/claude/frb/nv/mus/Busybody.mp3
+/home/claude/vis/mus_no/Coy Koi.mp3
+/home/claude/frb/nv/mus/Crisis.mp3
+/home/claude/vis/mus/Cumbish.mp3
+/home/claude/vis/mus/Del Rio Bravo.mp3
+/home/claude/eur/mz/mus/Finally See The Light.mp3
+/home/claude/eur/mz/mus/Find Them.mp3
+/home/claude/frb/nv/mus/Funshine.mp3
+/home/claude/eur/mz/mus/Go On Without Me.mp3
+/home/claude/frb/nv/mus/Going Bananas.mp3
+/home/claude/vis/mus_no/Happy Whistling Ukulele.mp3
+/home/claude/frb/nv/mus/Heroic Age.mp3
+/home/claude/vis/mus/Hillbilly Swing.mp3
+/home/claude/eur/mz/mus/Honor Bound.mp3
+/home/claude/vis/mus/Inventing Flight.mp3
+/home/claude/n7/mus/Kevin MacLeod - 05 - Exit the Premises.mp3
+/home/claude/n7/mus/Kevin MacLeod - 08 - Pixel Peeker Polka - slower.mp3
+/home/claude/n7/mus/Kevin MacLeod - 09 - In a Heartbeat.mp3
+/home/claude/vis/mus/Le Baguette.mp3
+/home/claude/vis/mus_no/Lovely Piano Song.mp3
+/home/claude/frb/nv/mus/Lurking Sloth.mp3
+/home/claude/vis/mus_no/Magic in the Garden.mp3
+/home/claude/frb/nv/mus/Managing Mischief.mp3
+/home/claude/frb/nv/mus/Movement Proposition.mp3
+/home/claude/vis/mus/Night in Venice.mp3
+/home/claude/vis/mus_no/Nomadic Sunset MMXIX.mp3
+/home/claude/vis/mus/Pina Colada.mp3
+/home/claude/frb/nv/mus/Prelude and Action.mp3
+/home/claude/vis/mus/Royal Coupling.mp3
+/home/claude/frb/nv/mus/Slice of Life.mp3
+/home/claude/vis/mus/The Britons.mp3
+/home/claude/vis/mus/The Desert.mp3
+/home/claude/vis/mus_no/Travelers Notebook.mp3
+/home/claude/vis/mus_no/Ukulele Song.mp3
+/home/claude/vis/mus/Village Tarantella.mp3
+/home/claude/frb/nv/mus/Volatile Reaction.mp3
+/home/claude/eur/mz/mus/Wisdom in the Sun.mp3
+/home/claude/vis/m/mus/bossa_antigua.mp3
+/home/claude/vis/m/mus/carefree.mp3
+/home/claude/claude-render/public/music/lib/cool_vibes.mp3
+/home/claude/claude-render/public/music/lib/investigations.mp3
+/home/claude/vis/m/mus/life_of_riley.mp3
+/home/claude/claude-render/public/music/lib/local_forecast.mp3
+/home/claude/vis/m/mus/pixel_peeker_polka.mp3
+/home/claude/claude-render/public/music/lib/sneaky_snitch.mp3
+/home/claude/claude-render/public/music/lib/wallpaper.mp3

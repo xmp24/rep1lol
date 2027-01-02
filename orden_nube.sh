@@ -1,0 +1,1 @@
+ANCHO=400 COLS=5 node hoja.mjs salida/a.jpg a1:1.2 a2:0.6 a3:2.3 mxar:1.9 cove:1.5; ANCHO=400 COLS=5 node hoja.mjs salida/b.jpg clpe:1.2 arbr:2.6 boec:2.3 gtsv:4.4 inus:3.1;ANCHO=400 COLS=4 node hoja.mjs salida/c.jpg idin:3.3 defr:2.1 plit:4.1 itde:5.1
