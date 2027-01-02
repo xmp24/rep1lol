@@ -43,7 +43,7 @@ for s in G['S']:
         O[i]=(dict(i=i,t0=round(t0,3),t1=round(t0+de if l['t']!='x' else t0+1.7,3),d=round(d,3),es=round(max(1,ds/d),4)));t=t0+d+g
     t=max(t,FIN+.25) if FIN>t-.6 else t
     SC.append(dict(id=s['id'],t0=round(s0,3),t1=round(t,3)))
-t+=.15 # cola
+t+=.7 # cola
 SC[-1]['t1']=round(t,3)
 for a,b in zip(SC,SC[1:]):a['t1']=b['t0']
 of=[l for s in G['S'] for l in s['l']]

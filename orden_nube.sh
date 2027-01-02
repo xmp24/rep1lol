@@ -1,1 +1,1 @@
-bash seg.sh
+bash rev4.sh
