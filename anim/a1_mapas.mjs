@@ -1,6 +1,6 @@
 import * as D from '../dib.mjs';const{N,F,L,ci,el,re,at,pant,pop}=D;const{clamp,lerp,seg,eo,eio,back,rnd,INK,txt}=N;
 const TOT=8.2;// segundos del cruce
-const via=q=>{const u=clamp(q);return[lerp(-3.5,-52,u),lerp(40,19,eio(u))+Math.sin(u*9)*1.1]};
+const via=q=>{const u=clamp(q);return[lerp(-7.6,-52,u),lerp(46.5,19,eio(u))+Math.sin(u*9)*1.1]};
 const noche=(x,C,k=.5)=>pant(x,C,x=>{x.save();x.globalCompositeOperation='multiply';x.fillStyle=`rgba(58,62,150,${k})`;x.fillRect(-60,-60,2040,1200);x.restore();const r=rnd(12);for(let i=0;i<26;i++){const a=r()*1920,b=r()*1080,s=.3+.5*Math.abs(Math.sin(C.T*2+i));x.globalAlpha=s*.9;ci(x,a,b,2+r()*3,'#fff',0,{s:0})}x.globalAlpha=1;ci(x,1690,150,74,'#fff3c4',8);ci(x,1664,130,12,'rgba(200,170,110,.5)',0);ci(x,1712,172,17,'rgba(200,170,110,.5)',0)});
 const estela=(x,C,f,q,e=1)=>pant(x,C,x=>{for(let i=34;i>0;i--){const u=q-i*.012;if(u<0)continue;const p=f(u),s=C.scr(N.LL(...p)),a=1-i/35,r=rnd(Math.floor(u*400));x.globalAlpha=a*.75;const w=(36-i)*.2+46*e;for(const g of[-1,1])ci(x,s[0]+(r()-.5)*20,s[1]+g*w*(.7+.5*i/34)+(r()-.5)*14,10+16*a,'#e8f8ff',0,{s:0})}x.globalAlpha=1});
 // hueco de Espana punteado
@@ -11,7 +11,7 @@ const LATAM=['mx','gt','bz','sv','hn','ni','cr','pa','cu','jm','ht','do','pr','t
 const cartelon=(x,cx,cy,t,s,f='#ffd42e',rot=0)=>txt(x,t,cx,cy,s,{fill:f,sw:.26,rot});
 export default{
  viaje:{bolas:['mx','co','ar','pe','cl','ve'],
-  mapa(C){if(C.arg=='arranca'){const q=seg(C.ta,.25,1.9),T=N.DE(-3.5-q*q*9+Math.sin(C.T*60)*.16*(q<.9),40+Math.sin(C.T*47)*.12-q*1.2,Math.sin(C.T*30)*.02);return{us:T,cam:{x:lerp(4,1,eio(q)),y:-N.my(lerp(36.5,34,q)),z:lerp(46,30,eio(q))}}}
+  mapa(C){if(C.arg=='arranca'){const q=seg(C.ta,.25,1.9),T=N.DE(-3.5-q*q*9+Math.sin(C.T*60)*.16*(q<.9),40+Math.sin(C.T*47)*.12+6.5*Math.sqrt(q),Math.sin(C.T*30)*.02);return{us:T,cam:{x:lerp(4,1,eio(q)),y:-N.my(lerp(36.5,39,q)),z:lerp(46,30,eio(q))}}}
    if(C.arg=='cruza'){const q=C.ta/TOT,p=via(.1+q*.9);return{us:N.DE(...p,Math.sin(C.T*5)*.07),cam:{x:p[0]+(C.ta<5?6:lerp(6,-3,eio(seg(C.ta,5,6.5)))),y:-N.my(p[1]-7),z:lerp(28,20,eo(seg(C.ta,0,2)))}}}
    const q=C.ta/Math.max(.1,C.d),par=clamp(q*1.5)-.0;const u=q<.3?q/.3*.45:q<.62?.45:.45+(q-.62)/.38*.55;const lo=lerp(-50,-9,u),la=lerp(-38,37,u);return{us:N.DE(lo,la,Math.sin(C.T*5)*.07*(q<.3||q>.62)),cam:{x:lo+9,y:-N.my(la-8),z:20}}},
   mueve(V,C){const e=V.es;if(!e)return;if(C.arg!='vuelve')e.hat=C.arg=='arranca'?'sleep':'sleep';e.x+=Math.sin(C.T*4)*14;e.rot+=Math.sin(C.T*4+1)*.06},

@@ -16,7 +16,7 @@ ic|[sleepy] ¿Y nosotras?|c; ic:sleep>think
 N|Canarias iba en su cajita. Como en todos los mapas.|w; *cajita:tira; ic:shock!shake; ~speed
 ic|[resigned] Siempre igual.|c; *cajita:dentro; ic:flat
 #2
-=caribe map:carib es:960:165:love cu:330:150:sleep do:1590:150:happy
+=caribe map:carib es:600:165:love cu:240:145:sleep do:1640:150:happy
 N|Primera parada: el Caribe.|w; *caribe:0; es:love!hop; do:happy>think
 es|[delighted] ¡Sol, playa y sitio de sobra!|c; es:love>laugh
 do|[alarmed] ¡Loco, eso viene pa' ACÁ!|w; *caribe:1; do:shock!shake; cu:sleep>shock; ~speed

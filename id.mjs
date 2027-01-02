@@ -1,0 +1,1 @@
+import {LIN,ESC} from './guion.mjs';for(const e of ESC)console.log(e.id,e.l.map(i=>i+(LIN[i].sh.length>1?'+':'')+':'+LIN[i].sh.map(s=>(s.match(/\*(\w+)(:\w+)?/g)||['']).join('')).join('|')).join(' '));

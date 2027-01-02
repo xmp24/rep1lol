@@ -1,0 +1,1 @@
+import {LIN} from './guion.mjs';import {AN} from './escena.mjs';const s=new Set();for(const l of LIN)for(const q of l.sh)for(const m of q.matchAll(/\*(\w+)/g))if(!AN[m[1]])s.add(m[1]);console.log('faltan',[...s]);
