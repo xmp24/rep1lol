@@ -36,7 +36,7 @@ export function escenaA(x,q,cfg){const R=REG[cfg.reg],c=R.cam;
  // corona: bota en cada cambio
  const cy=yT-RT*.95-38-Math.sin(clamp(u/.3)*Math.PI)*150+sq*16,gi=(n%2?1:-1)*eo(clamp(u/.3))*TAU;icon(x,'crown',CX,cy,196*(1+.12*Math.sin(clamp(u/.3)*Math.PI)),u<.3?gi:.08*Math.sin(u*26));
  for(let i=0;i<7;i++){const p=mod(q.t/q.L*10+i/7,1);BRILLO(x,CX+Math.cos(i*2.3+.4)*240,870+Math.sin(i*2.3+.4)*210,44*Math.sin(p*Math.PI),p)}
-humo(x,CX-90,TOP,u,1.1);humo(x,CX+90,TOP,u,1.1);
+humo(x,CX-175,TOP+20,u,1);humo(x,CX+175,TOP+20,u,1);
  // tarjeta de comentario del campeon con sus likes subiendo
  return()=>{const z=.72+.28*back(clamp(u/.13)),y=482;x.save();x.translate(CX,y);x.rotate((n%2?.018:-.018)*(1-seg(u,0,.4)*.5));x.scale(z,z);const b=x=>{x.roundRect(-440,-76,880,152,46)};x.fillStyle='rgba(12,4,34,.35)';x.beginPath();x.roundRect(-434,-62,880,152,46);x.fill();fig(x,'#fff',b,13);fig(x,'#fff',x=>{x.moveTo(-40,70);x.lineTo(0,128);x.lineTo(40,70)},11);x.fillStyle='#fff';x.fillRect(-46,56,92,18);
   N.bola(x,{c:act,x:-352,y:-2,r:60,hat:'-',cara:cara(q,{w:[[1,'laugh']],sem:n})});let s=62;x.font='100px M9';const nm=R.nom[act];s=Math.min(62,100*330/x.measureText(nm).width);txt(x,nm,-268,2,s,{align:'left',fill:INK,sw:0});icon(x,'thumbs-up',146,-6-10*Math.abs(Math.sin(q.t/q.L*TAU*5)),112*(1+.25*Math.exp(-u*8)),-.1);const v=q.t>4.72?lerp(99900,900,eo((q.t-4.72)/.28)):900+99000*Math.pow(q.t/4.72,1.35);txt(x,num(v,q.es),212,2,62,{align:'left',fill:'#2f6bff',sw:0});x.restore()}}
