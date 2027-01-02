@@ -1,0 +1,12 @@
+name: friasr
+on: {push: {branches: ["friasr-*"]}}
+permissions: {contents: write}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {x: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]}}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q faster-whisper; python3 asr.py ${{ matrix.x }}; mkdir o; mv o.json o/f${{ matrix.x }}.json; cd o; git init -q -b o; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm o
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:refs/heads/frir-she1-${{ matrix.x }}
