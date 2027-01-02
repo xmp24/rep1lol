@@ -11,7 +11,7 @@ const reflejo = (k, x, y, w, h, col, a = .3) => { k.velo([[x - w / 2, y], [x + w
 // =================================================================== MUSEO
 E.museum = k => {
   const vx = 1280, vy = 600, cm = camara(vx, vy), P = cm.p, Fl = 640, Ce = -840, B = 2.1, Xw = 1700, uB = (B - 1) * 1500, c1 = '#eadfc9', rojo = '#8f3b3f';
-  k.f(rect(0, 0, W, H), '#d9ccb4', { lw: 0 });
+  k.f(rect(-20, -20, W + 40, H + 40), '#d9ccb4', { lw: 0 });
   // techo artesonado con claraboya
   k.con((x, u) => P(x, Ce, 1 + u / 1500), () => {
     k.f(rect(-Xw, -300, Xw * 2, uB + 300), '#d8c7a8', { lw: 0 });
@@ -45,18 +45,18 @@ E.museum = k => {
   A.moldura(k, x0, yt, w, 58, c1, { dent: 26 }); A.moldura(k, x0, yt + 58, w, 26, '#cf9f4a');
   for (const [a, b] of [[x0, ax - 42], [ax + aw + 42, x1]]) { k.f(rect(a, yb - 62, b - a, 62), '#5c2f33', { lw: 5 }); k.f(rect(a, yb - 68, b - a, 13), '#cf9f4a', { lw: 3.5 }); }
   // cuadros sobre las vitrinas
-  A.cuadro(k, x0 + 95, yt + 118, 210, 158, 1); A.cuadro(k, x0 + 345, yt + 130, 130, 168, 2);
-  A.cuadro(k, x1 - 305, yt + 118, 210, 158, 0); A.cuadro(k, x1 - 475, yt + 130, 130, 168, 3);
+  A.cuadro(k, x0 + 110, yt + 128, 215, 162, 1); A.cuadro(k, x0 + 370, yt + 116, 138, 180, 2);
+  A.cuadro(k, x1 - 325, yt + 128, 215, 162, 0); A.cuadro(k, x1 - 508, yt + 116, 138, 180, 3);
   // suelo de mármol
   A.suelo(k, cm, Fl, { X: 2600, u0: -500, u1: uB, tam: 330, cols: ['#f0e4d0', '#c98f80'], marmol: 4, st: '#6a4040' });
   k.con(cm.su(Fl), () => { k.f(rect(-520, 120, 1040, 1300), null, { lw: 0 }); });
   k.velo([[vx - 190, yb], [vx + 190, yb], [vx + 420, 1180], [vx - 420, 1180]], '#fff6d4', .42, 'screen', 0);
   // vitrinas del fondo
   const V = (x, w_, h, fn, seed) => { reflejo(k, x + w_ / 2, yb + 24, w_, 110, '#6b3d26', .4); k.sombraSuelo(x + w_ / 2 + 8, yb + 22, w_ * .58, 14, .35); A.vitrina(k, x, yb + 22, w_, h, { base: .27, baldas: 2, col: '#7a4629', fondo: '#31566b', fn }); k.luz(x + w_ / 2, yb - h * .6, w_ * .75, '#ffe2a0', .28); };
-  V(x0 + 70, 200, 352, (q, x, y, w_, h, b) => b ? (A.anfora(q, x + 40, y, 112), A.jarron(q, x + 112, y, 82, { col: '#d9a65a', az: '#7a2f2a' })) : (A.cuenco(q, x + 38, y, 42), A.anfora(q, x + 112, y, 92, { dib: 'z' })));
-  V(x0 + 300, 210, 352, (q, x, y, w_, h, b) => b ? (corona(q, x + 46, y, 66), collar(q, x + 124, y, 100)) : (joya(q, x + 30, y, 44), collar(q, x + 92, y, 88, '#4cb5a0'), joya(q, x + 144, y, 44, '#d8435a')));
-  V(x1 - 510, 210, 352, (q, x, y, w_, h, b) => b ? (collar(q, x + 42, y, 100, '#d8435a'), corona(q, x + 120, y, 70)) : (joya(q, x + 30, y, 44, '#5a8fe0'), corona(q, x + 84, y, 52, 1), joya(q, x + 140, y, 44)));
-  V(x1 - 270, 200, 352, (q, x, y, w_, h, b) => b ? (gato(q, x + 42, y, 106), elefante(q, x + 112, y, 62)) : (elefante(q, x + 40, y, 54, '#8fa39a'), gato(q, x + 112, y, 80, '#c9a96e')));
+  V(x0 + 104, 190, 352, (q, x, y, w_, h, b) => b ? (A.anfora(q, x + 40, y, 112), A.jarron(q, x + 112, y, 82, { col: '#d9a65a', az: '#7a2f2a' })) : (A.cuenco(q, x + 38, y, 42), A.anfora(q, x + 112, y, 92, { dib: 'z' })));
+  V(x0 + 304, 190, 352, (q, x, y, w_, h, b) => b ? (corona(q, x + 46, y, 66), collar(q, x + 124, y, 100)) : (joya(q, x + 30, y, 44), collar(q, x + 92, y, 88, '#4cb5a0'), joya(q, x + 144, y, 44, '#d8435a')));
+  V(x1 - 494, 190, 352, (q, x, y, w_, h, b) => b ? (collar(q, x + 42, y, 100, '#d8435a'), corona(q, x + 120, y, 70)) : (joya(q, x + 30, y, 44, '#5a8fe0'), corona(q, x + 84, y, 52, 1), joya(q, x + 140, y, 44)));
+  V(x1 - 294, 190, 352, (q, x, y, w_, h, b) => b ? (gato(q, x + 42, y, 106), elefante(q, x + 112, y, 62)) : (elefante(q, x + 40, y, 54, '#8fa39a'), gato(q, x + 112, y, 80, '#c9a96e')));
   // paredes laterales con hornacinas y cuadros
   for (const s of [-1, 1]) {
     k.con(cm.iz(s * Xw), () => {
@@ -72,14 +72,14 @@ E.museum = k => {
   for (const [a, b, c, d] of [[1000, 1120, 760, 420], [1210, 1300, 1230, 1010], [1400, 1500, 1830, 1600]]) k.velo([[a, 60], [b, 60], [c, yb + 130], [d, yb + 130]], '#fff3c6', .26, 'screen', .02);
   // columnas y pedestales de lejos a cerca
   for (const z of [1.86, 1.42, 1.07]) {
-    for (const s of [-1, 1]) k.con(cm.fr(z), () => { const X = s * 1290; k.sombraSuelo(X + 30, Fl, 190, 26, .34); k.con((x, y) => [x, y], () => A.columna(k, X, Fl, 176, Fl - Ce + (z < 1.2 ? 260 : 0), c1)); reflejo(k, X, Fl + 4, 230, 190, '#fff4dc', .4); });
-    if (z === 1.86) for (const s of [-1, 1]) k.con(cm.fr(1.55), () => { const X = s * 850; k.sombraSuelo(X + 14, Fl, 150, 22, .36); reflejo(k, X, Fl, 190, 150, '#e9dcc0', .4); k.f(rect(X - 100, Fl - 34, 200, 34), osc(c1, .1), { lw: 5, s: .2 }); k.f(rect(X - 82, Fl - 210, 164, 178), c1, { lw: 5, s: .24, man: 4 }); k.f(rect(X - 52, Fl - 176, 104, 110), osc(c1, .08), { lw: 3 }); k.f(rect(X - 28, Fl - 138, 56, 30), '#cf9f4a', { lw: 3 }); k.f(rect(X - 98, Fl - 232, 196, 26), cla(c1, .2), { lw: 5, s: .2 }); s < 0 ? A.anfora(k, X, Fl - 232, 300) : gato(k, X, Fl - 232, 270); });
+    for (const s of [-1, 1]) k.con(cm.fr(z), () => { const X = s * (z > 1.2 ? 1425 : 1300); k.sombraSuelo(X + 30, Fl, 190, 26, .34); k.con((x, y) => [x, y], () => A.columna(k, X, Fl, 176, Fl - Ce + (z < 1.2 ? 260 : 0), c1)); reflejo(k, X, Fl + 4, 230, 190, '#fff4dc', .4); });
+    if (z === 1.86) for (const s of [-1, 1]) k.con(cm.fr(1.88), () => { const X = s * 500; k.sombraSuelo(X + 14, Fl, 150, 22, .36); reflejo(k, X, Fl, 190, 150, '#e9dcc0', .4); k.f(rect(X - 100, Fl - 34, 200, 34), osc(c1, .1), { lw: 5, s: .2 }); k.f(rect(X - 82, Fl - 210, 164, 178), c1, { lw: 5, s: .24, man: 4 }); k.f(rect(X - 52, Fl - 176, 104, 110), osc(c1, .08), { lw: 3 }); k.f(rect(X - 28, Fl - 138, 56, 30), '#cf9f4a', { lw: 3 }); k.f(rect(X - 98, Fl - 232, 196, 26), cla(c1, .2), { lw: 5, s: .2 }); s < 0 ? A.anfora(k, X, Fl - 232, 300) : gato(k, X, Fl - 232, 270); });
   }
   // cordón de terciopelo
-  k.con(cm.fr(1.62), () => { const xs = [-560, -330, 330, 560]; for (const [a, b] of [[-560, -330], [330, 560]]) { const p = [[a, Fl - 168], [(a + b) / 2, Fl - 92], [b, Fl - 168]]; k.l(p, 24, k.ink, 1); k.l(p, 14, '#c33a48', 1); k.c.save(); k.c.translate(0, -3); k.l(p, 4, 'rgba(255,200,190,.6)', 1); k.c.restore(); } for (const x of xs) { k.sombraSuelo(x + 6, Fl, 48, 9); k.f(suave([[x - 36, Fl], [x - 30, Fl - 12], [x + 30, Fl - 12], [x + 36, Fl]], true, 4), '#d9a53c', { lw: 4.5, s: .3 }); k.f(rect(x - 8, Fl - 180, 16, 170), '#e3b44c', { lw: 4.5, s: .4 }); k.f(eli(x, Fl - 192, 17), '#f0c65e', { lw: 4.5, s: .35 }); } });
+  k.con(cm.fr(1.62), () => { const xs = [-800, -565, -330, 330, 565, 800]; for (const [a, b] of [[-800, -565], [-565, -330], [330, 565], [565, 800]]) { const p = [[a, Fl - 168], [(a + b) / 2, Fl - 92], [b, Fl - 168]]; k.l(p, 24, k.ink, 1); k.l(p, 14, '#c33a48', 1); k.c.save(); k.c.translate(0, -3); k.l(p, 4, 'rgba(255,200,190,.6)', 1); k.c.restore(); } for (const x of xs) { k.sombraSuelo(x + 6, Fl, 48, 9); k.f(suave([[x - 36, Fl], [x - 30, Fl - 12], [x + 30, Fl - 12], [x + 36, Fl]], true, 4), '#d9a53c', { lw: 4.5, s: .3 }); k.f(rect(x - 8, Fl - 180, 16, 170), '#e3b44c', { lw: 4.5, s: .4 }); k.f(eli(x, Fl - 192, 17), '#f0c65e', { lw: 4.5, s: .35 }); } });
   A.acabado(k, { vin: .46, luces: [[1280, 120, 900, '#fff0c0', .34]], calor: 'rgba(255,214,150,.16)' });
 };
-const gato = (k, x, y, h, c = '#4d4a58') => { const s = h / 100, p = a => suave(a.map(([u, v]) => [x + u * s, y + v * s]), true, 5); k.f(rect(x - 34 * s, y - 8 * s, 68 * s, 8 * s), osc(c, .25), { lw: 4, s: .2 }); k.l([[x + 20 * s, y - 12 * s], [x + 33 * s, y - 14 * s], [x + 31 * s, y - 34 * s]], 7 * s + 5, k.ink, 1); k.l([[x + 20 * s, y - 12 * s], [x + 33 * s, y - 14 * s], [x + 31 * s, y - 34 * s]], 7 * s, c, 1); k.f(p([[-22, -8], [-18, -40], [-13, -66], [13, -66], [20, -40], [24, -8]]), c, { lw: 4.5, s: .32, l: .1, sp: [6, 4] }); for (const q of [-1, 1]) k.f([[x + q * 5 * s, y - 84 * s], [x + q * 15 * s, y - 101 * s], [x + q * 17 * s, y - 78 * s]], c, { lw: 4 }); k.f(p([[-17, -76], [-10, -87], [10, -87], [17, -76], [9, -60], [-9, -60]]), c, { lw: 4.5, s: .3 }); k.f(p([[-14, -62], [14, -62], [17, -53], [0, -46], [-17, -53]]), '#d9a53c', { lw: 3.5 }); k.f(eli(x, y - 52 * s, 4 * s), '#3fa8a0', { lw: 2 }); for (const q of [-1, 1]) k.t(x + q * 4 * s, y - 75 * s, x + q * 13 * s, y - 78 * s, 3 * s, '#d9a53c', q * 4 * s); k.t(x - 4 * s, y - 40 * s, x - 5 * s, y - 10 * s, 2.5); k.t(x + 6 * s, y - 38 * s, x + 6 * s, y - 10 * s, 2.5); };
+const gato = (k, x, y, h, c = '#4d4a58') => { const s = h / 100, p = a => suave(a.map(([u, v]) => [x + u * s, y + v * s]), true, 5); k.f(rect(x - 34 * s, y - 8 * s, 68 * s, 8 * s), osc(c, .25), { lw: 4, s: .2 }); k.l([[x + 20 * s, y - 12 * s], [x + 33 * s, y - 14 * s], [x + 31 * s, y - 34 * s]], 7 * s + 5, k.ink, 1); k.l([[x + 20 * s, y - 12 * s], [x + 33 * s, y - 14 * s], [x + 31 * s, y - 34 * s]], 7 * s, c, 1); k.f(p([[-22, -8], [-18, -40], [-13, -66], [13, -66], [20, -40], [24, -8]]), c, { lw: 4.5, s: .32, l: .1, sp: [6, 4] }); for (const q of [-1, 1]) k.f([[x + q * 5 * s, y - 84 * s], [x + q * 15 * s, y - 101 * s], [x + q * 17 * s, y - 78 * s]], c, { lw: 4 }); k.f(p([[-17, -76], [-10, -87], [10, -87], [17, -76], [9, -60], [-9, -60]]), c, { lw: 4.5, s: .3 }); k.f(p([[-14, -62], [14, -62], [17, -53], [0, -46], [-17, -53]]), '#d9a53c', { lw: 3.5 }); k.f(eli(x, y - 52 * s, 4 * s), '#3fa8a0', { lw: 2 }); for (const q of [-1, 1]) k.t(x + q * 3 * s, y - 75 * s, x + q * 13 * s, y - 75 * s, 2.6 * s, '#f0c65e', q * 6 * s); k.t(x - 4 * s, y - 40 * s, x - 5 * s, y - 10 * s, 2.5); k.t(x + 6 * s, y - 38 * s, x + 6 * s, y - 10 * s, 2.5); };
 const elefante = (k, x, y, h, c = '#b9a98c') => { const s = h / 100, p = a => suave(a.map(([u, v]) => [x + u * s, y + v * s]), true, 5), o = { lw: 4.5, s: .24, sp: [6, 3] }; for (const u of [-22, 26]) k.f(rect(x + (u - 8) * s, y - 34 * s, 18 * s, 34 * s), osc(c, .25), { lw: 4 }); k.f(p([[-34, -34], [-36, -64], [-10, -84], [28, -82], [50, -62], [50, -30], [10, -26]]), c, o); for (const u of [-34, 36]) k.f(rr(x + (u - 2) * s, y - 40 * s, 19 * s, 40 * s, 5 * s), c, { lw: 4.5, s: .3 }); k.f(p([[-30, -66], [-40, -96], [-66, -92], [-74, -62], [-80, -30], [-92, -20], [-86, -10], [-70, -18], [-64, -44], [-48, -48]]), cla(c, .06), o); k.f(p([[-34, -88], [-20, -92], [-12, -72], [-20, -50], [-34, -58]]), osc(c, .12), { lw: 4 }); k.f(p([[-62, -48], [-74, -36], [-76, -42], [-66, -54]]), '#fbf3df', { lw: 3 }); k.f(eli(x - 56 * s, y - 72 * s, 3.4 * s), k.ink, { lw: 0 }); k.f(p([[-6, -86], [30, -85], [34, -56], [16, -48], [-4, -56]]), '#b8453f', { lw: 3.5 }); k.l([[x - 4 * s, y - 60 * s], [x + 15 * s, y - 53 * s], [x + 33 * s, y - 60 * s]], 5 * s, '#e9bc4c', 1); k.f(eli(x + 14 * s, y - 70 * s, 6 * s), '#e9bc4c', { lw: 2 }); };
 const corona = (k, x, y, h, t) => { const s = h / 100; k.f(rr(x - 62 * s, y - 16 * s, 124 * s, 16 * s, 6 * s), '#7a2740', { lw: 3.5 }); k.f([[x - 46 * s, y - 16 * s], [x - 58 * s, y - 78 * s], [x - 27 * s, y - 50 * s], [x, y - 94 * s], [x + 27 * s, y - 50 * s], [x + 58 * s, y - 78 * s], [x + 46 * s, y - 16 * s]], '#f0bb3e', { lw: 4, s: .28, l: .08 }); k.f(rect(x - 47 * s, y - 30 * s, 94 * s, 14 * s), '#d99a2c', { lw: 3 }); for (const [u, v, c] of [[-58, -80, '#d8435a'], [0, -96, t ? '#58b0e8' : '#4cb58a'], [58, -80, '#d8435a']]) k.f(eli(x + u * s, y + v * s, 8 * s), c, { lw: 3 }); for (let i = -2; i < 3; i++) k.f(eli(x + i * 18 * s, y - 23 * s, 5 * s), i % 2 ? '#58b0e8' : '#d8435a', { lw: 1.8 }); k.t(x - 30 * s, y - 40 * s, x - 42 * s, y - 62 * s, 4 * s, '#fff3c0'); };
 const collar = (k, x, y, h, g = '#58b0e8') => { const s = h / 100; k.f(suave([[x - 10 * s, y - 96 * s], [x + 10 * s, y - 96 * s], [x + 13 * s, y - 72 * s], [x + 40 * s, y - 58 * s], [x + 36 * s, y - 8 * s], [x + 22 * s, y], [x - 22 * s, y], [x - 36 * s, y - 8 * s], [x - 40 * s, y - 58 * s], [x - 13 * s, y - 72 * s]], true, 4), '#4a2434', { lw: 4, s: .25 }); for (const [r, q] of [[24, 4.2], [33, 5.4]]) for (let i = 0; i <= 12; i++) { const a = Math.PI * i / 12; k.f(eli(x + Math.cos(a) * r * s, y - 62 * s + Math.sin(a) * r * 1.15 * s, q * s), i % 3 ? '#f2c14a' : g, { lw: 1.8 }); } k.f(suave([[x, y - 26 * s], [x + 10 * s, y - 14 * s], [x, y - 2 * s], [x - 10 * s, y - 14 * s]], true, 3), g, { lw: 3 }); k.f(eli(x - 3 * s, y - 17 * s, 2.6 * s), '#fff', { lw: 0 }); };
@@ -96,7 +96,7 @@ E.english_kitchen = k => {
   A.suelo(k, cm, (Fl - vy) * 1.55, { X: 3000, u0: -520, u1: 825, tam: 236, cols: ['#f1e6cd', '#56725f'], marmol: 2, st: '#33261f' });
   k.velo([[300, Fl], [720, Fl], [900, 1200], [180, 1200]], '#dff0ff', .3, 'screen', .03);
   k.f([[0, 0], [W, 0], [W, 0], [2330, 96], [230, 96], [0, 0]], '#e2cfa6', { lw: 0 });
-  k.f([[0, 0], [W, 0], [2400, 84], [160, 84]], '#d9c499', { lw: 4 });
+  k.f([[-20, -20], [W + 20, -20], [W + 20, 84], [-20, 84]], '#d9c499', { lw: 4 });
   for (const x of [-1500, -900, -300, 300, 900, 1500]) { const a = vx + x * .78, b = vx + x * 1.02; k.f([[b - 52, -10], [b + 52, -10], [a + 34, 92], [a - 34, 92]], ma, { lw: 5, s: .3, man: 2 }); k.f([[b - 52, -10], [b + 52, -10], [b + 50, 4], [b - 50, 4]], osc(ma, .2), { lw: 0 }); k.t(b - 20, 0, a - 12, 80, 2); k.t(b + 20, 6, a + 8, 70, 2); }
   A.tablon(k, 0, 78, W, 46, osc(ma, .12), { sp: [0, 16, .22] });
   // VENTANA al jardín lluvioso
@@ -143,7 +143,7 @@ E.english_kitchen = k => {
   k.f(rr(cx + 48, y0 + 102, 112, 46, 6), ['#ffb648', '#e8622c'], { lw: 4 }); for (let i = 0; i < 5; i++) k.f(suave([[cx + 62 + i * 20, y0 + 146], [cx + 66 + i * 20, y0 + 120 + (i % 2) * 8], [cx + 76 + i * 20, y0 + 146]], true, 3), '#ffe27a', { lw: 0 }); k.luz(cx + 104, y0 + 124, 190, '#ff9a3c', .55);
   for (let i = 0; i < 5; i++) k.f(eli(cx - 170 + i * 30, y0 + 182, 9), i % 2 ? '#c8453a' : '#3a3038', { lw: 3 });
   { const p = [[cx - 150, y0 + 40], [cx - 66, y0 + 40], [cx - 62, y0 + 126], [cx - 154, y0 + 130]]; k.f(p, '#fbf6ea', { lw: 4.5, sp: [5, 6, .2] }); franja(k, cx - 152, y0 + 102, 90, 7, '#c8453a'); franja(k, cx - 152, y0 + 114, 90, 4, '#c8453a'); k.t(cx - 120, y0 + 44, cx - 124, y0 + 120, 2); k.t(cx - 90, y0 + 46, cx - 88, y0 + 110, 2); }
-  A.hervidor(k, cx - 108, y0 - 12, 138); A.olla(k, cx + 110, y0 - 12, 92, { col: '#4f7f9a' });
+  A.hervidor(k, cx - 104, y0 - 12, 116); A.olla(k, cx + 110, y0 - 12, 92, { col: '#4f7f9a' });
   for (let i = 0; i < 3; i++) k.l([[cx - 226 + i * 10, y0 - 130 - i * 6], [cx - 240 + i * 14, y0 - 165], [cx - 218 + i * 10, y0 - 196], [cx - 232 + i * 12, y0 - 232]], 7, 'rgba(255,255,255,.3)', 1);
   // APARADOR verde con porcelana
   const dx = 1590, dw = 590, dy = 176; k.f(rect(dx + 16, dy + 20, dw + 18, Fl - dy - 20), 'rgba(50,20,40,.22)', { lw: 0 });
@@ -152,7 +152,7 @@ E.english_kitchen = k => {
   for (const [y, o] of [[338, 0], [486, 1], [622, 2]]) { franja(k, dx + 8, y + 16, dw - 16, 24, 'rgba(20,20,20,.25)'); k.f(rect(dx + 4, y, dw - 8, 16), cla(v, .12), { lw: 4.5 }); }
   for (let i = 0; i < 5; i++) A.plato(k, dx + 68 + i * 114, 337, 104, { az: i % 2 ? '#b8485a' : '#3f6cb0', flor: i % 2 ? '#5f86c0' : '#d9577a' });
   A.tetera(k, dx + 90, 486, 92); for (let i = 0; i < 4; i++) A.taza(k, dx + 210 + i * 74, 486, 46, { platillo: 1 }); A.jarron(k, dx + 532, 486, 102);
-  A.llenar(k, dx + 20, 622, 250, [[A.tarro, 66, 88], [A.lata, 60, 78], [A.tarro, 62, 80]]); A.plato(k, dx + 330, 621, 92); A.tetera(k, dx + 450, 622, 80, { col: '#f3d9a0', az: '#c8453a', fx: -1 }); A.taza(k, dx + 548, 622, 42);
+  A.llenar(k, dx + 20, 622, 250, [[A.tarro, 66, 88], [A.lata, 60, 78], [A.tarro, 62, 80]]); A.jarron(k, dx + 322, 622, 84, { az: '#b8485a' }); A.tetera(k, dx + 450, 622, 80, { col: '#f3d9a0', az: '#c8453a', fx: -1 }); A.taza(k, dx + 548, 622, 42);
   for (const y of [356, 504]) for (let i = 0; i < 7; i++) { const x = dx + 54 + i * 80, c = k.de(['#f6f2e8', '#a9cfc0', '#f3cfc8', '#f3d9a0']); k.l([[x, y - 2], [x + 5, y + 8], [x - 2, y + 12]], 3.5, '#c9943c'); k.en(x, y + 38, 1, () => A.taza(k, 0, 0, 28, { col: c }), .25); }
   for (const s of [dx, dx + dw - 20]) k.f(rect(s, dy + 24, 20, 490), v, { lw: 5, s: .3 });
   A.mostrador(k, dx - 14, 690, dw + 28, Fl - 684, 3, v, { tapa: '#c69058', pomo: 'd', gt: 26 });
@@ -163,22 +163,19 @@ E.english_kitchen = k => {
   A.tablones(k, px, 236, 268, Fl - 236, 5, '#6f8f6a', { lw: 3 }); k.l(rect(px, 236, 268, Fl - 236).concat([[px, 236]]), 6); k.f(rect(px - 22, 206, 312, 32), ma, { lw: 5 }); k.f(rect(px - 22, 236, 22, Fl - 236), ma, { lw: 5 }); k.f(rect(px + 268, 236, 22, Fl - 236), ma, { lw: 5 });
   A.ventana(k, px + 44, 286, 180, 212, { nx: 2, ny: 2, g: 12, col: '#e9e0c6', alf: 0, lluvia: 26, vidrio: ['#8ea3b6', '#c5d6c6'], vista: (q, x, y, w, h) => { A.arbusto(q, x + 50, y + h, 190, 110, '#5a8f58', { lw: 3 }); A.arbusto(q, x + 160, y + h, 140, 80, '#4c7f55', { lw: 3, flor: ['#e8577a', '#fff'] }); } });
   k.f(rect(px, 590, 268, 24), cla('#6f8f6a', .15), { lw: 5 }); k.f(rect(px + 20, 650, 228, 26), osc('#6f8f6a', .12), { lw: 4 }); k.f(rect(px + 20, 850, 228, 26), osc('#6f8f6a', .12), { lw: 4 }); k.f(eli(px + 30, 560, 12), '#d8a23f', { lw: 4, sp: [4, 6] });
-  // botas de agua y paraguas
-  for (const [a, b] of [[px - 62, 0], [px - 14, 8]]) { k.f(suave([[a - 20, Fl - 80 + b], [a + 18, Fl - 80 + b], [a + 20, Fl - 22 + b], [a + 20, Fl + 12 + b], [a - 46, Fl + 12 + b], [a - 44, Fl - 10 + b], [a - 20, Fl - 24 + b]], true, 5), '#d9a22e', { lw: 5, s: .28, sp: [6, 3] }); k.f(rect(a - 46, Fl + 6 + b, 66, 9), '#7a4a22', { lw: 3.5 }); k.t(a - 12, Fl - 64 + b, a - 12, Fl - 30 + b, 5, '#ffe49a'); }
   // hierbas de las vigas
   A.colgante(k, 860, 118, 150, 'lavanda'); A.colgante(k, 1500, 118, 160, 'romero'); A.colgante(k, 1556, 118, 130, 'secas'); A.colgante(k, 120, 118, 120, 'romero'); A.colgante(k, 2210, 118, 120, 'lavanda');
   // alfombra
-  k.con(cm.su((Fl - vy) * 1.55), () => { const p = eli(-170, 430, 620, 260); k.f(p, '#b8585a', { lw: 5 }); k.l(eli(-170, 430, 540, 220).concat([[370, 430]]), 10, '#f0dcae'); k.l(eli(-170, 430, 440, 170).concat([[270, 430]]), 10, '#7fa08a'); k.f(eli(-170, 430, 330, 120), '#c96e66', { lw: 2.5 }); });
+  k.con(cm.su((Fl - vy) * 1.55), () => { const p = eli(-170, 430, 620, 260, 0, TAU, 72); k.f(p, '#b8585a', { lw: 5 }); k.l(eli(-170, 430, 540, 220, 0, TAU, 72).concat([[370, 430]]), 10, '#f0dcae'); k.l(eli(-170, 430, 440, 170, 0, TAU, 72).concat([[270, 430]]), 10, '#7fa08a'); k.f(eli(-170, 430, 330, 120, 0, TAU, 72), '#c96e66', { lw: 2.5 }); });
   // mesita de té
   { const X = 2350, Y = 1128; k.sombraSuelo(X, Y, 180, 26, .34); k.f(suave([[X - 22, Y - 190], [X + 22, Y - 190], [X + 16, Y - 110], [X + 34, Y - 60], [X - 34, Y - 60], [X - 16, Y - 110]], true, 4), ma, { lw: 5, s: .3 }); for (const s of [-1, 1]) k.f(suave([[X, Y - 76], [X + s * 60, Y - 50], [X + s * 112, Y - 4], [X + s * 88, Y + 4], [X + s * 40, Y - 30], [X, Y - 44]], true, 4), ma, { lw: 5 }); const t = [[X - 186, Y - 212], [X + 186, Y - 212]]; for (let i = 8; i >= 0; i--) t.push([X - 190 + i * 47.5, Y - 124 + (i % 2 ? 22 : 0)]); k.f([t[0], t[1], ...suave(t.slice(2), false, 4)], '#fbf4e4', { lw: 5, s: .18, a: .16 }); for (let i = 0; i < 8; i++) { k.t(X - 150 + i * 44, Y - 196, X - 154 + i * 44, Y - 124, 2); A.flor(k, X - 168 + i * 47, Y - 138, 9, '#e8798f'); } k.f(eli(X, Y - 212, 188, 30), '#fffaf0', { lw: 5 }); A.tetera(k, X - 60, Y - 212, 112); A.taza(k, X + 52, Y - 198, 48, { platillo: 1 }); A.taza(k, X + 134, Y - 212, 46, { platillo: 1 }); }
-  A.lampara(k, 1180 + 340, 250, 0, '#4f6b4a', { luz: 0 });
   A.acabado(k, { vin: .42, luces: [[488, 400, 620, '#dff2ff', .26], [cx, 640, 560, '#ffb85c', .3], [1880, 330, 560, '#ffe0a0', .2]], calor: 'rgba(255,205,140,.2)' });
 };
 const bizcocho = (k, x, y, h) => { const w = h * 1.05; k.f(rr(x - w, y - h * .42, w * 2, h * .42, 10), '#dfa24e', { lw: 4.5, s: .2 }); k.f(rect(x - w, y - h * .56, w * 2, h * .15), '#fff6e4', { lw: 3.5 }); k.f(rect(x - w * .98, y - h * .5, w * 1.96, h * .07), '#c8344a', { lw: 0 }); k.f(rr(x - w, y - h * .94, w * 2, h * .4, 10), '#e2a955', { lw: 4.5, s: .2 }); k.f(suave([[x - w, y - h * .86], [x - w * .8, y - h], [x + w * .8, y - h], [x + w, y - h * .86], [x + w * .5, y - h * .8], [x, y - h * .84], [x - w * .5, y - h * .78]], true, 4), '#fffaf0', { lw: 3.5 }); for (let i = -2; i < 3; i++) k.f(suave([[x + i * w * .32 - 9, y - h * .99], [x + i * w * .32, y - h * 1.16], [x + i * w * .32 + 9, y - h * .99]], true, 3), '#d83a48', { lw: 3 }); };
 
 // =================================================================== CAMPO DE CRÍQUET
 E.cricket_ground = k => {
-  const c = k.c; k.f(rect(0, 0, W, 800), ['#2f9fe0', '#7cc9ee', '#d6f1f4'], { lw: 0 });
+  const c = k.c; k.f(rect(-20, -20, W + 40, 820), ['#2f9fe0', '#7cc9ee', '#d6f1f4'], { lw: 0 });
   k.luz(2120, 90, 620, '#fff3c0', .7); k.f(eli(2120, 90, 62), '#fffbe2', { lw: 0 });
   for (const [x, y, w, h] of [[330, 250, 620, 170], [1010, 190, 440, 110], [1660, 290, 700, 190], [2330, 330, 520, 150], [1330, 380, 420, 90], [700, 400, 360, 80]]) A.nube(k, x, y, w, h);
   // árboles detrás
@@ -252,7 +249,7 @@ E.german_bakery = k => {
   A.pared(k, 0, 0, W, Fl, '#f0d9a4', { grietas: 8 });
   A.suelo(k, cm, (Fl - 560) * 1.55, { X: 3000, u0: -520, u1: 825, tam: 236, cols: ['#f2e2c2', '#c97a50'], marmol: 2, st: '#4a2a20' });
   // techo de madera
-  k.f([[0, -5], [W, -5], [2420, 82], [140, 82]], '#c98f56', { lw: 4 }); for (let i = -14; i < 15; i++) k.l([[1280 + i * 108, -5], [1280 + i * 84, 82]], 2.2); for (const x of [-1200, -600, 0, 600, 1200]) { k.f([[1280 + x * 1.04 - 46, -5], [1280 + x * 1.04 + 46, -5], [1280 + x * .86 + 32, 88], [1280 + x * .86 - 32, 88]], mo, { lw: 5, s: .3 }); }
+  k.f([[-20, -20], [W + 20, -20], [W + 20, 84], [-20, 84]], '#c98f56', { lw: 4 }); for (let i = -18; i < 19; i++) k.l([[1280 + i * 108, -5], [1280 + i * 84, 82]], 2.2); for (const x of [-1200, -600, 0, 600, 1200]) { k.f([[1280 + x * 1.04 - 46, -5], [1280 + x * 1.04 + 46, -5], [1280 + x * .86 + 32, 88], [1280 + x * .86 - 32, 88]], mo, { lw: 5, s: .3 }); }
   A.tablon(k, 0, 76, W, 44, mo, { sp: [0, 16, .25] });
   // panel de madera del fondo
   A.tablones(k, 560, 120, 1440, 560, 24, '#b87642', { lw: 2.6 }); franja(k, 560, 120, 1440, 40, 'rgba(40,10,30,.28)');
@@ -272,7 +269,7 @@ E.german_bakery = k => {
   A.cortina(k, 66, 210, 120, 420, '#fbf3e0', 1, '#d8584a'); A.cortina(k, 362, 210, 120, 420, '#fbf3e0', -1, '#d8584a'); k.f(rr(44, 196, 460, 16, 8), mo, { lw: 5 });
   k.f(rect(110, 606, 330, 40), '#a9673a', { lw: 5, b: .3 }); k.clip(rect(60, 480, 430, 130), () => A.arbusto(k, 275, 612, 330, 74, '#4c8a45', { flor: ['#e8434a', '#f0708c', '#e8434a'] }));
   // zócalo de azulejo
-  for (const [x, w] of [[0, 540], [2012, 548]]) { A.azulejos(k, x, 690, w, Fl - 690, Math.round(w / 65), 4, ['#f4ecd8', '#7fa3a0'], { dib: (q, a, b, r, i, j) => (i + j) % 2 || q.f(bulto(a, b, r * .55, r * .55, 4, .4, q.r), '#c97a50', { lw: 0 }) }); k.f(rect(x, 672, w, 22), '#4f7c7a', { lw: 4.5 }); }
+  for (const [x, w] of [[0, 592], [1956, 604]]) { A.azulejos(k, x, 690, w, Fl - 690, Math.round(w / 65), 4, ['#f4ecd8', '#7fa3a0'], { dib: (q, a, b, r, i, j) => (i + j) % 2 || q.f(bulto(a, b, r * .55, r * .55, 4, .4, q.r), '#c97a50', { lw: 0 }) }); k.f(rect(x, 672, w, 22), '#4f7c7a', { lw: 4.5 }); }
   // HORNO de leña
   const hx = 2270; k.f(rect(hx - 232, 120, 480, Fl - 120), 'rgba(40,10,30,.22)', { lw: 0 }); A.ladrillos(k, hx - 210, 120, 520, Fl - 120, '#b8613f', { bw: 68, bh: 29 }); k.l([[hx - 210, 120], [hx - 210, Fl]], 7); A.tablon(k, hx - 234, 318, 540, 42, mo, { sp: [0, 14] });
   A.jarron(k, hx - 150, 318, 118); A.libros(k, hx - 50, 318, 96, { n: 5 }); A.anfora(k, hx + 52, 318, 130, { col: '#8d98a6', osc: '#3f5f9a' }); A.tarro(k, hx + 142, 318, 98); A.lata(k, hx + 216, 318, 84);
@@ -294,12 +291,12 @@ E.german_bakery = k => {
   k.f(eli(1180, my - 4, 74, 10), '#fbf8ee', { lw: 4 }); bizcocho(k, 1180, my - 6, 56); { const p = [[1100, my - 4], ...eli(1180, my - 62, 80, 62, Math.PI, TAU, 16), [1260, my - 4]]; k.f(p, 'rgba(225,245,250,.3)', { lw: 4.5 }); k.f(eli(1180, my - 132, 11), '#d8a23f', { lw: 4 }); k.t(1124, my - 30, 1140, my - 96, 7, 'rgba(255,255,255,.7)', -8); }
   A.tarro(k, 1330, my, 96, { col: '#c8453a' }); A.tarro(k, 1404, my, 84, { col: '#d9a441' });
   // suelo: cestas, sacos, barril
-  A.cesta(k, 130, 1068, 210, 176, { fn: (q, x, y) => { for (let i = 0; i < 8; i++) A.baguette(q, x - 70 + i * 20, y + 70, 250 + k.R(-20, 30), (i - 3.5) * .065); } });
-  A.saco(k, 352, 1046, 176); A.saco(k, 480, 1020, 130, { col: '#cdb07f' });
+  A.cesta(k, 172, 1068, 210, 176, { fn: (q, x, y) => { for (let i = 0; i < 8; i++) A.baguette(q, x - 70 + i * 20, y + 70, 250 + k.R(-20, 30), (i - 3.5) * .065); } });
+  A.saco(k, 388, 1046, 176); A.saco(k, 514, 1020, 130, { col: '#cdb07f' });
   A.saco(k, 2460, 1062, 180); A.cesta(k, 2270, 1050, 190, 112, { col: '#a9743a', fn: (q, x, y) => { for (let i = 0; i < 4; i++) A.hogaza(q, x - 60 + i * 40, y + 20 - (i % 2) * 20, 66); } });
   // espiga decorativa y corona sobre panel derecho/izq
   for (const x of [700, 1276, 1830]) A.lampara(k, x, 250 - 84, 150, '#4f7c7a', { techo: 0, luz: .42 });
-  k.velo([[140, 250], [420, 250], [900, 1130], [420, 1130]], '#fff0bc', .3, 'screen', .02);
+  k.velo([[140, 250], [420, 250], [900, 1130], [420, 1130]], '#fff0bc', .15, 'screen', .02);
   A.acabado(k, { vin: .44, luces: [[1280, 300, 1000, '#ffd890', .26]], calor: 'rgba(255,190,110,.2)' });
 };
 const berlin = (k, x, y) => { for (const [a, b] of [[-26, 0], [26, 0], [0, -20]]) { k.f(eli(x + a, y - 15 + b, 25, 16), '#d08a3c', { lw: 3.6, b: .3 }); k.f(eli(x + a, y - 21 + b, 20, 8), '#fffaf0', { lw: 0 }); k.f(eli(x + a, y - 24 + b, 4), '#c8344a', { lw: 1.5 }); } };
@@ -307,7 +304,7 @@ const strudel = (k, x, y) => { for (const a of [-28, 26]) { k.f(rr(x + a - 27, y
 
 // =================================================================== PRADERA ALPINA
 E.alps_meadow = k => {
-  k.f(rect(0, 0, W, 900), ['#2b8fdc', '#62bdf0', '#c5ecf6', '#eaf8ee'], { lw: 0 });
+  k.f(rect(-20, -20, W + 40, 920), ['#2b8fdc', '#62bdf0', '#c5ecf6', '#eaf8ee'], { lw: 0 });
   k.luz(420, 120, 800, '#fff4c4', .6);
   for (const [x, y, w, h] of [[300, 210, 560, 130], [2230, 190, 640, 160], [1500, 130, 420, 90], [1000, 300, 340, 70]]) A.nube(k, x, y, w, h);
   // cordilleras
@@ -365,14 +362,14 @@ function chalet(k, x, y, s, { fx = 1, simple = 0 } = {}) { k.en(x, y, s, () => {
 // =================================================================== MERCADO DE PARÍS
 E.paris_market = k => {
   const vx = 1280, vy = 640, cm = camara(vx, vy), P = cm.p, Gr = 470, Xw = 1560, c1 = '#f0dcb0';
-  k.f(rect(0, 0, W, 900), ['#7cc4e4', '#c5e6e6', '#fbe9bd', '#f9d79c'], { lw: 0 }); for (const [x, y, w, h] of [[1180, 170, 420, 90], [1420, 300, 360, 70], [1010, 330, 260, 56]]) A.nube(k, x, y, w, h, '#fffaf0', { sombra: '#f0d8b8' });
+  k.f(rect(-20, -20, W + 40, 920), ['#7cc4e4', '#c5e6e6', '#fbe9bd', '#f9d79c'], { lw: 0 }); for (const [x, y, w, h] of [[1180, 170, 420, 90], [1420, 300, 360, 70], [1010, 330, 260, 56]]) A.nube(k, x, y, w, h, '#fffaf0', { sombra: '#f0d8b8' });
   // fondo: casas lejanas con cúpula
   for (let i = 0; i < 9; i++) { const x = 1050 + i * 54, h = 120 + (i * 53 % 60); k.f(rect(x, 700 - h, 56, h), '#e3cba0', { lw: 2.4, st: '#7a6a78' }); k.f([[x, 700 - h], [x + 9, 668 - h], [x + 47, 668 - h], [x + 56, 700 - h]], '#8fa3bd', { lw: 2.4, st: '#5a5a70' }); for (let j = 0; j < 3; j++) for (let q = 0; q < 3; q++) k.f(rect(x + 9 + q * 15, 712 - h + j * 30, 7, 15), '#a9b9c6', { lw: 0 }); }
   { const x = 1290, y = 560; k.f(rect(x - 60, y - 64, 120, 90), '#e9d6b0', { lw: 3, st: '#5a5a70', s: .3 }); for (let i = 0; i < 6; i++) k.f(rect(x - 52 + i * 19, y - 54, 9, 60), '#b9a98c', { lw: 1.5 }); k.f([...eli(x, y - 64, 62, 84, Math.PI, TAU, 16)], '#8fa9c0', { lw: 3, st: '#5a5a70', s: .35 }); for (const q of [-30, 0, 30]) k.l([[x + q * .2, y - 146], [x + q, y - 66]], 2, '#5a6a80'); k.f(rect(x - 12, y - 176, 24, 32), '#e9d6b0', { lw: 2.6, st: '#5a5a70' }); k.l([[x, y - 176], [x, y - 210]], 3, '#d8a84a'); }
   // suelo de adoquín
   const Yf = vy + Gr / 6; k.f(rect(0, Yf - 6, W, H), ['#dcc4a8', '#e3ccb0', '#d3b79c'], { lw: 0 });
   k.con(cm.su(Gr), () => { for (let u = -640, j = 0; u < 6000; j++) { const d = u < 800 ? 132 : u < 2500 ? 260 : 700, L = u < 800 ? 230 : 320; if (u < 2500) for (let x = -1600 + (j % 2) * L / 2; x < 1600; x += L) { const t = k.R(-.07, .07); k.f(rr(x + 5, u + 5, L - 10, d - 10, 20), t > 0 ? cla('#dcc2a4', t) : osc('#dcc2a4', -t), { lw: 2.3, st: al('#6a4a40', .62), man: u < 300 ? 2 : 0 }); } u += d; } });
-  k.velo([[1000, 720], [1560, 720], [1900, 1440], [700, 1440]], '#fff0c0', .34, 'screen', .05);
+  k.velo([[1000, 720], [1560, 720], [1900, 1440], [700, 1440]], '#fff0c0', .2, 'screen', .02);
   // fachadas
   for (const s of [-1, 1]) {
     const bl = [[0, 760, c1], [760, 860, '#f6e6c4'], [1620, 980, '#ecd3a2'], [2600, 1300, '#f3e0ba'], [3900, 1800, '#ead2a8'], [5700, 1900, '#efdcb6']].reverse();
@@ -388,7 +385,7 @@ E.paris_market = k => {
         A.moldura(k, z0 - 10, top - 14, LL + 20, 62, cla(cc, .15), { dent: u0 < 2600 ? 40 : 0 });
         for (let j = 0; j < 4; j++) { const y = top + 86 + j * 268, h = 190; if (y > -60) break; for (let i = 0; i < n; i++) { const x = z0 + a * (i + .5), w = 92; k.f(rect(x - w / 2 - 16, y - 16, w + 32, h + 20), cla(cc, .25), { lw: 3.5 }); k.f(rect(x - w / 2, y, w, h), ['#6f92ac', '#b9d3cc'], { lw: 3.6 }); k.f([[x - w / 2, y + h], [x, y], [x + w * .25, y], [x - w * .25, y + h]], 'rgba(255,255,255,.22)', { lw: 0 }); k.l([[x, y], [x, y + h]], 4); k.l([[x - w / 2, y + h * .33], [x + w / 2, y + h * .33]], 3); if (u0 < 3900) { for (const q of [-1, 1]) { const X = q > 0 ? x + w / 2 + 2 : x - w / 2 - 38; k.f(rect(X, y - 2, 36, h + 4), mez('#8fa9b8', '#dfe3e0', lej), { lw: 3.2 }); for (let t = 1; t < 9; t++) k.l([[X + 5, y + h * t / 9], [X + 31, y + h * t / 9]], 1.8, al('#2a3a4a', .6)); } k.f([[x - w * .7, y - 20], [x, y - 52], [x + w * .7, y - 20]], cla(cc, .2), { lw: 3.4 }); } const by = y + h - 64; for (let t = 0; t < 9; t++) k.l([[x - 66 + t * 16.5, by], [x - 66 + t * 16.5, y + h + 4]], 3); if (u0 < 1620) for (let t = 0; t < 4; t++) k.l(eli(x - 49 + t * 33, by + 32, 12, 18), 2.6); k.f(rect(x - 74, by - 6, 148, 10), '#2c2a36', { lw: 0 }); k.f(rect(x - 78, y + h + 2, 156, 12), '#2c2a36', { lw: 0 }); if ((i + j) % 2 === 0) { A.arbusto(k, x, by + 4, 130, 34, '#5a9a4e', { lw: 2.6, det: .5, flor: ['#e8577a', '#f6c93a', '#fff'] }); } } k.f(rect(z0, y + h + 22, LL, 16), cla(cc, .2), { lw: 3 }); }
         // bajos: tiendas
-        const tc = ['#3f5f86', '#8f3b3f', '#3f6f5a', '#6b4a78'][(u0 / 7 | 0) % 4]; k.f(rect(z0 + 20, 96, LL - 40, Gr - 96), mez(tc, '#b9c0c8', lej), { lw: 5 }); k.f(rect(z0 + 20, 96, LL - 40, 50), cla(tc, .12), { lw: 4 }); const m = Math.max(2, Math.round(LL / 300)); for (let i = 0; i < m; i++) { const x = z0 + 44 + i * (LL - 70) / m; k.f(rect(x, 172, (LL - 70) / m - 26, 190), ['#ffe9ae', '#a98a6a'], { lw: 4.5 }); k.f([[x + 20, 362], [x + 110, 172], [x + 150, 172], [x + 60, 362]], 'rgba(255,255,255,.25)', { lw: 0 }); k.f(rect(x, 382, (LL - 70) / m - 26, Gr - 400), osc(tc, .14), { lw: 3.5 }); }
+        const tc = ['#3f5f86', '#8f3b3f', '#3f6f5a', '#6b4a78'][((u0 / 760 | 0) + (s > 0 ? 2 : 0)) % 4]; k.f(rect(z0 + 20, 96, LL - 40, Gr - 96), mez(tc, '#b9c0c8', lej), { lw: 5 }); k.f(rect(z0 + 20, 96, LL - 40, 50), cla(tc, .12), { lw: 4 }); const m = Math.max(2, Math.round(LL / 300)); for (let i = 0; i < m; i++) { const x = z0 + 44 + i * (LL - 70) / m; k.f(rect(x, 172, (LL - 70) / m - 26, 190), ['#ffe9ae', '#a98a6a'], { lw: 4.5 }); k.f([[x + 20, 362], [x + 110, 172], [x + 150, 172], [x + 60, 362]], 'rgba(255,255,255,.25)', { lw: 0 }); k.f(rect(x, 382, (LL - 70) / m - 26, Gr - 400), osc(tc, .14), { lw: 3.5 }); }
       });
       // chimeneas
       if (u0 > 0) for (const t of [.25, .75]) { const z = 1 + (u0 + LL * t) / 1500, [x, y] = P(s * Xw, top - 340, z), e = 1 / z; k.g = Math.max(.55, e); k.f(rect(x - 60 * e, y - 130 * e, 120 * e, 150 * e), mez('#d9a27a', '#dfe3e0', lej), { lw: 5, s: .35 }); for (let i = 0; i < 4; i++) k.f(rect(x - 52 * e + i * 28 * e, y - 172 * e, 19 * e, 44 * e), mez('#c8683c', '#dfe3e0', lej), { lw: 4 }); k.f(rect(x - 68 * e, y - 138 * e, 136 * e, 16 * e), mez('#f0d8b0', '#dfe3e0', lej), { lw: 4 }); k.g = 1; }
@@ -398,13 +395,13 @@ E.paris_market = k => {
   k.velo(rect(960, 430, 640, 300), '#fbe9c8', .05, 'source-over', .5);
   // árboles de otoño y puestos, de lejos a cerca
   const OT = ['#e2872e', '#eda63a', '#d0592c', '#e8b73f'];
-  const arb = (X, Z, c, H_ = 900) => { const [x, y] = P(X, Gr, Z), e = 1 / Z; A.arbol(k, x, y, H_ * e, c, { luz: cla(c, .32), lw: Math.max(2.4, 5 * e), tronco: '#6b4a38', ancho: .34 }); };
+  const arb = (X, Z, c, H_ = 1130) => { const [x, y] = P(X, Gr, Z), e = 1 / Z; A.arbol(k, x, y, H_ * e, c, { luz: cla(c, .32), lw: Math.max(2.4, 5 * e), tronco: '#6b4a38', ancho: .34 }); };
   const puesto = (s, Z, col, col2, fn, o = {}) => {
     const d = .3, Xo = 1400, Xi = o.xi ?? 690, yA = -330, yB = -215, p = (X, Y, z) => P(s * X, Y, z), e = 1 / Z; k.g = Math.max(.6, Math.min(1.1, e));
     k.f([p(Xo, Gr, Z), p(Xi - 60, Gr, Z), p(Xi - 30, Gr, Z + d), p(Xo, Gr, Z + d)], 'rgba(60,20,60,.3)', { lw: 0 });
     for (const [X, z] of [[Xo, Z + d], [Xi, Z + d]]) { const a = p(X, yA, z), b = p(X, Gr, z); k.f(rect(a[0] - 8 * e, a[1], 16 * e, b[1] - a[1]), '#8a5a34', { lw: 4 }); }
     // trasera de tela con género
-    k.f([p(Xo, yA, Z + d), p(Xi, yB + 30, Z + d), p(Xi, 190, Z + d), p(Xo, 190, Z + d)], [osc(col2, .32), osc(col2, .18)], { lw: 4 }); o.tras?.(s, Z + d * .9, e);
+    k.f([p(Xo, yA, Z + d), p(Xi, yB + 30, Z + d), p(Xi, 190, Z + d), p(Xo, 190, Z + d)], ['#8a5a44', '#c08a62'], { lw: 4 }); o.tras?.(s, Z + d * .9, e);
     // mesa
     const T = 170; k.f([p(Xo, T, Z), p(Xi, T, Z), p(Xi, T, Z + d), p(Xo, T, Z + d)], '#b97a48', { lw: 5 });
     k.con(cm.fr(Z + d * .45), () => fn(k, s, T, Xi, Xo));
@@ -414,17 +411,19 @@ E.paris_market = k => {
     for (const X of [Xo, Xi]) { const a = p(X, X === Xi ? yB : yA, Z), b = p(X, Gr, Z); k.f(rect(a[0] - 11 * e, a[1], 22 * e, b[1] - a[1]), '#a06a3c', { lw: 5, s: .4 }); }
     const Xe = Xi - 80, z0 = Z - .03, z1 = Z + d + .03, N = 8; for (let i = 0; i < N; i++) { const a = z0 + (z1 - z0) * i / N, b = z0 + (z1 - z0) * (i + 1) / N; k.f([p(Xo + 40, yA - 90, a), p(Xo + 40, yA - 90, b), p(Xe, yB - 30, b), p(Xe, yB - 30, a)], i % 2 ? col2 : col, { lw: 3 }); }
     k.f([p(Xo + 40, yA - 90, z0), p(Xe, yB - 30, z0), p(Xe, yB - 30, z1), p(Xo + 40, yA - 90, z1)], null, { lw: 6 });
-    k.f([p(Xo + 40, yA - 90, z0), p(Xe, yB - 30, z0), p(Xe, yB - 4, z0), p(Xo + 40, yB - 4, z0)], osc(col, .24), { lw: 4 });
+    k.f([p(Xo + 40, yA - 90, z0), p(Xe, yB - 30, z0), p(Xe, yB - 4, z0), p(Xo + 40, yB - 4, z0)], osc(col, .2), { lw: 4 });
+    { const X = t => Xo + 40 + (Xe - Xo - 40) * t, Yt = t => yA - 90 + (yB - 30 - yA + 90) * t; for (let i = 1; i < 9; i += 2) k.f([p(X(i / 9), Yt(i / 9), z0), p(X((i + 1) / 9), Yt((i + 1) / 9), z0), p(X((i + 1) / 9), yB - 4, z0), p(X(i / 9), yB - 4, z0)], osc(col2, .14), { lw: 3.4 }); k.f([p(Xo + 40, yA - 90, z0), p(Xe, yB - 30, z0), p(Xe, yB - 14, z0), p(Xo + 40, yA - 66, z0)], cla(col, .12), { lw: 4 }); }
     k.con(cm.fr(z0), () => { const n = 9, w = (Xo + 40 - Xe) / n; for (let i = 0; i < n; i++) { const a = Xe + i * w, x0 = Math.min(s * a, s * (a + w)), t = yB - 34 - (yA * 0); k.f([[x0, t], [x0 + w, t], ...eli(x0 + w / 2, t + 48, w / 2, 24, 0, Math.PI, 6)], i % 2 ? col2 : col, { lw: 4.5 }); } k.f(rect(Math.min(s * Xe, s * (Xo + 40)), yB - 42, Xo + 40 - Xe, 14), cla(col, .1), { lw: 4 }); });
     k.g = 1;
   };
+  k.con(cm.fr(4.4), () => { k.g = 1.3; k.sombraSuelo(0, Gr + 6, 330, 40); A.cuenco(k, 0, Gr, 170, { col: '#c9bda4' }); k.f(eli(0, Gr - 168, 134, 20), '#8fd0e4', { lw: 4 }); A.torno(k, 0, Gr - 160, 170, [[0, .12], [.3, .1], [.6, .2], [1, .24]], '#d9cdb4'); A.cuenco(k, 0, Gr - 300, 90, { col: '#d9cdb4' }); A.torno(k, 0, Gr - 385, 110, [[0, .05], [.3, .16], [.7, .1], [1, .2]], '#d9cdb4'); for (const q of [-1, 1]) for (let i = 0; i < 3; i++) k.l([[q * 4, Gr - 490], [q * (26 + i * 16), Gr - 530 + i * 14], [q * (48 + i * 18), Gr - 395], [q * (70 + i * 18), Gr - 180]], 6, 'rgba(235,250,255,.85)', 1); k.g = 1; });
   arb(-1060, 5.2, OT[1]); arb(1060, 5.2, OT[0]); arb(-1040, 4.1, OT[0]); arb(1040, 4.1, OT[3]);
   puesto(-1, 3.5, '#4f86b0', '#fbf3e0', (k, s, y) => { A.jarron(k, s * 860, y, 130); A.anfora(k, s * 1010, y, 170); A.libros(k, s * 1180, y, 120); }); puesto(1, 3.5, '#5a9a6a', '#fbf3e0', (k, s, y) => { A.reloj(k, s * 860, y, 150); A.jarron(k, s * 1040, y, 150); A.libros(k, s * 1200, y, 120); });
   arb(-1010, 3.05, OT[2]); arb(1010, 3.05, OT[1]);
   k.con(cm.fr(2.75), () => { A.caballete(k, -640, Gr, 430, 1, '#c8953a'); A.caballete(k, 640, Gr, 430, 3, '#8a5230'); });
   puesto(-1, 2.35, '#d0533f', '#fbf3e0', (k, s, y) => { A.anfora(k, s * 800, y, 190); gramofono(k, s * 1000, y, 220); A.jarron(k, s * 1180, y, 160, { col: '#e9c46a', az: '#a8402f' }); }, { tela: '#3f6f7a' });
   puesto(1, 2.35, '#e0a33a', '#fbf3e0', (k, s, y) => { globo(k, s * 810, y, 210); A.libros(k, s * 980, y, 140, { n: 6 }); A.tetera(k, s * 1180, y, 130); }, { tela: '#6b4a78' });
-  arb(-1180, 1.98, OT[3], 980); arb(1190, 1.98, OT[2], 980);
+  arb(-1180, 1.98, OT[3], 1260); arb(1190, 1.98, OT[2], 1260);
   k.con(cm.fr(1.82), () => { A.caballete(k, -700, Gr, 470, 0, '#c8953a', { w: 290 }); A.caballete(k, 700, Gr, 470, 2, '#c8953a', { w: 230, hc: 260 }); });
   puesto(-1, 1.4, '#3f6fa8', '#fbf3e0', (k, s, y) => { A.cuadro(k, s * 830 - 75, y - 210, 150, 200, 2, '#c8953a'); A.jarron(k, s * 960, y, 190); A.reloj(k, s * 1100, y, 180); A.anfora(k, s * 1270, y, 220, { dib: 'z' }); A.taza(k, s * 740, y, 54, { platillo: 1 }); }, { tela: '#a5483f', tras: (s, z) => k.con(cm.fr(z), () => { A.cuadro(k, -1340, -190, 190, 150, 1); A.cuadro(k, -1120, -180, 130, 130, 5); A.cuadro(k, -960, -170, 150, 120, 4); }) });
   puesto(1, 1.4, '#3f8a62', '#fbf3e0', (k, s, y) => { lamp(k, s * 800, y, 220); candel(k, s * 920, y, 190); gramofono(k, s * 1070, y, 230, -1); A.libros(k, s * 1270, y, 150, { n: 6 }); }, { tela: '#c98a3a', tras: (s, z) => k.con(cm.fr(z), () => { A.cuadro(k, 1150, -190, 190, 150, 0); A.cuadro(k, 990, -180, 130, 130, 3); A.cuadro(k, 800, -170, 150, 120, 1); }) });
