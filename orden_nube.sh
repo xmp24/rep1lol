@@ -1,1 +1,1 @@
-sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q numpy scipy soundfile pyloudnorm; cat pk.* | tar x; cd mem; MUS=-38 python3 mezcla.py; cp mezcla.m4a voz/efectos.json ../salida/; ffmpeg -v error -y -i mezcla.flac -ac 1 -b:a 96k ../salida/m.mp3
+mkdir -p /dev/shm/ind; sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q numpy scipy soundfile pyloudnorm; cat pk.* | tar x; cd mem; MUS=-38 python3 mezcla.py; cp mezcla.m4a voz/efectos.json ../salida/; ffmpeg -v error -y -i mezcla.flac -ac 1 -b:a 96k ../salida/m.mp3
