@@ -35,6 +35,7 @@ const rayo=(x,X,Y,s,r=0,c='#ffd42e')=>G(x,X,Y,{r,s:s/100},x=>pz(x,po(12,-100,-52
 const cara=(x,X,Y,R,seq,C,o={})=>G(x,X,Y,{r:o.r||0,sx:o.sx,sy:o.sy},x=>{const c=actua(Array.isArray(seq)?seq:[seq],o.tt??C.t,o.dd??C.d,C.T,o.hab||0,o.mira||null,o.sem||3);pintaCara(x,R,o.mod?{...c,...o.mod}:c,{piel:o.piel||'#4a4560'})});
 const mini=(C,x,c,X,Y,r,e,o={})=>C.bola(x,{c,x:X,y:Y,r,seq:Array.isArray(e)?e:[e],...o});
 const nota=(x,X,Y,s,r,c)=>G(x,X,Y,{r,s},x=>{li(x,INK,17,x=>{x.moveTo(14,20);x.lineTo(14,-46);x.quadraticCurveTo(24,-28,40,-22)});li(x,c,7,x=>{x.moveTo(14,20);x.lineTo(14,-46);x.quadraticCurveTo(24,-28,40,-22)});P(x,el(0,22,17,13,-.35),c,6)});
+const sombra=(x,X,Y,w,h=w*.16,al=.28)=>P(x,el(X,Y,w,h),`rgba(10,6,24,${al})`,0);
 // ======== PROPIOS
 const pop=(t,a=0,d=.3)=>Math.max(.001,back(seg(t,a,a+d)));
 /** segundos desde que se dice la palabra re (n-esima vez); si no esta, usa la fraccion f del plano */
