@@ -45,7 +45,7 @@ export async function prepara(S,LIN,LT){const sc=LT.SC.find(q=>q.id==S.id),EV=LT
   const dentro=q.lands.length?q.lands.filter(a=>a.t1<t).length:0;
   const pr=q.lands.filter(a=>a.t1>t-.15&&a.t1<t+.75);
   if(pr.length&&q.tc>t){let s=[0,0,0];const top=pr.slice().sort((a,b)=>b.c.area-a.c.area).slice(0,6);for(const a of top){const w=Math.sqrt(a.c.area);s=s.map((v,i)=>v+a.c.ca[i]*w)}if(Math.hypot(...s)>1){T=nor(s);T=nor([T[0],T[1],clamp(T[2],-.5,.5)])}kd=peq?.02:.03}
-  if(peq&&q.lands.length&&dentro&&q.tc>t&&q.lands.at(-1).t1>t){const k=q.lands[dentro-1].ac/areaP(pl);zt=lerp(1.75,1,clamp(k/.16));kd=.045}
+  if(peq&&q.lands.length&&dentro&&q.tc>t&&q.lands.at(-1).t1>t){const k=q.lands[dentro-1].ac/areaP(pl);zt=lerp(1.75,1,clamp(k/.16));kd=.045;if(k<.1){T=q.lands[0].c.ca;kd=.08}}
   let w=8;if(l){const k=l.k;if((l.modo=='reg'&&q.by[k])||(l.modo=='cae'&&q.by[k]&&q.by[k].t1<t+.5)){const c=q.by[k].c;T=c.ca;zt=clamp(112/(c.rc*R0),1,2.5);if(l.modo=='cae')zt=Math.min(zt,1.12);kd=.085}
    if(l.cara&&!Z.tierra&&dentro>20){const h=hueco(q,t);if(h&&h.a>.3){T=h.c;kd=.09;zt=1.16;l.hue=h}}
    const cm=Z.fx.find(e=>e.f=='cam'&&e.i==l.i);if(cm&&cm.a[0]!='libre'&&cm.a[0]!='hueco'){const c=q.P.by[cm.a[0]];T=c.ca;zt=+(cm.a[1]||1);kd=.05;if(Z.id=='h1'&&t>l.t0+.7){const g=-.85*eio(seg(t,l.t0+.7,l.t0+2.6)),p=c.ca;T=nor([p[0]*Math.cos(g)-p[1]*Math.sin(g),p[0]*Math.sin(g)+p[1]*Math.cos(g),p[2]])}}if(cm&&cm.a[0]=='libre'){const c=q.P.by.RU.ca;T=nor([-c[0],-c[1],.12]);kd=.13}

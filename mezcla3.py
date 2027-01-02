@@ -9,14 +9,19 @@ import pyloudnorm as pn
 exec(M[M.index('class Med'):M.index('for n,(f,a,b,off)')])
 hp=butter(2,75,'high',fs=SR,output='sos');V={}
 for lg in('en','es'):
-    v=np.zeros(N,np.float32);out=[]
+    v=np.zeros(N,np.float32);RM={}
+    for l in L:
+        i=str(l['i'])
+        if i in C[lg]:
+            z,_=sf.read(f'voz/{lg}/{i}.wav',dtype='float32',start=max(0,round(C[lg][i]['v0']*SR)),stop=round(C[lg][i]['v1']*SR));p=uniform_filter1d(z.astype(np.float64)**2,int(.1*SR));RM[i]=10*np.log10(p[p>p.max()*.03].mean()+1e-12)
+    me=np.median(list(RM.values()));print(lg,'nivel por frase: mediana %.1f, min %.1f, max %.1f'%(me,min(RM.values()),max(RM.values())))
     for l in L:
         i=str(l['i'])
         if i not in C[lg]:continue
         q=C[lg][i];z,_=sf.read(f'voz/{lg}/{i}.wav',dtype='float32',start=max(0,round((q['v0']-.03)*SR)),stop=round((q['v1']+.08)*SR))
         if lg=='es' and l['es']>1.004:
             sf.write(TMP+'a.wav',z,SR);S.run(['ffmpeg','-v','error','-y','-i',TMP+'a.wav','-af',f"atempo={l['es']}",TMP+'b.wav'],check=True);z,_=sf.read(TMP+'b.wav',dtype='float32')
-        k=int(.008*SR);z=z.copy();z[:k]*=np.linspace(0,1,k);z[-k:]*=np.linspace(1,0,k)
+        z=z*np.float32(db(np.clip(me-RM[i],-7,6)*.8));k=int(.008*SR);z=z.copy();z[:k]*=np.linspace(0,1,k);z[-k:]*=np.linspace(1,0,k)
         a=max(0,round((l['t0']-.03)*SR));z=z[:N-a];v[a:a+len(z)]+=z
     V[lg]=sosfilt(hp,v).astype(np.float32)
 # ---------- musica: (pista, escena, segundo)
@@ -25,7 +30,8 @@ P=[('kevin_macleod/Mistake_the_Getaway.mp3','h1',0),('freepd/Managing Mischief.m
 ('kevin_macleod/Machinations.mp3','e3',0),('freepd/Slice of Life.mp3','m1',0),('freepd/Lurking Sloth.mp3','m2',30),('freepd/Stereotype News.mp3','j1',0),('kevin_macleod/Mistake_the_Getaway.mp3','y1',40),('kevin_macleod_historia_usa/Too Cool.mp3','y2',0),('freepd/Funshine.mp3','t1',4),
 ('kevin_macleod_historia_usa/Americana.mp3','t2',0),('freepd/Managing Mischief.mp3','v1',40),('freepd/Comic Game Loop - Mischief.mp3','a1',0),('kevin_macleod_historia_usa/River Valley Breakdown.mp3','a2',0),('kevin_macleod/Heroic_Age.mp3','a3',10),('freepd/Silly Boy.mp3','z1',20)]
 PM=[(f,SC[k]['t0'] if k!='h1' else 0,SC[P[i+1][1]]['t0'] if i+1<len(P) else D['dur'],off) for i,(f,k,off) in enumerate(P)]
-MUS=np.zeros((N,2),np.float32)
+MUS=np.zeros((N,2),np.float32);MD=-37.6
+m=Med()
 exec(M[M.index('for n,(f,a,b,off)'):M.index('# ---------- efectos')].replace('seco=n==ult-1','seco=False'))
 # ---------- efectos
 B='/home/claude/frb/nv/sfx/';SFX=np.zeros((N,2),np.float32)

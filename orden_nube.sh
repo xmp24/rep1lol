@@ -1,1 +1,1 @@
-node aterriza.mjs
+bash rev.sh
