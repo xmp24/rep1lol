@@ -1,0 +1,10 @@
+{
+ "latam":{"canal":"mapa_curioso","titulo":"MUNDIAL DE SHORTS","grande":"LATAM","partido":"PARTIDO","ronda":"octavos",
+  "cruces":[["mx","gt"],["ar","uy"],["co","ve"],["pe","cl"],["hn","sv"],["cr","do"],["ec","bo"],["br","py"]],
+  "izq":[1,5,6,3],"der":[2,7,8,4],
+  "resultados":{"octavos":{},"cuartos":{},"semis":{},"final":{}}},
+ "atlas":{"canal":"atlas_of_war","titulo":"YOUTUBE WORLD CUP","grande":"16 COUNTRIES","partido":"MATCH","ronda":"octavos",
+  "cruces":[["in","bd"],["us","mx"],["id","ph"],["br","fr"],["jp","th"],["de","tr"],["gb","eg"],["pk","vn"]],
+  "izq":[1,5,6,3],"der":[2,7,8,4],
+  "resultados":{"octavos":{},"cuartos":{},"semis":{},"final":{}}}
+}

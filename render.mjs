@@ -1,0 +1,4 @@
+// node render.mjs motor id f0 f1 out.mp4
+import {createCanvas} from './nucleo.mjs';import {spawn} from 'child_process';const[,,mot,id,a,b,out]=process.argv;const M=await import('./'+mot+'.mjs'),V=await M.carga(id),cv=createCanvas(1080,1920),x=cv.getContext('2d');
+const p=spawn('ffmpeg',['-v','error','-y','-f','rawvideo','-pix_fmt','rgba','-s','1080x1920','-r','60','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','slow','-crf','17','-g','60','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',out],{stdio:['pipe','inherit','inherit']});
+for(let f=+a;f<+b;f++){x.setTransform(1,0,0,1,0,0);M.pinta(x,(f+.5)/60,V,1);const d=Buffer.from(cv.data());if(!p.stdin.write(d))await new Promise(r=>p.stdin.once('drain',r))}await new Promise(r=>{p.on('close',c=>{if(c)process.exit(1);r()});p.stdin.end()});
