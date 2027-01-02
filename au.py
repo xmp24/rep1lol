@@ -20,7 +20,7 @@ def musica(c):
     z=y[k:k+n+best].copy()
     if best:z=np.stack([np.interp(np.linspace(0,len(z)-1,n),np.arange(len(z)),z[:,j]) for j in(0,1)],1).astype(np.float32)
     f=np.linspace(0,1,w)[:,None];z[-w:]=z[-w:]*np.cos(f*np.pi/2)+y[k-w:k]*np.sin(f*np.pi/2);return z,r[1]
-PT={'A':[('pop_in',-15,1),('crowd_ooh',-27,1)],'ring':[('impact_punch',-13,1)],'comida':[('mud_squelch',-14,1),('whoosh_fast',-24,1.1)],'futbol':[('volley_bump',-12,1)],'pan':[('baton_slap',-13,1)],'arepa':[('boing',-15,1),('impact_punch',-17,1)],'llamas':[('whoosh_passby',-19,1),('pop_in',-17,.8)],'baile':[('whoosh_fast',-19,1),('trophy_shine',-24,1)],'pulso':[('impact_big',-16,1)],'chile':[('whoosh_heavy',-14,1)],'espagueti':[('rope_strain',-16,1),('whoosh_fast',-21,.9)],'coches':[('impact_punch',-14,.8),('whoosh_passby',-19,1)]}
+PT={'A':[('pop_in',-15,1),('crowd_ooh',-27,1)],'ring':[('impact_punch',-13,1)],'comida':[('mud_squelch',-14,1),('whoosh_fast',-24,1.1)],'futbol':[('volley_bump',-12,1)],'pan':[('baton_slap',-13,1)],'arepa':[('boing',-15,1),('impact_punch',-17,1)],'llamas':[('whoosh_passby',-19,1),('pop_in',-17,.8)],'baile':[('whoosh_fast',-19,1),('trophy_shine',-24,1)],'pulso':[('impact_big',-16,1)],'chile':[('whoosh_heavy',-14,1)],'espagueti':[('rope_strain',-20,1),('whoosh_fast',-23,.9)],'coches':[('impact_punch',-14,.8),('whoosh_passby',-19,1)]}
 AMB={'ring':'amb_stadium','futbol':'amb_stadium','pulso':'amb_gym','A':'amb_gym','baile':None}
 mt=pn.Meter(SR,block_size=.4);INF={}
 for k,c in C.items():
@@ -46,10 +46,10 @@ for k,c in C.items():
     for l in [c['or_']]+c['ext']:
         v,_=sf.read(f'voz/f/{k}_{l}.wav',dtype='float32');v=v*db(-15-mt.integrated_loudness(np.pad(v,(0,max(0,SR-len(v))))));V=np.zeros((n,2),np.float32);o=round(.03*SR);assert o+len(v)<n,(k,l);V[o:o+len(v)]=v[:,None]
         # la voz aparta un poco los efectos
-        e=np.convolve(np.abs(V[:,0]),np.ones(4800)/4800,'same');duck=(1-.35*np.clip(e/.05,0,1))[:,None]
+        e=np.convolve(np.abs(V[:,0]),np.ones(4800)/4800,'same');duck=(1-.5*np.clip(e/.05,0,1))[:,None]
         for sfx,m in(('',mu*1.),('_sinmusica',0)):
             if sfx and l!=c['or_'] and 0:continue
-            y=V+X*.8*duck+m
+            y=V+X*.66*duck+m
             for _ in range(3):
                 y=y*db(-14-mt.integrated_loudness(np.tile(y,(2,1))));p=np.abs(y)
                 if p.max()>.86:# limitador suave circular

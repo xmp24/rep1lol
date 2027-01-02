@@ -16,7 +16,7 @@ E.baile={golpes:[0,2,4,6,8,10,12],pinta(x,q){const b=Math.floor(q.beat);
  // bailarines: cada 2 tiempos uno se luce. movimientos distintos por pais
  const tu=Math.floor(q.beat/2)%2==0?1:-1,u=mod(q.beat,2)/2,e=eio(clamp(u*1.15));const orden=[-tu,tu];
  for(const l of orden){const mio=l==tu,base=(l>0?262:818)+q.pu*40,k=mio?Math.sin(clamp(u*1.05)*Math.PI):0,n=Math.floor(q.beat/4);let X=base+l*k*110,Y=G-196,rot=.16*sn(q,7,l*.25),sx=1,sy=1,cen=false,o={};const rb=Math.abs(sn(q,7,0));
-  if(mio){const mv=mod(n+(l>0?0:1),3);if(l>0){if(mv==0){cen=true;rot=e*TAU;Y-=230*Math.sin(u*Math.PI)}else if(mv==1){sx=Math.cos(e*TAU*1);sx=Math.abs(sx)<.12?.12*Math.sign(sx||1):sx;Y-=60*k}else{X+=Math.sin(u*TAU*2)*70;rot=Math.sin(u*TAU*2)*.42;Y-=rb*60}}
+  if(mio){const mv=mod(n+(l>0?0:1),3);if(l>0){if(mv==0){cen=true;rot=e*TAU;Y-=230*Math.sin(u*Math.PI)}else if(mv==1){sx=Math.cos(e*TAU*1);sx=Math.abs(sx)<.28?.28*Math.sign(sx||1):sx;Y-=60*k}else{X+=Math.sin(u*TAU*2)*70;rot=Math.sin(u*TAU*2)*.42;Y-=rb*60}}
    else{if(mv==0){cen=true;rot=Math.PI*eo(clamp(u*5))*(1-seg(u,.82,1))+Math.sin(u*TAU*3)*.3*(u<.82&&u>.15?1:0);Y-=10+60*Math.sin(seg(u,.8,1)*Math.PI)+90*Math.sin(seg(u,0,.2)*Math.PI)+(u>.1&&u<.86?-4:0)}else if(mv==1){Y-=Math.abs(Math.sin(u*TAU))*190;rot=Math.sin(u*TAU)*.3;sy=1+.12*Math.cos(u*TAU*2)}else{cen=true;rot=-e*TAU;X+=-l*Math.sin(u*TAU)*60;Y-=120*Math.sin(u*Math.PI)}}}
   else{Y-=rb*26;sy=1-.06*rb;X-=l*24*k}
   sombra(x,X,G,200);if(mio){x.save();x.globalAlpha=.55;for(let i=0;i<10;i++){const a=i/10*TAU+TAU*u;cinta(x,'#fff6a0',12,x=>{x.moveTo(X+Math.cos(a)*250,Y+Math.sin(a)*250);x.lineTo(X+Math.cos(a)*300,Y+Math.sin(a)*300)},0)}x.restore()}
