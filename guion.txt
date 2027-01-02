@@ -1,0 +1,231 @@
+== h1 | mundo | moon:h
+RU|scared|panicked shouting, falling|Aaaah! Move, Moon! I live here now!|¡Aaaah! ¡Aparta, Luna! ¡Que ahora vivo aquí!|cae:RU:1.0|0
+N||fast, excited|Russia just moved to the Moon. And almost half of it is gone.|Rusia se acaba de mudar a la Luna. Y ya ha ocupado casi la mitad.|num:45%:OF_THE_MOON cam:RU:1.1|0
+LN|angry|muffled, annoyed old man|Hey! My face was there!|¡Eh! ¡Que ahí tenía yo la cara!|cam:libre|0
+CA|happy|cheerful, loud|Sorry! Coming through, eh?|¡Perdón! ¡Que paso!|cae:CA:.5|0
+CN|smug|confident|And me!|¡Y yo!|cae:CN:.35|.25
+N||dramatic, fast|Three countries. And the Moon is full!|Tres países. ¡Y la Luna está llena!|sello:FULL! giro|.1
+US|angry|angry shouting|Hello? I'm still out here!|¿Hola? ¡Que yo sigo fuera!|rebota:US|.3
+N||curious, fast|So which world can hold all one hundred and ninety-five?|Entonces, ¿en qué mundo caben los ciento noventa y cinco?|astros|.5
+== h2 | mundo | earth:tierra
+EA|furious|angry shouting, old and grumpy|That's it. Everybody out! I need a vacation!|Se acabó. ¡Todos fuera! ¡Necesito vacaciones!|lleno tiembla|.1
+FR|shock|offended|A vacation? From us?|¿Vacaciones? ¿De nosotros?||.05
+EA|sleepy|tired, grumpy|Four and a half billion years. Not one day off.|Cuatro mil quinientos millones de años. Ni un día libre.||.1
+US|look|confused|Can we at least pack a bag?|¿Podemos al menos hacer la maleta?||.05
+EA|smug|dry|You have five seconds.|Tenéis cinco segundos.||.2
+== h3 | suelo | lanzamiento | RU:400:185 US:960:150 GB:1500:150
+RU|scared|panicking|Where do I even fit?!|¿Y yo dónde quepo?|*maletas *cohetes|0
+US|proud|confident|Relax. I packed light.|Tranquilo. Voy ligero de equipaje.|*maletas:us *cohetes|.5
+GB|flat|deadpan British|That is a hundred and twelve suitcases.|Eso son ciento doce maletas.|*maletas:us *cohetes|.3
+N||fast, countdown|Three, two, one...|Tres, dos, uno...|*maletas:us *cohetes:fuego|.5
+== h4 | mundo | earth:tierra
+N||fast, clear|Every single country takes off. And the rules are simple.|Todos los países despegan. Y las reglas son sencillas.|lleno vacia:.6|0
+N||fast, clear|Rule one. Everybody keeps their real size.|Regla uno. Todos conservan su tamaño real.|regla:1:REAL_SIZE|.1
+N||fast, clear|Rule two. Borders can bend, like a puzzle. But nobody loses a single square kilometer.|Regla dos. Las fronteras se doblan, como un puzle. Pero nadie pierde ni un kilómetro cuadrado.|regla:2:BORDERS_BEND|.1
+GB|angry|stiff, posh|I am an island. I do not bend.|Yo soy una isla. Yo no me doblo.|dobla:GB|.5
+EA|happy|blissful sigh|Aaah. Silence.|Aaah. Silencio.|gafas|.3
+== p1 | mundo | pluto:p1
+N||excited, fast|World number one: Pluto. Barely bigger than Russia.|Mundo número uno: Plutón. Apenas más grande que Rusia.|titulo:PLUTO:17.7|0
+PL|love|excited lonely little guy, high energy|Visitors! Nobody ever visits me!|¡Visitas! ¡A mí nunca me visita nadie!||.05
+RU|smug|pleased|Finally. A planet my size.|Por fin. Un planeta de mi talla.||.05
+PL|cry|crying with joy|You called me a planet!|¡Me has llamado planeta!||.1
+N||deadpan|Technically, it's a dwarf planet.|Técnicamente, es un planeta enano.|sello:DWARF_PLANET|.1
+PL|sad|hurt|You had to ruin it.|Tenías que estropearlo.||.1
+N||fast, curious|First test. How many countries from South America fit?|Primera prueba. ¿Cuántos países de Sudamérica caben?|etapa:0:6.5|0
+AR|proud|proud, funny|Window seat! Mine!|¡La ventanilla es mía!||.3
+BR|love|happy|It was made for me!|¡Está hecho a mi medida!||.1
+CL|scared|nervous, funny|Careful! I'm very thin!|¡Cuidado! ¡Que soy muy finito!||.1
+N||amazed|All twelve! They fill ninety-nine point nine percent of Pluto.|¡Los doce! Llenan el noventa y nueve coma nueve por ciento de Plutón.|esp num:12/12:99.9%_FULL|.2
+CO|squash|squeezed, struggling|I can't... feel... my coast!|¡No siento... la costa!||.2
+N||fast|Everybody out. Europe, your turn!|Todos fuera. ¡Europa, te toca!|vacia:.7 pack:p2 etapa:0:7:.8|.4
+FR|smug|smug|Finally, some elegance.|Por fin, algo de elegancia.||.2
+N||surprised, fast|Forty-four countries in, and two thirds of Pluto are still free.|Cuarenta y cuatro países dentro, y quedan libres dos tercios de Plutón.|esp num:44:OF_45_IN|.1
+RU|happy|happy shouting|Wait for me!|¡Esperadme!|rebota:RU|.5
+N||deadpan|Sorry, Russia. You need a whole planet.|Lo siento, Rusia. Tú necesitas un planeta entero.||.05
+RU|angry|indignant|I had one! You gave it to Uruguay!|¡Tenía uno! ¡Se lo habéis dado a Uruguay!||.15
+N||fast|Now Africa, on top of that.|Ahora África, en el hueco que queda.|etapa:1:7|.5
+EG|look|worried|Do pyramids count as hand luggage?|¿Las pirámides cuentan como equipaje de mano?|piramide|.2
+N||excited, faster and faster|Thirty... forty... forty-one!|Treinta... cuarenta... ¡cuarenta y uno!|esp|.05
+N||dramatic|And Nigeria hits the wall. Pluto is full.|Y Nigeria se estrella. Plutón está lleno.|rebota:NG:.2 sello:FULL!:1.3|.2
+NG|furious|outraged|I brought two hundred million people!|¡Que vengo con doscientos millones de personas!||.15
+N||curious, conspiratorial|But what if we go from smallest to biggest?|¿Y si vamos del más pequeño al más grande?|vacia:1.2 pack:s_pluto|.1
+VA|happy|excited, tiny voice|Me first! Me first!|¡Yo primero! ¡Yo primero!|solo:VA|.3
+N||playful, fast|The Vatican. Monaco. Nauru. Countries smaller than a city.|El Vaticano. Mónaco. Nauru. Países más pequeños que una ciudad.|trio|.1
+N||amazed, fast|One hundred countries, and they only fill a fifth of Pluto!|¡Cien países, y solo llenan una quinta parte de Plutón!|llena:0:100:3.2 num:100:A_FIFTH_OF_PLUTO:1.6|.1
+N||excited|One hundred and forty-six! That's the record to beat.|¡Ciento cuarenta y seis! Ese es el récord a batir.|llena:100:146:2.6 esp record:146|.5
+PL|love|crying with joy|One hundred and forty-six friends!|¡Ciento cuarenta y seis amigos!||.3
+== p2 | suelo | pluton | CA:430:165 VA:960:95 GB:1480:160
+N||deadpan|Tiny problem. Minus two hundred and thirty degrees.|Un problemilla. Doscientos treinta grados bajo cero.|*termo:-230 *nieva|0
+CA|cold|teeth chattering, cheerful|B-bit chilly, eh?|F-fresquito, ¿eh?|*hielo:ca *nieva|.1
+GB|flat|deadpan British|Still warmer than my summer.|Más calorcito que en mi verano.|*hielo:ca *nieva|.2
+N||fast, clear|And one year here lasts two hundred and forty-eight Earth years.|Y un año aquí dura doscientos cuarenta y ocho años de la Tierra.|*orbita *nieva|.1
+VA|look|tiny, worried|So... when is my birthday?|Entonces... ¿cuándo es mi cumpleaños?|*nieva|.1
+N||deadpan|In two hundred and forty-seven years.|Dentro de doscientos cuarenta y siete años.|*nieva|.1
+CA|happy|cheerful|Then we eat the cake now!|¡Pues nos comemos la tarta ya!|*tarta *nieva|.3
+CA|squash|in pain, biting something hard|Ow! It's frozen!|¡Ay! ¡Está congelada!|*tarta:muerde *nieva|.4
+== n1 | suelo | nave | US:470:150 ES:1010:150 RU:1540:180
+ES|neutral|bored, childish|Are we there yet?|¿Falta mucho?|*bus|.05
+US|angry|annoyed driver|No.|Sí.|*bus|.5
+ES|think|bored, childish|Are we there yet?|¿Falta mucho?|*bus|.05
+US|furious|shouting|No!|¡Sí!|*bus|.1
+N||fast, amused|It took a real spacecraft nine and a half years to reach Pluto.|Una nave de verdad tardó nueve años y medio en llegar a Plutón.|*bus *pantalla|.1
+ES|flat|very tired|...Are we there yet?|¿Falta... mucho?|*bus *barba|.4
+== e1 | mundo | europa:e1
+N||excited, fast|World two: Europa, a frozen moon of Jupiter. So obviously, first test: Europe on Europa!|Mundo dos: Europa, una luna helada de Júpiter. Así que, primera prueba: ¡Europa en Europa!|titulo:EUROPA:30.6 etapa:0:7:3.2|.3
+DE|angry|strict, loud|Everybody park in straight lines!|¡Todos aparcados en línea recta!||.1
+RU|look|nervous, hopeful|Is there room for me here?|¿Aquí hay sitio para mí?||.1
+N||amazed|All forty-five! Even Russia. Europe fits on Europa!|¡Los cuarenta y cinco! Hasta Rusia. ¡Europa cabe en Europa!|esp num:45/45:EUROPE|.1
+RU|cry|crying with joy|I fit! Somebody take a picture!|¡Quepo! ¡Que alguien me haga una foto!|foto|.3
+ES|squash|squeezed|He's on my foot.|Me está pisando el pie.||.1
+N||fast|Now Africa. Fifty-four countries. It's going to be tight...|Ahora África. Cincuenta y cuatro países. Va a ir muy justo...|vacia:.9 pack:e2 etapa:0:8:1.0|.6
+NG|proud|proud shouting|Nobody stops me this time!|¡Esta vez no me para nadie!||.3
+MG|angry|annoyed, funny|I'm an island. I need personal space!|Soy una isla. ¡Necesito mi espacio!||.2
+N||excited, faster and faster|Fifty... fifty-three... fifty-four! Ninety-eight percent full!|Cincuenta... cincuenta y tres... ¡cincuenta y cuatro! ¡Lleno al noventa y ocho por ciento!|esp2 num:54/54:98%_FULL:1.6|.2
+N||fast|North America, your turn!|¡Norteamérica, os toca!|vacia:.8 pack:e3 etapa:0:5.5:.9|.5
+US|love|excited|Finally, a place that takes me!|¡Por fin un sitio donde me aceptan!||.1
+CA|smug|polite, cheeky|Hi, neighbor. Again.|Hola, vecino. Otra vez.||.15
+N||excited|Twenty-three of twenty-three. And smallest to biggest?|Veintitrés de veintitrés. ¿Y de pequeño a grande?|esp num:23/23:NORTH_AMERICA vacia:1.9|.3
+VA|happy|excited|Me first again!|¡Yo primero otra vez!|pack:s_europa llena:0:164:7|.2
+MX|look|polite|Excuse me, excuse me, coming through!|Con permiso, con permiso, ¡que paso!||.3
+N||thrilled, shouting|One hundred and sixty-four! New record!|¡Ciento sesenta y cuatro! ¡Nuevo récord!|esp record:164|.4
+== e2 | suelo | europa_hielo | ES:560:160 GB:1380:160
+N||deadpan|Under this ice there's an ocean, with twice the water on Earth.|Debajo de este hielo hay un océano, con el doble de agua que la Tierra.|*corte|0
+ES|happy|happy, naive|A beach! Where do I put my towel?|¡Playa! ¿Dónde pongo la toalla?|*toalla|.25
+GB|scared|nervous, slow|Spain. Do not jump.|España. No saltes.|*toalla *grieta:1|.15
+ES|happy|shouting happily, jumping|Cannonball!|¡Bomba va!|*toalla *grieta:2|.35
+== e3 | suelo | europa_oceano | ES:600:150 GB:1330:150
+N||calm, ominous|It's pitch black down here. And it could be over sixty kilometers deep.|Aquí abajo está todo negro. Y puede haber más de sesenta kilómetros de fondo.|*buceo|0
+ES|look|small voice|So... no lifeguard?|O sea... ¿que no hay socorrista?|*buceo|.2
+GB|happy|relieved|Oh good, I see a light!|¡Anda, qué bien! Veo una luz.|*buceo *luz|.25
+N||deadpan|That's not a light.|Eso no es una luz.|*buceo *luz:2|.9
+== m1 | mundo | moon:m1
+N||excited, fast|World three: the Moon. Bigger again. Asia, go!|Mundo tres: la Luna. Más grande todavía. ¡Asia, adentro!|titulo:THE_MOON:37.9|0
+LN|scared|panicked old man|Oh no. Not you again.|Ay, no. Otra vez vosotros, no.|etapa:0:9:1.0|.3
+IN|happy|excited|One point four billion people, coming through!|¡Mil cuatrocientos millones de personas, abran paso!||.1
+ID|happy|playful|Leave space for my seventeen thousand islands!|¡Dejad sitio para mis diecisiete mil islas!||.1
+N||amazed|All forty-seven! The whole of Asia fits on the Moon.|¡Los cuarenta y siete! Toda Asia cabe en la Luna.|esp num:47/47:ASIA|.1
+LN|squash|grumpy old man, squeezed|I can't feel my craters.|No me siento los cráteres.||.1
+CN|proud|confident|I'll take the sunny side.|Yo me quedo el lado del sol.||.1
+N||fast|Fifteen percent left. Europe, squeeze in!|Queda un quince por ciento. ¡Europa, a apretarse!|etapa:1:5|.3
+ES|squash|funny, squeezed|Somebody's elbow is in my eye!|¡Alguien me está metiendo el codo en el ojo!||.2
+N||fast, excited|Forty-three of forty-five! And Russia?|¡Cuarenta y tres de cuarenta y cinco! ¿Y Rusia?|esp num:43/45:EUROPE|0
+RU|cry|sad, funny|Not again!|¡Otra vez no!|rebota:RU|.5
+N||fast|Oceania. Twelve islands slip into the last gap. Australia does not.|Oceanía. Doce países se cuelan en el último hueco. Australia, no.|etapa:2:2.6 rebota:AU:3.0|.3
+AU|furious|angry Australian|Oi! I brought snacks!|¡Oye! ¡Que traía aperitivos!||.15
+N||excited|One hundred and two countries. Now, smallest to biggest!|Ciento dos países. Y ahora, ¡de pequeño a grande!|num:102:ON_THE_MOON vacia:2.0 |.4
+LN|angry|grumpy old man|You could at least wipe your feet!|¡Al menos limpiaos los pies!|pack:s_moon llena:0:171:8|.2
+GB|angry|annoyed|There is a queue, you know!|¡Que hay cola, por favor!||.4
+N||thrilled, shouting|One fifty... one sixty... one hundred and seventy-one!|Ciento cincuenta... ciento sesenta... ¡ciento setenta y uno!|esp2 record:171:1.5|.2
+US|flat|annoyed|Let me guess. I'm outside again.|A ver si lo adivino. Yo, fuera otra vez.||.3
+== m2 | suelo | luna | FR:560:160 ES:1380:160
+N||deadpan|Also, there's no air here. And no air means no sound.|Y además, aquí no hay aire. Y sin aire, no hay sonido.|*polvo|0
+FR|furious|x|...|...|*mudo *polvo|.1
+ES|happy|relaxed, happy|I love this place.|Me encanta este sitio.|*polvo|.3
+== m3 | suelo | luna_noche | US:520:155 ES:1400:160
+US|scared|shivering|W-who turned off the sun?|¿Q-quién ha apagado el sol?|*noche|.05
+N||fast, clear|The Moon. One night here lasts two weeks.|La Luna. Aquí una noche dura dos semanas.|*noche *luna2|.1
+ES|love|thrilled|A two-week siesta? I'm staying.|¿Una siesta de dos semanas? Yo me quedo.|*noche *cama|.4
+== j1 | suelo | jupiter_nubes | CN:470:160 BR:980:150 US:1480:150
+CN|smug|calm, clever|Forget small worlds. Jupiter! A hundred and twenty Earths of space.|Olvidaos de mundos pequeños. ¡Júpiter! El espacio de ciento veinte Tierras.|*nubes *ciento|0
+BR|love|overjoyed, loud|I want ten beaches. No, a thousand!|Quiero diez playas. No, ¡mil!|*nubes *playa|.15
+N||teasing|One tiny detail. Jupiter has no floor.|Un pequeño detalle. Júpiter no tiene suelo.|*nubes|.1
+US|look|suspicious, slow|Then what are we standing on?|Entonces, ¿sobre qué estamos de pie?|*nubes|.9
+== j2 | suelo | jupiter_caida | CN:420:150 BR:960:160 US:1500:150
+BR|scared|screaming, falling|Nooooooo!|¡Nooooooo!|*caen|.05
+N||cheerful, deadpan|Just gas, all the way down. Next!|Solo gas, hasta el fondo. ¡Siguiente!|*caen|.3
+== y1 | mundo | mercury:y1
+N||excited, fast|World four: Mercury. Almost twice the Moon. So, three continents at once!|Mundo cuatro: Mercurio. Casi el doble que la Luna. Así que, ¡tres continentes a la vez!|titulo:MERCURY:74.8|0
+N||race commentator, fast|Africa! South America! North America! Go!|¡África! ¡Sudamérica! ¡Norteamérica! ¡Ya!|todos:10:1.6|.5
+MX|angry|annoyed, funny|Hey! Stop pushing!|¡Oigan! ¡No empujen!||.4
+US|love|thrilled, relieved|I'm in! I'm finally in!|¡Estoy dentro! ¡Por fin estoy dentro!||.2
+CA|smug|polite, cheeky|Sorry. That's my elbow.|Perdón. Ese es mi codo.||.2
+N||amazed|All three fit! Eighty-nine countries.|¡Caben los tres! Ochenta y nueve países.|esp num:89:ALL_THREE_FIT|.1
+N||fast|Smallest to biggest. Go, go, go!|De pequeño a grande. ¡Vamos, vamos, vamos!|vacia:.8 pack:s_mercury llena:0:189:8:1.0|.5
+AR|furious|shouting|Push! Push! Push!|¡Empujen! ¡Empujen! ¡Empujen!||.5
+N||thrilled, shouting|One hundred and eighty-nine! Only six are left out.|¡Ciento ochenta y nueve! Solo se quedan fuera seis.|esp2 record:189|.1
+N||fast|Russia, Canada, China, the USA, Brazil and Australia.|Rusia, Canadá, China, Estados Unidos, Brasil y Australia.|seis|.1
+BR|smug|cool, funny|The V.I.P. club.|El club de los VIP.|seis:vip|.3
+N||curious, mischievous|But what if the biggest go first?|Pero, ¿y si entran primero los más grandes?|vacia:.6 pack:y3 llena:0:10:6.5:1.3|.2
+RU|smug|pleased|Biggest first. I like this rule.|Los grandes primero. Esta regla me gusta.||.3
+N||counting, excited|Seven... eight... nine... ten. And Mercury is full!|Siete... ocho... nueve... diez. ¡Y Mercurio está lleno!|esp2 num:10:AND_FULL!:1.7|.1
+N||amazed, fast|Ten giants, or one hundred and eighty-nine small ones. Same planet!|Diez gigantes, o ciento ochenta y nueve pequeños. ¡El mismo planeta!|versus|.1
+VA|smug|smug, tiny voice|Size isn't everything.|El tamaño no lo es todo.||.3
+== y2 | suelo | mercurio | ES:600:165 GB:1400:155
+ES|happy|relaxed, sleepy|No clouds. No rain. Perfect.|Ni una nube. Ni gota de lluvia. Perfecto.|*siesta|0
+N||calm then dramatic|Weather today? Four hundred and thirty degrees.|¿El tiempo de hoy? Cuatrocientos treinta grados.|*siesta *termo:430|.05
+ES|scared|panicked screaming|My siesta is on fire!|¡Se me quema la siesta!|*siesta:fuego|.2
+GB|happy|delighted British|Look! I finally have a tan!|¡Mirad! ¡Por fin estoy moreno!|*siesta:fuego *moreno|.3
+== y3 | suelo | mercurio_noche | ES:560:160 GB:1400:155
+N||fast, clear|And at night? Minus one hundred and eighty. For three months.|¿Y de noche? Ciento ochenta bajo cero. Durante tres meses.|*termo:-180|0
+GB|cold|shivering, posh|I w-would like my tan back.|Q-quiero recuperar mi moreno.|*hielo:gb|.1
+ES|sleepy|sleepy|Five more minutes.|Cinco minutitos más.|*hielo:gb *manta|.4
+== t1 | mundo | titan:t1
+N||excited, fast|World five: Titan, a moon of Saturn. Asia, in!|Mundo cinco: Titán, una luna de Saturno. ¡Asia, adentro!|titulo:TITAN:83.3 etapa:0:5:1.6|.2
+IN|smug|relaxed, proud|We've done this before.|Nosotros ya tenemos práctica.||.1
+N||fast|Europe... and this time, even Russia!|Europa... y esta vez, ¡hasta Rusia!|esp2 etapa:1:5|.5
+RU|cry|crying with joy|Yes! Yes! I fit!|¡Sí! ¡Sí! ¡Quepo!||.2
+N||fast, building tension|And Africa. Fifty... fifty-one... fifty-two... fifty-three...|Y África. Cincuenta... cincuenta y uno... cincuenta y dos... cincuenta y tres...|esp etapa:2:5.5|0
+N||shocked shouting|Stop! Algeria doesn't fit. One single country!|¡Alto! Argelia no cabe. ¡Por un solo país!|esp rebota:DZ|.3
+RU|laugh|smug, laughing|Now you know how it feels.|Ahora ya sabes lo que se siente.||.1
+N||fast, urgent|Smallest to biggest. Last chance, Titan!|De pequeño a grande. ¡Última oportunidad, Titán!|vacia:1.0 pack:s_titan llena:0:190:6.5:1.1|.3
+EA|love|relaxed, humming|Nobody is fighting. It's weird. I like it.|Nadie se pelea. Qué raro. Me gusta.|meanwhile|.3
+JP|look|very polite|Excuse me. Is this seat taken?|Perdone. ¿Está libre este sitio?|main|.3
+N||disappointed, funny|One hundred and ninety. All that extra space, and only Australia got in.|Ciento noventa. Todo ese espacio extra, y solo ha entrado Australia.|esp record:190|.2
+AU|happy|cheerful Australian|Snacks for everyone!|¡Aperitivos para todos!||.3
+== t2 | suelo | titan | GB:560:160 BR:1380:155
+GB|love|delighted British|At last. Proper rain.|Por fin. Lluvia de verdad.|*lluvia *paraguas|0
+N||deadpan|That's liquid methane. The gas from your kitchen.|Eso es metano líquido. El gas de la cocina.|*lluvia *paraguas *cocina|.1
+GB|sad|disgusted|I thought it tasted odd.|Ya decía yo que sabía raro.|*lluvia *paraguas|.15
+N||excited, clear|But the air is thick, and gravity is weak. Strap on some wings, and you can really fly!|Pero el aire es denso y la gravedad es débil. ¡Te pones unas alas y vuelas de verdad!|*lluvia *alas|.3
+== t3 | suelo | titan_cielo | BR:620:160 GB:1330:140
+BR|laugh|screaming with joy|I'm a parrot! I'm a parrot!|¡Soy un loro! ¡Soy un loro!|*vuelo|.1
+GB|scared|panicking, posh|How does one stop?!|¿Esto cómo se para?|*vuelo:choque|.7
+== v1 | mundo | venus:-
+N||surprised, fast|Wait. Venus is almost as big as Earth. All of us would fit there. Three times over!|Un momento. Venus es casi tan grande como la Tierra. ¡Ahí cabemos todos! ¡Tres veces!|titulo:VENUS:460 tres|.1
+US|furious|outraged|Why didn't we start there?!|¿Y por qué no hemos empezado por ahí?||.4
+== v2 | suelo | venus | US:440:150 RU:980:180 IN:1500:155
+US|scared|screaming, comic|Hot! Hot! Hot! Hot!|¡Quema! ¡Quema! ¡Quema!|*calor *saltan|0
+N||deadpan|Four hundred and sixty-five degrees. Hot enough to melt lead.|Cuatrocientos sesenta y cinco grados. Suficiente para derretir el plomo.|*calor *termo:465|.1
+RU|squash|squashed, strained|Why... am I... flat?|¿Por qué... estoy... plano?|*calor *aplasta|.15
+N||fast, clear|The air pushes down like an ocean nine hundred meters deep.|El aire aprieta como un océano de novecientos metros.|*calor *aplasta|.1
+IN|look|hopeful|At least the clouds look nice?|Al menos las nubes son bonitas, ¿no?|*calor *aplasta|.1
+N||deadpan|They're acid.|Son de ácido.|*calor *aplasta|.3
+US|furious|shouting|Next!|¡Siguiente!|*calor *aplasta|.3
+== a1 | mundo | mars:a1
+N||epic, fast|Last world. Mars! Almost as big as all the land on Earth.|Último mundo. ¡Marte! Casi tan grande como toda la tierra firme de la Tierra.|titulo:MARS:144|0
+N||fast, excited|Europe, North America and Asia. Every single one!|Europa, Norteamérica y Asia. ¡Todos y cada uno!|todos:8:.4|.5
+US|proud|excited|I call the volcano!|¡El volcán me lo pido yo!||.3
+IN|happy|relaxed|So much legroom!|¡Cuánto sitio para las piernas!||.2
+N||amazed|One hundred and fifteen countries, and Mars is only half full.|Ciento quince países, y Marte solo está a la mitad.|esp num:115:HALF_FULL|.4
+== a2 | suelo | marte | US:470:155 IN:1000:160 MX:1500:150
+US|proud|proud|My new volcano. Two and a half times taller than Everest.|Mi volcán nuevo. Dos veces y media más alto que el Everest.|*volcan|0
+IN|scared|worried|And what is that big brown wall?|¿Y ese muro marrón tan grande?|*muro|.15
+N||dramatic|A dust storm. Some of them cover the whole planet.|Una tormenta de polvo. Algunas cubren el planeta entero.|*muro:2|.3
+US|cry|coughing, crying, funny|I just washed my hat!|¡Si acababa de lavar el sombrero!|*muro:3|.3
+== a4 | suelo | marte_base | IN:480:160 MX:1020:155 US:1520:150
+IN|laugh|shouting with joy|I can jump almost three times higher!|¡Salto casi el triple de alto!|*salto|.4
+MX|happy|hopeful|And what's for dinner?|¿Y qué hay de cena?|*salto|.1
+N||deadpan|Potatoes.|Patatas.|*patatas:1|.3
+MX|look|nervous|And tomorrow?|¿Y mañana?|*patatas:1|.1
+N||deadpan|Potatoes.|Patatas.|*patatas:2|.3
+MX|cry|devastated|No tacos?!|¿No hay tacos?|*patatas:3|.5
+== a3 | mundo | mars:a1
+N||epic, building up|So this is it. Everybody out. One last time, from smallest to biggest!|Ha llegado el momento. Todos fuera. Una última vez, ¡de pequeño a grande!|lleno vacia:1.6 pack:s_mars|.4
+VA|happy|excited, tiny voice, shouting|For the last time, me first!|¡Por última vez, yo primero!|llena:0:189:11:.6|.4
+N||fast, building up|One hundred. One hundred and fifty. One hundred and eighty-nine!|Cien. Ciento cincuenta. ¡Ciento ochenta y nueve!|num:189:IN:3|.5
+FR|squash|dramatic|Careful! I just painted that!|¡Cuidado! ¡Que lo acabo de pintar!||.3
+N||fast|Only six left. The six giants.|Solo faltan seis. Los seis gigantes.|esp seis|.1
+N||commentator, excited|Australia... is in!|Australia... ¡dentro!|cae:AU:.9|.35
+BR|love|shouting like a goal|Brazil! Goooooal!|¡Brasil! ¡Gooooool!|cae:BR:.5|.2
+US|love|relieved, happy|Home sweet home!|¡Hogar, dulce hogar!|cae:US:.5|.2
+N||fast, commentator|China... Canada... one hundred and ninety-four!|China... Canadá... ¡ciento noventa y cuatro!|cae:CN:.5 cae:CA:1.5 num:194:IN:2.2|.4
+N||whispering, tense|One country left. The biggest of all.|Queda un país. El más grande de todos.|cam:hueco|.2
+RU|scared|praying, trembling|Please. Please. Please.|Por favor. Por favor. Por favor.||.1
+N||tense, rising|The gap is twenty-eight million square kilometers. Russia needs seventeen...|El hueco es de veintiocho millones de kilómetros cuadrados. Rusia necesita diecisiete...|hueco|.2
+RU|furious|screaming, falling|Here I cooome!|¡Allá vooooy!|cae:RU:1.3|.8
+N||shouting, triumphant|Russia fits! One hundred and ninety-five out of one hundred and ninety-five!|¡Rusia cabe! ¡Ciento noventa y cinco de ciento noventa y cinco!|total confeti|.2
+RU|cry|crying with joy|I have a home!|¡Tengo casa!||.3
+== z1 | mundo | earth:tierra
+EA|sad|quiet, lonely|Okay. It's too quiet. You can come back.|Vale. Hay demasiado silencio. Podéis volver.|vacio gafas|.1
+RU|happy|cheerful shouting, far away|No!|¡No!|marte|.3
+N||friendly, curious|Which world would your country pick?|¿Qué mundo elegiría tu país?|pregunta|.3
