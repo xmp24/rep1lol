@@ -39,7 +39,7 @@ export function manos(x,q,t,d,T,col,rapida){const r=q.r,seq=q.seq||['neutral'],n
   if(mv.includes('point')&&mia){const e=back(seg(t,.05,.3));P=[L*lerp(1.1,1.62,e),lerp(.3,-.12,e)+Math.sin(T*9)*.03,L*1.35];ti='punta'}
   if(mv.includes('draw')&&mia){P=[L*1.3,-.05+Math.sin(T*11)*.05,0];P[0]+=Math.sin(T*17)*.05;ti='p';lap=true}
   if(mv.includes('hold')&&mia){P=[L*1.36,-.2,0];ti='p'}
-  const X=P[0]*r,Y=P[1]*r,s=r*.2;const ax=q.forma=='real'?.34:.9;if(Math.abs(P[0])>ax){x.beginPath();x.moveTo(L*ax*r,.2*r);x.quadraticCurveTo(L*1.0*r,Math.max(.3,P[1]+.25)*r,X,Y);x.lineCap='round';x.lineWidth=r*.2;x.strokeStyle=INK;x.stroke();x.lineWidth=r*.105;x.strokeStyle=col;x.stroke()}
+  const X=P[0]*r,Y=P[1]*r,s=r*.2;const ax=q.c=='in'&&q.forma=='real'?.34:.9;if(Math.abs(P[0])>ax){x.beginPath();x.moveTo(L*ax*r,.2*r);x.quadraticCurveTo(L*1.0*r,Math.max(.3,P[1]+.25)*r,X,Y);x.lineCap='round';x.lineWidth=r*.2;x.strokeStyle=INK;x.stroke();x.lineWidth=r*.105;x.strokeStyle=col;x.stroke()}
   if(lap)lapiz(x,X+L*r*.34,Y+r*.42,r/300,L>0?-2.45:-.7);mano(x,X,Y,s,P[2],{a:'abierta',p:'puno',punta:'punta'}[ti],col,-L)}}
 // ---------- HOJA y recortes
 let TEX=null;const textura=()=>TEX??=(()=>{const c=createCanvas(512,512),x=c.getContext('2d'),r=rnd(77);for(let i=0;i<2600;i++){x.fillStyle=r()<.5?'rgba(120,95,60,.05)':'rgba(255,255,255,.10)';x.fillRect(r()*512,r()*512,1+r()*5,1+r()*1.5)}for(let i=0;i<90;i++){x.strokeStyle='rgba(120,90,60,.06)';x.lineWidth=1;x.beginPath();const a=r()*512,b=r()*512;x.moveTo(a,b);x.quadraticCurveTo(a+r()*20,b+r()*20-10,a+r()*34-17,b+r()*34-17);x.stroke()}return c})();

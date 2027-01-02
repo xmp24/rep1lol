@@ -11,7 +11,7 @@ N|But it all started with a crumb.|w; *carta:crumb
 =mesa mesa:mapa it:330:170:smug fr:640:170:smug de:1290:175:flat gb:1600:170:happy er:960:150:flat
 N|Every Monday, the countries meet to admire the map.|w; it:love; fr:smug; de:flat; gb:happy
 it|[admiring himself, Italian accent] I look fantastic.|c; *espejo; it:love
-N|Eraser guards it. He is old, he is pink, and he is not happy about either.|c:er; er:flat>angry
+N|Eraser guards it. He is old, he is pink, and he is not happy about either.|c:er; *etiqueta; er:flat>angry
 er|[grumpy old man] Nobody touches. Nobody breathes.|c; er:angry!point
 =snack mesa:mapa in:700:220:happy gb:1260:190:happy
 N|India brought snacks.|w; in<l; *pimienta:trae; in:happy; gb:happy
@@ -233,7 +233,7 @@ de|[sniffling, hooked] ...Is there a part two?|c; *palomitas; de:cry
 #6
 =vecinos papel:tarde er:960:130:flat pk:330:175:smug bd:640:165:happy np:1250:160:flat bt:1470:115:happy lk:1690:140:happy
 N|Only the neighbors were left.|w; er:flat; pk:flat; bd:flat; np:flat
-er|[hopeful, tired] You five live right next to him. You MUST know his face.|c; er:happy
+er|[hopeful, tired] You five live right next to him. You MUST know his face.|w; er:happy!point; pk:look; bd:look; np:look || c; er:happy
 pk|[pretending badly] India? India, India... Doesn't ring a bell.|c; pk:think!look
 bd|[pretending, innocent] Is he the tall one?|c; bd:think
 =vecinos2 papel:tarde in:960:215:shock pk:480:185:smug lk:1440:170:think
