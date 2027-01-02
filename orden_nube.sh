@@ -1,1 +1,1 @@
-COLS=4 ANCHO=480 node hoja.mjs salida/v.jpg 24.0 25.0 27.0 30.0 31.0 34.0 35.0 37.0 40.0 42.0 43.0 46.0 79.0 148.0 236.0 264.0
+CEL=250 node prueba_gorros.mjs salida/a.jpg in,pk,bd,np,lk,za,ch,ad 2; CEL=250 node prueba_gorros.mjs salida/b.jpg eg,in+boda,in+baile1,in+baile2,in+baile3,in+baile4,in+baile5,lu 2

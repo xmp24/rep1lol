@@ -3,7 +3,7 @@ import json,os,shutil,numpy as np,soundfile as sf,subprocess as S,pyloudnorm as 
 warnings.filterwarnings('ignore');SR=48000
 if not os.path.exists('voz/l0'):shutil.copytree('voz/l','voz/l0');shutil.copy('voz/cortes.json','voz/cortes0.json')
 J=json.load(open('voz/cortes0.json'));G=json.load(open('lin.json'));F=json.load(open('voz/frases.json'));m=pn.Meter(SR,block_size=.4)
-OB={42:-18,52:-18,107:-18,121:-18,267:-18};ESP={40:.5,261:.5,301:.42,304:.42,313:.4,340:.4,316:.36,206:.34}
+OB={};ESP={}
 tot=0;rec=[]
 for k in J:
     i=int(k);r=f'voz/r{i}.mp3'
