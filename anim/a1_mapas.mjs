@@ -14,7 +14,7 @@ export default{
   mapa(C){if(C.arg=='arranca'){const q=seg(C.ta,.25,1.9),T=N.DE(-3.5-q*q*9+Math.sin(C.T*60)*.16*(q<.9),40+Math.sin(C.T*47)*.12-q*1.2,Math.sin(C.T*30)*.02);return{us:T,cam:{x:lerp(-3,-12,eio(q)),y:-N.my(lerp(33.5,32,q)),z:lerp(40,27,eio(q))}}}
    if(C.arg=='cruza'){const q=C.ta/TOT,p=via(.1+q*.9);return{us:N.DE(...p,Math.sin(C.T*5)*.07),cam:{x:p[0]-4,y:-N.my(p[1]-10.5),z:lerp(24,17,eo(seg(C.ta,0,2)))}}}
    const q=C.ta/Math.max(.1,C.d),par=clamp(q*1.5)-.0;const u=q<.3?q/.3*.45:q<.62?.45:.45+(q-.62)/.38*.55;const lo=lerp(-50,-9,u),la=lerp(-38,37,u);return{us:N.DE(lo,la,Math.sin(C.T*5)*.07*(q<.3||q>.62)),cam:{x:lo+3,y:-N.my(la-11),z:15}}},
-  mueve(V,C){const e=V.es;if(!e)return;if(C.arg!='vuelve')e.hat=C.arg=='arranca'?'gorrodormir':'gorrodormir';e.x+=Math.sin(C.T*4)*14;e.rot+=Math.sin(C.T*4+1)*.06},
+  mueve(V,C){const e=V.es;if(!e)return;if(C.arg!='vuelve')e.hat=C.arg=='arranca'?'sleep':'sleep';e.x+=Math.sin(C.T*4)*14;e.rot+=Math.sin(C.T*4+1)*.06},
   f0(x,C){if(C.arg!='vuelve')noche(x,C,C.arg=='arranca'?.42:.5);if(C.arg=='cruza'){const q=.1+C.ta/TOT*.9;estela(x,C,via,q)}
    if(C.arg=='arranca')pant(x,C,x=>{silueta(x,C);const r=rnd(4);for(let i=0;i<16;i++){const u=(C.ta*1.6+r())%1,p=C.scr(N.LL(-9+r()*12,36.2+r()*7));x.globalAlpha=1-u;D.at(x,p[0]+(r()-.5)*90*u,p[1]-130*u+200*u*u,1,u*6+i,x=>F(x,'M-15 10L0 -16L17 9Z',i%2?'#c98a4a':'#ffb52e',6,{s:0}));x.globalAlpha=1}});
    if(C.arg=='vuelve'){const q=C.ta/Math.max(.1,C.d);if(q<.3||q>.62)pant(x,C,x=>{for(let i=0;i<14;i++){const u=(C.T*1.8+i/14)%1;x.globalAlpha=(1-u)*.8;ci(x,830-u*300+Math.sin(i*9)*40,330+u*190+Math.cos(i*7)*90,12+20*u,'#e8f8ff',0,{s:0})}x.globalAlpha=1})}},
