@@ -36,7 +36,7 @@ export function mitades(x,q,A,B){const px=q.fx;const mitad=(izq,[c1,c2])=>{x.sav
    const gr=x.createLinearGradient(0,0,0,H);gr.addColorStop(0,'rgba(10,4,40,.34)');gr.addColorStop(.45,'rgba(10,4,40,0)');gr.addColorStop(1,'rgba(10,4,40,.25)');x.fillStyle=gr;x.fillRect(-60,-60,W+120,H+120);x.restore()};mitad(true,A);mitad(false,B);
  x.beginPath();for(let y=-60;y<=H+60;y+=96){const zz=px+((Math.floor((y+60)/96)%2)?34:-34)+Math.sin((y+60)*.004+TAU*q.t/q.L*3)*14;x[y<0&&y==-60?'moveTo':'lineTo'](zz,y)}x.lineJoin='miter';x.lineWidth=40;x.strokeStyle=INK;x.stroke();x.lineWidth=22;x.strokeStyle='#fff';x.stroke();x.lineWidth=8;x.strokeStyle=YEL;x.stroke()}
 /** titulo de dos lineas que entra con golpe. items=[{t,a,b}] */
-export function titulo(x,q,items,y0=212){let i=items.length-1;while(i>0&&q.t<items[i].t)i--;const it=items[i],u=q.t-it.t,k=i==0?1+.1*Math.max(0,1-u/.16):.55+.45*back(clamp(u/.17)),g=Math.sin(TAU*q.t/q.L*Math.round(q.L*1))*.016;
+export function titulo(x,q,items,y0=212){let i=items.length-1;while(i>0&&q.t<items[i].t)i--;const it=items[i],u=q.t-it.t,k=i==0?1+.035*Math.max(0,1-u/.16):.55+.45*back(clamp(u/.17)),g=Math.sin(TAU*q.t/q.L*Math.round(q.L*1))*.016;
  const li=[[it.a,it.ca||'#fff'],[it.b,it.cb||YEL]];x.save();x.translate(W/2,y0);x.rotate(g);x.scale(k,k);let y=-66;for(const[s,c]of li){x.font='100px M9';let z=Math.min(it.z||142,100*960/x.measureText(s).width);const h=it.a.length>0?z*1.06:0;txt(x,s,0,y+(z<100?6:0),z,{fill:c,sw:.24});y+=Math.max(118,h*.96)}x.restore()}
 const num=(v,es)=>{const s=String(Math.round(v));return s.replace(/\B(?=(\d{3})+(?!\d))/g,es?'.':',')};export {num};
 /** panel LIKE / COMENTAR con contador. k: 'like'|'com' */
