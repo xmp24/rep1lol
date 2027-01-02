@@ -96,7 +96,7 @@ export function pinta(x,T,esc){const p=PL.find(q=>T<q.t1)||PL.at(-1),t=T-p.t0,d=
  const capa=m=>{for(const a of p.an){const A=AN[a.n];if(!A){if(process.env.ESTRICTO)throw Error('falta '+a.n);continue}const f=A[m];if(f){x.save();m=='fs'?ses():mundo();f.call(A,x,{...C,arg:a.arg,prev:a.prev,ts:T-a.s0,ta:T-a.a0,da:a.a1-a.a0});x.restore()}}};
  capa('f0');const sp=e.p[p.l.sp]?p.l.sp:null;const B=V.map(k=>{const q=bolaDe(p,k,T,t,d);VIVAS[k]=q;return q});
  for(const a of p.an){const A=AN[a.n];if(A?.mueve)A.mueve(VIVAS,{...C,arg:a.arg,prev:a.prev,ts:T-a.s0,ta:T-a.a0,da:a.a1-a.a0})}
- B.sort((a,b)=>(a.z||0)-(b.z||0)||a.r-b.r);const soloAn=p.an.some(a=>AN[a.n]?.tapa&&AN[a.n].tapa(a.arg));
+ if(VIVAS.in&&VIVAS.in.forma=='nada')VIVAS.in.z=-1;B.sort((a,b)=>(a.z||0)-(b.z||0)||a.r-b.r);const soloAn=p.an.some(a=>AN[a.n]?.tapa&&AN[a.n].tapa(a.arg));
  if(!soloAn)for(const q of B){if(q.oculta)continue;const k=q.c,ob=k==sp?p.otro:sp;let mi=null;if(ob&&VIVAS[ob]){const o2=VIVAS[ob];mi=[clamp((o2.x-q.x)/500,-1,1),clamp((o2.y-q.y)/420,-.6,.6)]}if(q.mira)mi=q.mira;q.cara=actua(q.seq2||p.cara[k],t,d,T,q.hb,mi,k.charCodeAt(0)*3+k.charCodeAt(1),p.rap[k]);mundo();pers(x,q,T,t,d)}
  if(p.puf&&VIVAS.in&&!soloAn){mundo();puf(x,VIVAS.in.x,VIVAS.in.y,VIVAS.in.r,t,p.n)}
  if(tipo=='mesa'&&!soloAn){mundo();const m=mesaMapa(sub=='roto'||p.an.some(a=>a.n=='barrido'&&/sentado|fin/.test(a.arg)));x.save();x.shadowColor='rgba(40,20,60,.35)';x.shadowBlur=24;x.shadowOffsetY=-6;x.fillStyle='#b57b42';x.fillRect(-400,792,2720,500);x.restore();P.raya(x,[-400,800,2320,1290],'#5c3510',{s:5,ang:.01,paso:34,al:.3,w:6});P.linea(x,[[-400,792],[2320,792]],{w:9});x.drawImage(m,-340,806,2600,330)}

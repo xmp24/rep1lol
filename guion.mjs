@@ -49,7 +49,7 @@ N|The monsoon showed up, and had nobody to rain on.|w; *mapahueco:nube
 N|And the Himalayas had nothing to lean on.|w; *mapahueco:cae
 np|[sliding, worried, Nepali accent] Guys? Guys! GUYS!|w; *mapahueco:cae2
 #2
-=reglas papel:libre er:960:200:flat us:330:180:happy ca:640:165:think de:1290:170:flat in:1600:200:sad
+=reglas papel:libre er:960:200:flat us:330:180:happy ca:640:165:think de:1290:170:flat in:1640:170:sad
 er|[grumpy, loud] Listen up! Three rules.|w; er:angry!point; in=nada; *dedos:3
 er|[grumpy] One. We draw him again. From memory.|c; *dedos:1; er:flat!point
 us|[confident, American] I've got a GREAT memory! What's his name again?|c; us:laugh>think
@@ -83,7 +83,7 @@ in|[alarmed] Lose me WHERE?|c; in:shock
 =cometa papel:parque us:480:210:happy in:1220:230:shock
 N|It was a windy day.|w; in=kite; in:shock>scared; us:love; *viento
 in|[flying away, screaming] AAAAAAAH!|w; *vuelo:sube; in:shock; us:shock
-us|[proud, wiping a tear] Look at him go.|c; us:love
+us|[proud, wiping a tear] Look at him go.|c; us:love; *vuelo:lejos
 N|India crossed eleven countries before lunch. Nobody asked him for a visa.|w; *vuelo:mapa
 in|[screaming with joy] This is the BEST day of my LIFE!|w; *vuelo:feliz; in:laugh
 er|[grumpy, shouting up] Get him DOWN! Next!|c; *vuelo:tira; er:angry
