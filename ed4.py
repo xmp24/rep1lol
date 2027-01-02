@@ -21,9 +21,9 @@ S=[("const K={FO,hab,LT,esc:1};","const K={FO,hab,LT,esc:1};\n/** encuadre de pr
 # velo bajo los letreros en los planos de planeta
 ("if(s.k=='mundo')pintaMundo(x,Zs[s.id],T,esc,K);","if(s.k=='mundo'){pintaMundo(x,Zs[s.id],T,esc,K);x.setTransform(esc,0,0,esc,0,0);const g=x.createLinearGradient(0,890,0,1080);g.addColorStop(0,'rgba(10,6,34,0)');g.addColorStop(.45,'rgba(10,6,34,.62)');g.addColorStop(1,'rgba(10,6,34,.8)');x.fillStyle=g;x.fillRect(0,890,1920,190)}"),
 ("{sw:.25,rot:gr?-.02:0}","{sw:.3,rot:gr?-.02:0}")]
-S+=[("SU-s0[1]*.95)+s0[1]*.5-100}","SU-s0[1]*.95)+s0[1]*.5-100;const f_=A.some(a=>a.g=='paraguas')?4.75:3.3,rm=Math.max(s0[1],...Object.values(s.p).filter(v=>Math.abs(v[0]-X)<960/z).map(v=>v[1])),sb=A.some(a=>a.g=='buceo')?300:0;Y=Math.min(Y,SU-sb-f_*rm+540/(z*1.08))}")]
+S+=[("SU-s0[1]*.95)+s0[1]*.5-100}","SU-s0[1]*.95)+s0[1]*.5-100;const f_=A.some(a=>a.g=='paraguas')?4.4:3.3,rm=Math.max(s0[1],...Object.values(s.p).filter(v=>Math.abs(v[0]-X)<960/z).map(v=>v[1])),sb=A.some(a=>a.g=='buceo')?300:0;Y=Math.min(Y,SU-sb-f_*rm+540/(z*1.08))}")]
 ed('escena.mjs',S)
-ed('gags.mjs',[("toalla:{f0(x,C){","toalla:{f0(x,C){if(C.l.c=='GB')return;"),("sombrilla(x,1200,SU+20","sombrilla(x,722,SU+20"),("rgba(4,24,60,.30)","rgba(4,24,60,.10)"),
+ed('gags.mjs',[("sombrilla(x,250,SU+10","sombrilla(x,925,SU+4"),("b.y-=Math.sin(u*3.14159)*430","b.y-=Math.sin(u*3.14159)*375"),("sombrilla(x,1200,SU+20","sombrilla(x,722,SU+20"),("rgba(4,24,60,.30)","rgba(4,24,60,.10)"),
 ("f1(x,C){if(C.arg=='1')return;const k=C.arg=='2'","f1(x,C){if(C.arg!='2'&&C.arg!='3')return;const k=C.arg=='2'"),("L=C.V.in.x+300;","L=C.V.in.x-345;"),("x.moveTo(X,SU-340-h+150)","x.moveTo(X+5,SU-340-h+150)"),
 ("x.scale(.86,.86);x.translate(0,-34);","x.scale(.8,.8);x.translate(0,-16);")])
 M=[("COL=1530","COL=1490"),("z,w/(x.measureText(s).width+20)*100)","z,w/(x.measureText(s).width+45)*100)"),

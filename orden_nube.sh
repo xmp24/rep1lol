@@ -1,1 +1,1 @@
-bash rev4.sh
+bash job_r.sh
