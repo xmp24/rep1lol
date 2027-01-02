@@ -41,17 +41,18 @@ export async function crea(id,limpio=false){
  const G=P.find(p=>p.rev);if(G)for(const c of v.con){const p=P.find(p=>p.c==c);Object.assign(p,{rev:1,gx:G.gx,gy:G.gy,dx:G.dx,dy:G.dy})}
  P.sort((a,b)=>a.mini-b.mini||b.area-a.area);
  const r=rnd(id.length*77+id.charCodeAt(0)+id.charCodeAt(id.length-1)*7),N=P.length,or=P.map((_,i)=>i).sort(()=>r()-.5);
- const cols=6,fil=Math.ceil(N/cols);P.forEach((p,i)=>{const j=or[i];p.qx=70+(j%cols+.5+(r()-.5)*.7)*940/cols;p.qy=430+(Math.floor(j/cols)+.5+(r()-.5)*.7)*1180/fil;p.qr=(r()-.5)*2.6;const m=Math.max(p.w,p.h);p.qs=m>420?.75:m>200?1.25:m>90?1.9:2.6;p.t0=.03+.44*(or[i]/N);p.du=.42+.05*r();p.ph=r();p.sal=r()*.08});
- const ojo=P.filter(p=>!p.mini&&p.er>19&&!['mx','es','ec','ve','py','bo','kz','kg','af','pk','pt','rs','kh','ca'].includes(p.c)&&![v.dif.a,v.dif.b].includes(p.c)&&(p.ex>-40&&p.ex<1120));
+ const cols=6,fil=Math.ceil(N/cols);P.forEach((p,i)=>{const j=or[i];p.qx=70+(j%cols+.5+(r()-.5)*.7)*940/cols;p.qy=430+(Math.floor(j/cols)+.5+(r()-.5)*.7)*1180/fil;p.qr=(r()-.5)*2.6;const m=Math.max(p.w,p.h);p.qs=m>420?.75:m>200?1.25:m>90?1.9:2.6;p.t0=.03+.44*(or[i]/N);p.du=.42+.05*r();p.ph=r();p.fijo=p.cx<0&&v.r=='as';p.sal=r()*.08});
+ const ojo=P.filter(p=>!p.mini&&p.er>19&&!(v.r=='as'&&p.c=='ru')&&!['mx','es','ec','ve','py','bo','kz','kg','af','pk','pt','rs','kh','ca'].includes(p.c)&&![v.dif.a,v.dif.b].includes(p.c)&&(p.ex>-40&&p.ex<1120));
  // tierra gris y mar en una capa grande
  const k0=1.25,GX=620,GY=520,fo=createCanvas((1080+2*GX)*k0,(1920+2*GY)*k0);{const q=fo.getContext('2d');q.scale(k0,k0);q.translate(GX,GY);const g=q.createLinearGradient(0,-200,0,2100);g.addColorStop(0,MAR[v.sea][0]);g.addColorStop(1,MAR[v.sea][1]);q.fillStyle=g;q.fillRect(-GX,-GY,4000,4000);
   const pg=pas(d.gris,0,0,1);q.lineJoin='round';q.save();q.translate(0,7);q.fillStyle=q.strokeStyle='rgba(8,24,70,.35)';q.lineWidth=3;q.fill(pg,'evenodd');q.stroke(pg);q.restore();q.fillStyle='#9fb0c2';q.fill(pg,'evenodd');q.lineWidth=1.6;q.strokeStyle='#8497ac';q.stroke(pg);
   // huella suave de la costa bajo las piezas
   q.fillStyle='rgba(255,255,255,.0)'}
  const lag=d.lagos.length?pas(d.lagos,0,0,1):null;
- const est=(p,t)=>{let k=1,im=0;if(t<1.3){const u=seg(t,p.t0,p.t0+p.du);k=Math.pow(u,1.9);im=t-(p.t0+p.du)}if(t>SAL){k=1-eo(seg(t,SAL+p.sal,T-.005));im=9}
-  const f=1-k,bo=k==1&&im>=0&&im<.3?Math.sin(im/.3*Math.PI)*.07*(1-im/.3):0;
-  return{x:lerp(p.qx,p.cx,k),y:lerp(p.qy,p.cy,k)-Math.sin(k*Math.PI)*60,a:p.qr*f,s:lerp(p.qs,1,k)*(1+bo),f}};
+ const est=(p,t)=>{let k=1,im=0;if(p.fijo)return{x:p.cx,y:p.cy,a:0,s:1,f:0};if(t<1.3){const u=seg(t,p.t0,p.t0+p.du);k=Math.pow(u,1.9);im=t-(p.t0+p.du)}if(t>SAL){k=1-eo(seg(t,SAL+p.sal,T-.005));im=9}
+  const ri=seg(t,RET,RET+.25)*(1-seg(t,HIT-.1,HIT+.1)),on=Math.exp(-Math.pow((t-1.35-(p.cx+p.cy)/3200*.9)/.13,2)),on2=Math.exp(-Math.pow((t-8.75-(1400-p.cy)/2600)/.13,2)),sa=t>HIT&&t<HIT+.5?Math.sin((t-HIT)/.5*Math.PI)*(1-(t-HIT)/.5):0,fi=p.mini?.5:Math.min(1,160/Math.max(p.w,p.h));
+  const f=1-k,mv=ri*Math.abs(Math.sin(t*13+p.ph*6))*13*fi+(on+on2)*20*fi+sa*34*fi,gi=ri*Math.sin(t*13+p.ph*6)*.045*fi,bo=k==1&&im>=0&&im<.3?Math.sin(im/.3*Math.PI)*.07*(1-im/.3):0;
+  return{x:lerp(p.qx,p.cx,k),y:lerp(p.qy,p.cy,k)-Math.sin(k*Math.PI)*60-mv,a:p.qr*f+gi,s:lerp(p.qs,1,k)*(1+bo),f}};
  const T1=(x,p,e)=>{x.translate(e.x,e.y);x.rotate(e.a);x.scale(e.s,e.s);x.translate(-p.cx,-p.cy);if(p.rev){x.translate(p.gx+p.dx,p.gy+p.dy);x.rotate(Math.PI);x.translate(-p.gx,-p.gy)}};
  const late=t=>{const a=[1,HIT,...CU].map(h=>t>=h?Math.exp(-(t-h)*9)*Math.sin(Math.min(1,(t-h)*20)*Math.PI/2):0);return a[0]*1+a[1]*1+(a[2]+a[3]+a[4])*.35};
  function mapa(x,t,o={}){x.drawImage(fo,-GX,-GY,1080+2*GX,1920+2*GY);
@@ -71,9 +72,9 @@ export async function crea(id,limpio=false){
  const apl=(x,c)=>{x.translate(540+c.x,d.sy+c.y);x.rotate(c.a);x.scale(c.z,c.z);x.translate(-540,-d.sy)};
  // texto que siempre cabe
  const caben={};const tx=(x,s,X,Y,size,max,o={})=>{const k=s+size;if(!caben[k]){SUR.font=`${size}px M9`;caben[k]=Math.min(size,size*max/(SUR.measureText(s).width+size*.2))}const esc=o.esc??1;x.save();x.translate(X,Y);x.rotate(o.rot||0);x.scale(esc,esc);txt(x,s,0,0,caben[k],o);x.restore()};
- const pop=(t,a,d=.16)=>t<a?0:lerp(.3,1,back(seg(t,a,a+d)));
+ const pop=(t,a,d=.16)=>t<a?0:lerp(.5,1,back(seg(t,a,a+d)));
  function hud(x,t){const X=v.tx,lat=1+.02*Math.sin(t/T*TAU*8);
-  if(t<RET||t>T-.24){const e=t>T-.24?pop(t,T-.24,.235):1-eo(seg(t,RET-.1,RET))*.9,h=t>=1&&t<1.25?1+.14*(1-seg(t,1,1.25)):1;if(!(t>T-.24&&e<=0)){tx(x,X[0],540,184,96,960,{esc:e});tx(x,X[1],540,332,172,980,{fill:YEL,esc:e*h*lat,rot:-.03+.012*Math.sin(t/T*TAU*8)})}}
+  if(t<RET||t>T-.24){const e=t>T-.24?pop(t,T-.24,.235):1-eo(seg(t,RET-.07,RET))*.6,h=t>=1&&t<1.25?1+.14*(1-seg(t,1,1.25)):1;if(!(t>T-.24&&e<=0)){tx(x,X[0],540,184,96,960,{esc:e});tx(x,X[1],540,332,172,980,{fill:YEL,esc:e*h*lat,rot:-.03+.012*Math.sin(t/T*TAU*8)})}}
   else if(t<HIT){tx(x,X[2],540,262,170,960,{fill:'#ff5a4d',esc:pop(t,RET)*lat,rot:.035*Math.sin(t*16)*(1-seg(t,RET,RET+.8))})}
   else if(t<BUS){const e=pop(t,HIT,.14);tx(x,X[3],540,262,190,990,{fill:YEL,esc:lerp(1.7,1,eo(seg(t,HIT,HIT+.16)))*lat,rot:-.03})}
   else if(t<FIN){tx(x,X[4],540,200,128,900,{esc:pop(t,BUS)*lat});for(let i=0;i<3;i++){const e=pop(t,BUS+.08+i*.08),b=1+.05*Math.sin(t*7+i*1.3);x.save();x.translate(540+(i-1)*150,338+Math.sin(t*5+i)*5);x.scale(e*b,e*b);x.rotate(.05*Math.sin(t*4+i*2));rr(x,-56,-56,112,112,26,YEL,INK,10);txt(x,'?',0,5,92,{sw:.18});x.restore()}}

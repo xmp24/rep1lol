@@ -41,10 +41,10 @@ def sfx():
     for i in range(4):p(f'sfx/pop_{i+1}.wav',8.75+i*.1,-15)
     p('sfx3/spop.wav',9.6,-14);p('sfx3/swish.wav',10.8,-12)
     return b
-MU={'ng':('freepd/Stereotype News',24),'mc':('freepd/The Drama',24),'aow':('freepd/Bollywood Groove',32)}
+MU={'ng':('Stereotype News',24),'mc':('The Drama',24),'aow':('Bollywood Groove',32)}
 def musica(k):
     import librosa
-    f,nb=MU[k];p='/mnt/user-data/outputs/music_lib/'+f+'.mp3';m,sr=librosa.load(p,sr=22050);_,bt=librosa.beat.beat_track(y=m,sr=sr,trim=False);bt=librosa.frames_to_time(bt,sr=sr)
+    f,nb=MU[k];p='/dev/shm/she/mus/'+f+'.mp3';m,sr=librosa.load(p,sr=22050);_,bt=librosa.beat.beat_track(y=m,sr=sr,trim=False);bt=librosa.frames_to_time(bt,sr=sr)
     ch=librosa.feature.chroma_cqt(y=m,sr=sr);rm=librosa.feature.rms(y=m)[0];F=lambda t:int(t*sr/512);best=None
     for i in range(4,len(bt)-nb-5):
         a,z=bt[i],bt[i+nb]
