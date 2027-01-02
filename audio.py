@@ -12,7 +12,7 @@ def pon(M,n,t,g,dur=None,pan=0,ton=1.0):
     a=int(t*SR);i=(a+np.arange(len(y)))%len(M);y=y*db(g)*np.array([1-max(0,pan),1+min(0,pan)]);np.add.at(M,i,y)  # la cola da la vuelta: bucle
 def lufs(y):return pn.Meter(SR).integrated_loudness(np.concatenate([y,y]))
 def musica(f,D,ini):
-    y,_=librosa.load(f,sr=SR,mono=False,offset=ini,duration=D*1.25+8);y=y.T;tp,bt=librosa.beat.beat_track(y=y.mean(1)[::2],sr=SR//2,units='time');bt=np.asarray(bt);a=bt[2];n=min(range(4,len(bt)-2),key=lambda k:abs((bt[k]-a)/D-1)+(0 if (k-2)%4==0 else .03));L=bt[n]-a;r=L/D
+    y,_=librosa.load(f,sr=SR,mono=False,offset=ini,duration=D*1.25+8);y=y.T;tp,bt=librosa.beat.beat_track(y=y.mean(1)[::2],sr=SR//2,units='time');bt=np.asarray(bt);a=bt[2];n=min(range(4,len(bt)-2),key=lambda k:abs((bt[k]-a)/D-1)+(0 if (k-2)%4==0 else .5));L=bt[n]-a;r=L/D
     o=S.run(['ffmpeg','-v','error','-ss',f'{ini+a-.25:.4f}','-t',f'{L+.5:.4f}','-i',f,'-af',f'atempo={r:.6f}','-ac','2','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout
     z=np.frombuffer(o,np.float32).reshape(-1,2).astype(float);p=int(.25/r*SR);N=round(D*SR);x=z[p:p+N].copy();x=np.pad(x,((0,N-len(x)),(0,0)));k=int(.05*SR);w=np.linspace(0,1,k)[:,None];x[-k:]=x[-k:]*np.cos(w*np.pi/2)+z[p-k:p]*np.sin(w*np.pi/2);print(f,'tempo',round(float(np.atleast_1d(tp)[0]),1),'compases',(n-2)/4,'estira',round(r,3));return x
 def limita(y,t=-1.3):
@@ -40,7 +40,7 @@ def eventos(v,J):
     for i in range(4):p('scoreboard_beep',tF+.55+i*.25,-36,.09)
     p('crowd_chant_loop',tF+.4,-37,max(.5,D-tF-.5));p('whoosh_passby',D-.45,-27,.6);return M
 v=sys.argv[1];J=json.load(open(f'lineas/{v}.json'));D=J['dur'];E=eventos(v,J);mf,ini={'a1':('mus/bolly.mp3',20),'serie':('mus/busy.mp3',12)}.get(v,('mus/movement.mp3',{'m1':30,'m2':44,'m3':58,'m4':72,'a2':86,'a3':30,'a4':58}.get(v,30)))
-mu=musica(mf,D,ini);mu*=db(-18-17-lufs(mu))
+mu=musica(mf,D,ini);mu*=db(-31.4-lufs(mu))
 for l in sys.argv[2:]:
     V,_=sf.read(f'voz/{v}_{l}.wav');V=np.repeat(V[:,None],2,1);N=len(E);V=V[:N];assert len(V)==N==len(mu)
     for suf,X in(('',V+mu+E),('_sinmusica',V+E)):
