@@ -1,1 +1,1 @@
-AN=1920 CRF=23 MAXR=5200k bash trozoL.sh
+AN=1920 CRF=24 MAXR=4400k BUF=4400k bash trozoL.sh
