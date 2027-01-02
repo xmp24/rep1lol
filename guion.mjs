@@ -218,7 +218,7 @@ in|[slowly] What was it for?|2; in:scared; de:think; *tornillo
 de|[whispering] Nobody knows. Nobody has EVER known.|c; *tornillo; de:scared; z
 in|[creaking, nervous] Why is everything... leaning?|w; *derrumbe:0; in:scared; de:shock
 N|It was for that.|w; *derrumbe:1; in=tablas; in:dead; de:dead; ~burst
-=cine papel:cine ch:480:200:smug in:1260:230:flat de:870:150:think
+=cine papel:cine ch:480:200:smug in:1330:225:flat de:850:150:think
 ch|[whispering, Swiss accent] Quiet, please. I only know him from the CINEMA.|w; *dib:film.2
 in|[deep, heroic movie trailer voice] I suddenly feel... dramatic.|c; in=film; in:smug; *heroe; z
 N|From now on, everything India did took five camera angles.|w; *heroe; in:smug; ch:love
@@ -290,7 +290,7 @@ jp|[bowing, Japanese accent] The ORIGINAL curry.|w; *pone:curry
 au|[sighing] Every single nightmare.|w; *pone:bat
 in|[touched] Aww.|c; in:love
 N|Every country drew one thing. And all of it was him.|w; *todosdib:0 || w; *todosdib:1
-=vuelve papel:fiesta in:960:270:laugh us:330:180:love gb:600:170:love it:1330:175:love de:1610:170:love
+=vuelve papel:fiesta in:960:255:laugh us:210:175:love gb:500:165:love it:1420:170:love de:1710:165:love
 in|[overwhelmed] I'm... ME.|w; in=real; in:shock>cry; *brillo; ~burst
 in|[noticing, screaming with joy] I have HANDS!|c; in:shock>laugh!cheer
 in|[ecstatic, fast] I have SO many things to do with hands!|w; in:laugh!wave; *manosindia; us:laugh; gb:laugh; it:laugh; de:happy
