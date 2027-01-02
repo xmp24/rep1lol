@@ -1,0 +1,1 @@
+F=${1:-.6}; N=$(node -e "import('./escena.mjs').then(m=>console.log(m.PL.length))"); for i in $(seq 0 48 $((N-1))); do COLS=6 ANCHO=400 node hoja.mjs /dev/shm/e2/s$(printf %03d $i).jpg planos:$i-$((i+47))@$F 2>&1 | grep -v "^$" | head -5; done; ls /dev/shm/e2/s*.jpg

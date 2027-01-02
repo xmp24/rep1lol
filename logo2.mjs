@@ -1,0 +1,11 @@
+import * as N from './nucleo.mjs';import './escena.mjs';import {hat} from './gorros.mjs';import fs from 'fs';
+const O='/mnt/user-data/outputs/226_canal_nuevo/',INK=N.INK;
+const ball=(x,cx,cy,R,lw)=>{x.save();x.translate(cx,cy);x.save();x.beginPath();x.arc(0,0,R,0,7);x.clip();for(let i=0;i<13;i++){x.fillStyle=i%2?'#ffffff':'#d8213b';x.fillRect(-R,-R+i*2*R/13,2*R,2*R/13+1)}const cb=-R+7*2*R/13;x.fillStyle='#2b4bb0';x.fillRect(-R,-R,R*1.02,cb+R);x.fillStyle='#fff';for(let j=0;j<6;j++)for(let i=0;i<5;i++){const a=-R*.1-i*R*.2-(j%2)*R*.1,b=-R*.86+j*R*.168;if(Math.hypot(a,b)>R*.875||a<-R)continue;x.beginPath();for(let k=0;k<10;k++){const t=-Math.PI/2+k*Math.PI/5,z=R*(k%2?.026:.064);x.lineTo(a+Math.cos(t)*z,b+Math.sin(t)*z)}x.closePath();x.fill()}
+ let g=x.createRadialGradient(-R*.3,-R*.35,R*.15,0,0,R*1.02);g.addColorStop(0,'rgba(255,255,255,.22)');g.addColorStop(.5,'rgba(255,255,255,0)');g.addColorStop(.78,'rgba(20,0,40,.07)');g.addColorStop(1,'rgba(20,0,40,.36)');x.fillStyle=g;x.fillRect(-R,-R,2*R,2*R);x.restore();
+ x.beginPath();x.arc(0,0,R-lw/2,0,7);x.lineWidth=lw;x.strokeStyle=INK;x.stroke();
+ for(const q of[-1,1]){x.beginPath();x.ellipse(q*R*.3,R*.06,R*.19,R*.235,0,0,7);x.fillStyle='#fff';x.fill();x.lineWidth=R*.055;x.stroke()}x.restore()};
+const S=1600,mk=f=>{const c=N.createCanvas(S,S),x=c.getContext('2d');x.scale(S/1000,S/1000);f(x);return c};
+const A=mk(x=>{x.fillStyle=INK;x.fillRect(0,0,1000,1000);ball(x,500,500,496,30)}),T=mk(x=>ball(x,500,500,499,30));
+const H=mk(x=>{const g=x.createRadialGradient(500,500,60,500,500,720);g.addColorStop(0,'#ffe56a');g.addColorStop(1,'#ffb21c');x.fillStyle=g;x.fillRect(0,0,1000,1000);ball(x,500,620,290,20);x.save();x.translate(500,620);hat(x,undefined,'us',290);x.restore()});
+for(const[n,c]of[['logo.png',A],['logo_sin_fondo.png',T],['logo_con_sombrero.png',H]])fs.writeFileSync(O+n,c.toBuffer('image/png'));
+const p=N.createCanvas(1260,560),y=p.getContext('2d');y.fillStyle='#181818';y.fillRect(0,0,1260,560);[A,T,H].forEach((l,i)=>{for(const[a,b,r]of[[210,210,200],[120,490,44],[230,490,18]]){y.save();y.beginPath();y.arc(a+420*i,b,r,0,7);y.clip();y.drawImage(l,a+420*i-r,b-r,2*r,2*r);y.restore()}});fs.writeFileSync('/dev/shm/lg/p.jpg',p.toBuffer('image/jpeg',92));

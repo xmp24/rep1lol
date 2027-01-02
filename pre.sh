@@ -1,0 +1,3 @@
+# prueba local aislada, como en la maquina de GitHub
+W=$(mktemp -d -p /dev/shm); mkdir $W/banderas; node subset.mjs $W; cp nucleo.mjs cara.mjs escena.mjs efectos.mjs gorros.mjs guion.mjs render.mjs mapa.json linea.json $W; cp -r anim fondos $W; cp -rL fonts $W/fonts; mkdir $W/node_modules; cp -rL node_modules/@napi-rs $W/node_modules/; du -sh $W; cd $W; mv /home/claude/vis/m/node_modules/@iconify-json/fluent-emoji/icons.json /home/claude/vis/m/node_modules/@iconify-json/fluent-emoji/icons.bak
+time ESTRICTO=1 AN=1280 node render.mjs $1 $2 /dev/shm/e2/t.mp4; mv /home/claude/vis/m/node_modules/@iconify-json/fluent-emoji/icons.bak /home/claude/vis/m/node_modules/@iconify-json/fluent-emoji/icons.json; ls -la /dev/shm/e2/t.mp4; rm -rf $W

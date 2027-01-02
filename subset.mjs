@@ -1,0 +1,1 @@
+import fs from 'fs';const W=process.argv[2]+'/',D='node_modules/flag-icons/flags/1x1/';for(const f of fs.readdirSync(D))if(/^\w\w\.svg$/.test(f)&&fs.statSync(D+f).size<150000)fs.copyFileSync(D+f,W+'banderas/'+f);
