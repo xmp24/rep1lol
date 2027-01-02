@@ -61,7 +61,7 @@ export async function prepara(S,LIN,LT){const sc=LT.SC.find(q=>q.id==S.id),EV=LT
   z+=(zt-z)*.07;cx+=(cxt-cx)*.10;if(f==0)cx=cxt;C.set([d[0],d[1],d[2],z,cx],f*5)}
  // bolas que salen: precarga
  Z.bolas=new Set();for(const l of Z.lin)if(l.k!='N'&&!l.cara)Z.bolas.add(l.k.toLowerCase());for(const k of['va','mc','nr'])if(pl=='pluto')Z.bolas.add(k);Z.bolas.delete('ea');
- for(const k of GIG)await E.bandera(k);if(Z.id=='v1')for(const k of ANI)await E.bandera(k);if(pl=='earth'||pl=='pluto')await E.bandera('GB');return Z}
+ for(const k of GIG)await E.bandera(k);for(const e of Z.fx)if(e.f=='rebota')await E.bandera(e.a[0]);if(Z.id=='v1')for(const k of ANI)await E.bandera(k);if(pl=='earth'||pl=='pluto')await E.bandera('GB');return Z}
 /** mayor hueco libre del planeta */
 const HU=new Map();function hueco(q,t){const k=q.pk+q.lands.filter(a=>a.t1<t).length;if(HU.has(k))return HU.get(k);const on=new Set(q.lands.filter(a=>a.t1<t).map(a=>a.c.id)),P=q.P,F=[];for(let i=0;i<1500;i++){const z=1-2*(i+.5)/1500,p=2.39996*i,s=Math.sqrt(1-z*z),v=[s*Math.cos(p),s*Math.sin(p),z];const ix=Math.min(P.W-1,(Math.atan2(v[1],v[0])/6.28319+.5)*P.W|0),iy=Math.min(P.H-1,(.5-Math.asin(z)/Math.PI)*P.H|0);F.push([v,!on.has(P.id[iy*P.W+ix])])}const oc=F.filter(f=>!f[1]);let b=null,ba=0;for(const f of F){if(!f[1])continue;let m=-1;for(const o of oc){const d=dot(f[0],o[0]);if(d>m)m=d}const a=Math.acos(Math.min(1,m));if(a>ba){ba=a;b=f[0]}}const r=b?{c:b,a:ba}:null;HU.set(k,r);return r}
 const ins=(Z,t)=>{let q=Z.ins[0];for(const a of Z.ins)if(t>=a.t0)q=a;return q};const lin=(Z,t)=>{for(const l of Z.lin)if(t<l.s1)return l;return Z.lin.at(-1)};

@@ -1,1 +1,1 @@
-bash hojas.sh
+node aterriza.mjs
