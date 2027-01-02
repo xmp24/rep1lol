@@ -20,9 +20,9 @@ EU='is no se fi ee lv lt by ua md ro bg gr al mk xk me rs ba hr si at ch li it s
 LA='mx gt hn sv ni cr pa cu do ht pr co ve ec pe br bo py uy ar cl'.split()
 AS='ru kz uz tm kg tj af pk in np bt bd lk mv mm th la kh vn my sg id bn tl ph cn mn kp kr jp tw ir iq sa om ae qa bh kw ye az am ge tr sy jo lb il ps'.split()
 # zona: caja lon/lat visible amplia, escala px/grado, centro (lon, merc), y pantalla
-Z={'eu':dict(l=EU,z=16.0,cx=8.5,cy=69.5,sy=985,tol=.022,box=(-40,12,62,79),mini='ad mc sm va li mt lu'.split()),
+Z={'eu':dict(l=EU,z=16.0,cx=8.5,cy=69.5,sy=985,tol=.022,box=(-40,-8,62,79),mini='ad mc sm va li mt lu'.split()),
  'la':dict(l=LA,z=12.0,cx=-75.5,cy=-16.5,sy=1000,tol=.03,box=(-135,-66,-18,62),mini=[]),
- 'as':dict(l=AS,z=12.2,cx=102.5,cy=27.5,sy=930,tol=.03,box=(48,-50,158,66),mini=['sg','mv','bn'])}
+ 'as':dict(l=AS,z=12.0,cx=104,cy=27.5,sy=930,tol=.03,box=(46,-52,162,81),mini=['sg','mv','bn'])}
 def polys(s):return [q for q in (s.geoms if hasattr(s,'geoms') else [s]) if q.geom_type=='Polygon']
 for n,z in Z.items():
     B=box(*z['box']);out=[];gris=[];px=1/z['z']
@@ -31,9 +31,9 @@ for n,z in Z.items():
         s=s.intersection(B)
         if s.is_empty:continue
         s=transform(lambda x,y:(x,[-my(v) for v in y]) if hasattr(y,'__len__') else (x,-my(y)),s)
-        P=[q for q in polys(s) if q.area>(.5*px)**2*(3 if c in z['l'] else 20)]
+        P=[q for q in polys(s) if q.area>(1.7*px)**2*(1 if c in z['l'] else 2)]
         if not P and c in z['l']:P=polys(s)
-        P=[q.simplify(z['tol']) for q in P];P=[q for q in P if q.area>0]
+        P=[(q.buffer(.13).buffer(-.13) if c in('no','cl','gr','hr','is','gb','ca','ph','fi','se','ee') and q.area>.3 else q).simplify(z['tol']*1.3) for q in P];P=[q for q in P if q.area>0]
         R=[[round(v,3) for xy in r.coords[:-1] for v in xy] for q in P for r in [q.exterior,*[h for h in q.interiors if Polygon(h).area>.02]]]
         if c not in z['l']:gris+=R;continue
         P.sort(key=lambda q:-q.area);K=[]   # grupos con bandera propia
